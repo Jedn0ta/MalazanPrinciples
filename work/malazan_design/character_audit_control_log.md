@@ -1242,3 +1242,4 @@ No character becomes final until canon evidence, visual description, book gate, 
 2026-10-15 — Character breadth expansion-B03: 30 census identities profiled; direct anchors and book gates retained.
 2026-10-15 — Character breadth expansion-B04: 30 census identities profiled; direct anchors and book gates retained.
 2026-10-15 — Priority correction: Ganoes Paran and Fiddler reclassified as tier-1 major recurring protagonists; Fiddler/Strings identity boundary retained.
+2026-10-15 — Character priority audit: zero-count tier-2 class detected; full tier review required before flawless-coverage claim.

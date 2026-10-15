@@ -8324,3 +8324,4 @@ Helper queue maintenance update:
 2026-10-15 — Character breadth expansion-B03: 30 census cards added with direct anchors, gates, unknowns and adaptation separation; validators rerun.
 2026-10-15 — Character breadth expansion-B04: 30 census cards added with direct anchors, gates, unknowns and adaptation separation; validators rerun.
 2026-10-15 — Priority correction: narrative-tier classification fixed for Ganoes Paran and Fiddler; deep-profile requirement recorded.
+2026-10-15 — Character priority audit: zero-count tier-2 class recorded as blocking classification issue; no silent promotions made.

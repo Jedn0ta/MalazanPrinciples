@@ -228,3 +228,4 @@ ULT-07 ecology B01–B22 and reconciliation are closed: 131 ecology/environment 
 2026-10-15: Character breadth expansion-B03 closed; 30 verified census identities received minimum cards.
 2026-10-15: Character breadth expansion-B04 closed; 30 verified census identities received minimum cards.
 2026-10-15: Priority correction promoted Ganoes Paran and Fiddler to tier-1 major recurring protagonists; deep profiles required.
+2026-10-15: Character priority audit found a zero-count tier-2 class; full tier consistency review is now blocking.

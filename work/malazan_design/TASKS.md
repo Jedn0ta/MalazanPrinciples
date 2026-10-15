@@ -1828,3 +1828,7 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Fiddler/Strings remains one identity with a gated state/name transition.
 - Correction record: `character_priority_reclassification.md`.
 - Deep profiles must be completed before the full-character stage is considered complete.
+## Character priority audit — blocking review opened (2026-10-15)
+- Found a structural defect: `tier_2_major_or_recurring` currently contains 0 entries.
+- Audit all 1,275 verified identities for tier consistency; inspect every tier-3 record for multi-book recurrence and agency before declaring the character stage flawless.
+- Review record: `character_priority_audit.md`.
