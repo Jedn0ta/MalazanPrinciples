@@ -1810,3 +1810,8 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Added eight minimum source-bounded profile cards: Abrastal, Antsy, Aranict, Badalle, Banaschar, Bidithal, Bivatt and Blind.
 - Reconciled names, offices, roles and states against the census; no speculative merges promoted.
 - Next: Character breadth expansion-B02.
+## Character breadth expansion-B02 — closed (2026-10-15)
+- Added 30 minimum source-bounded cards spanning soldiers, mages, nobles, priests, warriors and ascendant-linked figures.
+- Reconciled all cards to named-character census and retained unresolved details as canonical unknowns.
+- Record: `character_full_census_batch_02.md`.
+- Next: Character breadth expansion-B03 (larger 30-profile batch).

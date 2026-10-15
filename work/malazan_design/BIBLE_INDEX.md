@@ -673,3 +673,4 @@ ULT-13 expert-review-B04: final project-wide sign-off across ULT-01–ULT-12 (`U
 ULT-12 breadth expansion-B09: Tattersail, Bellurdan, Nightchill, Mallet, Blend and Trotts (`ULT-12_encyclopedia_expansion_batch_09.md`).
 ULT-12 breadth expansion-B10: Lorn, Hairlock, Kulp, Pannion Seer, Bauchelain and Korbal Broach (`ULT-12_encyclopedia_expansion_batch_10.md`).
 Character breadth expansion-B01: Abrastal, Antsy, Aranict, Badalle, Banaschar, Bidithal, Bivatt and Blind (`character_full_census_batch_01.md`).
+Character breadth expansion-B02: 30 verified census identities across soldiers, mages, nobles, priests, warriors and ascendant-linked figures (`character_full_census_batch_02.md`).
