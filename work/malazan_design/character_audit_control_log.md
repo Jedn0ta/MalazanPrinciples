@@ -1235,3 +1235,5 @@ No character becomes final until canon evidence, visual description, book gate, 
 2026-10-15 — ULT-13 expert-review-B02: seven alias/namesake/composite clusters accepted without merges or corrections.
 2026-10-15 — ULT-13 expert-review-B03: chronology, spoiler, witness and adaptation audit found no blocking defects.
 2026-10-15 — ULT-13 expert-review-B04: final audit found no unsafe identity merges, disposition changes or canon/adaptation conflation.
+2026-10-15 — ULT-12 breadth expansion-B09: six supporting-character pages added; no identity or disposition changes promoted.
+2026-10-15 — ULT-12 breadth expansion-B10: six profiles added with office, construct, title, novella and partnership gates; no merges promoted.

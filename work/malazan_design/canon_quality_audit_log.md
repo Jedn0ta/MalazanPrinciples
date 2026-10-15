@@ -8317,3 +8317,5 @@ Helper queue maintenance update:
 2026-10-15 — ULT-13 expert-review-B02: alias/namesake/composite review accepted fail-closed; validators rerun.
 2026-10-15 — ULT-13 expert-review-B03: chronology/spoiler/adaptation review accepted with no blocking defects; validators rerun.
 2026-10-15 — ULT-13 expert-review-B04: final project-wide audit accepted; explicit unknowns retained and validators rerun.
+2026-10-15 — ULT-12 breadth expansion-B09: six source-bounded pages added with explicit unknowns and adaptation separation; validators rerun.
+2026-10-15 — ULT-12 breadth expansion-B10: six source-bounded pages added with office/construct/novella gates and adaptation separation; validators rerun.

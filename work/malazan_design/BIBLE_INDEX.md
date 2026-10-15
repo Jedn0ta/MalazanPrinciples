@@ -670,3 +670,5 @@ ULT-13 expert-review-B01: cross-task audit of ULT-07–ULT-12, no blocking defec
 ULT-13 expert-review-B02: seven alias/namesake/composite clusters accepted fail-closed (`ULT-13_expert_review_batch_02.md`).
 ULT-13 expert-review-B03: chronology, spoiler, witness and adaptation audit (`ULT-13_expert_review_batch_03.md`).
 ULT-13 expert-review-B04: final project-wide sign-off across ULT-01–ULT-12 (`ULT-13_expert_review_batch_04.md`).
+ULT-12 breadth expansion-B09: Tattersail, Bellurdan, Nightchill, Mallet, Blend and Trotts (`ULT-12_encyclopedia_expansion_batch_09.md`).
+ULT-12 breadth expansion-B10: Lorn, Hairlock, Kulp, Pannion Seer, Bauchelain and Korbal Broach (`ULT-12_encyclopedia_expansion_batch_10.md`).

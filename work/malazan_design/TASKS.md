@@ -1792,3 +1792,11 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Final project-wide audit completed across ULT-01–ULT-12; no blocking defects, unsafe merges or canon/adaptation conflation found.
 - Sign-off record: `ULT-13_expert_review_batch_04.md`.
 - All currently defined Ultimate Malazan Bible batches are complete; retain explicit unknowns for future source evidence.
+## ULT-12 encyclopedia breadth expansion-B09 — closed (2026-10-15)
+- Added six additional source-bounded pages for Tattersail, Bellurdan, Nightchill, Mallet, Blend and Trotts.
+- Preserved rebirth, mage-affiliation, healer-status and squad-label boundaries in `ULT-12_encyclopedia_expansion_batch_09.md`.
+- Next: continue breadth expansion with B10.
+## ULT-12 encyclopedia breadth expansion-B10 — closed (2026-10-15)
+- Added six additional source-bounded pages for Lorn, Hairlock, Kulp, Pannion Seer, Bauchelain and Korbal Broach.
+- Preserved office, construct-state, title, novella-gate and partnership boundaries in `ULT-12_encyclopedia_expansion_batch_10.md`.
+- Next: continue breadth expansion with B11.
