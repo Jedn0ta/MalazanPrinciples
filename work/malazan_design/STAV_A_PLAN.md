@@ -226,3 +226,4 @@ ULT-07 ecology B01–B22 and reconciliation are closed: 131 ecology/environment 
 2026-10-15: Character breadth expansion-B01 closed; eight verified census identities received source-bounded minimum cards.
 2026-10-15: Character breadth expansion-B02 closed; 30 verified census identities received minimum cards.
 2026-10-15: Character breadth expansion-B03 closed; 30 verified census identities received minimum cards.
+2026-10-15: Character breadth expansion-B04 closed; 30 verified census identities received minimum cards.

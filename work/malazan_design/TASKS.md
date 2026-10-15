@@ -1819,3 +1819,7 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Added 30 minimum source-bounded cards from the catalog sequence, covering soldiers, mages, nobles, deities, guardians and supernatural beings.
 - Record: `character_full_census_batch_03.md`.
 - Next: Character breadth expansion-B04 (larger 30-profile batch).
+## Character breadth expansion-B04 — closed (2026-10-15)
+- Added 30 minimum source-bounded cards across deities, soldiers, nobles, mages, children, animals and faction leaders.
+- Record: `character_full_census_batch_04.md`.
+- Next: Character breadth expansion-B05 (larger 30-profile batch).
