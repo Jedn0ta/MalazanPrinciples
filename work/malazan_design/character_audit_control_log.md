@@ -1239,3 +1239,4 @@ No character becomes final until canon evidence, visual description, book gate, 
 2026-10-15 — ULT-12 breadth expansion-B10: six profiles added with office, construct, title, novella and partnership gates; no merges promoted.
 2026-10-15 — Character breadth expansion-B01: eight census identities profiled; office, role and state boundaries retained.
 2026-10-15 — Character breadth expansion-B02: 30 census identities profiled; unresolved details retained as canonical unknowns.
+2026-10-15 — Character breadth expansion-B03: 30 census identities profiled; direct anchors and book gates retained.

@@ -1815,3 +1815,7 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Reconciled all cards to named-character census and retained unresolved details as canonical unknowns.
 - Record: `character_full_census_batch_02.md`.
 - Next: Character breadth expansion-B03 (larger 30-profile batch).
+## Character breadth expansion-B03 — closed (2026-10-15)
+- Added 30 minimum source-bounded cards from the catalog sequence, covering soldiers, mages, nobles, deities, guardians and supernatural beings.
+- Record: `character_full_census_batch_03.md`.
+- Next: Character breadth expansion-B04 (larger 30-profile batch).
