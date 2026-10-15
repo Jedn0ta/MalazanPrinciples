@@ -676,3 +676,4 @@ Character breadth expansion-B01: Abrastal, Antsy, Aranict, Badalle, Banaschar, B
 Character breadth expansion-B02: 30 verified census identities across soldiers, mages, nobles, priests, warriors and ascendant-linked figures (`character_full_census_batch_02.md`).
 Character breadth expansion-B03: 30 verified census identities across soldiers, mages, nobles, deities, guardians and supernatural beings (`character_full_census_batch_03.md`).
 Character breadth expansion-B04: 30 verified census identities across deities, soldiers, nobles, mages, children, animals and faction leaders (`character_full_census_batch_04.md`).
+Priority correction: Ganoes Paran and Fiddler promoted to tier-1 main-character queue (`character_priority_reclassification.md`).

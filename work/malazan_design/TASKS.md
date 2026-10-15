@@ -1823,3 +1823,8 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Added 30 minimum source-bounded cards across deities, soldiers, nobles, mages, children, animals and faction leaders.
 - Record: `character_full_census_batch_04.md`.
 - Next: Character breadth expansion-B05 (larger 30-profile batch).
+## Priority correction — Ganoes Paran and Fiddler (2026-10-15)
+- Reclassified Ganoes Paran and Fiddler as tier-1 major recurring protagonists; batch order was not a narrative-tier claim.
+- Fiddler/Strings remains one identity with a gated state/name transition.
+- Correction record: `character_priority_reclassification.md`.
+- Deep profiles must be completed before the full-character stage is considered complete.
