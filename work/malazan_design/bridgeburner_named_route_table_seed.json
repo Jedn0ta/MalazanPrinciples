@@ -1,0 +1,604 @@
+{
+  "schemaId": "malazan_bridgeburner_named_route_table_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Named Bridgeburner life/death/survivor/late-state route table so the game never applies one global Bridgeburner death, ghost or ascendant state to every character.",
+  "sourcePolicy": {
+    "sourceStatus": "doc-crosschecked",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/bridgeburner_dead_ghost_state_model_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/character_canon_bible_bridgeburners.md",
+      "work/malazan_design/history_timeline_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bridgeburner_tanno_song_company_death_hoc",
+        "claim_moi_coral_detoran_trotts_fallen_route",
+        "claim_hedge_moi_death_bh_ghost_route",
+        "claim_gotm_whiskeyjack_leg_origin_sinital_estate",
+        "claim_moi_whiskeyjack_coral_death_leg_kallor_route",
+        "claim_fallen_bridgeburners_whiskeyjack_late_presence_dod",
+      "claim_bridgeburner_pale_survivor_rumours_and_disbanding_gotm",
+      "claim_bridgeburner_pale_tunnel_collapse_losses_gotm",
+      "claim_whiskeyjack_leg_persistent_consequence",
+      "claim_fiddler_strings_alias_is_later_bh",
+      "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg",
+      "claim_mallet_squad_healer_denul_gotm",
+      "claim_quick_ben_high_mage_late_context_not_test_ben_limit"
+    ],
+    "stateModelRef": "bridgeburner_dead_ghost_state_model_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "globalRouteRules": [
+    {
+      "ruleId": "no_global_death_state",
+      "bookLore": "Bridgeburner fall, survival, death, ghost and late mythic state differ by named person.",
+      "gameAdaptation": "No system may set every Bridgeburner to dead, ghost, survivor or ascendant from one faction-level flag."
+    },
+    {
+      "ruleId": "gotm_party_state_stays_living",
+      "bookLore": "GotM-era party Bridgeburners are living soldiers unless a story-specific death is reached.",
+      "gameAdaptation": "GotM tactical prototype cannot use ghost portraits, ghost abilities or late dead labels for the core squad."
+    },
+    {
+      "ruleId": "late_presence_requires_named_route",
+      "bookLore": "Late dead/Fallen/ascendant implications are not interchangeable across the roster.",
+      "gameAdaptation": "A late ghost or Fallen state requires a named route entry and a safeVisibleFromBook gate."
+    }
+  ],
+  "routeStates": [
+    {
+      "routeStateId": "living_gotm_party",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "The character can appear as a living Bridgeburner in early campaign context.",
+      "gameAdaptation": "Use normal living portrait, HP/injury state and no spectral status."
+    },
+    {
+      "routeStateId": "living_later_survivor",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "The character is treated as a later survivor or non-dead route pending exact scene audit.",
+      "gameAdaptation": "Keep alive in UI and require per-book story gate before mission use."
+    },
+    {
+      "routeStateId": "living_moi_campaign",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "The character can appear alive in the MoI Bridgeburner campaign before their Coral route gate resolves.",
+      "gameAdaptation": "Use living mission state for MoI pre-Coral scenes; hide later fate until the relevant story beat."
+    },
+    {
+      "routeStateId": "dead_or_fallen_late",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "The character can be part of Coral/post-Coral dead or fallen Bridgeburner contexts, with exact cause and presentation tracked per named route.",
+      "gameAdaptation": "Allow only named story/codex surfaces after the proper route gate; do not create a generic ghost unit."
+    },
+    {
+      "routeStateId": "fallen_presence_dod",
+      "safeVisibleFromBook": "dod",
+      "bookLore": "The character can be included in late Fallen Bridgeburner / mythic presence framing.",
+      "gameAdaptation": "DOD-safe only; no early portrait, combat skill or upgrade label."
+    },
+    {
+      "routeStateId": "unknown_needs_scene_audit",
+      "safeVisibleFromBook": "later-audit-required",
+      "fallback": "Later fate hidden.",
+      "bookLore": "The available bible notes do not yet prove a final route.",
+      "gameAdaptation": "Hide final fate, block auto-death and require scene audit before implementation."
+    }
+  ],
+  "characterRoutes": [
+    {
+      "routeId": "route_whiskeyjack",
+      "characterId": "whiskeyjack",
+      "displayName": "Whiskeyjack",
+      "registryCharacterId": "whiskeyjack",
+      "sourceStatus": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_gotm_whiskeyjack_leg_origin_sinital_estate",
+        "claim_whiskeyjack_leg_persistent_consequence",
+        "claim_moi_whiskeyjack_coral_death_leg_kallor_route",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_fallen_bridgeburners_whiskeyjack_late_presence_dod"
+      ],
+      "bookLore": {
+        "routeSummary": "Living GotM/MoI commander with persistent leg consequence; at Coral the leg fails during Kallor's betrayal and later Fallen presence remains separately DOD-gated.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_moi_campaign",
+          "dead_or_fallen_late",
+          "fallen_presence_dod"
+        ],
+        "notSameAs": [
+          "generic ghost commander",
+          "always-dead Bridgeburner",
+          "early ascendant"
+        ],
+        "unknowns": [
+          "DOD/TTH late Whiskeyjack references still need separate scene audits."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living commander",
+          "MoI living commander before Coral death gate",
+          "story-locked leg consequence",
+          "MoI-gated Coral death aftermath",
+          "DOD-gated Fallen presence"
+        ],
+        "blockedUses": [
+          "gotm_ghost_portrait",
+          "generic_ghost_commander",
+          "erase_leg_with_generic_heal"
+        ],
+        "uiPolicy": "GotM Whiskeyjack is alive; MoI death/interment language requires the Coral gate, and DOD Fallen language remains later-gated."
+      }
+    },
+    {
+      "routeId": "route_quick_ben",
+      "characterId": "quick_ben",
+      "displayName": "Quick Ben",
+      "registryCharacterId": "quick_ben",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_quick_ben_high_mage_late_context_not_test_ben_limit",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Living GotM Bridgeburner mage whose later high-mage context must not be mistaken for dead Bridgeburner state.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor"
+        ],
+        "notSameAs": [
+          "dead Bridgeburner ghost",
+          "normal one-warren mage",
+          "Test Ben canon"
+        ],
+        "unknowns": [
+          "Exact all-series Quick Ben route and power reveals still require focused audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living mage",
+          "prototype Test Ben only as marked non-canon simplification",
+          "later survivor route pending audit"
+        ],
+        "blockedUses": [
+          "quick_ben_ghost_state",
+          "all_bridgeburners_dead_flag",
+          "reveal_full_warrens_early"
+        ],
+        "uiPolicy": "Never inherit Bridgeburner ghost labels for Quick Ben without a named later route."
+      }
+    },
+    {
+      "routeId": "route_kalam_mekhar",
+      "characterId": "kalam_mekhar",
+      "displayName": "Kalam Mekhar",
+      "registryCharacterId": "kalam_mekhar",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Living Bridgeburner assassin route through GotM/DHG contexts; not part of early ghost handling.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor"
+        ],
+        "notSameAs": [
+          "ghost Bridgeburner",
+          "generic rogue",
+          "magical assassin"
+        ],
+        "unknowns": [
+          "All-series final Kalam route needs later audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living assassin",
+          "DHG Seven Cities route",
+          "survivor route pending later audit"
+        ],
+        "blockedUses": [
+          "kalam_ghost_portrait",
+          "all_dead_at_coral",
+          "generic_rogue_death_route"
+        ],
+        "uiPolicy": "Kalam remains living unless a specific later route overrides it."
+      }
+    },
+    {
+      "routeId": "route_fiddler",
+      "characterId": "fiddler",
+      "displayName": "Fiddler / Strings",
+      "registryCharacterId": "fiddler",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_fiddler_strings_alias_is_later_bh",
+        "claim_bridgeburner_tanno_song_company_death_hoc",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Living sapper route; later Strings alias and Tanno song knowledge do not make Fiddler a ghost or song-caster.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor"
+        ],
+        "notSameAs": [
+          "dead Bridgeburner ghost",
+          "Tanno song caster",
+          "ranged-only sapper"
+        ],
+        "unknowns": [
+          "Exact late Fiddler route and endgame state need all-series audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living sapper",
+          "BH-gated Strings alias",
+          "Tanno song witness/context only"
+        ],
+        "blockedUses": [
+          "combat_song_button",
+          "fiddler_ghost_portrait",
+          "strings_name_in_gotm"
+        ],
+        "uiPolicy": "Use Fiddler in GotM; Strings and Tanno contexts remain gated."
+      }
+    },
+    {
+      "routeId": "route_mallet",
+      "characterId": "mallet",
+      "displayName": "Mallet",
+      "registryCharacterId": "mallet",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_mallet_squad_healer_denul_gotm",
+        "claim_whiskeyjack_leg_persistent_consequence",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Living squad healer route; later guilt over Whiskeyjack's leg must not convert him into a ghost or generic cleric.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor"
+        ],
+        "notSameAs": [
+          "generic cleric",
+          "dead Bridgeburner ghost",
+          "free wound eraser"
+        ],
+        "unknowns": [
+          "Exact survivor/death route after later books needs scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living combat healer",
+          "BH-gated guilt context",
+          "Denul healer route"
+        ],
+        "blockedUses": [
+          "mallet_ghost_portrait",
+          "all_dead_at_coral",
+          "erase_whiskeyjack_leg"
+        ],
+        "uiPolicy": "Mallet remains a living healer until a named route audit changes a later state."
+      }
+    },
+    {
+      "routeId": "route_hedge",
+      "characterId": "hedge",
+      "displayName": "Hedge",
+      "registryCharacterId": "hedge",
+      "sourceStatus": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_hedge_moi_death_bh_ghost_route",
+        "claim_moi_coral_detoran_trotts_fallen_route",
+        "claim_bh_dead_bridgeburner_roster_paran_summons",
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bridgeburner_tanno_song_company_death_hoc"
+      ],
+      "bookLore": {
+        "routeSummary": "Living GotM/MoI sapper who dies at Coral by using a cusser against a K'Chain Che'Malle, then appears in later HoC/BH named ghost/dead Bridgeburner contexts.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_moi_campaign",
+          "dead_or_fallen_late"
+        ],
+        "notSameAs": [
+          "generic ghost sapper",
+          "repeatable summon",
+          "Fiddler duplicate"
+        ],
+        "unknowns": [
+          "Later DOD/TCG Hedge route references still need separate scene audits."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living sapper",
+          "MoI living sapper before Coral breach gate",
+          "MoI-gated fallen state after cusser death",
+          "BH-gated dead Bridgeburner context",
+          "named late intervention only"
+        ],
+        "blockedUses": [
+          "generic_ghost_sapper",
+          "repeatable_summon_hedge",
+          "hedge_ghost_in_gotm",
+          "free_moranth_inventory",
+          "combat_song_button"
+        ],
+        "uiPolicy": "GotM and MoI pre-Coral Hedge are living; ghost/dead Hedge requires MoI/BH gates and stays named, scripted and non-repeatable."
+      }
+    },
+    {
+      "routeId": "route_trotts",
+      "characterId": "trotts",
+      "displayName": "Trotts",
+      "registryCharacterId": "trotts",
+      "sourceStatus": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_moi_coral_detoran_trotts_fallen_route"
+      ],
+      "bookLore": {
+        "routeSummary": "Living GotM and MoI Barghast Bridgeburner whose post-Coral fallen/dead route is confirmed by MoI aftermath and sarcophagus scenes.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_moi_campaign",
+          "dead_or_fallen_late"
+        ],
+        "notSameAs": [
+          "generic human bruiser",
+          "automatic ghost",
+          "all-dead-at-Coral casualty"
+        ],
+        "unknowns": [
+          "Exact final-combat blow and later metaphysical state still need a narrower scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living Barghast Bridgeburner",
+          "MoI living Bridgeburner before Coral gate",
+          "MoI-gated fallen/dead route after Coral"
+        ],
+        "blockedUses": [
+          "trotts_auto_dead",
+          "trotts_ghost_without_gate",
+          "generic_barghast_mob"
+        ],
+        "uiPolicy": "Keep Trotts living before the MoI Coral gate; after that gate, use named fallen/dead state only."
+      }
+    },
+    {
+      "routeId": "route_picker",
+      "characterId": "picker",
+      "displayName": "Picker",
+      "registryCharacterId": "picker",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Bridgeburner survivor route in existing bible notes; needs promotion into character_state_registry before production use.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor"
+        ],
+        "notSameAs": [
+          "decorative survivor",
+          "automatic ghost",
+          "generic crossbow soldier"
+        ],
+        "unknowns": [
+          "Needs exact scene audit and registry character entry."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "survivor route placeholder",
+          "future registry candidate",
+          "Picker/Blend pairing lock"
+        ],
+        "blockedUses": [
+          "picker_ghost_by_default",
+          "all_dead_at_coral",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Do not implement until a character registry entry and scene route exist."
+      }
+    },
+    {
+      "routeId": "route_blend",
+      "characterId": "blend",
+      "displayName": "Blend",
+      "registryCharacterId": "blend",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Stealth-focused later Bridgeburner route in existing bible notes; exact survivor/death route needs audit.",
+        "stateSequence": [
+          "living_later_survivor",
+          "unknown_needs_scene_audit"
+        ],
+        "notSameAs": [
+          "Kalam clone",
+          "automatic ghost",
+          "generic stealth unit"
+        ],
+        "unknowns": [
+          "Needs exact MoI and later route audit plus registry entry."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "MoI/later survivor placeholder",
+          "Picker pairing placeholder"
+        ],
+        "blockedUses": [
+          "blend_ghost_by_default",
+          "gotm_party_slot_without_gate",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Keep hidden from GotM prototype and require registry before implementation."
+      }
+    },
+    {
+      "routeId": "route_antsy",
+      "characterId": "antsy",
+      "displayName": "Antsy",
+      "registryCharacterId": "antsy",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "Bridgeburner sergeant/gambler route in existing bible notes; exact later survivor/death route needs audit.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_later_survivor",
+          "unknown_needs_scene_audit"
+        ],
+        "notSameAs": [
+          "comic coward only",
+          "automatic dead Bridgeburner",
+          "generic sergeant"
+        ],
+        "unknowns": [
+          "Needs exact MoI and later survivor route audit plus registry entry."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "future squad command route",
+          "survivor placeholder"
+        ],
+        "blockedUses": [
+          "antsy_ghost_by_default",
+          "all_dead_at_coral",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Do not expose final fate until exact route audit."
+      }
+    },
+    {
+      "routeId": "route_detoran",
+      "characterId": "detoran",
+      "displayName": "Detoran",
+      "registryCharacterId": "detoran",
+      "sourceStatus": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_moi_coral_detoran_trotts_fallen_route"
+      ],
+      "bookLore": {
+        "routeSummary": "MoI Bridgeburner route with explicit Detoran death in the Coral stairwell fight and later dead-roster consistency.",
+        "stateSequence": [
+          "living_moi_campaign",
+          "dead_or_fallen_late"
+        ],
+        "notSameAs": [
+          "generic Napan brute",
+          "automatic Coral casualty",
+          "anonymous dead Bridgeburner"
+        ],
+        "unknowns": [
+          "Exact visual and injury presentation needs art/scene lock before production."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "MoI living Bridgeburner before Coral gate",
+          "MoI-gated explicit death route",
+          "BH dead-roster consistency"
+        ],
+        "blockedUses": [
+          "detoran_auto_dead",
+          "detoran_ghost_without_gate",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Use Detoran alive before the Coral stairwell gate and dead/fallen only after the MoI gate."
+      }
+    },
+    {
+      "routeId": "route_buckland",
+      "characterId": "buckland",
+      "displayName": "Buckland / Bucklund",
+      "registryCharacterId": null,
+      "sourceStatus": "needs-audit",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "routeSummary": "A dead Bridgeburner name appears in later dead-rank context, but spelling and route need exact scene audit.",
+        "stateSequence": [
+          "dead_or_fallen_late",
+          "unknown_needs_scene_audit"
+        ],
+        "notSameAs": [
+          "GotM squad member by default",
+          "generic dead soldier",
+          "free summon"
+        ],
+        "unknowns": [
+          "Audit spelling Buckland/Bucklund, first appearance and exact dead Bridgeburner context."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "late dead-rank placeholder only"
+        ],
+        "blockedUses": [
+          "gotm_party_slot",
+          "generic_ghost_enemy",
+          "repeatable_summon"
+        ],
+        "uiPolicy": "Hide until spelling and context are scene-audited."
+      }
+    }
+  ],
+  "auditBacklog": [
+    "Promote Buckland/Bucklund into character_state_registry_seed.json only after exact spelling and scene audit.",
+    "Scene-audit Picker, Blend and Antsy before final production locks.",
+    "Audit broader MoI Coral casualty and survivor table before full unit-state locks.",
+    "Audit BH Paran / dead Bridgeburner roster and names.",
+    "Audit DOD Fallen Bridgeburner passages for late-state wording.",
+    "Add render-matrix checks that hide route states when readThroughBook is earlier than safeVisibleFromBook."
+  ]
+}

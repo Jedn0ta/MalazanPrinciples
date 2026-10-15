@@ -1,0 +1,109 @@
+{
+  "status": "coordination-expanded",
+  "date": "2026-10-06",
+  "timeEuropePrague": "14:06",
+  "sharedRoot": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f",
+  "projectCreated": false,
+  "projectNote": "No new project was created. The coordinator is a same-directory task/fork in the existing Malaz workspace.",
+  "cloudSynchronizationVerified": false,
+  "bookSourceStatus": {
+    "validatorBooks": 10,
+    "validatorPages": 12673,
+    "warnings": 0,
+    "errors": 0,
+    "sourceMigrationNeededForWorkers": false,
+    "coordinatorSpotCheck": {
+      "status": "passed",
+      "checked": [
+        "work/source_cache/malazan_source_manifest.json",
+        "work/malazan_corpus/manifest.json",
+        "one non-empty extracted text page from each of the ten book directories"
+      ],
+      "sampleFiles": [
+        "malazan_1_gardens_of_the_moon/p0003.txt",
+        "malazan_2_deadhouse_gates/p0002.txt",
+        "malazan_3_memories_of_ice/p0002.txt",
+        "malazan_4_house_of_chains/p0002.txt",
+        "malazan_5_midnight_tides/p0002.txt",
+        "malazan_6_the_bonehunters/p0002.txt",
+        "malazan_7_reaper_s_gale/p0002.txt",
+        "malazan_08_toll_the_hounds/p0002.txt",
+        "malazan_9_dust_of_dreams/p0003.txt",
+        "malazan_10_the_crippled_god/p0002.txt"
+      ]
+    }
+  },
+  "coordinator": {
+    "threadId": "01a110eb-0fa6-7ee2-9d3b-b46a1187401b",
+    "title": "Malaz - koordinator vyzkumu",
+    "owns": [
+      "TASKS.md",
+      "bounded assignments",
+      "handoff intake status"
+    ],
+    "doesNotOwn": [
+      "canon bible integration",
+      "literary truth decisions",
+      "game design"
+    ]
+  },
+  "handoffIntake": {
+    "manifest": "work/malazan_design/research_packets/handoffs/intake_manifest.json",
+    "notes": "work/malazan_design/research_packets/handoffs/REVIEW_NOTES.md",
+    "filesCopiedSha256Matched": 4,
+    "sourcePathsChecked": 51,
+    "missingSourcePaths": 0,
+    "canonApproved": false,
+    "schemaProblems": [
+      "trygalle-batch-01: all 8 safeFromBook fields invalid",
+      "ecology-batch-01: 4 safeFromBook fields invalid or mixed"
+    ],
+    "latestManifest": "work/malazan_design/research_packets/handoffs/intake_manifest_2026-10-06-batch03-plus.json",
+    "latestIntake": {
+      "batches": 7,
+      "findings": 56,
+      "sourceRefs": 80,
+      "missingSourcePaths": 0,
+      "outsideSharedRoot": 0,
+      "invalidSafeFromBook": 0,
+      "canonApproved": false
+    }
+  },
+  "messagesSent": [
+    {
+      "threadId": "01a110de-8273-73a3-9925-eef1ea752ca2",
+      "title": "Malaz - batch flora/material plants",
+      "task": "Batch-04 flora-material-plants: max 8 source candidates on plants, fungi, roots, berries, crops or plant products.",
+      "status": "sent"
+    },
+    {
+      "threadId": "01a110de-6aa6-7093-87e8-bc025903fe0b",
+      "title": "Malaz - batch assassin contracts",
+      "task": "Batch-04 assassin-contracts-guild-records: max 8 source candidates on Assassins' Guild contracts, payments and social/legal practice.",
+      "status": "sent"
+    },
+    {
+      "threadId": "01a110fd-83ff-7e73-81a5-9f7770110b61",
+      "title": "Malaz - clean predmety/materialy/substance",
+      "task": "Clean projectless helper: create outputs/batch-01-items-materials with max 8 item/material/substance findings.",
+      "status": "sent"
+    },
+    {
+      "threadId": "01a110fd-94ef-7f53-ad90-ba2033816ef5",
+      "title": "Malaz - clean jazyky/rec/titulatura",
+      "task": "Clean projectless helper: create outputs/batch-01-languages-speech with max 8 language/speech/title findings.",
+      "status": "sent"
+    },
+    {
+      "threadId": "01a110fd-a53f-72e0-ac7a-cec14004bad9",
+      "title": "Malaz - clean geografie/narody",
+      "task": "Clean projectless helper: create outputs/batch-01-geography-peoples with max 8 geography/peoples findings.",
+      "status": "sent"
+    }
+  ],
+  "mainReviewerNext": [
+    "Continue complex magic source audit without assigning duplicate warren work to helpers.",
+    "Perform scene review for helper handoffs before integrating any candidates.",
+    "Keep book lore and game adaptation separate."
+  ]
+}

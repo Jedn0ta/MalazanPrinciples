@@ -1,0 +1,112 @@
+{
+  "status": "search-candidates-not-canon",
+  "queries": [
+    "shadow demon",
+    "demon of shadow",
+    "demons of shadow"
+  ],
+  "normalization": "NFKC, apostrophes, soft hyphens, whitespace, case; includes cross-page matches",
+  "limitations": "Literal aliases only. Unnamed references, other spellings and OCR errors may be missed. Contexts are normalized excerpts, at most three per hit page; read source pages before accepting a claim.",
+  "books": [
+    {
+      "bookId": "gotm",
+      "pagesScanned": 687,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+    },
+    {
+      "bookId": "dhg",
+      "pagesScanned": 881,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+    },
+    {
+      "bookId": "moi",
+      "pagesScanned": 1164,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+    },
+    {
+      "bookId": "hoc",
+      "pagesScanned": 989,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/hoc_pages.jsonl"
+    },
+    {
+      "bookId": "mt",
+      "pagesScanned": 1280,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/mt_pages.jsonl"
+    },
+    {
+      "bookId": "bh",
+      "pagesScanned": 1535,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+    },
+    {
+      "bookId": "rg",
+      "pagesScanned": 1732,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl"
+    },
+    {
+      "bookId": "tth",
+      "pagesScanned": 1502,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl"
+    },
+    {
+      "bookId": "dod",
+      "pagesScanned": 1597,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/dod_pages.jsonl"
+    },
+    {
+      "bookId": "tcg",
+      "pagesScanned": 1306,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl"
+    }
+  ],
+  "hits": [
+    {
+      "page": 26,
+      "endPage": 26,
+      "matchedQueries": [
+        "demon of shadow"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " that we've no quarrel with you. 'wits matched,\" mappo said, his grin broadening a moment before disappearing entirely. 'hunt elsewhere, ryllandaras, before icarium does treach a favour.' before you unleash all that i am sworn to prevent. 'am i understood?' our trail... converges, the d'ivers said, upon the spoor of a demon of shadow. 'not shadow any longer,' mappo replied. 'sha'ik's. the holy desert no longer sleeps.' so it seems. do you forbid us our hunt? mappo glanced at icarium, who lowered his bow and shrugged. 'if you wish to lock jaws with an aptorian, that is your choice. our interest was only passing.' then indeed shall our jaws close up"
+      ],
+      "bookId": "dhg",
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0026.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0026.txt"
+    },
+    {
+      "page": 1260,
+      "endPage": 1260,
+      "matchedQueries": [
+        "shadow demon"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ore, a tiny broken form clutched in its reptilian grip. 'no matter,' the arapay warlock was saying. 'let us go claim our throne.' and he set off, hobbling, dragging one bent leg, down the trail. * * * * baffled, taralack veed faced icarium. 'what do you sense? of this place?' the eyes that regarded him were flat. 'the shadow demons left with our arrival. there was... someone... a man, but he too is gone. some time past. he is the one i would have faced.' 'skilled enough to unleash you, icarium?' 'skilled enough, perhaps, to kill me, taralack veed.' 'impossible.' 'nothing is impossible,' icarium said. they set off after the half-dozen edur who h"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1260.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1260.txt"
+    }
+  ],
+  "matchedPages": 2,
+  "shownPages": 2,
+  "omittedPages": 0,
+  "elapsedSeconds": 1.591
+}

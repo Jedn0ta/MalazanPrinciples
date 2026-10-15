@@ -1,0 +1,230 @@
+{
+  "topic": "Fauna forms and controls - named creatures with scene evidence",
+  "status": "pending-parent-review",
+  "searchedBooks": ["gotm", "dhg", "moi", "hoc", "mt", "bh", "rg", "tth", "dod", "tcg"],
+  "method": {
+    "queries": [
+      "rhizan",
+      "dhenrabi",
+      "enkaral / enkar'al",
+      "bhokarala / bhok'arala",
+      "arch spider / green glass",
+      "capemoth / capemoths",
+      "rhinazan",
+      "nital / nitals / gahrelit"
+    ],
+    "basis": "Literalni hledani v dodanem korpusu a cteni zdrojovych stran s kontextem. Vynechany byly pouhe metafory bez fyzickeho nebo ekologickeho dokladu.",
+    "limits": "Strany jsou extrahovane PDF strany, ne tiskova cisla. Nalezy jsou kandidatni evidence, ne finalni kanonicky lock."
+  },
+  "findings": [
+    {
+      "id": "fauna-forms-001",
+      "subject": "rhizan",
+      "claim": "Rhizan jsou v DHG primo uvedeni jako batlike/small flying lizards aktivni v noci; zivi se capemoths a objevují se v ruinach/poustnim nocnim prostredi.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 22,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0022.txt",
+      "paraphrase": "Po odejiti denniho horka zustavaji v noci roje capemoths a netopyroviti rhizan lizards, kteri je lovi nad starou ruinou.",
+      "visualBehaviorEcologyDetails": [
+        "batlike",
+        "small flying lizards",
+        "nocni krmeni",
+        "predace capemoths",
+        "poustni/ruinovy kontext Pan'potsun Odhan a Raraku okraje"
+      ],
+      "observerOrSpeaker": "vypravec sledujici Mappo/Icarium nocni cestu",
+      "evidenceType": "pozorovani vypravece",
+      "uncertainty": "Tato scena nedava barvu, velikost v jednotkach ani presny tvar kridel.",
+      "unresolvedQuestions": [
+        "Jsou vsechny pozdejsi rhizan stejneho druhu, nebo existuji regionalni velikostni varianty?",
+        "Je 'batlike' tvar kridel, letovy styl, nebo celkovy dojem?"
+      ]
+    },
+    {
+      "id": "fauna-forms-002",
+      "subject": "dhenrabi",
+      "claim": "Dhenrabi jsou v DHG obrovske morske tvory: Fiddler je popise jako centipede-like leviathany a nasledujici scena ukazuje segmentovane, deep-green, barnacle-encrusted telo s dlouhymi chitinous limbs a obrovskou hlavou.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 33,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0033.txt",
+      "paraphrase": "Na mori se objevi dhenrabi, lovi flying fish a posadka jej rozpoznava jako nebezpecneho hlubokovodniho tvora, ktery muze ohrozit lode i velkou korist.",
+      "visualBehaviorEcologyDetails": [
+        "centipede-like body plan podle Fiddlera",
+        "velikost nejmene desitky pace, konkretni jedinec pusobi jeste vetsi nez osmdesat pace",
+        "wide razorlike mouth",
+        "immense head, mnoho arm-spans across",
+        "segmented armour, deep green under barnacles",
+        "long chitinous limbs",
+        "lovecke thrashing mezi flying fish"
+      ],
+      "observerOrSpeaker": "Fiddler/Kalam/Crokus + vypravec",
+      "evidenceType": "kombinace postavoveho vykladu a primeho pozorovani",
+      "uncertainty": "Fiddleruv 'centipede eighty paces' je vyklad postavy; konkretni pozorovany jedinec muze byt abnormální nebo Soletaken-adjacent v navazujici scene.",
+      "unresolvedQuestions": [
+        "Oddelit normalni dhenrabi od Soletaken dhenrabi v teto sekvenci.",
+        "Overit, zda deep-green barnacled armour je obecny vzhled, nebo jen tento morsky jedinec."
+      ]
+    },
+    {
+      "id": "fauna-forms-003",
+      "subject": "bhok'arala / bhokarala",
+      "claim": "Bhok'arala maji v DHG jeden z nejpevnejsich fyzickych popisu: jsou mala simian stvoreni, bat-winged, tailless, mottled tan/brown, s dlouhymi canines a prekvapive lidskymi tvaremi; scena soucasne ukazuje cliffside nesting, pohyb po skale a lov rhizan.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 89,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0089.txt",
+      "paraphrase": "Za soumraku se bhok'arala na utesu osmeluji, preletuji mezi perches, lezou rukama a nohama ve skalnich prasklinach a lovi vylezajici rhizan.",
+      "visualBehaviorEcologyDetails": [
+        "small and simian",
+        "winged like bats",
+        "tailless",
+        "mottled tan and brown hides",
+        "long canines",
+        "remarkably human faces",
+        "cliffside nesting/stone cracks",
+        "predace rhizan"
+      ],
+      "observerOrSpeaker": "vypravec pri scene Mappo/Icarium/Iskaral Pust",
+      "evidenceType": "pozorovani vypravece",
+      "uncertainty": "Wingspan, pohlavni/vekove rozdily a rozsah inteligence nejsou z teto strany uzamceny.",
+      "unresolvedQuestions": [
+        "Oddelit prirozenou populaci od domesticated/trade a Shadow/Iskaral Pust kontextu.",
+        "Overit pozdejsi pravopis bhokarala bez apostrofu jako stejnou formu, ne samostatny taxon."
+      ]
+    },
+    {
+      "id": "fauna-forms-004",
+      "subject": "enkar'al / enkaral",
+      "claim": "Enkar'al jsou v DHG fyzicky popsani jako velci okridleni reptilni predatori: konkretni utok ukazuje wings ten paces across, shimmering bright yellow scales, long reptilian head full of fangs, talons schopne prorazit chain/helms.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 680,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0680.txt",
+      "paraphrase": "Pri piratskem prepadu se za marinaky zhmotni enkar'al, vznasi se u lodi a okamzite se vrha do boje.",
+      "visualBehaviorEcologyDetails": [
+        "wings ten paces across",
+        "shimmering bright yellow scales",
+        "long reptilian head",
+        "mass of fangs",
+        "talons damaging armour and helmets",
+        "flight/hovering attack"
+      ],
+      "observerOrSpeaker": "Kalam/Salk Elan + vypravec",
+      "evidenceType": "prime bojove pozorovani",
+      "uncertainty": "Scena uvadi 'this far from Raraku', takze habitat Raraku/desert je implikovany, ale konkretni tvor muze byt vyvolany/specialni.",
+      "unresolvedQuestions": [
+        "Overit rozsah barev: bright yellow je pro tento jedinec/scenu, ne nutne pro vsechny enkar'al.",
+        "Oddelit prirozene enkar'al od Soletaken nebo jinak nadprirozenych pripadu."
+      ]
+    },
+    {
+      "id": "fauna-forms-005",
+      "subject": "arch spider",
+      "claim": "Arch spider je v BH kratce, ale konkretne popsany jako pavouk velikosti konskeho kopyta a barvy zeleneho skla; leze/skace dost lehce, aby dopadl Bottleovi na koleno bez vahy.",
+      "bookId": "bh",
+      "safeFromBook": "bh",
+      "pdfPage": 368,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0368.txt",
+      "paraphrase": "Bottle pri tichem svolavani malych tvoru ziska lizards, rhizan a arch spider; pavouk skoci z kamene a pristane lehce na jeho koleni.",
+      "visualBehaviorEcologyDetails": [
+        "big as a horse's hoof",
+        "colour of green glass",
+        "leaping from rock",
+        "light landing",
+        "responds to Bottle's silent commands along with other small creatures"
+      ],
+      "observerOrSpeaker": "Bottle + vypravec",
+      "evidenceType": "pozorovani vypravece v magicky zprostredkovane scene",
+      "uncertainty": "Neni jasne, zda barva/velikost plati pro druh obecne nebo pro jedince; Bottleovo ovladani neni normalni chovani.",
+      "unresolvedQuestions": [
+        "Najit dalsi arch spider zminky, pokud existuji, pro habitat a bezne chovani.",
+        "Oddelit normalni biologii od Bottleova animal-link kontextu."
+      ]
+    },
+    {
+      "id": "fauna-forms-006",
+      "subject": "capemoths",
+      "claim": "Capemoths jsou v DHG carrion/death fauna: pokryvaji vodni hladinu mrtvymi teliky, maji larvy, ktere znehodnoti vodu jedem, a jinde slouzi jako harbingers/eaters of rotting flesh ve spojeni s Hoodem.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 255,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0255.txt",
+      "paraphrase": "Felisin a Baudin najdou vodu prekrytou mrtvymi capemoths; Baudin vysvetli, ze larvy se zivi mrtvymi rodici a jedy vodu.",
+      "visualBehaviorEcologyDetails": [
+        "drowned moth carpet with wings spread and overlapping",
+        "faintly phosphorescent grey surface",
+        "larvae feeding on parent bodies",
+        "larval poison fouls water",
+        "strong carrion/rot association elsewhere in DHG"
+      ],
+      "observerOrSpeaker": "Felisin/Baudin + vypravec",
+      "evidenceType": "pozorovani + Baudinuv prakticky vyklad",
+      "uncertainty": "Baudinuv vyklad o larvalnim jedu je postavova znalost; neni laboratorne overena, ale scena ji bere prakticky vazne.",
+      "unresolvedQuestions": [
+        "Overit rozdil mezi capemoths jako carrion swarms a larvalnim vodnim stadiem.",
+        "Zachytit dalsi vizualni znaky kridel/barvy mimo 'grey/phosphorescent' sceny."
+      ]
+    },
+    {
+      "id": "fauna-forms-007",
+      "subject": "rhinazan",
+      "claim": "Rhinazan jsou v RG winged lizards/carrion-associated small fauna: maji kridla, dlouhe serrated tails, sedi na scaled backs K'Chain Che'Malle, lizou gore, vybiraji ticks a lapaji hmyz snapping motions.",
+      "bookId": "rg",
+      "safeFromBook": "rg",
+      "pdfPage": 126,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0126.txt",
+      "paraphrase": "Po boji kolem Redmaska se rhinazan snaseji na zada jeho K'Chain spolecniku, cisti krev a parazity a lapi drobny hmyz.",
+      "visualBehaviorEcologyDetails": [
+        "winged lizards podle pozdejsiho DOD dialogu",
+        "wings beating like tiny drums (RG p125 context)",
+        "long serrated tails (RG p125 context)",
+        "settle on horizontal scaled backs",
+        "lick splashed gore",
+        "pluck ticks",
+        "snap up biting insects"
+      ],
+      "observerOrSpeaker": "Redmask + vypravec",
+      "evidenceType": "pozorovani vypravece",
+      "uncertainty": "Rhinazan mohou byt regionalne vetsi nez rhizan; DOD rika, ze rhizan jsou mensi high-desert mesa verze, ale vztah neni taxonomicky uzamcen.",
+      "unresolvedQuestions": [
+        "Presne rozlisit rhizan vs rhinazan: druh, regionalni varianta, nebo pribuzna forma.",
+        "Overit, zda jejich vztah ke K'Chain je oportunisticky cistici symbioza nebo jen post-battle scavenging."
+      ]
+    },
+    {
+      "id": "fauna-forms-008",
+      "subject": "nitals",
+      "claim": "Nitals jsou v TCG popsani jako three-jawed terrible fish, kteri ve velkych poctech lovi dhenrabi a dokazou je rychle obrat na kosti; kulturni vyznam je lovecka metoda s lanternami nad cernou fjordovou vodou.",
+      "bookId": "tcg",
+      "safeFromBook": "tcg",
+      "pdfPage": 411,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0411.txt",
+      "paraphrase": "Krughava vypravi o lovu nitalu: svetlo je vytahuje z hlubin, kde jsou pak oslepeni a spearovani lovci.",
+      "visualBehaviorEcologyDetails": [
+        "three-jawed fish",
+        "hunt dhenrabi in vast numbers",
+        "can strip leviathan dhenrabi to bones",
+        "hunt by moon's glow",
+        "respond to bright lanterns over icy black fiord waters",
+        "human harpoon hunting tradition"
+      ],
+      "observerOrSpeaker": "Krughava speaking to Spax/Abrastal",
+      "evidenceType": "postavovy vyrok / kulturni lovecka vzpominka",
+      "uncertainty": "Detail pochazi z vypraveni postavy, ne z prime sceny lovu; presto je konkretni a kulturne zaramovany.",
+      "unresolvedQuestions": [
+        "Overit, zda existuji prime sceny nitalu mimo Krughavino vypraveni.",
+        "Zachytit presnou velikost, barvu a telo mimo tri celisti."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Rhizan vs rhinazan: potrebuje samostatny audit vztahu a regionalnich velikostnich variant.",
+    "Dhenrabi: oddelit normalni hlubokovodni faunu od Soletaken/summoned dhenrabi scen.",
+    "Enkar'al: overit, ktere popisy patri normalnimu druhu a ktere Soletaken/demonicke/chaos kontexty zkresluji.",
+    "Bhok'arala: oddelit divokou populaci, domesticated/trade, Shadow/Iskaral Pust kult a pozdejsi lodni/meštske sceny.",
+    "Capemoths: doplnit atlasovy vizual kridel/barvy z vice scen a neprebirat vsechny Hood asociace jako biologii.",
+    "Nitals: hledat prime sceny, protoze aktualni finding je silny, ale zprostredkovany postavou."
+  ]
+}

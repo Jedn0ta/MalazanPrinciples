@@ -1,0 +1,373 @@
+{
+  "schemaId": "malazan_codex_schema_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Schema contract for spoiler-safe codex entries that separate book lore from game adaptation and bind visible text to evidence, terms and reader book-spine settings.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/BIBLE_INDEX.md",
+      "work/malazan_design/spoiler_schema_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/term_glossary_seed.json",
+      "work/malazan_design/deck_prophecy_model_seed.json",
+      "work/malazan_design/warren_residue_model_seed.json",
+      "work/malazan_design/narrative_voice_quality_bible.md"
+    ],
+    "sourceStatus": "doc-crosschecked",
+    "quotePolicy": "Codex text must be paraphrased design text, not copied book prose.",
+    "coreRule": "Every codex entry separates KNIHY / KANON from HRA / ADAPTACE, and every player-facing layer must resolve through readerSpoilerSetting before rendering."
+  },
+  "bookOrder": [
+    "none",
+    "gotm",
+    "dhg",
+    "moi",
+    "hoc",
+    "mt",
+    "bh",
+    "rg",
+    "tth",
+    "dod",
+    "tcg",
+    "later-audit-required"
+  ],
+  "entryTypes": [
+    "character",
+    "place",
+    "faction",
+    "people",
+    "item",
+    "material",
+    "creature",
+    "warren",
+    "spell",
+    "deckRole",
+    "deity",
+    "ascendant",
+    "event",
+    "mission",
+    "concept",
+    "visualAsset",
+    "gameSystem"
+  ],
+  "requiredEntryFields": [
+    "codexEntryId",
+    "entryType",
+    "displayName",
+    "sourceRelationship",
+    "firstAppearsBook",
+    "safeVisibleFromBook",
+    "bookLore",
+    "gameAdaptation",
+    "displayLayers",
+    "spoilerFields",
+    "fallbacks",
+    "references",
+    "audit"
+  ],
+  "allowedSourceRelationships": [
+    "book-fact",
+    "book-synthesis",
+    "game-adaptation",
+    "prototype-only",
+    "commentary",
+    "schema-example"
+  ],
+  "allowedAuditStatuses": [
+    "needs-audit",
+    "doc-crosschecked",
+    "corpus-sampled",
+    "scene-audited",
+    "fan-redteam-passed",
+    "locked"
+  ],
+  "requiredBookLoreFields": [
+    "canonSummary",
+    "doNotContradict",
+    "unknowns",
+    "evidenceClaimIds"
+  ],
+  "requiredGameAdaptationFields": [
+    "gameRole",
+    "mechanicHooks",
+    "nonCanonLimits",
+    "implementationNotes"
+  ],
+  "displayLayerTypes": [
+    {
+      "layerId": "premiseSafe",
+      "meaning": "Safe before or at first contact with the relevant book premise.",
+      "requiresFallback": false
+    },
+    {
+      "layerId": "bookSafe",
+      "meaning": "Safe at or after safeVisibleFromBook.",
+      "requiresFallback": true
+    },
+    {
+      "layerId": "laterCommentary",
+      "meaning": "Reader-unlocked commentary from later books.",
+      "requiresFallback": true
+    },
+    {
+      "layerId": "fullSpoiler",
+      "meaning": "Only for full-spoiler mode or developer tools.",
+      "requiresFallback": true
+    },
+    {
+      "layerId": "gameSystem",
+      "meaning": "Game rule text; must not masquerade as book lore.",
+      "requiresFallback": false
+    }
+  ],
+  "displayLayerRequiredFields": [
+    "layerId",
+    "visibleFromBook",
+    "text",
+    "textOwnership",
+    "fanAuditStatus"
+  ],
+  "textOwnershipTypes": [
+    "codexHistorian",
+    "missionNarrator",
+    "system",
+    "characterVoice",
+    "developerNote"
+  ],
+  "spoilerFieldRequiredFields": [
+    "field",
+    "gateType",
+    "visibleFromBook",
+    "fallback"
+  ],
+  "referenceFields": [
+    "evidenceClaimIds",
+    "timelineEventIds",
+    "termIds",
+    "relatedCodexEntryIds",
+    "sourceFiles"
+  ],
+  "renderRules": {
+    "readerSettingRequired": true,
+    "defaultReaderSetting": "read-through-gotm",
+    "strictModeDefault": true,
+    "resolutionOrder": [
+      "Choose entry by missionEra when relevant.",
+      "Resolve displayLayers against readerSpoilerSetting.",
+      "Replace hidden fields with spoilerFields fallback text.",
+      "Hide any layer without fallback and emit validator warning.",
+      "Render gameSystem text only in rule/tool panels, not book-lore paragraphs."
+    ],
+    "deckProphecyIntegration": [
+      "Codex entries may use deck_prophecy_model_seed display levels.",
+      "Mission UI may show symbol or omen only unless later commentary is explicitly unlocked.",
+      "Codex may show interpretation/commentary only when book gates permit it."
+    ],
+    "warrenResidueIntegration": [
+      "Magic entries may reference warren_residue_model_seed residueIds.",
+      "Residue text must be marked gameSystem unless scene-audited as book wording."
+    ]
+  },
+  "exampleEntries": [
+    {
+      "codexEntryId": "codex_warren_general_seed",
+      "entryType": "warren",
+      "displayName": "Warren",
+      "sourceRelationship": "book-synthesis",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A Warren is a magical path, source, realm, pressure or access layer. It is not generic mana.",
+        "doNotContradict": [
+          "Do not let every mage use every Warren.",
+          "Do not describe Warrens as mana pools.",
+          "Do not make Warren travel clean or safe by default."
+        ],
+        "unknowns": [
+          "Per-Warren sensory residue needs scene audit."
+        ],
+        "evidenceClaimIds": []
+      },
+      "gameAdaptation": {
+        "gameRole": "Spell source, travel layer, hazard and detection system.",
+        "mechanicHooks": [
+          "strain",
+          "attention",
+          "residue",
+          "fray"
+        ],
+        "nonCanonLimits": [
+          "Cost tracks are game rules, not book terminology."
+        ],
+        "implementationNotes": [
+          "Link spell records to warren_residue_model_seed when available."
+        ]
+      },
+      "displayLayers": [
+        {
+          "layerId": "premiseSafe",
+          "visibleFromBook": "gotm",
+          "text": "A Warren is a dangerous magical access path, not a pool of mana.",
+          "textOwnership": "codexHistorian",
+          "fanAuditStatus": "doc-crosschecked"
+        },
+        {
+          "layerId": "gameSystem",
+          "visibleFromBook": "gotm",
+          "text": "In game terms, Warren use can create Strain, Attention, Residue and Fray.",
+          "textOwnership": "system",
+          "fanAuditStatus": "doc-crosschecked"
+        }
+      ],
+      "spoilerFields": [],
+      "fallbacks": {
+        "defaultDescription": "A dangerous magical access path."
+      },
+      "references": {
+        "evidenceClaimIds": [],
+        "timelineEventIds": [],
+        "termIds": [
+          "warren"
+        ],
+        "relatedCodexEntryIds": [],
+        "sourceFiles": [
+          "magic_warrens_users_canon_bible.md",
+          "warren_cost_residue_detection_bible.md"
+        ]
+      },
+      "audit": {
+        "status": "doc-crosschecked",
+        "notes": [
+          "General concept entry; individual Warren entries need direct scene support."
+        ]
+      }
+    },
+    {
+      "codexEntryId": "codex_deck_of_dragons_seed",
+      "entryType": "concept",
+      "displayName": "Deck of Dragons",
+      "sourceRelationship": "book-synthesis",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "The Deck is a divinatory and metaphysical system tied to Houses, roles, gods and Ascendants.",
+        "doNotContradict": [
+          "Do not treat the Deck as an ordinary tarot minigame.",
+          "Do not expose future roles or deaths through early cards."
+        ],
+        "unknowns": [
+          "Full role list requires book-gated scene audit."
+        ],
+        "evidenceClaimIds": [
+          "claim_deck_of_dragons_active_cosmic_system"
+        ]
+      },
+      "gameAdaptation": {
+        "gameRole": "Omen, campaign pressure, codex commentary and rare role-system interface.",
+        "mechanicHooks": [
+          "symbolic_card",
+          "omen",
+          "house_pressure",
+          "forbidden_spoiler_hidden"
+        ],
+        "nonCanonLimits": [
+          "Display levels are UI rules, not book terminology."
+        ],
+        "implementationNotes": [
+          "Use deck_prophecy_model_seed for display level filtering."
+        ]
+      },
+      "displayLayers": [
+        {
+          "layerId": "premiseSafe",
+          "visibleFromBook": "gotm",
+          "text": "A dangerous card system tied to powers larger than ordinary fortune-telling.",
+          "textOwnership": "codexHistorian",
+          "fanAuditStatus": "corpus-sampled"
+        },
+        {
+          "layerId": "gameSystem",
+          "visibleFromBook": "gotm",
+          "text": "Mission omens should show symbol or pressure first; exact later meaning stays hidden.",
+          "textOwnership": "system",
+          "fanAuditStatus": "doc-crosschecked"
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "specificFutureRole",
+          "gateType": "deckRole",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "A hidden role."
+        }
+      ],
+      "fallbacks": {
+        "defaultDescription": "A dangerous card system."
+      },
+      "references": {
+        "evidenceClaimIds": [
+          "claim_deck_of_dragons_active_cosmic_system"
+        ],
+        "timelineEventIds": [],
+        "termIds": [
+          "deck_of_dragons"
+        ],
+        "relatedCodexEntryIds": [],
+        "sourceFiles": [
+          "gods_ascendants_deck_canon_bible.md",
+          "deck_tiles_prophecy_dreams_bible.md",
+          "deck_prophecy_model_seed.json"
+        ]
+      },
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Needs GotM card-reading scene table before production lock."
+        ]
+      }
+    }
+  ],
+  "validatorRules": [
+    {
+      "ruleId": "codex_required_fields",
+      "severity": "error",
+      "description": "Every codex entry must include requiredEntryFields."
+    },
+    {
+      "ruleId": "book_lore_game_adaptation_split",
+      "severity": "error",
+      "description": "Codex entries must include both bookLore and gameAdaptation sections."
+    },
+    {
+      "ruleId": "hidden_layer_requires_fallback",
+      "severity": "error",
+      "description": "Any layer or spoiler field visible after gotm must provide fallback text."
+    },
+    {
+      "ruleId": "evidence_claims_must_exist",
+      "severity": "error",
+      "description": "All referenced evidenceClaimIds must exist in canon_evidence_index_seed.json."
+    },
+    {
+      "ruleId": "term_ids_should_exist",
+      "severity": "warning",
+      "description": "All referenced termIds should exist in term_glossary_seed.json."
+    },
+    {
+      "ruleId": "game_system_not_book_fact",
+      "severity": "warning",
+      "description": "Game system display layers should not be rendered inside book-lore paragraphs."
+    },
+    {
+      "ruleId": "model_refs_must_resolve",
+      "severity": "error",
+      "description": "Optional modelRefs for Warren residue, spell ids and Deck display fields must resolve against their source models."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add forbidden-spoiler text checks for full codex pages.",
+    "Add character codex entries for the remaining GotM and Bridgeburner cast.",
+    "Connect runtime inspect panels and item tooltips to validated codexEntryIds.",
+    "Extend render-matrix validation beyond codex entries into character sheets, dialogue, inventory and quest summaries."
+  ]
+}

@@ -1,0 +1,223 @@
+# Stav a plan bible Malazu
+
+Aktualizace: 9. rijna 2026. Knizni bible vsech deseti dodanych knih ma uplnou technickou kostru a fanouskovsky pouzitelnou ohranicenou obsahovou vrstvu. Rozsireny cil [Ultimate Malazan Bible](ULTIMATE_BIBLE_ROADMAP.md) znovu otevrel kontextovou adjudikaci, entitni typovani a aliasovou konsolidaci. Prvnich petactyricet davek proverilo 1 320 rizikovych labelu a opravilo pracovni pocet z 1 450 na 1 285 prijatych identit; tento pocet se muze pri dalsim cisteni dale menit. Samostatna vrstva puvodnich anglickych literarnich popisu zustava otevrena a herni navrh oddeleny.
+
+Aktualni rozdeleni prace, vlastnici a stavy konkretnich davek: [Prehled ukolu](TASKS.md). Tento soubor drzi rozsah a celkovy plan; operativni stav se vede v prehledu ukolu.
+
+Aktualni Ultimate vrstva: `ULT-01` az `ULT-04` jsou uzavrene se zpetnymi prime-scene korekcemi. Prime sceny nyni vedou `Darist = Andarist` jako aliasovou konsolidaci a oddeluji lidskeho marina Gaita od stejnojmenneho Hound of Light. Census ma 1 275 identit a 87 propojenych aliasu, s tiery 249 / 0 / 414 / 612. ULT-05 ma uzavreno 360/414 kompaktnich profilu a [ULT-05-B73](character_tier3_profile_batch_73.md) je otevrena s prvnimi kontexty.
+
+Finalni vymezeni fanouskovske pouzitelnosti, domenovych hranic, kanonickych neznamych a podminek znovuotevreni je v [uzavirce fan readiness cele bible](whole_bible_fan_readiness_closure.md).
+
+Predchozi odhad **25-35 %** a odhad struktury **65-75 %** se tykaly smisenych podkladu pro bibli a adaptaci. Nejsou novym merenim ciste knizni bible. Herni archetypy, validatory a pocet navrzenych skillu nelze zapocitat jako hotovy knizni obsah. Nove procento bez auditu pokryti neuvadim.
+
+## Ted Jen Knizni Podklady
+
+Zpracovavat fakta, vzhled a smyslove projevy, souvislosti, vyjimky, historii a zdrojove odkazy. Vzdy rozlisit pozorovanou udalost, tvrzeni postavy, opatrnou syntezu a nezname. Podobu nevypsanou v knize zatim nevymyslet pro hru.
+
+Odlozeno: planovani misi, navrh levelu, herni kouzleni, soubojovy system a AI, konkretni damage a atributy, levelovani, komba, skill stromy a implementace. Existujici casti HRA / ADAPTACE zustavaji jen pracovnimi koncepty. Zaznam knizniho boje ci magie je nadale zadouci, jeho prevod na cisla nikoliv.
+
+## Souhrnny stav
+
+K 9. rijna 2026 jsou vsechny definovane tematicke oblasti, 121-zaznamova postavova fronta i finalni spoilerove propojeni technicky pokryte a validacne uzavrene. Obsahova dostatecnost ale neni uzavrena: u poslednich 111 postav ochranny boilerplate ve vice polich nenahrazuje rozpoznatelny profil a nekolik tematickych uzavirek je spise evidence catalog nez hotovy fan-level dossier. Presna merítka a vychozi nalez jsou ve [fanouskovskem auditu obsahove dostatecnosti](fan_content_adequacy_audit.md).
+
+## Odhad zbyvajiciho casu
+
+Drivejsi planovaci rozpeti **100-300 hodin aktivni prace** zahrnovalo i pravidla adaptace a nebylo podlozeno zmerenym tempem uzavreneho auditu. Po zmene rozsahu je pouze historickym odhadem, nikoli aktualnim terminem. Odlozeni herniho designu odstranuje cast prace, ale bez mereni nezaklada poctive novy casovy slib.
+
+Aktivni pracovni hodiny nejsou kalendarni doba. Tento plan nezaklada naplanovane behy na pozadi. Odhad se ma zpresnit podle skutecneho casu prvniho uzavreneho auditu warrenu a reprezentativni sady predmetu, vcetne oprav souvisejicich dokumentu.
+
+## Oblasti a dalsi prace
+
+Po pozadavku na zrychleni je postup zjednodusen na tematicke davky. Prvni spolecne hledani sesti pojmu proslo vsech 12 673 stran za 3,486 sekundy a pripravilo 427 stran s nalezy. To je mereni vyhledavani, nikoli cas jejich precteni a overeni. Predchozi hruby casovy odhad proto zatim neni dolozenym harmonogramem; zpresnime ho po obsahovem uzavreni prvni davky.
+
+Pracovni vystupy se ukladaji do existujicich registru. Znovu se nectou nezmenene zdroje bez duvodu, kontroly se vybiraji podle dotcenych souboru a stav se aktualizuje po smysluplnych milnicich. Podrobny postup je v [pravidlech zdrojovych odkazu](canon_source_reference_policy.md#batched-research-workflow).
+
+Nasledujici tabulka je zachovany historicky prehled drivejsiho smiseneho rozsahu, ne harmonogram aktualni knizni faze. Body 6 a 7 a herni casti ostatnich bodu jsou odlozene. Napriklad padesat navrhu kouzel neznamena padesat kanonicky potvrzenych kouzel. Zaznamy se mohou pri kontrole sloucit, rozdelit nebo zmenit.
+
+| Oblast | Odhad hotovo | Co existuje | Co chybi k dokonceni |
+| --- | --- | --- | --- |
+| 3. Kouzla a warreny | 100 % aktualni knizni scope | Ohranicena canon bible pojmenovanych mortalnich cest, Imperial Warrenu, hlavnich Elder sil, Aral Gamelonu a Holds/Cedance; bohate scenove a vizualni dossiers, zdroje a explicitni nezname | Herni kouzla, cisla a loadouty jsou zamerne odlozene; charakterni pristup a predmetove formy se doplni ve svych pozdejsich auditech bez znovuotevreni cele magie |
+| 4. Predmety, vybava, materialy, substance | 100 % aktualniho ohraniceneho knizniho scope | Autoritativni uzavirka; 109 source-linked scenovych zaznamu / 127 primych stran napric deseti knihami; 57 registry a 57 vizualnich zaznamu; 8 novych scene-audited souhrnu; Trygalle predmetovy/logisticky zaklad | Herni cisla, ceny, rarity, crafting a finalni zkracene tooltipy jsou zamerne odlozene; jmenovane predmety dostanou pri finalnim auditu postav state ledger podle nositele a knihy |
+| 5. Fauna, flora, rasy a narody | 100 % aktualniho ohraniceneho knizniho scope | Ekologicka uzavirka se 131 source-linked zaznamy / 146 primymi cestami a 7 scene-audited syntezami; 30 ecology a 20 culture profilu; K05-07 desetidilna vztahova pater | Inteligentni druhy a promenove formy maji hranici, ale jejich kompletni anatomie a osobni stavy patri do finalniho auditu postav/druhu; herni spawning, harvest a NPC generator jsou odlozene |
+| Instituce, ekonomika, pravo, prace a autorita | 100 % aktualniho ohraniceneho knizniho scope | Autoritativni uzavirka; 112 source-linked zaznamu / 162 primych cest; 8 scene-audited syntez; Trygalle, smlouvy, dluh, prace, zasobovani, tresty, byrokracie a poslovske sluzby | Ceniky, menove prevody, uplne zakoniky a herni ekonomicka simulace jsou zamerne odlozene; lokalni pravidla se nesmeji zobecnovat |
+| Narody, kultury, druhy a historicka pamet | 100 % aktualniho ohraniceneho vztahoveho/klasifikacniho scope | 20 strukturovanych reprezentativnich profilu, 10 kniznich scenovych clusteru, klasifikace druhu/lidu/polity/instituce a oddelene kanaly historicke evidence | Uplny census vsech narodu, kompletni anatomie inteligentnich druhu a osobni smichane identity patri k finalnimu auditu postav/druhu |
+| Jazyky, pisma, jmena a rec | 100 % aktualniho ohraniceneho knizniho scope | 105 source-linked zaznamu / 105 primych cest pres vsech 10 knih; titulatura, pisma, aliasy, registry a nelidska komunikace | Kompletni gramatiky/slovniky se nevymysleji; finalni hlas kazde postavy prijde s auditem postav |
+| Geografie, sidla, trasy a politicky prostor | 100 % aktualniho ohraniceneho knizniho scope | 90 source-linked zaznamu / 143 primych cest plus desetidilna vztahova pater; mapova autorita, casove stavy, hranice, trasy a ruiny | Finalni atlas/projekce, presne lokalni mapy a herni komprese jsou samostatna pozdejsi produkce |
+| Organizace, armady a vojenske jednotky | 100 % aktualniho ohraniceneho knizniho scope | 64 source-linked scenovych zaznamu; taxonomie organizaci, vrstvy veleni, mobilni formace, logistika, aliance, tajne sluzby a book-state spine ve vlastni uzavirce | Hlubsi rostery, insignie, uniformy, plne audity Claw/Talon/Moranth/Cabal/Guild a finalni character-state routes |
+| Vypraveni, perspektiva a recove vzory | 100 % aktualniho ohraniceneho knizniho scope | Desetidilna vypravecova pater, text ownership, znalostni hranice, registr rodin, antiploskovaci pravidla a 26 strukturovanych hlasovych profilu | Uplne hlasove/state routy postav, scene-by-scene dialogovy audit, ceska lokalizace a originalni herni dialogy |
+| 6. Mise a level design | 20-30 % | Navrh Darujhistanu; sekvence a faze Chain of Dogs; pravidla adaptace | Presne mapove situace, cas a znalosti NPC, socialni reakce; uplny hratelny a overeny scenar |
+| 7. Souboj a AI | 25-35 % | Modely zraneni, leceni, smrti, nepratelskych profilu a taktickych interakci | Sjednotit akce, reakce, vysku, dohled, morale, munici a friendly fire; konkretni hodnoty otestovat ve hre |
+| 8. Dialog a vypraveni | 100 % aktualniho ohraniceneho knizniho scope | Desetidilna narrativni pater, text ownership, znalostni limity, registr rodin, antiploskovaci pravidla a 26 recovych/vypravecskych profilu | Finalni profil kazde postavy, scene-by-scene dialogovy audit, ceska lokalizace a herni dialogy |
+| 1. Postavy | ULT-01 az ULT-04 uzavreny se zpetnymi korekcemi; ULT-05 aktivni | 1 275 prijatych identit; 87 aliasu; 24 kolektivu; nula otevrenych aliasu a nula netypovanych identit | ULT-05-B01 az B56 uzavrely 280/414 kompaktnich tier-3 profilu; B57 ma prectene prvni kontexty |
+| 2. Spoiler system | 20-30 % | Schema kniznich hranic, fallbacky a vybrane testy zobrazeni | Napojit kazdou informaci, portret, dialog, predmet a schopnost; kontrolovat i neprima prozrazeni |
+| 9. Validace a produkcni proces | 45-55 % | Evidence, pravidla odkazu, rada validatoru a auditni zaznamy | Dukladna obsahova kontrola, presne zdrojove odkazy, sjednoceni starych poznamek a overeni skutecneho pouziti ve hre |
+
+## Co je skutecne overeno v souborech
+
+Zdrojovy cache obsahuje **10 knih a 12 673 extrahovanych stran**. Kontrola souboru a poctu stran prosla bez chyb. To potvrzuje pripravenost zdroju, nikoli jejich uplne obsahove zpracovani nebo bezchybnost OCR.
+
+[Evidence](canon_evidence_index_seed.json) obsahuje **394 tvrzeni a 1399 odkazu na zdroj**, z toho 899 s primou cestou na text strany. Odkazy mohou podporovat vice tvrzeni a neopisuji pocet unikatnich scen. Stavove stitky eviduji 146 tvrzeni jako `corpus-sampled`, 247 jako `scene-audited` a jedno jako `doc-crosschecked`; zadne jako `locked`. Tyto stitky jsou evidence dosavadniho procesu, nikoli nezavisla zaruka spravnosti.
+
+Po teto uprave ma 899 z 1399 odkazu primou cestu na text konkretni strany. Ostatni maji dosavadni odkaz na korpus a cislo strany. Prime odkazy budeme doplnovat pri overovani; jejich existence sama nestaci k potvrzeni tvrzeni.
+
+| Kniha | Pocet odkazu v evidenci |
+| --- | ---: |
+| Gardens of the Moon | 223 |
+| Deadhouse Gates | 156 |
+| Memories of Ice | 144 |
+| House of Chains | 110 |
+| Midnight Tides | 90 |
+| The Bonehunters | 249 |
+| Reaper's Gale | 118 |
+| Toll the Hounds | 71 |
+| Dust of Dreams | 104 |
+| The Crippled God | 134 |
+
+Evidence tedy vyuziva vsech deset knih, ale zdaleka ne rovnomerne. Tri knihy s nejvice odkazy tvori tesne pod polovinu vsech odkazu. Pozdejsi knihy potrebuji hlubsi pruchod v jednotlivych tematech. Samotny pocet odkazu neni procentem pokryti dane knihy.
+
+## Poradi dalsich kroku
+
+Pokyn uzivatele: **dokoncit magii -> provest vlastni audit rizeni/kvality -> dokoncit dalsi velke oblasti -> postavy -> spoilery**. Vsechny knizni kroky jsou splneny. Neoverene historicke helper baliky zustavaji mimo kanon; nejsou skrytym backlogem uzavrene bible.
+
+1. Magie podle knih: **uzavrena v aktualnim ohranicenem canon scope**. Pojmenovane projevy, pristup, skutecne pouziti, cena, limity, vyjimky, Starvald/Eleint, Aral Gamelon, Kaschan, Akhrast Korvalain a Holds/Cedance jsou v hlavni bibli. Materialni otataral pokracuje az s predmety; herni kouzla se nenavrhuji.
+2. Predmety a materialy: **uzavreno v aktualnim ohranicenem kniznim scope**. Bohaty popis, vzhled, vlastnictvi, zachazeni, stav a nejistota maji autoritativni pravidla; Trygalle je ukotveno jako rizikova logistika, ne fast travel.
+3. Fauna, flora a ekologie: **uzavreno v aktualnim ohranicenem kniznim scope** spolu s K05-07 vztahovym zakladem narodu, kultur, jazyku, geografie a historie. Lokalni atlasy a inteligentni druhy se rozsiri pri finalnich postavovych/species auditech.
+4. Instituce, ekonomika, pravo, prace a autorita: **uzavreno v aktualnim ohranicenem kniznim scope**; 112 scenovych zaznamu rozlisuje tvrzenou a praktickou moc, formalni postup, zvyk, natlak, praci a materialni aparat.
+5. Narody/kultury/historie, jazyky/pisma/jmena/rec a geografie/sidla/trasy: **uzavreno v aktualnich ohranicenych kniznich scope**. Uplny atlas, gramatiky, lokalni mapy a postavove hlasy jsou zamerne samostatne produkcni faze.
+6. Organizace a vojenske jednotky: **uzavreno v ohranicenem ten-book scope**. 64 source-linked scenovych zaznamu a samostatna closure oddeluji instituci, vojenskou jednotku, koalici, smluvni silu, tajnou sluzbu a lid/polity; formalni a prakticka autorita, logistika, materialni projevy a era stavy se neslevaji.
+7. Vypraveni a recove vzory: **uzavreno v ohranicenem ten-book scope**.
+8. Postavy a spoilerove vazby: **minimalni informacni vrstva existuje; semantic ULT-01 audit je aktivni**. [Census](named_character_census.md) ma po dvaceti adjudikacnich davkach 1 337 pracovnich identit. [Informacni katalog](named_character_information_catalog.md) je rozdelen 104 / 183 / 432 / 618 podle hloubky a priority; dalsi davky mohou pocty opravovat.
+9. Dalsi knizni krok je pokracovat v uzavrenych fan-depth davkach podle [auditu obsahove dostatecnosti](fan_content_adequacy_audit.md). Herni mise, souboj, damage, levelovani, UI, art a implementace zustavaji odlozene.
+
+## Nejblizsi kontrolovatelny vysledek
+
+Technicka kostra i fanouskovsky obsahovy scope jsou uzavreny v definovanem bounded smyslu. Dvanact opravnych vln privedlo vsechny skutecne postavy z closure k hlubokym cross-series dossiers a doplnilo finalni typovani aliasu/prototypu/kolektivu; dale pridalo kulturni, recove a organizacni dossiers, materialni spolecnost hlavnich mestskych a taborovych prostredi, ikonicke predmety a ekologii, hlubsi bohy, Elder historii a Deck, Denul mapu, era-aware vizualni profily a scene-bounded vojenskou praxi Chain of Dogs, Claw/Talon, Pale a Blackdog/Mott. Spolecna regrese se opakuje po kazde integraci.
+
+Pozadavek na bohate a pozdeji herne vyuzitelne popisy je zapsan do [standardu kvality](canon_source_reference_policy.md#description-quality). Strucna tvrzeni v evidenci nesmeji nahradit plnohodnotne heslo; nezname detaily se nedovymysleji. Dragnipur slouzi jako prvni rozsahlejsi priklad tohoto doplneni. Pri snizeni nastaveni vykonu navazat zde, neprovadet znovu extrakci ani cele predchozi audity.
+
+Hlavni chat dokoncil magii jako single owner; stare helper vystupy do tohoto uzavreni nebyly zapocitany jako kanon bez vlastniho scene review. Drivejsi dilci poznamky o otevrene Silande, Stinu nebo Elder silach jsou prekonane pozdejsimi bounded dossiers a zachovavaji se jen jako historie postupu. Nezodpovezene otazky jsou nyni oznaceny jako canonical unknowns, nikoli jako tichy souhlas s herni domyslenkou.
+
+Predchozi davka rozsirila [Kurald Galain](magic_warrens_users_canon_bible.md#kurald-galain), [Emurlahn](magic_warrens_users_canon_bible.md#kurald-emurlahn) a [Thyrllan/Liosan](magic_warrens_users_canon_bible.md#kurald-thyrllan--kurald-liosan): 18 novych scenovych tvrzeni a 52 primych odkazu. Obsahuje utoky, ochranu, cestovani, leceni, smyslove projevy a hranice pripisovani zdroje. Opravuje jistotu starych shrnuti a zachovava pozdejsi protidoklady v samostatnych kniznich hranicich. Zadna cela cesta neni uzavrena.
+
+Predchozi davka [Tennes/Burn](magic_warrens_users_canon_bible.md#tennes) a [Hoodova stezka](magic_warrens_users_canon_bible.md#hoods-path--hoods-warren) pridala 13 scenovych tvrzeni a 32 primych odkazu. Zahrnuje ochranu, utvareni zeme, pruchody a vnimani rise, infekci a nejiste vysvetleni zdroje magie. Pet starsich odkazu dostalo prime cesty; pozdni Hooduv souhrn ma hranici opravenou na DoD. U Kelugera je priznany nevyreseny rozpor D'riss/D'rek mezi extrahovanym textem a glossarem.
+
+Predchozi davka [D'riss](magic_warrens_users_canon_bible.md#driss) a [Telas](magic_warrens_users_canon_bible.md#telas) pridala devet scenovych tvrzeni a 23 primych odkazu. Rozlisuje pruchod zdivem od hlasenych ci odhadovanych schopnosti, ritual od samostatneho kouzla a ruzne pozdni ohnive projevy. Dve starsi zdrojove kotvy pro vzhled byly opravene; herni VFX pole i vazby na herni kouzla zustaly shodne.
+
+Rozpracovana davka otataralu je ulozena v [tabulce forem a scen](warren_cost_residue_detection_bible.md#otataral-and-suppression): tri upresnena tvrzeni, pet novych, 25 doplnenych primych cest. Dalsi konkretni kroky jsou v [prehledove tabuli](TASKS.md). Nasledujici odstavce uchovavaji vysledky starsich davek; herni navrhy v nich zminene jsou nyni odlozene.
+
+Navazujici vlastni audit hlavniho chatu doplnil Rashan a Thyr: devet tvrzeni s 30 zdroji, vcetne ochrany/cestovani, odliseni tvrzeni mluvciho od pozorovani a vnitrniho vnimani barev od verejneho projevu. Pomocne chaty predaly 8 zjisteni Trygalle a 7 zjisteni fauny/flory ke kontrole; tyto kandidaty hlavni evidence dosud nezapocitava.
+
+Profil Imperial Warrenu obsahuje zdrojove popisy prostredi, variant pruchodu, pripravenych predmetu a puvodu rise. Denul ma [scenovou tabulku, vzhled a hranice](magic_warrens_users_canon_bible.md#denul); Mockra a Meanas maji samostatne scenove davky a interakce s otataralem jsou ohranicene predmetovou a magickou autoritou. Drive otevrene neprimo pojmenovane zminky a pozdejsi protidoklady byly v zaverecne magicke fazi bud zacleneny, nebo oznaceny jako canonical unknowns. Quick Ben ma dokoncen samostatny patnactipolovy profil; herni schopnosti Test Bena zustavaji pouze odlozenym nekanonickym prototypem.
+
+Aktualni opravy: popel a seda krajina nedokladaji kouzla Dust Lance ani Dust Veil; barva rise neurcuje vsechny brany, protoze jedna ma cervene okraje slabnouci do magenty. Aktivace pripraveneho predmetu neudeluje uzivateli vlastni kouzelnicky pristup. Puvod rise je doplnen z prologu treti knihy, s rozlisenim vypraveni a nazoru postav.
+
+Pripravene vyhledavani: Imperial Warren 27 nalezovych stran, Denul 66, Mockra 38, Meanas 41, otataral 200 a Trygalle 67. Strany se mezi pojmy prekryvaji; spolecny soubor obsahuje 427 unikatnich dvojic kniha/strana. Samotne nalezy nejsou potvrzene skutecnosti; dosud zpracovane doklady Imperial Warrenu jsou ted promitnuty do evidence a bibli.
+
+Optimalizace overena na Denulu: bez dalsi extrakce knih a bez nove bible ci validatoru. Podrobnosti jsou na jednom miste, souvisejici registry obsahuji jen potrebna omezeni. Opraveny dva chybne vizualni odkazy, odliseno skutecne leceni od slibu postav a odstranena predstava doslovneho prenosu ran jako dolozeneho kouzla. Procenta i hruby casovy odhad zustavaji nezmenene, protoze tato davka neni uplnym auditem cele oblasti.
+
+## Kdy povazovat oblast za hotovou
+
+Knizni oblast musi mit uceleny seznam v dohodnutem rozsahu, podstatna tvrzeni dohledatelna na konkretnich stranach, vyresene nebo explicitne oznacene rozpory a casovy kontext. U vzhledu musi byt zrejme, co text popisuje a co zustava nezname. Kontrola zahrnuje souvisejici knizni zaznamy a zdrojove/spoilerove hranice. Herni pravidla, cisla, efekty, UI a runtime integrace nejsou podminkou dokonceni teto faze; prijdou pozdeji.
+
+Novy nalez muze odhad snizit, pokud odhali dalsi podstatnou praci. Procenta se nezvedaji automaticky podle poctu novych souboru.
+
+Souvisejici dokumentace: [index bibli](BIBLE_INDEX.md), [pravidla zdrojovych odkazu](canon_source_reference_policy.md), [auditni zaznamy](canon_quality_audit_log.md).
+
+## Ultimate Bible — aktualni navazani
+
+ULT-01 az ULT-04 jsou uzavrene. [ULT-05-B01](character_tier3_profile_batch_01.md) az [ULT-05-B79](character_tier3_profile_batch_79.md) uzavrely prvnich 395 z aktualnich 414 kompaktnich tier-3 profilu; [ULT-05-B80](character_tier3_profile_batch_80.md) je otevrena a ma prectene prvni prime kontexty. Darist se vede jako alias Andarista; dva Gaitove jsou oddelene identity; Scara/Scar Bandaris zustava dokumentovany pravopisny konflikt, Segda Travos je prime dolozene jmeno Seerdomina a Shedenul/Soliel zustava otevrena notacni otazka bez automatickeho slouceni.
+
+## ULT-07 geography census reconciliation — 2026-10-15
+
+ULT-07-B01–B17 are closed. The 90-entry geography/settlement/route catalog was scene-audited with direct book gates and bounded unknowns; no unsupported aliases, route geometry, settlement identities, or historical layers were promoted. The next step is documentation reconciliation before opening the next roadmap task.
+
+ULT-07 ecology B01–B22 and reconciliation are closed: 131 ecology/environment headings scene-audited with direct book gates, evidence boundaries and canonical unknowns. Ecology census queue is empty; next is cross-domain reconciliation.
+\n+- 2026-10-15: ULT-07 institutions-B07 closed; market exchange, munitions, official search, taxation/inspection, force cap and debt bondage captured with bounded unknowns. Validators 68/68.
+- 2026-10-15: ULT-07 institutions-B08 closed; finance/market collapse, restricted munitions, searches, taxation, force limits and debt bondage reconciled.
+- 2026-10-15: ULT-07 institutions-B09 closed; punishment, policing, arms, imprisonment, decree and village-order records added.
+- 2026-10-15: ULT-07 institutions-B10 closed; customary execution conflict, illicit trade, contracts, service and coercive labor reconciled.
+- 2026-10-15: ULT-07 institutions-B11 closed; assimilated service, slave subsistence, recovery labor, press-ganging and precarious dock work reconciled.
+- 2026-10-15: ULT-07 institutions-B12 closed; guild, palace, military governorship and imperial administration records reconciled.
+- 2026-10-15: ULT-07 institutions-B13 closed; command, finance, council, political police and archival authority reconciled.
+- 2026-10-15: ULT-07 institutions-B14 closed; elite association, security bureau, surrender and succession court records reconciled.
+- 2026-10-15: ULT-07 institutions-B15 closed; palace, watch, gaol, headquarters, oath office and decree administration reconciled.
+- 2026-10-15: ULT-07 institutions-B16 closed; rural office, military hierarchy and messenger/guide services reconciled.
+- 2026-10-15: ULT-07 institutions-B17 closed; caravan, military, child, maritime and formal guide services reconciled.
+- 2026-10-15: ULT-07 institutions-B18 closed; covert, military, harbour and carriage travel services reconciled.
+- 2026-10-15: ULT-07 institutions-B19 closed; scout and courier redundancy roles reconciled.
+- 2026-10-15: ULT-07 institutions census reconciled: 112 catalog headings across B01–B19, with bounded unknowns and production locks.
+- 2026-10-15: ULT-07 items-B01 opened after institutions reconciliation; six material/substance records captured.
+- 2026-10-15: ULT-07 items-B02 closed; munitions, helmets, weapons and armor materials reconciled.
+- 2026-10-15: ULT-07 items-B03 closed; armor, insignia, maintenance and covert-tool records reconciled.
+- 2026-10-15: ULT-07 items-B04 closed; personal tokens, memorial objects and professional kit reconciled.
+- 2026-10-15: ULT-07 items-B05 closed; personal, ritual and funerary objects reconciled.
+- 2026-10-15: ULT-07 items-B06 closed; funerary, martial-fetish and shrine objects reconciled.
+- 2026-10-15: ULT-07 items-B07 closed; travel, camp, command and mine-support equipment reconciled.
+- 2026-10-15: ULT-07 items-B08 closed; surgical, tailoring, armor-repair, feeding and infiltration tools reconciled.
+- 2026-10-15: ULT-07 items-B09 closed; carrying containers, maritime craft and slave-column logistics reconciled.
+- 2026-10-15: ULT-07 items-B10 closed; transport, market handling and record-material evidence reconciled.
+- 2026-10-15: ULT-07 items-B11 closed; writing, mapping, painting and field-recording materials reconciled.
+- 2026-10-15: ULT-07 items-B12 closed; writing records and field medicine materials reconciled.
+- 2026-10-15: ULT-07 items-B13 closed; field medicine, dressings, salves and sickbed materials reconciled.
+- 2026-10-15: ULT-07 items-B14 closed; anatomical and field-healing tools reconciled.
+- 2026-10-15: ULT-07 items-B15 closed; poultices, splints, shrouds and portable food service reconciled.
+2026-10-15: ULT-07 items-B16 closed; camp, ship-survival and tavern food/drink containers reconciled.
+2026-10-15: ULT-07 items-B17 closed; camp plates and Darujhistan/tavern food-drink vessels reconciled.
+2026-10-15: ULT-07 items-B18 closed; noble, survival, soldier-mess and captured-provision objects reconciled.
+2026-10-15: ULT-07 items-B19 closed; refugee provision containers reconciled and items/material/substance census reached final heading.
+2026-10-15: ULT-07 items/material/substance reconciliation closed at 109 headings; next ULT-07 stream opened from roadmap.
+2026-10-15: ULT-07 named-magic-B01 closed; first six scene-anchored warren/concept records reconciled with canon/game boundary intact.
+2026-10-15: ULT-07 named-magic-B02 closed; six additional scene-anchored concepts reconciled with ordinary/high/exceptional boundaries.
+2026-10-15: ULT-07 named-magic-B03 closed; Hood’s Warren and Otataral completed the named-magic long tail; ULT-08 graph opening next.
+2026-10-15: ULT-07 named-magic reconciliation closed at 14 scene-audited concepts; ULT-08 graph work now opened.
+2026-10-15: ULT-08 graph-B01 closed; first six event/relationship/knowledge edges added with spoiler-safe gates.
+2026-10-15: ULT-08 graph-B02 closed; five campaign, identity and character-state edges added with chronology protection.
+2026-10-15: ULT-08 graph-B03 closed; five character, affiliation and campaign-state edges added with era gates.
+2026-10-15: ULT-08 graph-B04 closed; five culture, diplomacy and institutional edges added from direct DoD scenes.
+2026-10-15: ULT-08 graph-B05 closed; TCG viewpoint-attributed doctrine and learning edges added without faction flattening.
+2026-10-15: ULT-08 graph-B06 closed; MOI/HoC/MT place, jurisdiction, culture and interpretation edges added.
+2026-10-15: ULT-08 graph-B07 closed; BH/RG ritual, memory, legitimacy and administration edges added.
+2026-10-15: ULT-08 graph-B08 closed; Darujhistan class/register/crisis edges added with no citywide voice flattening.
+2026-10-15: ULT-08 graph-B09 closed; GOTM/DHG origin, language, divination, ruin and incorporation edges added.
+2026-10-15: ULT-08 graph reconciliation closed at 44 edges; ULT-09 source-anchor normalization opened.
+2026-10-15: ULT-09 anchors-B01 closed; six book/scene anchors normalized beyond edition-dependent page-only references.
+2026-10-15: ULT-09 anchors-B02 closed; seven BH–TCG anchors normalized with viewpoint-preserving labels.
+2026-10-15: ULT-09 anchors-B03 closed; six TtH/DoD/TCG interaction anchors normalized with viewpoint identity.
+2026-10-15: ULT-09 anchors-B04 closed; six magic scene anchors normalized with user/viewpoint boundaries.
+2026-10-15: ULT-09 anchors-B05 closed; five material/provisioning anchors normalized with unknown contents preserved.
+2026-10-15: ULT-09 anchors-B06 closed; six medical and emergency-care anchors normalized with attribution boundaries.
+2026-10-15: ULT-09 anchors-B07 closed; six identity/death/knowledge anchors normalized with spoiler gates.
+2026-10-15: ULT-09 anchors-B08 closed; five identity, healing and command-transition anchors normalized.
+2026-10-15: ULT-09 anchors-B09 closed; final identity/state anchors normalized without collapsing altered states into death or ascendance.
+2026-10-15: ULT-09 reconciliation closed at 52 anchors; ULT-10 semantic validator/golden-set work opened.
+2026-10-15: ULT-10 semantic-B01 closed; ten reviewed golden fixtures protect entity typing, gates and spoiler boundaries.
+2026-10-15: ULT-10 semantic-B02 closed; chronology and spoiler golden fixtures verified across GotM–TCG.
+2026-10-15: ULT-10 semantic-B03 closed; aliases, titles, collectives and character-specific voice fixtures verified.
+2026-10-15: ULT-10 semantic-B04 closed; eight anchor/book mismatch and spoiler-leak fixtures verified fail-closed.
+2026-10-15: ULT-10 semantic-B05 closed; eight confidence/viewpoint/unknown fixtures verified with uncertainty preserved.
+2026-10-15: ULT-10 semantic-B06 closed; eight directed graph fixtures verified for chronology and evidence direction.
+2026-10-15: ULT-10 semantic-B07 closed; eight lexical-context fixtures verified promotion requires context plus gate.
+2026-10-15: ULT-10 semantic-B08 closed; provenance, uncertainty, adaptation split and graph direction checks verified.
+2026-10-15: ULT-10 semantic reconciliation closed at 68 reviewed fixtures; ULT-11 presentation layer opened.
+2026-10-15: ULT-11 presentation-B01 closed; three original English, non-canonical profiles created with spoiler gates.
+2026-10-15: ULT-11 presentation-B02 closed; Quick Ben, Fiddler/Strings and Karsa profiles created with alias and culture safeguards.
+2026-10-15: ULT-11 presentation-B03 closed; Rake, Tehol and Brys profiles created with ascendance and office/state safeguards.
+2026-10-15: ULT-11 presentation-B04 closed; Mallet, Felisin and Kalam profiles created with healing and agency safeguards.
+2026-10-15: ULT-11 presentation-B05 closed; Kruppe, Whiskeyjack and Picker profiles created with voice and survivor safeguards.
+2026-10-15: ULT-11 presentation-B06 closed; Mappo, Icarium and Apsalar profiles created with memory/agency safeguards.
+2026-10-15: ULT-11 presentation-B07 closed; Laseen, Caladan Brood and Kallor profiles created with command/viewpoint safeguards.
+2026-10-15: ULT-11 presentation-B08 closed; Duiker, Coltaine and Baruk profiles created with witness/institution safeguards.
+2026-10-15: ULT-11 reconciliation closed at 24 presentation profiles; ULT-12 encyclopedia surface opened.
+2026-10-15: ULT-12 encyclopedia-B01 closed; six reader-facing canonical pages created with searchable unknowns and spoiler filters.
+2026-10-15: ULT-12 encyclopedia-B02 closed; six pages created with alias, agency and witness filters.
+2026-10-15: ULT-12 encyclopedia-B03 closed; six pages created with title, faction, witness and disputed-history filters.
+2026-10-15: ULT-12 encyclopedia-B04 closed; six pages created with namesake, title, family and gameplay-boundary filters.
+2026-10-15: ULT-12 encyclopedia-B05 closed; six pages created with composite-memory, curse, office and epithet filters.
+2026-10-15: ULT-12 encyclopedia-B06 closed; six pages created with witness, concealed-identity, exile and household-status filters.
+2026-10-15: ULT-12 encyclopedia-B07 closed; six pages created with ascendant former-name, soldier-viewpoint and lineage-disclosure gates.
+2026-10-15: ULT-12 encyclopedia-B08 closed; six pages created with office, nickname, transformation, namesake and witness boundaries.
+2026-10-15: ULT-12 encyclopedia reconciliation closed; 48 pages reconciled with no identity merges or blocking defects.
+2026-10-15: ULT-13 expert-review-B01 closed; cross-task audit found no blocking defects.
+2026-10-15: ULT-13 expert-review-B02 closed; seven alias/namesake/composite clusters accepted fail-closed.
+2026-10-15: ULT-13 expert-review-B03 closed; chronology, spoiler and adaptation audit found no blocking defects.
+2026-10-15: ULT-13 expert-review-B04 final sign-off closed; project-wide audit across ULT-01–ULT-12 accepted with no blocking defects.

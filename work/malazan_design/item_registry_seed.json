@@ -1,0 +1,701 @@
+{
+  "schema": "malazan_item_registry_seed_v1",
+  "notes": [
+    "Working game registry. Values are design-facing and must be audited per character/book scene before final canon lock.",
+    "sourceStatus: source-confirmed means the object family is present in the corpus; inferred means the game mechanic is inferred from context."
+  ],
+  "tooltipSafety": {
+    "sourcePolicy": {
+      "canonAuthority": [
+        "item_canon_bible.md",
+        "item_visual_bible.md",
+        "spoiler_schema_seed.json",
+        "codex_entries_seed.json"
+      ],
+      "rule": "Inventory and tooltip UI may only show item-specific lore when the item has an explicit safeVisibleFromBook gate or a later validator promotes it. Missing gates are hidden by default rather than treated as GotM-safe."
+    },
+    "defaultVisibleFromBook": "later-audit-required",
+    "defaultFallbackName": "Unidentified object",
+    "defaultFallbackCategory": "Unknown item",
+    "defaultFallbackDescription": "An object whose full meaning is not safe to show under the selected book-spine setting.",
+    "hiddenByDefaultReason": "The item registry spans all ten books, so unaudited item names, owners, origins and meanings must not leak into early-book UI.",
+    "alwaysSafeFields": [
+      "category"
+    ],
+    "hiddenUnlessVisible": [
+      "name",
+      "origin",
+      "tags",
+      "gameUse",
+      "codexEntryId",
+      "variants"
+    ]
+  },
+  "items": [
+    {
+      "id": "deck_of_dragons",
+      "name": "Deck of Dragons",
+      "category": "divination",
+      "codexEntryId": "codex_deck_of_dragons_production",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "rare",
+      "origin": "High Houses",
+      "tags": ["deck_related", "divination", "mantle_related", "omen", "strategic"],
+      "gameUse": ["camp_reading", "convergence_warning", "mantle_detection"]
+    },
+    {
+      "id": "tiles_of_the_holds_cedance",
+      "name": "Tiles of the Holds / Cedance",
+      "category": "divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "rare",
+      "origin": "Letherii / Elder",
+      "tags": ["divination", "ritual", "warren_resonant", "mantle_related"],
+      "gameUse": ["campaign_reading", "elder_structure_warning", "ritual_floor_object"]
+    },
+    {
+      "id": "tile_casting_set",
+      "name": "Tile Casting Set",
+      "category": "divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "uncommon",
+      "origin": "Letherii",
+      "tags": ["divination", "omen", "portable"],
+      "gameUse": ["camp_reading", "npc_reader", "social_scene"]
+    },
+    {
+      "id": "troughs_board",
+      "name": "Troughs Board",
+      "category": "camp_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_troughs_soldier_game_bh"],
+      "rarity": "common",
+      "origin": "Malazan soldiers",
+      "tags": ["morale", "memory_anchor", "social_signal", "mundane"],
+      "gameUse": ["camp_morale", "squad_bonding", "tutorial_metaphor"]
+    },
+    {
+      "id": "troughs_piece_set",
+      "name": "Troughs Pieces",
+      "category": "camp_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_troughs_soldier_game_bh"],
+      "rarity": "common",
+      "origin": "Malazan soldiers",
+      "tags": ["morale", "mundane", "sapper_tool"],
+      "gameUse": ["camp_morale", "timing_marker", "decoy_marker"],
+      "variants": ["pebbles", "stone_discs", "clay_buttons", "straws"]
+    },
+    {
+      "id": "quick_ben_tracker_pebble",
+      "name": "Quick Ben's Tracker Pebble",
+      "category": "invested_small_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": ["claim_quick_ben_tracker_pebbles_moi"],
+      "rarity": "rare",
+      "origin": "Quick Ben",
+      "tags": ["tracker", "warren_resonant", "focus", "subtle_magic"],
+      "gameUse": ["mark_target", "track_ally", "stealth_mission_hook"]
+    },
+    {
+      "id": "holed_pebble",
+      "name": "Holed Pebble",
+      "category": "ritual_component",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": ["claim_tlan_imass_ritual_object_bundle_dod"],
+      "rarity": "uncommon",
+      "origin": "T'lan Imass / ritual",
+      "tags": ["ritual", "ward", "memory_anchor"],
+      "gameUse": ["ancestor_ritual", "minor_ward", "offering"]
+    },
+    {
+      "id": "bone_tube_whistle",
+      "name": "Bone Tube / Bone Whistle",
+      "category": "ritual_tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod"],
+      "rarity": "uncommon",
+      "origin": "Barghast / ritual / battlefield",
+      "tags": ["ritual", "summoning", "signal", "dangerous_use"],
+      "gameUse": ["summon_trigger", "signal", "field_surgery_extreme"]
+    },
+    {
+      "id": "soul_catcher_antler",
+      "name": "Soul-Catcher of Hollowed Antler",
+      "category": "soul_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": ["claim_tlan_imass_ritual_object_bundle_dod"],
+      "rarity": "rare",
+      "origin": "T'lan Imass / ritual",
+      "tags": ["soul_binding", "ritual", "death", "unique_component"],
+      "gameUse": ["contain_ghost", "haunting_objective", "ward_power"]
+    },
+    {
+      "id": "curse_trap_whistle",
+      "name": "Curse-Trap Whistle",
+      "category": "trap_object",
+      "sourceStatus": "inferred-from-source",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": ["claim_tlan_imass_ritual_object_bundle_dod"],
+      "rarity": "rare",
+      "origin": "T'lan Imass / ritual",
+      "tags": ["curse", "trap", "ritual", "ward"],
+      "gameUse": ["anti_looter_trap", "fear_trigger", "silence_trigger"]
+    },
+    {
+      "id": "uncut_gem_nugget",
+      "name": "Uncut Gem Nugget",
+      "category": "ritual_trade_good",
+      "sourceStatus": "source-confirmed",
+      "rarity": "uncommon",
+      "origin": "various",
+      "tags": ["trade_good", "ritual", "focus"],
+      "gameUse": ["barter", "ritual_socket", "ward_anchor"]
+    },
+    {
+      "id": "trinket_charm_trophy",
+      "name": "Trinket / Charm / Trophy",
+      "category": "personal_object",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common",
+      "origin": "various",
+      "tags": ["social_signal", "memory_anchor", "ward", "trade_good"],
+      "gameUse": ["identity", "morale", "hidden_tracker", "dialogue_reaction"]
+    },
+    {
+      "id": "ring_bracelet_torc",
+      "name": "Ring / Bracelet / Torc / Armlet",
+      "category": "worn_object",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common_to_rare",
+      "origin": "various",
+      "tags": ["social_signal", "focus", "ward", "trade_good"],
+      "gameUse": ["rank_marker", "hidden_seal", "ritual_focus", "barter"]
+    },
+    {
+      "id": "oponn_coin",
+      "name": "Oponn's Coin",
+      "category": "god_touched_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "unique",
+      "origin": "Oponn",
+      "tags": ["oponn", "luck", "mantle_related", "cursed_blessing"],
+      "gameUse": ["reroll", "death_cheat", "convergence_cost"]
+    },
+    {
+      "id": "rhulad_coin_fragment",
+      "name": "Rhulad Coin Fragment",
+      "category": "curse_object",
+      "sourceStatus": "source-confirmed",
+      "rarity": "unique",
+      "origin": "Crippled God / Letherii imperial horror",
+      "tags": ["cursed", "pain_growth", "mantle_related", "horror"],
+      "gameUse": ["boss_lore", "curse_trace", "madness_pressure"]
+    },
+    {
+      "id": "knucklebones",
+      "name": "Knucklebones",
+      "category": "divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common",
+      "origin": "folk / ritual",
+      "tags": ["divination", "ritual", "omen", "bone"],
+      "gameUse": ["low_resource_reading", "npc_reader", "camp_omen"]
+    },
+    {
+      "id": "burnt_bone_scapula",
+      "name": "Burnt Bone / Scapula Reading Piece",
+      "category": "divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common",
+      "origin": "folk / ritual",
+      "tags": ["divination", "ritual", "omen", "bone"],
+      "gameUse": ["heat_fracture_reading", "shamanic_warning"]
+    },
+    {
+      "id": "silt_pattern",
+      "name": "Silt Pattern",
+      "category": "environmental_divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "contextual",
+      "origin": "environment",
+      "tags": ["divination", "environmental", "ritual"],
+      "gameUse": ["wilderness_omen", "river_or_desert_reading"]
+    },
+    {
+      "id": "random_knots",
+      "name": "Random Knots",
+      "category": "improvised_divination",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common",
+      "origin": "folk / ritual",
+      "tags": ["divination", "ritual", "omen"],
+      "gameUse": ["improvised_reading", "camp_omen"]
+    },
+    {
+      "id": "durhang",
+      "name": "Durhang",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_durhang_mind_altering_drug_dhg_bh"],
+      "rarity": "uncommon",
+      "origin": "Seven Cities / drug dens",
+      "tags": ["mind_altering", "addictive", "perception_distorting"],
+      "gameUse": ["pain_dulling", "social_cover", "clarity_penalty"]
+    },
+    {
+      "id": "blood_oil",
+      "name": "Blood-Oil",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "hoc",
+      "evidenceClaimIds": ["claim_blood_oil_teblor_weapon_and_battle_madness_hoc"],
+      "rarity": "rare",
+      "origin": "Teblor",
+      "tags": ["berserk", "weapon_treatment", "mind_altering", "material_resonant"],
+      "gameUse": ["bloodwood_repair", "melee_frenzy", "control_risk"]
+    },
+    {
+      "id": "rustleaf",
+      "name": "Rustleaf",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "mt",
+      "evidenceClaimIds": ["claim_rustleaf_smoke_tea_social_substance_mt_bh_tth_dod_tcg"],
+      "rarity": "common",
+      "origin": "various",
+      "tags": ["mind_altering", "social"],
+      "gameUse": ["social_cover", "minor_perception_penalty"]
+    },
+    {
+      "id": "carelbarra_honey",
+      "name": "Carelbarra Honey",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_carelbarra_honey_yghatan_healing_vision_bh"],
+      "rarity": "scenario",
+      "origin": "Y'Ghatan / ancient sealed urns",
+      "tags": ["healing", "vision", "sleep", "wound_salving", "dangerous_restorative"],
+      "gameUse": ["scenario_wound_stabilization", "burn_salving", "vision_sleep_risk"]
+    },
+    {
+      "id": "fat_root",
+      "name": "Fat Root",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "rg",
+      "evidenceClaimIds": ["claim_fat_root_body_altering_letherii_trade_rg"],
+      "rarity": "oddity",
+      "origin": "Letheras / Tehol-era trade context",
+      "tags": ["body_altering", "mature_content", "quest_object", "alchemical_curiosity"],
+      "gameUse": ["quest_trade_object", "mature_tooltip_gated", "dialogue_leverage"]
+    },
+    {
+      "id": "rice_wine",
+      "name": "Rice Wine",
+      "category": "food_drink",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_rice_wine_kanese_itko_kan_social_drink_bh_dod"],
+      "rarity": "regional",
+      "origin": "Kanese / Itko Kan social drink contexts",
+      "tags": ["drink", "tavern", "regional_trade", "social_scene", "alcohol"],
+      "gameUse": ["tavern_prop", "camp_social_item", "region_marker"]
+    },
+    {
+      "id": "dried_preserved_fruit",
+      "name": "Dried / Preserved Fruit",
+      "category": "food_drink",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_dried_preserved_fruit_travel_storage_dhg_hoc_mt_rg_tth"],
+      "rarity": "common",
+      "origin": "various travel, storage and ration contexts",
+      "tags": ["ration", "travel_food", "stored_food", "market_or_supply", "mundane"],
+      "gameUse": ["travel_ration", "camp_supply", "storage_room_prop", "desert_aid_prop"]
+    },
+    {
+      "id": "pine_nut_paste",
+      "name": "Pine Nut Paste",
+      "category": "food_drink",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "mt",
+      "evidenceClaimIds": ["claim_pine_nut_paste_edur_field_ration_mt"],
+      "rarity": "contextual",
+      "origin": "MT / Trull company field-ration context",
+      "tags": ["ration", "field_food", "edur_context", "mundane"],
+      "gameUse": ["field_ration_prop", "march_supply", "camp_food_detail"]
+    },
+    {
+      "id": "gaenth_berry_ink",
+      "name": "Gaenth-Berry Ink",
+      "category": "material",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "rg",
+      "evidenceClaimIds": ["claim_gaenth_berry_ink_awl_toc_writing_material_rg"],
+      "rarity": "contextual",
+      "origin": "RG / Toc Anaster campaign writing kit",
+      "tags": ["ink", "writing_material", "campaign_record", "mundane", "awl_context"],
+      "gameUse": ["map_annotation_prop", "campaign_notes_prop", "writing_kit_detail"]
+    },
+    {
+      "id": "eight_spices",
+      "name": "The Eight Spices",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_eight_spices_trell_jegurra_vision_concoction_bh"],
+      "rarity": "ritual",
+      "origin": "Trell / Weeping Jegurra cactus preparation context",
+      "tags": ["ritual_substance", "shamanistic", "vision", "earth_gods", "dangerous_preparation"],
+      "gameUse": ["ritual_hazard", "vision_quest_gate", "culture_specific_prop"]
+    },
+    {
+      "id": "itralbe",
+      "name": "Itralbe",
+      "category": "substance",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_rustleaf_itralbe_smoke_substances_bh"],
+      "rarity": "common",
+      "origin": "various",
+      "tags": ["mind_altering", "social"],
+      "gameUse": ["social_cover", "camp_scene"]
+    },
+    {
+      "id": "sharper",
+      "name": "Moranth Sharper",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "rarity": "military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["explosive", "sapper_tool", "throwable"],
+      "gameUse": ["ranged_special_attack", "area_damage"]
+    },
+    {
+      "id": "cusser",
+      "name": "Moranth Cusser",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "rare_military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["explosive", "terrain_breaking", "sapper_tool", "dangerous_use"],
+      "gameUse": ["wall_breaker", "boss_solution", "high_attention"]
+    },
+    {
+      "id": "cracker",
+      "name": "Moranth Cracker",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "rarity": "military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["explosive", "sapper_tool"],
+      "gameUse": ["placed_breach", "object_destruction", "stone_chip_splash"]
+    },
+    {
+      "id": "burner",
+      "name": "Moranth Burner",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "rarity": "military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["burning", "explosive", "sapper_tool"],
+      "gameUse": ["fire_area", "deny_tile", "ignite_object"]
+    },
+    {
+      "id": "flamer",
+      "name": "Moranth Flamer",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["burning", "explosive", "sapper_tool", "incendiary_burst"],
+      "gameUse": ["mine_payload", "incendiary_burst", "quarrel_payload"]
+    },
+    {
+      "id": "smoker",
+      "name": "Moranth Smoker",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "rarity": "military",
+      "origin": "Moranth / Malazan sappers",
+      "tags": ["smoke", "sapper_tool", "stealth"],
+      "gameUse": ["line_of_sight_block", "retreat_cover", "bomb_escape_combo"]
+    },
+    {
+      "id": "redbolt",
+      "name": "Redbolt",
+      "category": "munition",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "tcg",
+      "rarity": "military",
+      "origin": "Moranth / Malazan military",
+      "tags": ["ammunition", "armor_piercing"],
+      "gameUse": ["special_crossbow_ammo", "anti_armor"]
+    },
+    {
+      "id": "otataral",
+      "name": "Otataral",
+      "category": "material",
+      "codexEntryId": "codex_otataral_material",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "rare",
+      "origin": "Seven Cities / imperial strategic material",
+      "tags": ["anti_magic", "warren_suppressing", "dangerous_to_mages"],
+      "gameUse": ["magic_suppression", "friendly_magic_block", "mage_ai_reaction"]
+    },
+    {
+      "id": "otataral_sword",
+      "name": "Otataral Sword",
+      "category": "weapon",
+      "codexEntryId": "codex_otataral_material",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "unique_or_rare",
+      "origin": "Malazan / Seven Cities",
+      "tags": ["anti_magic", "weapon", "warren_suppressing"],
+      "gameUse": ["mage_counter", "anti_warren_melee"]
+    },
+    {
+      "id": "bloodwood",
+      "name": "Bloodwood",
+      "category": "material",
+      "sourceStatus": "source-confirmed",
+      "rarity": "rare",
+      "origin": "Teblor",
+      "tags": ["material_resonant", "weapon_material"],
+      "gameUse": ["blood_oil_repair", "teblor_weapon_identity"]
+    },
+    {
+      "id": "finnest",
+      "name": "Finnest",
+      "category": "ritual_artifact",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"],
+      "rarity": "unique",
+      "origin": "Jaghut / Azath contexts",
+      "tags": ["unique", "ritual", "warren_resonant", "dangerous_carry"],
+      "gameUse": ["mission_object", "stored_power", "convergence_pull"]
+    },
+    {
+      "id": "dragnipur",
+      "name": "Dragnipur",
+      "category": "legendary_artifact",
+      "sourceStatus": "source-confirmed",
+      "rarity": "legendary",
+      "origin": "Anomander Rake / Elder consequence",
+      "tags": ["legendary", "soul_binding", "ascendant", "cursed"],
+      "gameUse": ["scenario_artifact", "not_loot"]
+    },
+    {
+      "id": "rhulad_sword",
+      "name": "Rhulad's Sword",
+      "category": "legendary_artifact",
+      "sourceStatus": "source-confirmed",
+      "rarity": "legendary",
+      "origin": "Crippled God / Edur-Letherii arc",
+      "tags": ["cursed", "resurrection", "pain_growth", "mantle_related"],
+      "gameUse": ["boss_system", "resurrection_loop", "madness_growth"]
+    },
+    {
+      "id": "chance",
+      "name": "Chance",
+      "category": "named_weapon",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "rarity": "unique",
+      "origin": "Oponn-touched",
+      "tags": ["oponn", "luck", "cursed_blessing", "unique"],
+      "gameUse": ["lucky_parry", "reroll_with_future_cost"]
+    },
+    {
+      "id": "vengeance_grief",
+      "name": "Vengeance / Grief",
+      "category": "named_weapon",
+      "sourceStatus": "source-confirmed",
+      "rarity": "unique",
+      "origin": "Tiste / Traveller-linked timeline",
+      "tags": ["unique", "mantle_related", "memory_anchor", "legendary"],
+      "gameUse": ["story_state_weapon", "duelist_weapon"]
+    },
+    {
+      "id": "hust_weapon",
+      "name": "Hust Weapon",
+      "category": "ancient_weapon",
+      "sourceStatus": "source-confirmed",
+      "rarity": "rare_to_unique",
+      "origin": "Hust / ancient Tiste contexts",
+      "tags": ["unique", "cursed", "fear", "dangerous_use"],
+      "gameUse": ["morale_pressure", "whisper_strain", "late_game_artifact"]
+    },
+    {
+      "id": "whetstone_oilcloth_kit",
+      "name": "Whetstone And Oilcloth Kit",
+      "category": "maintenance_tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_weapon_maintenance_whetstone_oilcloth_dhg_moi"],
+      "rarity": "common",
+      "origin": "soldier / warrior",
+      "tags": ["mundane", "camp", "weapon_maintenance"],
+      "gameUse": ["durability_restore", "camp_ritual"]
+    },
+    {
+      "id": "pouch_satchel_hidden_compartment",
+      "name": "Pouch / Satchel / Hidden Compartment",
+      "category": "container",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_satchel_container_military_sapper_surgical_gotm_bh"],
+      "rarity": "common",
+      "origin": "various",
+      "tags": ["container", "stealth", "sapper_tool"],
+      "gameUse": ["quick_slots", "contraband", "hidden_munition"]
+    },
+    {
+      "id": "rope_hooks_climbing_gear",
+      "name": "Rope / Hooks / Climbing Gear",
+      "category": "tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": ["claim_rope_hooks_military_climbing_moi_bh"],
+      "rarity": "common",
+      "origin": "soldier / assassin / traveler",
+      "tags": ["movement", "stealth", "environmental"],
+      "gameUse": ["climb", "bind", "alternate_route"]
+    },
+    {
+      "id": "lantern_hooded_lamp_fire_kit",
+      "name": "Lantern / Hooded Lamp / Fire Kit",
+      "category": "tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_lantern_hooded_light_risk_bh"],
+      "rarity": "common",
+      "origin": "various",
+      "tags": ["light", "stealth_risk", "fire", "camp"],
+      "gameUse": ["reveal_shadow", "ignite", "increase_detection"]
+    },
+    {
+      "id": "seal_token_badge_unit_mark",
+      "name": "Seal / Token / Badge / Unit Mark",
+      "category": "identity_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_imperial_sigil_public_authority_gotm",
+        "claim_city_watch_insignia_darujhistan_gotm",
+        "claim_military_rank_unit_sigils_dhg_bh",
+        "claim_cargo_seal_authority_sigils_dhg_bh",
+        "claim_bonehunters_late_badge_sigil_bh"
+      ],
+      "rarity": "common_to_rare",
+      "origin": "factions",
+      "tags": ["social_signal", "faction_locked", "quest", "morale"],
+      "gameUse": ["authority", "recognition", "disguise_check"]
+    },
+    {
+      "id": "lockpick_assassin_tools",
+      "name": "Lockpicks / Needles / Assassin Tools",
+      "category": "stealth_tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_assassins_guild_power_base_gotm",
+        "claim_claw_poisoned_dagger_imperial_assassin_kit_gotm"
+      ],
+      "rarity": "uncommon",
+      "origin": "Claw / thieves / assassins",
+      "tags": ["stealth", "clawcraft", "poison", "utility"],
+      "gameUse": ["open_lock", "disarm_trap", "silent_kill_setup"]
+    },
+    {
+      "id": "kalam_long_knife_pair",
+      "name": "Kalam's Long-Knives",
+      "category": "assassin_blade",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_kalam_long_knife_assassin_kit_dhg_bh"
+      ],
+      "rarity": "personal_unique",
+      "origin": "Kalam Mekhar",
+      "tags": ["assassin", "bridgeburner", "close_work", "later_otataral_gate"],
+      "gameUse": ["close_assassination", "parry_close", "silent_kill_setup"]
+    },
+    {
+      "id": "field_surgery_kit",
+      "name": "Field Surgery Kit",
+      "category": "healing_tool",
+      "sourceStatus": "inferred-from-source",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_surgical_satchel_instruments_bh"],
+      "rarity": "common",
+      "origin": "military / healer",
+      "tags": ["healing", "mundane", "camp", "risk"],
+      "gameUse": ["stabilize_bleeding", "support_denul", "treat_cripple"]
+    },
+    {
+      "id": "alchemical_devices",
+      "name": "Alchemical Devices",
+      "category": "mage_tool",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_alchemical_devices_tattersail_mage_kit_gotm"],
+      "rarity": "uncommon_to_rare",
+      "origin": "mages / alchemists",
+      "tags": ["focus", "ritual", "consumable", "dangerous_use"],
+      "gameUse": ["prepare_powder", "ward_ink", "sleeping_draught"]
+    },
+    {
+      "id": "ward_stone_inscribed_object",
+      "name": "Ward Stone / Inscribed Object",
+      "category": "ward_object",
+      "sourceStatus": "source-confirmed",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_baruk_high_alchemist_hidden_city_power_gotm",
+        "claim_tattersail_pale_cadre_deck_thyr_gotm"
+      ],
+      "rarity": "uncommon_to_rare",
+      "origin": "mages / temples / tombs",
+      "tags": ["ward", "warren_resonant", "ritual", "trap"],
+      "gameUse": ["block_entry", "detect_intrusion", "delay_demon"]
+    },
+    {
+      "id": "book_tome_ritual_manual",
+      "name": "Book / Tome / Ritual Manual",
+      "category": "knowledge_object",
+      "sourceStatus": "source-confirmed",
+      "rarity": "common_to_rare",
+      "origin": "scholars / temples / mages",
+      "tags": ["quest", "ritual", "strategic", "dangerous_knowledge"],
+      "gameUse": ["unlock_lore", "unlock_recipe", "dangerous_reading"]
+    }
+  ]
+}

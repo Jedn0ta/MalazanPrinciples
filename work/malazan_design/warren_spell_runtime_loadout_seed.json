@@ -1,0 +1,344 @@
+{
+  "schemaId": "malazan_warren_spell_runtime_loadout_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Runtime-facing spell loadout rules for the tactical prototype. This file bridges canon-first warren lore, spell archetypes, visual families and UI actions without turning warrens into generic mana schools.",
+  "sourcePolicy": {
+    "sourceStatus": "game-adaptation",
+    "canonAuthority": [
+      "work/malazan_design/warren_spell_catalog_seed.json",
+      "work/malazan_design/warren_spell_scene_audit_seed.json",
+      "work/malazan_design/warren_spell_icon_spec_seed.json",
+      "work/malazan_design/warren_residue_model_seed.json",
+      "work/malazan_design/warren_caster_access_loadout_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_quick_ben_high_mage_late_context_not_test_ben_limit",
+      "claim_imperial_warren_grey_ash_dead_travel_dhg",
+      "claim_imperial_prepared_stone_entry_exit_dhg",
+      "claim_imperial_gate_otataral_interference_hoc",
+      "claim_imperial_warren_intruded_breach_kchain_speculation_bh"
+    ],
+    "catalogRef": "warren_spell_catalog_seed.json",
+    "sceneAuditRef": "warren_spell_scene_audit_seed.json",
+    "iconSpecRef": "warren_spell_icon_spec_seed.json",
+    "quotePolicy": "No direct book text is stored here. Use evidence ids and linked scene-audit records."
+  },
+  "runtimeRules": {
+    "bookLore": [
+      "Only characters with explicit warren access may cast warren spells.",
+      "Test Ben is a prototype simplification, not a canon limit on Quick Ben.",
+      "Imperial Warren use is grey, ashen, dead-feeling and risky; it is not clean teleportation.",
+      "Non-mage squad members can combo with magic through tactics, munitions, stealth or positioning, but they do not cast warrens."
+    ],
+    "gameAdaptation": [
+      "Every runtime spell must point to an existing spell archetype, visual family and icon assignment.",
+      "Every numeric range, duration, action cost, strain value and failure rule in this runtime seed is a proposed game rule. No Imperial prototype spell here is a book-defined named spell.",
+      "Grey environmental texture is not a universal gate colour; use the source-scene variant in the visual family when recreating a book scene.",
+      "A non-caster may use an authorized prepared item without receiving any ordinary warren spell buttons.",
+      "Runtime cost may be tuned for prototype readability, but risk and residue must remain visible.",
+      "Spell targeting should show marked tiles only, not darken the whole grid.",
+      "Failed or blocked casts should create feedback, residue or action cost rather than silent no-ops."
+    ],
+    "forbiddenFlattening": [
+      "universal mage loadout",
+      "free teleport",
+      "generic blue portal",
+      "spell bombs replacing Moranth munitions",
+      "Quick Ben reduced to normal one-warren canon"
+    ]
+  },
+  "casterAccessPolicies": [
+    {
+      "policyId": "test_ben_imperial_only",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_quick_ben_high_mage_late_context_not_test_ben_limit",
+        "claim_imperial_warren_grey_ash_dead_travel_dhg"
+      ],
+      "bookLore": {
+        "canonSummary": "Quick Ben is not canonically a simple one-warren mage. The prototype Test Ben is deliberately constrained to the Imperial Warren for early tactical clarity.",
+        "sourceBoundary": "Use this only for prototype playtesting until Quick Ben's full later-book audit and spoiler-gated unlocks are modeled."
+      },
+      "gameAdaptation": {
+        "allowedWarrenIds": ["imperial_warren"],
+        "allowedSpellArchetypeIds": [
+          "imperial_warren_sense",
+          "imperial_ash_step",
+          "imperial_dead_road",
+          "imperial_dust_veil",
+          "imperial_seal",
+          "imperial_road_survey",
+          "imperial_dust_lance",
+          "imperial_breach_audit"
+        ],
+        "uiLabel": "Imperial Warren",
+        "actionBudgetRule": "One major cast per turn, or one thread cast plus movement if no attack was made.",
+        "riskRule": "Residue and witness pressure increase when using gate, breach or visible attack effects."
+      }
+    },
+    {
+      "policyId": "ordinary_non_mage_no_warren",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [],
+      "bookLore": {
+        "canonSummary": "Non-mage soldiers such as Whiskeyjack, Kalam and Fiddler should not receive warren buttons merely for party balance.",
+        "sourceBoundary": "Individual exceptions require a character-specific canon audit, not a generic class rule."
+      },
+      "gameAdaptation": {
+        "allowedWarrenIds": [],
+        "allowedSpellArchetypeIds": [],
+        "uiLabel": "No Warren Access",
+        "actionBudgetRule": "Use weapon, skill, item, stealth, command or munition actions instead.",
+        "riskRule": "Can benefit from allied magic but does not create warren residue directly."
+      }
+    },
+    {
+      "policyId": "denul_squad_healer_template",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_denul_healing_limited_resource"
+      ],
+      "bookLore": {
+        "canonSummary": "Denul healing exists and is constrained by healer capacity, wound state and context.",
+        "sourceBoundary": "Use as a later squad-healer template, not as universal healing magic for all mages."
+      },
+      "gameAdaptation": {
+        "allowedWarrenIds": ["denul"],
+        "allowedSpellArchetypeIds": [
+          "denul_stabilize",
+          "denul_clean_seal",
+          "denul_pain_quiet",
+          "denul_healer_transfer"
+        ],
+        "uiLabel": "Denul",
+        "actionBudgetRule": "Healing consumes a major action and may add healer strain.",
+        "riskRule": "Stabilization prevents immediate death pressure but does not erase persistent wounds."
+      }
+    }
+  ],
+  "runtimeSpellProfiles": [
+    {
+      "runtimeSpellId": "runtime_imperial_warren_sense",
+      "spellArchetypeId": "imperial_warren_sense",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "tile_area",
+        "rangeHexes": 5,
+        "areaHexes": 2,
+        "lineOfSightRequired": false
+      },
+      "costModel": {
+        "actionCost": "minor",
+        "movementCost": 0,
+        "strain": 1,
+        "residuePressure": "low"
+      },
+      "bookLoreBoundary": "DHG p485 has visible ash trails and p443 has recognition by Shadowthrone. Neither establishes an Imperial sensing spell; hidden-marker reveal and the five-hex range are game invention.",
+      "gameEffect": "Reveals Imperial Warren residue, unstable route edges or hidden breach-risk markers in a small area.",
+      "uiFeedback": "Mark only affected tiles with ash flecks and a thin grey edge; do not darken the grid.",
+      "failureCases": ["otataral interference", "no relevant residue", "stronger masking power"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_ash_step",
+      "spellArchetypeId": "imperial_ash_step",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "self",
+        "rangeHexes": 3,
+        "areaHexes": 0,
+        "lineOfSightRequired": true
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 2,
+        "residuePressure": "medium"
+      },
+      "bookLoreBoundary": "Book passages establish entry/travel/exit. Short combat reposition, a three-hex range and obstacle/height restrictions are game invention; the cited journey does not demonstrate this blink.",
+      "gameEffect": "Move Test Ben up to three visible hexes, ignoring one low obstacle but not sealed walls, height cliffs or otataral zones.",
+      "uiFeedback": "Preview path as broken ash road, animate a fast horizontal smear and ash settling.",
+      "failureCases": ["blocked destination", "height gap too high", "otataral interference", "enemy reaction if route is witnessed"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_dead_road",
+      "spellArchetypeId": "imperial_dead_road",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "route",
+        "rangeHexes": 4,
+        "areaHexes": 0,
+        "lineOfSightRequired": true
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 3,
+        "residuePressure": "high"
+      },
+      "bookLoreBoundary": "DHG pp440-441 keep one unusual opening available for hours and pp532-533 show a group exit. The one-turn, one-ally bridge below is a balancing choice, not a canon duration or passenger limit.",
+      "gameEffect": "Creates a one-turn crossing route over ash-marked hazardous or broken ground for one ally.",
+      "uiFeedback": "Show a narrow dead-road strip with falling ash and a warning pulse at both ends.",
+      "failureCases": ["route crosses otataral", "route crosses elder breach", "too many witnesses", "caster already strained"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_dust_veil",
+      "spellArchetypeId": "imperial_dust_veil",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "tile_area",
+        "rangeHexes": 4,
+        "areaHexes": 1,
+        "lineOfSightRequired": true
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 2,
+        "residuePressure": "medium"
+      },
+      "bookLoreBoundary": "Environmental ash is described, but exporting it as a castable concealment cloud is not demonstrated by the checked scenes. Accuracy penalties and wind/water/reveal counters below are invented game rules.",
+      "gameEffect": "Applies light concealment and reduces ranged accuracy through the marked area for one round.",
+      "uiFeedback": "Use low ash curtain over tile edges; units remain readable.",
+      "failureCases": ["strong wind effect", "rain/water counter", "target area already brightly revealed"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_seal",
+      "spellArchetypeId": "imperial_seal",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "sealed_edge_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "tile_edge",
+        "rangeHexes": 3,
+        "areaHexes": 0,
+        "lineOfSightRequired": true
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 2,
+        "residuePressure": "medium"
+      },
+      "bookLoreBoundary": "Slow closure of a prepared opening in DHG does not demonstrate a castable seal on arbitrary tile edges. The block, size exception and elder/otataral counters below are proposed rules requiring separate interaction audits.",
+      "gameEffect": "Blocks one tile edge for one enemy move or weak route effect.",
+      "uiFeedback": "Pinch a one-pixel seam shut; avoid force-field domes or lock icons.",
+      "failureCases": ["large enemy breaks through", "elder force ignores seal", "otataral collapses effect"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_road_survey",
+      "spellArchetypeId": "imperial_road_survey",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "route",
+        "rangeHexes": 6,
+        "areaHexes": 0,
+        "lineOfSightRequired": false
+      },
+      "costModel": {
+        "actionCost": "minor",
+        "movementCost": 0,
+        "strain": 1,
+        "residuePressure": "low"
+      },
+      "bookLoreBoundary": "Kalam reads physical trails in DHG p485 while failing to navigate reliably in p483. Safe-route classification, range and hidden-risk detection below are tactical aids, not proven Imperial divination.",
+      "gameEffect": "Highlights safer and riskier route choices for the current turn, including residue-heavy edges.",
+      "uiFeedback": "Use forked ash road ticks and small hazard notches on tile edges.",
+      "failureCases": ["route changes after enemy action", "masked breach", "insufficient caster focus"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_dust_lance",
+      "spellArchetypeId": "imperial_dust_lance",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "enemy",
+        "rangeHexes": 5,
+        "areaHexes": 0,
+        "lineOfSightRequired": true
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 3,
+        "residuePressure": "high"
+      },
+      "bookLoreBoundary": "No direct Imperial ash projectile is established by the checked travel/portal scenes. This ability, damage, costs and its ash-spear visual are an explicit prototype invention; do not label them book-authentic.",
+      "gameEffect": "Single-target ranged magic attack with moderate damage and a small residue spike.",
+      "uiFeedback": "Show a thin ash spear with broken tail; never a blue beam or fireball.",
+      "failureCases": ["cover blocks line", "otataral suppression", "caster over-strain", "friendly target in path"]
+    },
+    {
+      "runtimeSpellId": "runtime_imperial_breach_audit",
+      "spellArchetypeId": "imperial_breach_audit",
+      "casterPolicyId": "test_ben_imperial_only",
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "iconRequired": true,
+      "targeting": {
+        "targetType": "residue",
+        "rangeHexes": 4,
+        "areaHexes": 1,
+        "lineOfSightRequired": false
+      },
+      "costModel": {
+        "actionCost": "major",
+        "movementCost": 0,
+        "strain": 2,
+        "residuePressure": "medium"
+      },
+      "bookLoreBoundary": "BH pp205-207,280-282 show uncertain observation and an investigation order, not guaranteed magical classification. This named action and classifications are invented, with later story details gated.",
+      "gameEffect": "Classifies a suspicious route or residue cluster as stable, dangerous, masked or later-audit-hidden.",
+      "uiFeedback": "Small crack with watching notch; use spoiler-safe labels when the player's read-through setting is early.",
+      "failureCases": ["late-spoiler gate hidden", "masked elder interference", "insufficient evidence in current scene"]
+    }
+  ],
+  "comboRuntimeRules": [
+    {
+      "comboRuntimeId": "runtime_imperial_extraction_under_fire",
+      "sourceComboId": "imperial_extraction_under_fire",
+      "requiredRuntimeSpellIds": [
+        "runtime_imperial_ash_step",
+        "runtime_imperial_seal"
+      ],
+      "nonMagePartnerActions": [
+        "Kalam or Whiskeyjack breaks line of sight with melee pressure.",
+        "Fiddler creates material distraction or threat with munition handling."
+      ],
+      "bookLoreBoundary": "Imperial Warren route use remains risky and unpleasant; non-mages assist tactically but do not cast.",
+      "gameAdaptation": "If line of sight is broken first, Ash Step costs one less strain; if Seal is used after extraction, enemy pursuit loses one edge.",
+      "forbiddenFlattening": "Do not turn the combo into a free party teleport."
+    },
+    {
+      "comboRuntimeId": "runtime_ash_veil_sapper_throw",
+      "sourceComboId": "sapper_hidden_charge",
+      "requiredRuntimeSpellIds": [
+        "runtime_imperial_dust_veil"
+      ],
+      "nonMagePartnerActions": [
+        "Fiddler throws or plants a material munition.",
+        "Kalam threatens reaction zones against exposed enemies."
+      ],
+      "bookLoreBoundary": "Magic may obscure or shape the approach; the damage remains material Moranth munition damage.",
+      "gameAdaptation": "Dust Veil reduces enemy reaction chance against Fiddler's throw or retreat path.",
+      "forbiddenFlattening": "Do not call the explosion an Imperial Warren spell."
+    }
+  ],
+  "openAudits": [
+    "Add later Quick Ben multi-warren policy only after full character/spoiler audit.",
+    "Add exact numeric damage and cooldown only after combat-system values are locked.",
+    "Connect runtime spell ids to Unity/Godot action data after engine direction is final.",
+    "Add otataral form-specific failures after item/material point 4 deepens."
+  ]
+}

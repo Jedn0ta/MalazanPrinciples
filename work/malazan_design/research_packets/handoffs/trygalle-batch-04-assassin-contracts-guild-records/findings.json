@@ -1,0 +1,261 @@
+{
+  "topic": "Assassins' Guild contracts, payments, rules, notices and records",
+  "status": "pending-parent-review",
+  "searchedBooks": [
+    "gotm",
+    "tth"
+  ],
+  "method": {
+    "corpus": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\malazan_corpus",
+    "sourcePagesRoot": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages",
+    "searches": [
+      "Assassins' Guild contract contracts assassination payment paid fee guild notice defaulters list bounty",
+      "Guild in gotm_pages.jsonl and tth_pages.jsonl",
+      "contract in gotm_pages.jsonl and tth_pages.jsonl",
+      "Vorcan Rallick Ocelot Talo Krafar Krute Eel Seba Krafar Humble Measure"
+    ],
+    "limitations": [
+      "This batch focuses on Darujhistan Assassins' Guild contract practice and excludes general combat tradecraft unless it clarifies contract structure, records or institutional rules.",
+      "Claw scenes are included only where they intersect with local guild-contract practice.",
+      "Page numbers are extracted PDF page numbers, not printed page numbers."
+    ]
+  },
+  "findings": [
+    {
+      "id": "assassin-contracts-01-gotm-rooftop-domain-political-feud-punishment",
+      "claim": "GotM establishes the Darujhistan Assassins' Guild as a night institution whose rooftop domain supports unsanctioned political work, House feuds and punishments for betrayal.",
+      "bookId": "gotm",
+      "pdfPage": 179,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0179.txt",
+      "paraphrase": "Talo Krafar is introduced as a Roamer patrolling rooftops, which are described as the assassins' principal covert routes for political activity, inter-House feuds and punishment of betrayal; public Council rule is paired with unseen Guild rule by night.",
+      "physicalSocialDetails": [
+        "Rooftops and belfries function as the Guild's working infrastructure.",
+        "Roamers patrol rather than merely travel.",
+        "The Guild's missions include political killings, feud continuation and punishment.",
+        "The text explicitly contrasts daytime Council rule with nighttime Guild rule."
+      ],
+      "observerSpeaker": "Narrative exposition around Talo Krafar of Jurig Denatte's Clan.",
+      "evidenceKind": "narrative exposition with direct scene placement",
+      "uncertainty": "The page describes the institution and mission categories, but not a specific written contract, fee schedule or client record.",
+      "unresolvedQuestions": [
+        "How are Roamer patrol assignments issued inside each clan?",
+        "Are political activities formally contracted, orally commissioned or handled through clan leadership?",
+        "What distinguishes a feud killing from a paid assassination contract?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "assassin-contracts-02-gotm-clan-leader-recall-and-guild-mastery",
+      "claim": "GotM presents the Guild as clan-based, centrally mastered by Vorcan and able to recall all clans in response to external attack.",
+      "bookId": "gotm",
+      "pdfPage": 204,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0204.txt",
+      "paraphrase": "Clan Leader Ocelot warns Rallick that a rooftop war has killed several Roamers, Talo Krafar and another Clan Leader; he says Vorcan has not gone out because she is recalling all the clans and has ruled out an internal challenge.",
+      "physicalSocialDetails": [
+        "Ocelot is explicitly named as a Clan Leader.",
+        "Roamers, Clan Leaders and Vorcan's Guild mastery show internal ranks.",
+        "The Guild can issue a citywide recall of clans.",
+        "The meeting happens in an alley, consistent with covert warning channels."
+      ],
+      "observerSpeaker": "Ocelot reports Guild losses and Vorcan's response to Rallick Nom.",
+      "evidenceKind": "character report from a clan leader",
+      "uncertainty": "Ocelot is under stress and may not know the whole picture, though his rank gives him access to current Guild information.",
+      "unresolvedQuestions": [
+        "How many clans compose the Guild at this point?",
+        "Does Vorcan command through written orders, messengers or personal agents?",
+        "What procedures determine whether an attack is internal factional conflict or external war?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "assassin-contracts-03-gotm-malazan-contract-contact-procedure",
+      "claim": "GotM describes a Malazan plan to contact the local Assassins' Guild and offer an irresistible contract to remove major Darujhistan threats.",
+      "bookId": "gotm",
+      "pdfPage": 403,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0403.txt",
+      "paraphrase": "Kalam explains to Quick Ben that they will make contact with the Guild, offer the Empire's contract, and expect the Guild to lead them to a meeting after both sides have identified one another.",
+      "physicalSocialDetails": [
+        "Contact with the Guild follows custom: not a direct downstairs approach.",
+        "The process includes mutual identification and a guided route to a meet.",
+        "Kalam expects the initial meeting may be an ambush but also a negotiation.",
+        "The proposed contract targets every major threat in the city."
+      ],
+      "observerSpeaker": "Kalam Mekhar explaining the plan to Quick Ben.",
+      "evidenceKind": "participant explanation of contact protocol and intended contract",
+      "uncertainty": "This is the Malazan side's expectation of procedure, not confirmation from the Guild itself.",
+      "unresolvedQuestions": [
+        "What form would the Empire's contract take if successfully tendered?",
+        "Who inside the Guild would have authority to accept a contract of this scale?",
+        "What payment or political guarantee would make it 'irresistible'?"
+      ],
+      "safeFromBook": "gotm",
+      "supportingSources": [
+        {
+          "bookId": "gotm",
+          "pdfPage": 373,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0373.txt",
+          "evidenceSummary": "Kalam calls it the Malazan way to offer the Guild a contract it cannot refuse and let rulers fall."
+        }
+      ]
+    },
+    {
+      "id": "assassin-contracts-04-gotm-civic-control-role-of-assassination",
+      "claim": "GotM gives Baruk's civic argument that the Assassins' Guild controls noble vendettas by making assassination an available, efficient and socially contained option.",
+      "bookId": "gotm",
+      "pdfPage": 434,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0434.txt",
+      "paraphrase": "After Rake says he acted to prevent the Claw from contacting Vorcan, Baruk argues that without assassination noble families would destroy one another through civil war, and that Guild efficiency regulates vendettas and arguments.",
+      "physicalSocialDetails": [
+        "Assassination is framed as a standing option available to the nobility.",
+        "Guild efficiency is treated as a civic stabilizer, not merely criminal violence.",
+        "The social mechanism is bloodshed kept contained enough for noble sensibilities.",
+        "The discussion links contracts to Council, Cabal and imperial strategy."
+      ],
+      "observerSpeaker": "Baruk arguing with Anomander Rake.",
+      "evidenceKind": "elite civic analysis and political argument",
+      "uncertainty": "Baruk is defending the city's existing balance of power, so his account may rationalize a violent institution.",
+      "unresolvedQuestions": [
+        "How formal is the city's tacit acceptance of the Guild?",
+        "Which noble disputes are considered legitimate Guild business?",
+        "Are there penalties for unsanctioned private killing outside Guild channels?"
+      ],
+      "safeFromBook": "gotm",
+      "supportingSources": [
+        {
+          "bookId": "gotm",
+          "pdfPage": 433,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0433.txt",
+          "evidenceSummary": "Rake says he acted to prevent the Claw from establishing contact with the Master Assassin and offering a contract."
+        },
+        {
+          "bookId": "gotm",
+          "pdfPage": 511,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0511.txt",
+          "evidenceSummary": "Rake later says Laseen's agents seek Vorcan because the Guild Master accepting the contract would solve the Cabal problem."
+        }
+      ]
+    },
+    {
+      "id": "assassin-contracts-05-gotm-orr-sinital-coll-contract",
+      "claim": "GotM provides a concrete assassination contract: Turban Orr tenders a contract through an Assassins' Guild representative on Lady Sinital's behalf, the contract is accepted because payment is substantial, and Ocelot is named as the contact.",
+      "bookId": "gotm",
+      "pdfPage": 507,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0507.txt",
+      "paraphrase": "The Eel's messenger tells Rallick that Turban Orr met beneath Despot's Barbican with a representative of the Assassins' Guild, tendered a contract not for himself but for Lady Sinital against Coll, and that the Guild accepted it for a substantial payment while waiting for Coll's return.",
+      "physicalSocialDetails": [
+        "The tender occurs at a named urban location: beneath Despot's Barbican.",
+        "A representative of the Assassins' Guild receives the contract.",
+        "The client chain is indirect: Orr tenders for Lady Sinital.",
+        "Payment size determines acceptance.",
+        "The operational trigger is Coll's return to Darujhistan."
+      ],
+      "observerSpeaker": "The Eel's messenger reporting to Rallick Nom.",
+      "evidenceKind": "intelligence report about a tendered and accepted contract",
+      "uncertainty": "The page reports the contract secondhand through the Eel's network, not through the physical contract or the original meeting.",
+      "unresolvedQuestions": [
+        "Was any written contract or token exchanged beneath Despot's Barbican?",
+        "Who physically holds the payment before the killing?",
+        "Does Ocelot personally execute, assign or only broker the job?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "assassin-contracts-06-tth-seba-acceptance-politics-and-council-seat",
+      "claim": "TTH shows Seba Krafar treating a political killing as a contract he may accept after warning the client about less bloody routes to a Council seat.",
+      "bookId": "tth",
+      "pdfPage": 991,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0991.txt",
+      "paraphrase": "Before accepting Humble Measure's latest contract, Seba offers him a way out by noting there are less bloody ways to be elected to the Council; Humble Measure's response confirms he wants a particular councillor dead.",
+      "physicalSocialDetails": [
+        "A client summons the Master of the Assassins' Guild.",
+        "Acceptance is a discrete decision by Seba, not automatic obedience.",
+        "The proposed job is explicitly tied to Council politics.",
+        "The dialogue distinguishes buying a Council seat from commissioning a killing."
+      ],
+      "observerSpeaker": "Seba Krafar and Humble Measure in negotiation.",
+      "evidenceKind": "contract negotiation dialogue",
+      "uncertainty": "The excerpt does not show the payment amount, written terms or final words of acceptance.",
+      "unresolvedQuestions": [
+        "Was the contract recorded in Seba's office documents?",
+        "What price or deposit was agreed?",
+        "Which councillor is named in the formal contract language, if any?"
+      ],
+      "safeFromBook": "tth"
+    },
+    {
+      "id": "assassin-contracts-07-tth-contract-buyout-five-councils-watchers",
+      "claim": "TTH shows an assassination contract can be bought out with coin: five councils are placed in a small sack, the contract is concluded, and Guild watchers are pulled off K'rul's Bar.",
+      "bookId": "tth",
+      "pdfPage": 998,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0998.txt",
+      "paraphrase": "An unnamed man coerces Seba to remove watchers from K'rul's Bar and tells him a small sack containing five councils will buy out the contract; Seba accepts that the Malazans are safe from the Guild but says the client may seek other means.",
+      "physicalSocialDetails": [
+        "Payment is physical: a small sack at Seba's feet.",
+        "The amount is stated as five councils.",
+        "Buyout changes operational status: watchers are withdrawn.",
+        "Seba distinguishes Guild enforcement from the client's remaining intentions."
+      ],
+      "observerSpeaker": "An unnamed coercive buyer speaking to Seba Krafar.",
+      "evidenceKind": "direct buyout negotiation with physical payment",
+      "uncertainty": "The buyer uses force, so this may be an exceptional buyout rather than ordinary Guild practice.",
+      "unresolvedQuestions": [
+        "Is five councils the full contract value, a cancellation fee or a coerced settlement?",
+        "Does Seba record buyouts formally?",
+        "What is the usual rule when a client objects to a bought-out contract?"
+      ],
+      "safeFromBook": "tth",
+      "supportingSources": [
+        {
+          "bookId": "tth",
+          "pdfPage": 1153,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p1153.txt",
+          "evidenceSummary": "Blend says the contract is cancelled; the following page has Fisher state that it has been bought out."
+        },
+        {
+          "bookId": "tth",
+          "pdfPage": 1154,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p1154.txt",
+          "evidenceSummary": "Fisher states the contract has been bought out, confirming the status change reached common knowledge at K'rul's Bar."
+        }
+      ]
+    },
+    {
+      "id": "assassin-contracts-08-tth-office-scrolls-documents-and-client-name",
+      "claim": "TTH gives rare physical-record evidence for the Assassins' Guild: Seba's office contains scattered scrolls and documents, and Blend demands the name of the person who brought the contract.",
+      "bookId": "tth",
+      "pdfPage": 1300,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p1300.txt",
+      "paraphrase": "After the Guild's disasters, Seba reaches his office, finds scrolls scattered and documents strewn on the floor, and is confronted by Blend; on the next page she says she wants the name of whoever brought the contract, while Seba thinks of sending a note to Humble Measure and being paid well for one more kill.",
+      "physicalSocialDetails": [
+        "Seba has an office with a desk.",
+        "Scrolls and documents are physically present and disordered.",
+        "Blend treats the contract as traceable to a named bringer.",
+        "Seba thinks of sending a note to Humble Measure and needing coin, linking office records, client communication and payment."
+      ],
+      "observerSpeaker": "Narration from Seba's viewpoint, followed by Blend's demand.",
+      "evidenceKind": "direct observation of office records plus interrogation",
+      "uncertainty": "The page does not identify which scrolls/documents are contract records; they may include general Guild administration.",
+      "unresolvedQuestions": [
+        "Are the scattered documents contracts, rosters, client notes or financial records?",
+        "Who disturbed the documents before Seba arrived?",
+        "What format does Seba's note to Humble Measure use?"
+      ],
+      "safeFromBook": "tth",
+      "supportingSources": [
+        {
+          "bookId": "tth",
+          "pdfPage": 1301,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p1301.txt",
+          "evidenceSummary": "Blend demands the name of the person who brought the contract; Seba thinks of sending a note to Humble Measure and being paid well."
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "GotM p0199 explicitly distinguishes Rallick's personal vendetta from a contract and says the Guild has no part in it; useful as a negative-control entry if a later schema wants exclusions.",
+    "GotM p0229 has Crokus infer a bold contract on Orr's estate, but it is speculation from a thief and was excluded in favour of confirmed contract evidence.",
+    "GotM p0240 shows Krute using a hidden panel and warning that the Guild is displeased about Rallick giving away secrets; it may support communication/security practice but not contract evidence.",
+    "TTH p1041 confirms one contract dissolved and a new one accepted, plus Seba calling Krute back; not used as a top finding because p0991 and p0998 give stronger negotiation/payment details.",
+    "TTH p1249 shows Seba deploying thirty-one assassins in three groups to create a vacant Council seat; it supports operational execution of the p0991 contract but is more tactics-heavy."
+  ]
+}

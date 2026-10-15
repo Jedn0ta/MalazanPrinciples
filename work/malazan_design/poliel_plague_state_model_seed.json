@@ -1,0 +1,237 @@
+{
+  "schemaId": "malazan_poliel_plague_state_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first model for Poliel's plague as divine campaign pressure, symptom progression and healer-overload system rather than ordinary poison or generic damage over time.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/religious_healing_distinctions_seed.json",
+      "work/malazan_design/healing_capability_model_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/injury_state_model_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_poliel_plague_divine_opposition_bh",
+      "claim_poliel_plague_symptoms_and_army_pressure_bh",
+      "claim_denul_army_healer_hospital_scarcity_bh",
+      "claim_soliel_divine_healing_bh"
+    ],
+    "healingSourceAxisId": "poliel_plague_pressure",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "plague_is_divine_campaign_pressure",
+      "bookLore": "Poliel's plague in BH is tied to the Grey Goddess, Seven Cities, army movement, healer strain and divine opposition.",
+      "gameAdaptation": "Use route clocks, exposure, healer overload and story gates instead of ordinary poison mechanics."
+    },
+    {
+      "ruleId": "symptoms_are_bodily_and_slow",
+      "bookLore": "The text supports swollen glands, throat closure, breathing/eating difficulty, fever and severe suffering rather than clean numerical damage.",
+      "gameAdaptation": "Model symptoms as escalating functional penalties, triage pressure and death risk."
+    },
+    {
+      "ruleId": "healing_is_contested",
+      "bookLore": "Healers can keep people alive for a time but are strained or losing the battle; Soliel intervention is a story-level divine counterforce.",
+      "gameAdaptation": "Denul and field care can slow, stabilize or buy time, while divine resolution requires mission/story gates."
+    },
+    {
+      "ruleId": "not_a_common_cure_loop",
+      "bookLore": "The plague affects routes, armies and cities; it is not solved by a common consumable.",
+      "gameAdaptation": "Block ordinary antidote, shop potion, rest-to-clear and low-level cleric cure loops."
+    }
+  ],
+  "plagueStateTracks": [
+    {
+      "trackId": "exposure_pressure",
+      "displayName": "Exposure Pressure",
+      "bookLore": {
+        "canonSummary": "The plague advances geographically and atmospherically across Seven Cities, creating route and time pressure.",
+        "evidenceClaimIds": ["claim_poliel_plague_symptoms_and_army_pressure_bh"],
+        "doNotContradict": [
+          "Do not treat exposure as a single melee hit.",
+          "Do not ignore geography, bodies, air and route timing."
+        ]
+      },
+      "gameAdaptation": {
+        "values": ["clean", "suspected", "exposed", "contaminated", "ridden"],
+        "primaryDrivers": ["infected_location", "corpse_density", "delayed_march", "temple_pressure", "carrier_contact"],
+        "allowedMitigation": ["leave_area", "reduce_contact", "healer_triage", "divine_story_gate"],
+        "blockedMechanics": ["poison_reskin", "single_saving_throw_only", "walk_it_off"],
+        "uiPolicy": "Show as campaign/area pressure with subdued grey-brown warnings, not a poison droplet icon."
+      }
+    },
+    {
+      "trackId": "symptom_progression",
+      "displayName": "Symptom Progression",
+      "bookLore": {
+        "canonSummary": "Victims can suffer swollen glands, throat closure, breathing/eating difficulty, fever and wasting toward Hood's Gate.",
+        "evidenceClaimIds": ["claim_poliel_plague_symptoms_and_army_pressure_bh"],
+        "doNotContradict": [
+          "Do not make symptoms abstract HP loss only.",
+          "Do not make severe cases casually reversible."
+        ]
+      },
+      "gameAdaptation": {
+        "values": ["no_symptoms", "malaise", "fevered", "gland_swollen", "airway_closing", "terminal"],
+        "primaryDrivers": ["failed_triage", "continued_exposure", "healer_shortage", "divine_pressure"],
+        "allowedMitigation": ["field_stabilization", "DenulTouch", "quarantine_rest", "Soliel_story_intervention"],
+        "blockedMechanics": ["flat_damage_tick", "instant_antidote", "rest_clears_all"],
+        "uiPolicy": "Show symptom words and functional penalties; avoid clean poison stack numbers."
+      }
+    },
+    {
+      "trackId": "healer_overload",
+      "displayName": "Healer Overload",
+      "bookLore": {
+        "canonSummary": "Army healers can be scarce, exhausted and only partly able to hold the plague back.",
+        "evidenceClaimIds": [
+          "claim_denul_army_healer_hospital_scarcity_bh",
+          "claim_poliel_plague_symptoms_and_army_pressure_bh"
+        ],
+        "doNotContradict": [
+          "Do not provide infinite hospital capacity.",
+          "Do not clear an army-scale plague with one party healer."
+        ]
+      },
+      "gameAdaptation": {
+        "values": ["available", "strained", "triage_only", "collapsing", "absent"],
+        "primaryDrivers": ["number_of_cases", "forced_march", "burn_wounds", "Denul_exhaustion", "Poliel_pressure"],
+        "allowedMitigation": ["prioritize_named_cases", "secure_hospital_site", "reduce_new_cases", "story_divine_relief"],
+        "blockedMechanics": ["free_after_mission_reset", "infinite_hospital", "party_healer_solves_campaign"],
+        "uiPolicy": "Show healer capacity as a strategic resource, not just a spell cooldown."
+      }
+    },
+    {
+      "trackId": "divine_counterpressure",
+      "displayName": "Divine Counterpressure",
+      "bookLore": {
+        "canonSummary": "Soliel can oppose or answer Poliel's plague in a temple/story context, but not as ordinary Denul casting.",
+        "evidenceClaimIds": [
+          "claim_soliel_divine_healing_bh",
+          "claim_poliel_plague_divine_opposition_bh"
+        ],
+        "doNotContradict": [
+          "Do not make Soliel a learnable Warren spell.",
+          "Do not let ordinary clerics toggle divine counterpressure freely."
+        ]
+      },
+      "gameAdaptation": {
+        "values": ["none", "rumoured", "temple_access_possible", "invoked", "resolved"],
+        "primaryDrivers": ["temple_objective", "Deck_or_ascendant_intervention", "Soliel_scene_gate", "Poliel_anchor_disrupted"],
+        "allowedMitigation": ["complete_temple_objective", "protect_vessel_or_priest", "story_resolution"],
+        "blockedMechanics": ["generic_cleric_cure", "cooldown_divine_heal", "denul_synonym"],
+        "uiPolicy": "Show as mission/story layer with Soliel/Poliel opposition, hidden before BH."
+      }
+    }
+  ],
+  "plagueStages": [
+    {
+      "stageId": "plague_shadow",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "Rumours, distant cities, corpses and movement urgency signal plague before direct symptoms dominate the party view.",
+        "evidenceClaimIds": ["claim_poliel_plague_symptoms_and_army_pressure_bh"],
+        "symptomNotes": ["rumour", "route urgency", "city avoidance", "fear of infected places"]
+      },
+      "gameAdaptation": {
+        "mechanicTags": ["route_timer", "rumour_pressure", "supply_risk"],
+        "allowedResponses": ["move_before_clock_advances", "avoid_infected_route", "gather_intelligence"],
+        "blockedResponses": ["antidote_purchase", "ignore_until_combat"],
+        "lossConditionRisk": "low_indirect"
+      }
+    },
+    {
+      "stageId": "exposed_column",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "An army or column can be exposed while healers and commanders try to keep people moving ahead of worse contamination.",
+        "evidenceClaimIds": [
+          "claim_denul_army_healer_hospital_scarcity_bh",
+          "claim_poliel_plague_symptoms_and_army_pressure_bh"
+        ],
+        "symptomNotes": ["fever risk", "malaise", "healer workload", "forced march"]
+      },
+      "gameAdaptation": {
+        "mechanicTags": ["campaign_clock", "healer_capacity", "march_penalty"],
+        "allowedResponses": ["triage", "accelerate_march", "reduce_contact", "spend_healer_capacity"],
+        "blockedResponses": ["long_rest_reset", "single_spell_clears_column"],
+        "lossConditionRisk": "medium_campaign"
+      }
+    },
+    {
+      "stageId": "afflicted_victims",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "Visible victims can suffer swollen glands, narrowing throat, breathing and eating difficulty, fever and severe pain.",
+        "evidenceClaimIds": ["claim_poliel_plague_symptoms_and_army_pressure_bh"],
+        "symptomNotes": ["swollen glands", "throat closure", "breathing difficulty", "fever", "wasting"]
+      },
+      "gameAdaptation": {
+        "mechanicTags": ["functional_penalty", "triage_target", "infection_risk"],
+        "allowedResponses": ["DenulTouch_slow", "field_stabilization", "quarantine", "secure_Soliel_path"],
+        "blockedResponses": ["poison_cure_scroll", "generic_health_potion", "damage_only_resolution"],
+        "lossConditionRisk": "high_individual"
+      }
+    },
+    {
+      "stageId": "grey_goddess_grip",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "The plague can be framed as Poliel/Grey Goddess pressure, more virulent and actively hunting or claiming the army.",
+        "evidenceClaimIds": ["claim_poliel_plague_divine_opposition_bh"],
+        "symptomNotes": ["divine pressure", "virulence", "fear", "healers losing ground"]
+      },
+      "gameAdaptation": {
+        "mechanicTags": ["divine_pressure", "objective_lock", "healer_overload"],
+        "allowedResponses": ["temple_objective", "ascendant_story_gate", "Soliel_counterpressure"],
+        "blockedResponses": ["mundane_antidote_finale", "low_level_cure_chain"],
+        "lossConditionRisk": "high_campaign"
+      }
+    },
+    {
+      "stageId": "soliel_counterturn",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "Soliel can be compelled or invoked in a story/temple context to begin healing and counter the afflicted state.",
+        "evidenceClaimIds": ["claim_soliel_divine_healing_bh"],
+        "symptomNotes": ["fever break", "recovery after divine intervention", "residue placed in Noto Boil"]
+      },
+      "gameAdaptation": {
+        "mechanicTags": ["story_resolution", "divine_counterpressure", "healer_relief"],
+        "allowedResponses": ["complete_story_gate", "protect_divine_vessel", "resolve_plague_clock"],
+        "blockedResponses": ["repeatable_temple_vendor", "ordinary_rest_cure"],
+        "lossConditionRisk": "resolution_stage"
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_religious_healing_axis",
+      "requiresAxisId": "poliel_plague_pressure",
+      "bookLore": "Poliel plague belongs to the religious/divine disease source axis.",
+      "gameAdaptation": "All plague UI, tooltips and mission logic must reference this axis, not substance poison families."
+    },
+    {
+      "ruleId": "connect_to_healer_capacity",
+      "requiresCapabilityBands": ["denul_field_healing", "mundane_stabilization"],
+      "bookLore": "Healers and mundane care can matter, but they are under pressure and do not erase the divine plague by default.",
+      "gameAdaptation": "Healing actions slow or stabilize tracks unless a story/divine counterpressure gate resolves the plague."
+    },
+    {
+      "ruleId": "book_spine_gate",
+      "requiresVisibleFromBook": "bh",
+      "bookLore": "This model is BH-specific for current evidence.",
+      "gameAdaptation": "Before BH, hide Poliel-specific plague labels behind generic disease/plague fallback."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit the full G'danisban / Poliel / Soliel sequence before final mission design.",
+    "Add exact infection-resistance and carrier rules only after a deeper BH chapter audit.",
+    "Create spoiler-safe codex entry for Poliel plague when BH content enters production codex.",
+    "Add visual locks for plague UI: grey-brown, choking, swollen, dusty/cryptic pressure, not green poison.",
+    "Connect to campaign route systems when Seven Cities route maps are modeled."
+  ]
+}

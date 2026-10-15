@@ -1,0 +1,41 @@
+{
+  "status": "copied-and-path-checked-not-canon-approved",
+  "date": "2026-10-06",
+  "sharedRoot": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f",
+  "sourceValidation": {"books": 10, "pages": 12673, "warnings": 0, "errors": 0},
+  "bookMigrationNeeded": false,
+  "cloudSynchronizationVerified": false,
+  "batches": [
+    {
+      "id": "trygalle-batch-01",
+      "origin": "C:/Users/morib/Documents/Codex/2026-10-06/malaz-trygalle-evidence/outputs",
+      "findings": 8,
+      "sourceRefs": 24,
+      "missingSourcePaths": 0,
+      "sourcePathsOutsideSharedRoot": 0,
+      "invalidSafeFromBookFields": 8,
+      "files": [
+        {"path": "trygalle-batch-01/findings.json", "sha256": "8515CE3FDD14A72E270523B3B1F2B546810EA4512A18EA9B1252D6EF0D7102CF", "matchesOrigin": true},
+        {"path": "trygalle-batch-01/findings.md", "sha256": "E6D8DBDAD7D0C90ABF4A06F420D0BEBD6B9B6FC020AB67A065E24869EBDF86CD", "matchesOrigin": true}
+      ]
+    },
+    {
+      "id": "ecology-batch-01",
+      "origin": "C:/Users/morib/Documents/Codex/2026-10-06/malaz-ecology-evidence/outputs",
+      "findings": 7,
+      "sourceRefs": 27,
+      "missingSourcePaths": 0,
+      "sourcePathsOutsideSharedRoot": 0,
+      "invalidSafeFromBookFields": 4,
+      "files": [
+        {"path": "ecology-batch-01/findings.json", "sha256": "0DA35E56B48EA77395436AFBD3A2EA3E401BE7DFA9D96B1595D8892F974B9682", "matchesOrigin": true},
+        {"path": "ecology-batch-01/findings.md", "sha256": "F42D491691C449F8598F3E6CF3CF197B04927A2FCD4259A66973C9E4C0B76577", "matchesOrigin": true}
+      ]
+    }
+  ],
+  "requiredBeforeIntegration": [
+    "safeFromBook must be one valid book ID, not a prose list or combined string; split later-gated claims as necessary",
+    "Read each supporting scene and qualify speaker interpretation separately from observed effects",
+    "Preserve these original handoffs; store any corrected submission as another version"
+  ]
+}

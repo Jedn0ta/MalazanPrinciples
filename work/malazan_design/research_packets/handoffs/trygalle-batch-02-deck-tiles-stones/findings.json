@@ -1,0 +1,251 @@
+{
+  "topic": "Deck of Dragons, Tiles, cards, and divinatory small objects",
+  "status": "pending-parent-review",
+  "searchedBooks": [
+    "gotm",
+    "dhg",
+    "moi",
+    "hoc",
+    "mt",
+    "bh",
+    "rg",
+    "tth",
+    "dod",
+    "tcg"
+  ],
+  "method": {
+    "corpus": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\malazan_corpus",
+    "sourcePagesRoot": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages",
+    "searchTool": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\tools\\search_malazan_corpus.py",
+    "queries": [
+      "Deck of Dragons",
+      "reading cards",
+      "wooden cards",
+      "old tiles",
+      "Tiles of the Holds",
+      "casting was done",
+      "deck-sized",
+      "fixed deck",
+      "Fatid",
+      "pebbles tracker divination omens casting"
+    ],
+    "limitations": [
+      "This batch prioritizes direct object descriptions tied to divination, omens, magical structure or ritual use.",
+      "Many hits for stones, deck, tiles and casting were mundane and excluded.",
+      "Page numbers are extracted PDF page numbers, not printed book pagination.",
+      "No game mechanics are inferred."
+    ]
+  },
+  "findings": [
+    {
+      "id": "deck-tiles-01-gotm-tattersail-fatid-cold-lacquered-cards",
+      "claim": "GotM shows Tattersail's Deck of Dragons, also called the Fatid in this scene, as physical reading cards: a Deck among her possessions that seems to call to her, with lacquered wooden cards that feel cold and carry a sensed storm before a reading.",
+      "bookId": "gotm",
+      "pdfPage": 86,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0086.txt",
+      "safeFromBook": "gotm",
+      "visualSensoryDescription": [
+        "The Deck sits amid alchemical clutter on Tattersail's tabletop.",
+        "Tattersail experiences it as calling like an old friend."
+      ],
+      "evidenceType": "narrative observation plus Tattersail perception",
+      "sourceContext": "Tattersail returns to her tent after the Pale disaster and notices the Deck among her few possessions.",
+      "unresolvedQuestions": [
+        "The page does not describe individual card images.",
+        "The sense of calling is Tattersail's perception, not a general rule for all readers."
+      ],
+      "supportingSources": [
+        {
+          "bookId": "gotm",
+          "pdfPage": 88,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0088.txt",
+          "evidenceSummary": "Hairlock says the Fatid calls to her; Tattersail shuffles lacquered wooden cards and feels chill seep into her fingers and arms."
+        }
+      ]
+    },
+    {
+      "id": "deck-tiles-02-gotm-spiral-pattern-field",
+      "claim": "GotM supplies a concrete layout practice for the Deck: Tattersail lays the entire Deck in a spiral pattern, ending with a final centre card that can mark an apex or epiphany depending on placement.",
+      "bookId": "gotm",
+      "pdfPage": 142,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0142.txt",
+      "safeFromBook": "gotm",
+      "visualSensoryDescription": [
+        "A card is centered on the field she has laid down.",
+        "The spiral pattern is imagined as becoming a pit or tunnel downward."
+      ],
+      "evidenceType": "narrative observation of a reading",
+      "sourceContext": "Tattersail studies a card at the centre of a field after working through the entire Deck.",
+      "unresolvedQuestions": [
+        "The page fragment does not include the full interpretation of all cards in the field.",
+        "It does not prove every reader uses a spiral field."
+      ],
+      "supportingSources": []
+    },
+    {
+      "id": "deck-tiles-03-mt-feather-witch-old-ceramic-tiles",
+      "claim": "MT introduces Feather Witch's Tiles of the Holds as faded, battered, chipped ceramic tiles used for a casting/scanning of the Holds; they are old village objects dug from a gifted seer's grave and taught through ancestral voices rather than mortal instruction.",
+      "bookId": "mt",
+      "pdfPage": 53,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_5_midnight_tides\\p0053.txt",
+      "safeFromBook": "mt",
+      "visualSensoryDescription": [
+        "The ceramic tiles are faded, battered and chipped.",
+        "They lie scattered before Feather Witch after the casting.",
+        "Feather Witch is trembling, head drooped, yellow hair hanging down."
+      ],
+      "evidenceType": "narrative observation and background exposition",
+      "sourceContext": "Udinaas enters the barn too late to stop Feather Witch's scan of the Holds.",
+      "unresolvedQuestions": [
+        "The scene does not catalogue the images on every tile.",
+        "The ancestral teaching is stated by exposition, not demonstrated as a full lesson."
+      ],
+      "supportingSources": [
+        {
+          "bookId": "mt",
+          "pdfPage": 54,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_5_midnight_tides\\p0054.txt",
+          "evidenceSummary": "The old tiles were dug from the grave of the last talented Letheru in the village and given to Feather Witch; ancestors provided instruction."
+        }
+      ]
+    },
+    {
+      "id": "deck-tiles-04-rg-feather-witch-wooden-box-hide-wrap-inscribed-pavestone",
+      "claim": "RG shows Feather Witch handling divinatory equipment materially: she gathers tiles into a wooden box, wraps the box in hide strips, then uses an iron-stylus pattern inscribed on a central pavestone for a separate capture/vision working related to the Holds.",
+      "bookId": "rg",
+      "pdfPage": 461,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0461.txt",
+      "safeFromBook": "rg",
+      "visualSensoryDescription": [
+        "Tiles are swept up and placed in a wooden box.",
+        "The box is wrapped in strips of hide and pushed beneath her cot.",
+        "A single centre pavestone bears an intricate pattern inscribed with an iron stylus.",
+        "A smudge of mist becomes bound within the pattern."
+      ],
+      "evidenceType": "narrative observation plus Feather Witch ritual speech",
+      "sourceContext": "Feather Witch moves from tile handling to a patterned pavestone working after sensing a cool tainted breath.",
+      "unresolvedQuestions": [
+        "The pavestone working is adjacent to but distinct from casting the tiles; it should not be collapsed into ordinary tile reading.",
+        "The exact symbols in the intricate pattern are not described."
+      ],
+      "supportingSources": [
+        {
+          "bookId": "rg",
+          "pdfPage": 464,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0464.txt",
+          "evidenceSummary": "A warning explicitly says casting her tiles risks revealing her talents as a seer."
+        }
+      ]
+    },
+    {
+      "id": "deck-tiles-05-rg-cedance-stone-tiles-puzzle-floor",
+      "claim": "RG describes the Cedance as stone Tiles of the Holds and a puzzle floor that is the foundation of the Errant's realm; the pattern moves or grinds on beyond his full control.",
+      "bookId": "rg",
+      "pdfPage": 147,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0147.txt",
+      "safeFromBook": "rg",
+      "visualSensoryDescription": [
+        "The Cedance is a floor of stone tiles.",
+        "It is also called a puzzle floor and the foundation of the Errant's realm.",
+        "The pattern grinds on with a resonance too low and deep to hear, yet physically grating."
+      ],
+      "evidenceType": "narrative observation and Errant internal perspective",
+      "sourceContext": "The Errant stands in his realm and confronts a pattern he cannot discern.",
+      "unresolvedQuestions": [
+        "This is a realm-scale structure, not a portable reading set.",
+        "The scene does not define how individual tiles correspond to named Holds."
+      ],
+      "supportingSources": []
+    },
+    {
+      "id": "deck-tiles-06-moi-crippled-god-commissioned-wooden-cards",
+      "claim": "MoI shows Munug delivering a stack of wooden cards in a thick, book-sized package to the Crippled God; this supports physically crafted cards entering divine/power politics, while the page itself does not yet prove a normal reading.",
+      "bookId": "moi",
+      "pdfPage": 56,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0056.txt",
+      "safeFromBook": "moi",
+      "visualSensoryDescription": [
+        "A thick, book-sized package is hidden in Munug's clothing.",
+        "It unwraps to reveal a stack of wooden cards.",
+        "Munug pushes and splays the cards toward the god while keeping his head lowered.",
+        "The hide tent is smoky; acrid smoke assaults eyes, nostrils and throat."
+      ],
+      "evidenceType": "narrative observation",
+      "sourceContext": "Munug, an artisan, enters the Crippled God's tent and reveals crafted cards.",
+      "unresolvedQuestions": [
+        "The page does not list the card images.",
+        "This is not evidence that the cards are accepted into the Deck at this exact moment."
+      ],
+      "supportingSources": []
+    },
+    {
+      "id": "deck-tiles-07-moi-bridgeburner-fixed-deck-cheating-and-new-card",
+      "claim": "MoI gives a practical, partly comic but magical use of real Decks: Bridgeburners use a fixed Deck between two tabletop layers so that a laid card creates a tension identifying a face-down card; the same sequence treats a new unaligned card as something that could be copied deck-sized and tested in a reading.",
+      "bookId": "moi",
+      "pdfPage": 144,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0144.txt",
+      "safeFromBook": "moi",
+      "visualSensoryDescription": [
+        "A tabletop has two layers with a fixed Deck hidden between them.",
+        "Cards create a felt tension when laid down.",
+        "Spindle sweats during the working."
+      ],
+      "evidenceType": "character explanation plus scene observation",
+      "sourceContext": "Hedge explains the card-game cheat and Spindle's sensitivity while the squad uses Decks as both magical objects and gambling tools.",
+      "unresolvedQuestions": [
+        "The scene is a cheat/game setup, not a formal divination rite.",
+        "The reliability claims come from Hedge and should not become universal rules.",
+        "The new card's full image and later status require separate evidence."
+      ],
+      "supportingSources": [
+        {
+          "bookId": "moi",
+          "pdfPage": 146,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0146.txt",
+          "evidenceSummary": "Spindle says the new card is unaligned and without an aspect, wants a deck-sized copy and a reading; Hedge frames new tensions and relationships."
+        }
+      ]
+    },
+    {
+      "id": "deck-tiles-08-dod-fiddler-marking-not-reading",
+      "claim": "DoD shows Fiddler's Deck acting with violent force during a card event, but Fiddler explicitly distinguishes it from an ordinary reading: no one was found or claimed; people were marked.",
+      "bookId": "dod",
+      "pdfPage": 194,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_9_dust_of_dreams\\p0194.txt",
+      "safeFromBook": "dod",
+      "visualSensoryDescription": [
+        "Fiddler flings cards; each shoots like iron to a lodestone.",
+        "Cards strike people in the chest, throw them back and slam them into walls.",
+        "Fiddler's voice is described as cold and almost inhuman."
+      ],
+      "evidenceType": "narrative observation plus Fiddler statement",
+      "sourceContext": "During the Letheras reading/marking event, cards physically strike participants and the Errant is challenged.",
+      "unresolvedQuestions": [
+        "The scene is exceptional and should not define ordinary Deck readings.",
+        "Which mechanism moves the cards is not explained as a reusable technique.",
+        "The card roles named in the scene need separate indexing if used in a formal Deck catalogue."
+      ],
+      "supportingSources": [
+        {
+          "bookId": "dod",
+          "pdfPage": 197,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_9_dust_of_dreams\\p0197.txt",
+          "evidenceSummary": "Fiddler confronts the Errant and invokes the Master of the Deck as a threat."
+        },
+        {
+          "bookId": "dod",
+          "pdfPage": 199,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_9_dust_of_dreams\\p0199.txt",
+          "evidenceSummary": "Fiddler states this was not a reading; no one was found or claimed, they were marked. He collects the Master of the Deck card."
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "DHG p141-p145 includes a tavern Deck reading with a fake/contested seer and Kalam's critique of an inactive Obelisk in Seven Cities; useful for fraud/competence distinctions but not included in this max-8 batch.",
+    "DHG p421 mentions a carved flagstone floor resembling an elder Deck/Holds structure; candidate for a later architecture/ritual-space batch.",
+    "BH p1104 and surrounding pages describe Fiddler's gifted Deck with House of Chains, Master of the Deck and Chain imagery; this should be separately audited if a card-by-card catalogue is needed.",
+    "TCG p961 and p1128 include later individual card handling/destruction; not processed here to keep the batch small.",
+    "Pebbles were mostly mundane or tracker objects in this pass; no pebble/stone divination object was accepted without explicit ritual/divination tie."
+  ]
+}

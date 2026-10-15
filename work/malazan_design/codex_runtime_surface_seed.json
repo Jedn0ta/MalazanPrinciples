@@ -1,0 +1,266 @@
+{
+  "contentId": "malazan_codex_runtime_surface_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Runtime UI surface policy for rendering codex-linked inspect panels, tooltips and state explanations without mixing book lore and game adaptation.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "codex_schema_seed.json",
+      "codex_entries_seed.json",
+      "character_state_registry_seed.json",
+      "spoiler_schema_seed.json",
+      "mission_text_seed_darujhistan_gotm.json"
+    ],
+    "rule": "UI surfaces may render codex-derived text only through display-layer, book-spine and story-beat gates. They must never invent book lore or expose hidden later context through a tooltip.",
+    "runtimeBoundary": "This file describes what UI may render. It is not book lore and not direct mission text."
+  },
+  "allowedSurfaceTypes": [
+    "codexEntry",
+    "missionInspectPanel",
+    "characterStateTooltip",
+    "statusPanel",
+    "skillTooltip",
+    "itemTooltip"
+  ],
+  "globalRules": [
+    "A surface may reference one codexEntryId and optional stateLabelIds.",
+    "A surface must list allowedLayerIds; any omitted display layer is hidden on that surface.",
+    "LaterCommentary should not render inside tactical hover tooltips.",
+    "If a surface has a storyBeatGate, render fallbackText until the story beat is reached.",
+    "If a referenced codex entry has reinterpretationGateId fields, the surface must declare a reinterpretationGatePolicy that allows or suppresses every referenced gate.",
+    "Every surface keeps KNIHY/KANON display layers separate from gameSystem layers."
+  ],
+  "surfaces": [
+    {
+      "surfaceId": "pale_special_states_codex_page",
+      "surfaceType": "codexEntry",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_pale_special_states_gotm",
+      "linkedStateLabelIds": [
+        "pale_calot_battle_death_gotm",
+        "pale_nightchill_apparent_death_gotm",
+        "pale_akaronys_battle_death_gotm",
+        "pale_hairlock_soulshifted_puppet_gotm",
+        "pale_tattersail_transformed_after_conflagration_gotm",
+        "pale_bellurdan_gone_after_conflagration_gotm"
+      ],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe",
+          "bookSafe",
+          "gameSystem",
+          "laterCommentary"
+        ],
+        "hideGameSystemByDefault": false
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [
+          "moi_silverfox_tattersail_rebirth_revealed",
+          "moi_silverfox_composite_souls_revealed",
+          "moi_nightchill_hidden_depth_revealed",
+          "moi_silverfox_tlan_imass_gathering_revealed"
+        ],
+        "blockedGateIds": [],
+        "hideWhenStoryBeatLocked": false,
+        "fallbackText": "Later Pale reinterpretations hidden by reader setting."
+      },
+      "storyBeatGate": null,
+      "fallbackText": "Pale casualty and altered-state labels.",
+      "mustNotRenderInGotmStrict": [
+        "Silverfox",
+        "later identity",
+        "ordinary resurrection"
+      ],
+      "bookLoreUse": "Explain that Pale state labels are not a single simple casualty list.",
+      "gameAdaptationUse": "Codex page may show both lore layers and the game rule that state labels resolve through the character-state registry."
+    },
+    {
+      "surfaceId": "pale_special_states_mission_inspect",
+      "surfaceType": "missionInspectPanel",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_pale_special_states_gotm",
+      "linkedStateLabelIds": [
+        "pale_calot_battle_death_gotm",
+        "pale_akaronys_battle_death_gotm",
+        "pale_hairlock_soulshifted_puppet_gotm",
+        "pale_tattersail_transformed_after_conflagration_gotm",
+        "pale_bellurdan_gone_after_conflagration_gotm"
+      ],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe",
+          "bookSafe",
+          "gameSystem"
+        ],
+        "hideGameSystemByDefault": false
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [],
+        "blockedGateIds": [
+          "moi_silverfox_tattersail_rebirth_revealed",
+          "moi_silverfox_composite_souls_revealed",
+          "moi_nightchill_hidden_depth_revealed",
+          "moi_silverfox_tlan_imass_gathering_revealed"
+        ],
+        "hideWhenStoryBeatLocked": true,
+        "fallbackText": "Later Pale reinterpretations hidden on mission inspect surfaces."
+      },
+      "storyBeatGate": "gotm_pale_aftermath_price_revealed",
+      "fallbackText": "Pale aftermath details hidden until this mission beat.",
+      "mustNotRenderInGotmStrict": [
+        "Silverfox",
+        "later books",
+        "full later context"
+      ],
+      "bookLoreUse": "Give a short inspect-panel explanation for named Pale casualties and altered states after the relevant story beat.",
+      "gameAdaptationUse": "Tell the UI to resolve deathPolicy and altered-state labels through the character-state registry before showing a marker."
+    },
+    {
+      "surfaceId": "hairlock_state_hover_tooltip",
+      "surfaceType": "characterStateTooltip",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_pale_special_states_gotm",
+      "linkedStateLabelIds": [
+        "pale_hairlock_soulshifted_puppet_gotm"
+      ],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe",
+          "gameSystem"
+        ],
+        "hideGameSystemByDefault": false
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [],
+        "blockedGateIds": [
+          "moi_silverfox_tattersail_rebirth_revealed",
+          "moi_silverfox_composite_souls_revealed",
+          "moi_nightchill_hidden_depth_revealed",
+          "moi_silverfox_tlan_imass_gathering_revealed"
+        ],
+        "hideWhenStoryBeatLocked": true,
+        "fallbackText": "Later Pale reinterpretations hidden on tactical hover."
+      },
+      "storyBeatGate": "gotm_hairlock_puppet_state_revealed",
+      "fallbackText": "Altered state hidden until story reveal.",
+      "mustNotRenderInGotmStrict": [
+        "resurrection",
+        "safe player spell",
+        "later identity"
+      ],
+      "bookLoreUse": "A minimal hover surface that marks Hairlock as a special altered state without explaining later or unsafe details.",
+      "gameAdaptationUse": "Use for state icons, not for full codex prose."
+    },
+    {
+      "surfaceId": "tattersail_bellurdan_state_hover_tooltip",
+      "surfaceType": "characterStateTooltip",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_pale_special_states_gotm",
+      "linkedStateLabelIds": [
+        "pale_tattersail_transformed_after_conflagration_gotm",
+        "pale_bellurdan_gone_after_conflagration_gotm"
+      ],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe"
+        ],
+        "hideGameSystemByDefault": true
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [],
+        "blockedGateIds": [
+          "moi_silverfox_tattersail_rebirth_revealed",
+          "moi_silverfox_composite_souls_revealed",
+          "moi_nightchill_hidden_depth_revealed",
+          "moi_silverfox_tlan_imass_gathering_revealed"
+        ],
+        "hideWhenStoryBeatLocked": true,
+        "fallbackText": "Later Tattersail/Silverfox context hidden on tactical hover."
+      },
+      "storyBeatGate": "gotm_tattersail_bellurdan_conflagration_revealed",
+      "fallbackText": "Later state hidden.",
+      "mustNotRenderInGotmStrict": [
+        "Silverfox",
+        "moi",
+        "later identity"
+      ],
+      "bookLoreUse": "Do not show transformation detail until the story beat permits it.",
+      "gameAdaptationUse": "Use as a compact hover lock for altered-state icons."
+    },
+    {
+      "surfaceId": "tayschrenn_codex_page",
+      "surfaceType": "codexEntry",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_tayschrenn_gotm",
+      "linkedStateLabelIds": [],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe",
+          "gameSystem",
+          "laterCommentary"
+        ],
+        "hideGameSystemByDefault": false
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [
+          "dhg_tayschrenn_dujek_shaved_knuckle_revealed",
+          "bh_tayschrenn_protect_whiskeyjack_revealed"
+        ],
+        "blockedGateIds": [],
+        "hideWhenStoryBeatLocked": false,
+        "fallbackText": "Later Tayschrenn reinterpretation hidden by reader setting."
+      },
+      "storyBeatGate": null,
+      "fallbackText": "Imperial High Mage.",
+      "mustNotRenderInGotmStrict": [
+        "shaved knuckle",
+        "protect Whiskeyjack",
+        "misunderstood"
+      ],
+      "bookLoreUse": "Explain GotM-safe Tayschrenn scale and suspicion while later gates can add DHG/BH reinterpretation layers.",
+      "gameAdaptationUse": "Codex page may show scenario pressure and later political layers only when reader setting permits them."
+    },
+    {
+      "surfaceId": "dujek_codex_page",
+      "surfaceType": "codexEntry",
+      "missionEra": "gotm-pale",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryId": "codex_dujek_onearm_gotm",
+      "linkedStateLabelIds": [],
+      "layerPolicy": {
+        "allowedLayerIds": [
+          "premiseSafe",
+          "gameSystem",
+          "laterCommentary"
+        ],
+        "hideGameSystemByDefault": false
+      },
+      "reinterpretationGatePolicy": {
+        "allowedGateIds": [
+          "dhg_tayschrenn_dujek_shaved_knuckle_revealed"
+        ],
+        "blockedGateIds": [],
+        "hideWhenStoryBeatLocked": false,
+        "fallbackText": "Later Dujek/Tayschrenn command context hidden by reader setting."
+      },
+      "storyBeatGate": null,
+      "fallbackText": "High Fist of Onearm's Host.",
+      "mustNotRenderInGotmStrict": [
+        "hidden-support",
+        "shaved knuckle"
+      ],
+      "bookLoreUse": "Explain GotM-safe Dujek command state while DHG can add the hidden-support command layer.",
+      "gameAdaptationUse": "Codex page may show campaign-state pressure and later command-politics layers only when reader setting permits them."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add exact scene-beat unlocks after Pale chapter-order audit.",
+    "Connect these surfaces to future Pale mission data rather than Darujhistan prototype data.",
+    "Add equivalent runtime surface policies for item, Deck and Warren-heavy codex entries."
+  ]
+}

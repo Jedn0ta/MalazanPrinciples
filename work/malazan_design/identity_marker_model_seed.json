@@ -1,0 +1,248 @@
+{
+  "schemaId": "malazan_identity_marker_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Model seals, sigils, insignia, badges and unit marks as book-grounded social/authority markers without turning them into universal disguise keys or magical access tokens.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/organizations_military_units_canon_bible.md",
+      "work/malazan_design/everyday_life_law_class_religion_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_imperial_sigil_public_authority_gotm",
+      "claim_city_watch_insignia_darujhistan_gotm",
+      "claim_military_rank_unit_sigils_dhg_bh",
+      "claim_cargo_seal_authority_sigils_dhg_bh",
+      "claim_bonehunters_late_badge_sigil_bh"
+    ],
+    "quotePolicy": "Paraphrase evidence only; keep page/search anchors short."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "identity_markers_are_contextual",
+      "bookLore": "Sigils and insignia appear on architecture, uniforms, caps, armour, standards, medallions, crates and later badges.",
+      "gameAdaptation": "A marker must declare its context: public authority, civic watch, rank, unit, cargo seal, memorial or late-era army badge."
+    },
+    {
+      "ruleId": "recognition_is_social_not_automatic",
+      "bookLore": "Characters read sigils through knowledge, memory, rank awareness or political context.",
+      "gameAdaptation": "Recognition should use faction knowledge, witness state, disguise quality and local law pressure, not automatic door unlocking."
+    },
+    {
+      "ruleId": "late_symbols_are_spoilers",
+      "bookLore": "Bonehunters identity marks belong to later book-era context and echo earlier Bridgeburner symbolism.",
+      "gameAdaptation": "Hide later badges and visual designs before their book gate; use fallback labels for unread players."
+    },
+    {
+      "ruleId": "forgery_requires_risk",
+      "bookLore": "Authority marks can imply rank, cargo ownership or political power, making misuse dangerous.",
+      "gameAdaptation": "Forgery/disguise checks need inspection, punishment, faction memory and context mismatch risks."
+    }
+  ],
+  "identityFamilies": [
+    {
+      "familyId": "imperial_public_sigil",
+      "bookLore": {
+        "canonSummary": "Imperial sigils mark public imperial authority and logistics.",
+        "doNotContradict": [
+          "Do not make an imperial sigil a magic access key.",
+          "Do not use one generic symbol for every imperial institution.",
+          "Do not ignore local hostility or political suspicion."
+        ],
+        "evidenceClaimIds": ["claim_imperial_sigil_public_authority_gotm"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["authority_context", "logistics_tag", "imperial_presence_visual"],
+        "uiPolicy": "Display as environment/cargo/faction signal with tooltip evidence gate.",
+        "riskModel": ["imperial_suspicion", "local_hostility", "misread_authority"]
+      }
+    },
+    {
+      "familyId": "civic_watch_insignia",
+      "bookLore": {
+        "canonSummary": "City Watch insignia identifies Darujhistan civic guard presence.",
+        "doNotContradict": [
+          "Do not use City Watch insignia outside Darujhistan without evidence.",
+          "Do not equate private guards, city watch and council agents.",
+          "Do not make the insignia grant legal authority to the player by default."
+        ],
+        "evidenceClaimIds": ["claim_city_watch_insignia_darujhistan_gotm"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["guard_identification", "law_zone_tooltip", "disguise_risk"],
+        "uiPolicy": "Use for hover recognition and guard AI only when local civic context is active.",
+        "riskModel": ["watch_inspection", "estate_context_mismatch", "witness_memory"]
+      }
+    },
+    {
+      "familyId": "military_rank_unit_sigil",
+      "bookLore": {
+        "canonSummary": "Military sigils can mark rank, unit identity, standards and Bridgeburner recognition.",
+        "doNotContradict": [
+          "Do not flatten rank, unit and veteran marks into one icon.",
+          "Do not reveal later Bridgeburner/Bonehunter meaning before its book-era.",
+          "Do not make all soldiers understand every sigil equally."
+        ],
+        "evidenceClaimIds": ["claim_military_rank_unit_sigils_dhg_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["rank_reading", "unit_morale", "veteran_recognition"],
+        "uiPolicy": "Show as contextual badge/surcoat/standard markers with book-era labels.",
+        "riskModel": ["wrong_rank_claim", "unit_reputation", "old_debt_trigger"]
+      }
+    },
+    {
+      "familyId": "cargo_authority_seal",
+      "bookLore": {
+        "canonSummary": "Crate seals and stamped sigils can signal High Fist, Imperial or ship authority.",
+        "doNotContradict": [
+          "Do not make cargo seals generic loot labels.",
+          "Do not allow forgery without political/legal risk.",
+          "Do not treat all imperial authority marks as equivalent."
+        ],
+        "evidenceClaimIds": ["claim_cargo_seal_authority_sigils_dhg_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["cargo_owner_marker", "lawful_access_check", "smuggling_or_loot_risk"],
+        "uiPolicy": "Use for inspect panels and mission objective ownership, not simple loot rarity.",
+        "riskModel": ["punishable_theft", "chain_of_command_conflict", "inspection"]
+      }
+    },
+    {
+      "familyId": "late_army_badge_sigil",
+      "bookLore": {
+        "canonSummary": "The Bonehunters badge/sigil is a later army identity marker with a specific symbolic design.",
+        "doNotContradict": [
+          "Do not show Bonehunters badge art in GotM/DHG UI.",
+          "Do not treat the badge as a generic morale buff.",
+          "Do not detach it from Y'Ghatan and Bridgeburner echo context."
+        ],
+        "evidenceClaimIds": ["claim_bonehunters_late_badge_sigil_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["late_campaign_identity", "morale_memory", "spoiler_gated_badge"],
+        "uiPolicy": "Hide exact name and visual until BH-era read state or mission state permits it.",
+        "riskModel": ["spoiler_leak", "earned_identity", "unit_memory_weight"]
+      }
+    }
+  ],
+  "identityObjects": [
+    {
+      "objectId": "imperial_sigil_environment_or_logistics",
+      "itemId": "seal_token_badge_unit_mark",
+      "familyId": "imperial_public_sigil",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_imperial_sigil_public_authority_gotm"],
+      "bookLore": {
+        "canonSummary": "Imperial sigils appear as authority and identification marks in public or logistical contexts.",
+        "visualBasis": "Carved, stamped or marked imperial sign; final art requires symbol-specific audit.",
+        "unknowns": ["Exact Malazan Imperial sigil art should be visual-audited before final icons."]
+      },
+      "gameAdaptation": {
+        "role": "imperial authority marker",
+        "allowedMechanics": ["faction_context_tooltip", "crate_or_gate_identity", "imperial_presence_read"],
+        "blockedMechanics": ["magic_token_key", "automatic_authority", "all_factions_same_symbol"],
+        "defaultVisibility": "visible from GotM public/logistics contexts"
+      }
+    },
+    {
+      "objectId": "darujhistan_city_watch_insignia",
+      "itemId": "seal_token_badge_unit_mark",
+      "familyId": "civic_watch_insignia",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_city_watch_insignia_darujhistan_gotm"],
+      "bookLore": {
+        "canonSummary": "City Watch insignia marks Darujhistan civic watch gear.",
+        "visualBasis": "Insignia on a boiled leather cap or watch equipment; exact icon remains provisional.",
+        "unknowns": ["Full uniform, rank and legal procedure remain Darujhistan audit work."]
+      },
+      "gameAdaptation": {
+        "role": "local guard recognition marker",
+        "allowedMechanics": ["guard_hover_identity", "restricted_area_warning", "disguise_inspection"],
+        "blockedMechanics": ["universal_disguise", "automatic_authority", "all_factions_same_symbol"],
+        "defaultVisibility": "visible from GotM Darujhistan watch contexts"
+      }
+    },
+    {
+      "objectId": "military_rank_unit_sigil",
+      "itemId": "seal_token_badge_unit_mark",
+      "familyId": "military_rank_unit_sigil",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_military_rank_unit_sigils_dhg_bh"],
+      "bookLore": {
+        "canonSummary": "Rank, unit and Bridgeburner sigils can be read from clothing, armour, medallions or memory.",
+        "visualBasis": "Surcoat mark, iron medallion, armour sigil or standard element depending on role.",
+        "unknowns": ["Bridgeburner symbol visual lock and rank insignia tables need separate finalization."]
+      },
+      "gameAdaptation": {
+        "role": "rank and unit identity marker",
+        "allowedMechanics": ["rank_read", "unit_reputation_check", "old_debt_or_memory_trigger"],
+        "blockedMechanics": ["automatic_authority", "forgery_without_risk", "all_factions_same_symbol"],
+        "defaultVisibility": "visible from DHG military sigil contexts"
+      }
+    },
+    {
+      "objectId": "cargo_authority_seal",
+      "itemId": "seal_token_badge_unit_mark",
+      "familyId": "cargo_authority_seal",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_cargo_seal_authority_sigils_dhg_bh"],
+      "bookLore": {
+        "canonSummary": "Cargo seals and stamped sigils can identify authority claims and ownership.",
+        "visualBasis": "Wax, stamped metal, crate seal or stamped emblem; final material varies by context.",
+        "unknowns": ["Legal punishment, forgery and cargo economy need deeper audit."]
+      },
+      "gameAdaptation": {
+        "role": "cargo ownership and command authority marker",
+        "allowedMechanics": ["inspect_cargo_owner", "lawful_access_check", "smuggling_risk"],
+        "blockedMechanics": ["magic_token_key", "forgery_without_risk", "generic_loot_label"],
+        "defaultVisibility": "visible from DHG cargo authority contexts"
+      }
+    },
+    {
+      "objectId": "bonehunters_late_badge",
+      "itemId": "seal_token_badge_unit_mark",
+      "familyId": "late_army_badge_sigil",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_bonehunters_late_badge_sigil_bh"],
+      "bookLore": {
+        "canonSummary": "The Bonehunters badge/sigil is a later identity marker with a specific Y'Ghatan-linked visual design.",
+        "visualBasis": "Silver, crimson and gold thread; wall, ruby flames, tel and skull imagery.",
+        "unknowns": ["Exact pixel simplification should wait for BH-era visual pass."]
+      },
+      "gameAdaptation": {
+        "role": "late campaign army identity badge",
+        "allowedMechanics": ["late_unit_morale", "earned_badge_display", "campaign_memory_tooltip"],
+        "blockedMechanics": ["spoiler_badge_leak", "generic_morale_buff", "early_bonehunters_art"],
+        "defaultVisibility": "hidden before BH read state or mission gate"
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "identity_hover_needs_context",
+      "bookLore": "A sigil's meaning depends on where it appears and who recognizes it.",
+      "gameAdaptation": "Hover text must include context such as city watch, imperial logistics, rank, unit or cargo authority."
+    },
+    {
+      "ruleId": "disguise_needs_social_checks",
+      "bookLore": "Marks can be read by people with relevant knowledge.",
+      "gameAdaptation": "Disguise mechanics require inspection, witness memory, faction knowledge and consequence rules."
+    },
+    {
+      "ruleId": "late_badges_must_be_spoiler_safe",
+      "bookLore": "Later army symbols can reveal later campaign identity.",
+      "gameAdaptation": "Use fallback names and hidden art before the correct book-spine setting."
+    }
+  ],
+  "auditBacklog": [
+    "Visual-audit the Malazan Imperial sigil and Bridgeburner burning bridge before final icon art.",
+    "Build Darujhistan City Watch uniform/rank/law procedure table.",
+    "Split rank sigils, unit standards, medallions, surcoats and cargo seals into separate final UI asset families.",
+    "Audit Bonehunters badge visibility against mission-state gates and BH chapter order."
+  ]
+}

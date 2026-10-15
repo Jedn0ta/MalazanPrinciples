@@ -1,0 +1,370 @@
+{
+  "schemaId": "malazan_bridgeburner_dead_ghost_state_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused Bridgeburner death, ghost, Tanno song and late mythic/ascendant state model, separating GotM living squad play, Coral/MoI transition, HoC Tanno song logic, BH dead Bridgeburner intervention and DOD Fallen Bridgeburner state from ordinary ghosts, undead enemies, morale buffs or premature spoilers.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/non_normal_death_entity_state_model_seed.json",
+      "work/malazan_design/death_afterlife_state_model_seed.json",
+      "work/malazan_design/book_event_timeline_seed.json",
+      "work/malazan_design/character_canon_bible_bridgeburners.md",
+      "work/malazan_design/history_timeline_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+      "claim_bridgeburner_tanno_song_company_death_hoc",
+      "claim_fallen_bridgeburners_whiskeyjack_late_presence_dod"
+    ],
+    "nonNormalFamilyId": "bridgeburner_late_ghost_context",
+    "timelineEventIds": [
+      "event_moi_coral_bridgeburner_fall"
+    ],
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "gotm_bridgeburners_are_living_squad",
+      "bookLore": "GotM Bridgeburners are a depleted living Malazan unit under mortal pressure, not a ghost host.",
+      "gameAdaptation": "GotM prototype UI, portraits, statuses and mission text must show living soldiers with normal wound/death risk."
+    },
+    {
+      "ruleId": "coral_is_transition_not_total_roster_death",
+      "bookLore": "Coral/Black Coral is a major Bridgeburner terminal event, but survivor and casualty states must be tracked per character.",
+      "gameAdaptation": "Do not mark every named Bridgeburner dead or ghosted from one global event flag."
+    },
+    {
+      "ruleId": "tanno_song_is_not_buff_music",
+      "bookLore": "Kimloc's Tanno song is tied to the Bridgeburners' story and company-level death consequence.",
+      "gameAdaptation": "Do not implement the Tanno song as a bard aura, morale buff, repeatable spell or combat chant."
+    },
+    {
+      "ruleId": "dead_bridgeburners_are_not_generic_ghosts",
+      "bookLore": "Later dead Bridgeburner contexts involve Paran, Tanno song, Hood/Deck-era consequences and company myth.",
+      "gameAdaptation": "Do not use standard ghost enemy AI, turn-undead rules or generic spectral summon templates."
+    },
+    {
+      "ruleId": "late_ascendant_language_is_dod_gated",
+      "bookLore": "Late text can frame Fallen Bridgeburners and promised ascension, but this is not first-book or early survivor knowledge.",
+      "gameAdaptation": "Hide ascension labels until their late book gate and never let them overwrite earlier mortal squad states."
+    }
+  ],
+  "stateLayers": [
+    {
+      "layerId": "gotm_living_bridgeburner_squad",
+      "displayName": "GotM Living Bridgeburner Squad",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "bookLore": {
+        "canonSummary": "Early Bridgeburners are mortal veterans, depleted and politically endangered, but still living soldiers in the Darujhistan prototype era.",
+        "visibleFacts": [
+          "Bridgeburners are alive and operating in GotM.",
+          "The unit has losses, rumour pressure and imperial danger.",
+          "Future ghost or ascendant implications are hidden."
+        ],
+        "hiddenFacts": [
+          "Coral outcomes.",
+          "Dead Bridgeburner summons.",
+          "Tanno song company-death implications.",
+          "Fallen Bridgeburner / ascension language."
+        ],
+        "doNotContradict": [
+          "Do not show ghost UI in GotM.",
+          "Do not label Whiskeyjack, Quick Ben, Kalam, Fiddler or Mallet as dead in GotM.",
+          "Do not use late Bridgeburner spoilers in Darujhistan mission text."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "living party state",
+          "veteran unit passive",
+          "ordinary injury and death-risk UI"
+        ],
+        "blockedSurface": [
+          "gotm_ghost_portrait",
+          "early_ascendant_label",
+          "free_late_status_hint"
+        ],
+        "uiPolicy": "GotM pages and combat surfaces must treat the squad as living soldiers."
+      }
+    },
+    {
+      "layerId": "moi_coral_transition",
+      "displayName": "MoI Coral / Black Coral Transition",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "timelineEventIds": [
+        "event_moi_coral_bridgeburner_fall"
+      ],
+      "bookLore": {
+        "canonSummary": "Coral changes Bridgeburner state, but casualty, survivor and later mythic implications must be tracked separately.",
+        "visibleFacts": [
+          "Coral is a major transition for the unit.",
+          "Bridgeburner fall language becomes valid after this gate.",
+          "Survivors and dead cannot be flattened into one state."
+        ],
+        "hiddenFacts": [
+          "BH dead Bridgeburner intervention detail.",
+          "DOD Fallen Bridgeburner / ascension framing."
+        ],
+        "doNotContradict": [
+          "Do not kill every Bridgeburner at Coral.",
+          "Do not keep Whiskeyjack's leg/death implications generic once this gate is open.",
+          "Do not unlock full ghost host mechanics from Coral alone."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "campaign-era state transition",
+          "character-specific casualty flags",
+          "survivor/dead split"
+        ],
+        "blockedSurface": [
+          "all_bridgeburners_dead_flag",
+          "automatic_ghost_host_unlock",
+          "generic_mass_resurrection"
+        ],
+        "uiPolicy": "Use Coral as a state gate, not as a one-click conversion from party to ghost army."
+      }
+    },
+    {
+      "layerId": "hoc_tanno_song_company_condition",
+      "displayName": "HoC Tanno Song / Company-Death Condition",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_tanno_song_company_death_hoc"
+      ],
+      "bookLore": {
+        "canonSummary": "Kimloc's Tanno song belongs to the Bridgeburners and is bound to their story and company-level death condition.",
+        "visibleFacts": [
+          "The Tanno song is specifically tied to the Bridgeburners.",
+          "The song is not ordinary battlefield music.",
+          "Its effect depends on company-level death logic."
+        ],
+        "hiddenFacts": [
+          "Exact later ascension framing.",
+          "Full list of who is dead, survivor or later present."
+        ],
+        "doNotContradict": [
+          "Do not make it a morale aura.",
+          "Do not let Fiddler cast it as a combat skill.",
+          "Do not reveal DOD ascension labels at this gate."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "quest/codex mystery",
+          "future-state seed",
+          "campaign consequence flag"
+        ],
+        "blockedSurface": [
+          "bard_buff",
+          "repeatable_spell",
+          "combat_song_button"
+        ],
+        "uiPolicy": "Present as story consequence and mystery, not as an ability icon."
+      }
+    },
+    {
+      "layerId": "bh_dead_bridgeburner_intervention",
+      "displayName": "BH Dead Bridgeburner Intervention",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bridgeburner_tanno_song_company_death_hoc"
+      ],
+      "bookLore": {
+        "canonSummary": "BH can surface dead Bridgeburners in active story contexts involving Paran, remembered dead and post-Coral consequences.",
+        "visibleFacts": [
+          "Dead Bridgeburners can matter actively in later story.",
+          "Hedge and other dead Bridgeburners can appear in later contexts.",
+          "The ghost/ascended question is chilling and not ordinary."
+        ],
+        "hiddenFacts": [
+          "DOD Fallen Bridgeburner / promised ascension detail.",
+          "Endgame alignment and final state implications."
+        ],
+        "doNotContradict": [
+          "Do not make dead Bridgeburners common summons.",
+          "Do not use generic ghost enemy rules.",
+          "Do not expose this before BH-safe views."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "late story intervention",
+          "Paran/Deck-gated event",
+          "codex later layer"
+        ],
+        "blockedSurface": [
+          "generic_ghost_enemy",
+          "standard_summon_spell",
+          "turn_undead_spell"
+        ],
+        "uiPolicy": "Only BH-safe surfaces may show dead Bridgeburner intervention; GotM and DHG keep it hidden."
+      }
+    },
+    {
+      "layerId": "dod_fallen_bridgeburner_late_state",
+      "displayName": "DOD Fallen Bridgeburner Late State",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_fallen_bridgeburners_whiskeyjack_late_presence_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "DOD can frame Fallen Bridgeburners, Whiskeyjack and company ascension in late mythic terms.",
+        "visibleFacts": [
+          "Fallen Bridgeburners can be sensed as a late presence.",
+          "Whiskeyjack is part of that late presence.",
+          "Promised ascension language belongs to a late gate."
+        ],
+        "hiddenFacts": [
+          "Exact endgame deployments and final metaphysical status need further audit."
+        ],
+        "doNotContradict": [
+          "Do not backfill this label into GotM, DHG, MoI or BH UI without gate checks.",
+          "Do not treat the label as proof every named Bridgeburner died at Coral.",
+          "Do not use it as generic god-tier promotion."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "late codex layer",
+          "endgame state flag",
+          "mythic presence clue"
+        ],
+        "blockedSurface": [
+          "early_ascendant_label",
+          "all_dead_are_recruitable",
+          "god_tier_promotion_button"
+        ],
+        "uiPolicy": "DOD-safe only; show as late mythic state, not a normal upgrade path."
+      }
+    }
+  ],
+  "characterStateRules": [
+    {
+      "ruleId": "named_bridgeburners_need_individual_routes",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Bridgeburner fall, survival, death and later ghost/mythic states differ by named character.",
+      "gameAdaptation": "Every named Bridgeburner needs an individual state route before late campaign implementation.",
+      "mustTrack": [
+        "Whiskeyjack",
+        "Quick Ben",
+        "Kalam",
+        "Fiddler",
+        "Mallet",
+        "Hedge",
+        "Picker",
+        "Blend",
+        "Antsy",
+        "Trotts",
+        "Detoran",
+        "Buckland / Bucklund"
+      ],
+      "blockedSurface": [
+        "one_global_bridgeburner_dead_flag",
+        "all_survivors_as_ghosts",
+        "all_dead_at_coral"
+      ]
+    },
+    {
+      "ruleId": "whiskeyjack_late_presence_is_not_early_portrait_state",
+      "safeVisibleFromBook": "dod",
+      "bookLore": "Whiskeyjack belongs to the late Fallen Bridgeburner presence, but this cannot alter GotM living-squad portrayal.",
+      "gameAdaptation": "Whiskeyjack's GotM portrait, health state and party role remain living until later gates unlock fate-specific records.",
+      "mustTrack": [
+        "leg injury",
+        "Coral fate",
+        "late Fallen Bridgeburner presence"
+      ],
+      "blockedSurface": [
+        "gotm_dead_whiskeyjack",
+        "gotm_ghost_portrait",
+        "early_fallen_label"
+      ]
+    },
+    {
+      "ruleId": "hedge_is_not_generic_dead_sapper",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Hedge can appear in dead Bridgeburner contexts, but remains a named sapper with specific history.",
+      "gameAdaptation": "Late Hedge mechanics need named rules; never reuse a generic ghost sapper template.",
+      "mustTrack": [
+        "sapper identity",
+        "dead Bridgeburner context",
+        "later active presence"
+      ],
+      "blockedSurface": [
+        "generic_ghost_sapper",
+        "random_spectral_bomber",
+        "repeatable_summon_hedge"
+      ]
+    }
+  ],
+  "visualRules": [
+    {
+      "visualRuleId": "gotm_no_spectral_bridgeburner_fx",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "GotM Bridgeburners are living veterans.",
+      "gameAdaptation": "No translucent portraits, ghost outlines, spectral smoke, halo effects or undead color palettes in GotM squad UI."
+    },
+    {
+      "visualRuleId": "late_dead_presence_is_company_memory_not_monster",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Dead Bridgeburners later carry company memory and mythic weight.",
+      "gameAdaptation": "If shown, late dead Bridgeburners should read as recognizable soldiers, not anonymous spooky enemies."
+    },
+    {
+      "visualRuleId": "tanno_song_has_no_button_icon_by_default",
+      "safeVisibleFromBook": "hoc",
+      "bookLore": "The Tanno song is story-sorcery and company consequence.",
+      "gameAdaptation": "No generic music note, bard lute, buff arrow or morale-song icon unless a later UI spec explicitly gates it."
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_non_normal_family",
+      "bookLore": "Bridgeburner late ghost context is already a non-normal entity-state family.",
+      "gameAdaptation": "Codex, character sheets and combat UI must query `bridgeburner_late_ghost_context` before exposing dead/ghost/ascended language."
+    },
+    {
+      "ruleId": "connect_to_timeline_gate",
+      "bookLore": "Coral is a major transition but not the full late ghost/ascension answer.",
+      "gameAdaptation": "Use `event_moi_coral_bridgeburner_fall` as a prerequisite, not as a complete unlock."
+    },
+    {
+      "ruleId": "connect_to_character_state_registry",
+      "bookLore": "Named Bridgeburners have separate routes through life, death, survival and late myth.",
+      "gameAdaptation": "Do not expose any dead/ghost state unless the named character route supports it."
+    },
+    {
+      "ruleId": "connect_to_spoiler_spine",
+      "bookLore": "Tanno song, ghost intervention and Fallen Bridgeburner states unlock across HoC, BH and DOD.",
+      "gameAdaptation": "All UI labels must be filtered by `safeVisibleFromBook` and story gate."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit exact HoC Tanno song pages and Kimloc/Fiddler wording before final quest text.",
+    "Scene-audit BH Paran / dead Bridgeburner intervention pages for named roster and allowed mechanics.",
+    "Scene-audit DOD Fallen Bridgeburner and ascension passages before final metaphysical wording.",
+    "Build a named Bridgeburner survivor/dead/late-state route table.",
+    "Create visual locks for GotM living Bridgeburners, post-Coral memory, BH dead intervention and DOD Fallen presence."
+  ]
+}

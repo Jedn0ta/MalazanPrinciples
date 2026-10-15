@@ -1,0 +1,436 @@
+{
+  "topic": "Trygalle, obchod a zasobovani",
+  "status": "pending-parent-review",
+  "searchedBooks": [
+    {
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "trygalleMatchedPages": 0
+    },
+    {
+      "bookId": "dhg",
+      "title": "Deadhouse Gates",
+      "trygalleMatchedPages": 4
+    },
+    {
+      "bookId": "moi",
+      "title": "Memories of Ice",
+      "trygalleMatchedPages": 22
+    },
+    {
+      "bookId": "hoc",
+      "title": "House of Chains",
+      "trygalleMatchedPages": 0
+    },
+    {
+      "bookId": "mt",
+      "title": "Midnight Tides",
+      "trygalleMatchedPages": 0
+    },
+    {
+      "bookId": "bh",
+      "title": "The Bonehunters",
+      "trygalleMatchedPages": 15
+    },
+    {
+      "bookId": "rg",
+      "title": "Reaper's Gale",
+      "trygalleMatchedPages": 0
+    },
+    {
+      "bookId": "tth",
+      "title": "Toll the Hounds",
+      "trygalleMatchedPages": 18
+    },
+    {
+      "bookId": "dod",
+      "title": "Dust of Dreams",
+      "trygalleMatchedPages": 2
+    },
+    {
+      "bookId": "tcg",
+      "title": "The Crippled God",
+      "trygalleMatchedPages": 6
+    }
+  ],
+  "method": {
+    "corpus": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\malazan_corpus",
+    "sourcePagesRoot": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages",
+    "searchTool": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\tools\\search_malazan_corpus.py",
+    "queries": [
+      "Trygalle"
+    ],
+    "notes": [
+      "Vyhledavac byl nejprve spusten s --help.",
+      "Literalni hledani Trygalle proslo vsech deset knih a vratilo 67 stran; nalezy byly nasledne overovany v konkretni zdrojove scene a vybranych sousednich strankach.",
+      "Dosavadni bible byly prohledany pouze kvuli identifikaci pokrytych mezer. Platba Lornovym mecem v BH785-786 nebyla znovu zpracovana jako hlavni zjisteni.",
+      "Extrakce PDF stran nejsou tistena cisla stran."
+    ]
+  },
+  "findings": [
+    {
+      "id": "trygalle-01-dhg-chain-supply-gift",
+      "subject": "Coltaineuv zachranny zasobovaci dar",
+      "claim": "DHG ukazuje Trygalle jako organizaci schopnou dopravit k Chain of Dogs jidlo a vodu z Darujhistanu; jde o drahou, fraught warren-passage placenou organizacemi/obcany, nikoli o bezny trzni nakup na miste.",
+      "evidenceKind": "narrative-observation-and-karpolan-statement",
+      "safeFromBook": [
+        "Zasilka obsahuje jidlo a vodu.",
+        "Karpolan mluvi o preplnenych pokladnach, organizacich, ktere plati za fraught passage, a o tom, ze vsechny guildovni passage jsou fraught, proto drahe.",
+        "Alchymiste, magove a sorcerers prispeli nadobami s kapacitou vetsi, nez napovida vnejsi velikost."
+      ],
+      "visualFacts": [
+        "Karpolan vystupuje z male barred door, je mohutny, v propocenych hedvabich, s lahvi v ruce.",
+        "Za nim se shromazduji muzi a zeny-shareholders.",
+        "Kone jsou zpocene, splasene/lathered; prichozi scena ma zvuk zvonu a ticho po jeho dozneni."
+      ],
+      "unknowns": [
+        "Presny objem dodanych potravin a vody neni na techto stranach kvantifikovan.",
+        "Text neurcuje standardni typ kontejneru pro vsechny budouci Trygalle dodavky.",
+        "Neni zde univerzalni cenik."
+      ],
+      "sources": [
+        {
+          "bookId": "dhg",
+          "page": 743,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0743.txt",
+          "sceneContext": "Karpolan Demesand vystupuje pred Coltainem po prichodu Trygalle karavany.",
+          "evidenceSummary": "Karpolan rika, ze organizace prisly k Trygalle zaplatit za fraught passage, a predstavuje dar pres shareholders."
+        },
+        {
+          "bookId": "dhg",
+          "page": 744,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0744.txt",
+          "sceneContext": "Karpolan popisuje puvod cechu, typ zakazky a dodavane zasoby.",
+          "evidenceSummary": "Stranka primo jmenuje jidlo a vodu, nadoby s nezvykle velkou kapacitou a karavany cestujici warreny."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-02-dhg-guild-structure-risk",
+      "subject": "Puvod, shareholders a warrenova specializace",
+      "claim": "DHG definuje Trygalle jako cech z pevnostniho mesta Trygalle, vznikly z aliance magu a benefaktoru; kazda karavana je chranena ozbrojenymi shareholders s primym podilem na podniku a specializuje se na expedice tak riskantni, ze bezne obchodniky odrazuji.",
+      "evidenceKind": "narrative-exposition",
+      "safeFromBook": [
+        "Zakladateli jsou Karpolan a dalsi magove v alianci s benefaktory.",
+        "Shareholders jsou ozbrojene straze s primym stake ve venture.",
+        "Karavany cestuji warreny a vyuzivaji schopnosti shareholders i magie."
+      ],
+      "visualFacts": [
+        "Karpolan je popsan jako usmivajici se, nabliskany, po namahave ceste.",
+        "Zasoby se venku rychle rozdeluji, zatimco Karpolan mluvi v Coltainove velitelskem stanu."
+      ],
+      "unknowns": [
+        "Rozdeleni zisku mezi shareholders neni vycisleno.",
+        "Text nerika, zda je kazdy shareholder magicky nadany.",
+        "Neni znama velikost cechu ani pocet karavan."
+      ],
+      "sources": [
+        {
+          "bookId": "dhg",
+          "page": 744,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0744.txt",
+          "sceneContext": "Expozice o Karpolanovi a Trygalle behem Chain of Dogs zasobeni.",
+          "evidenceSummary": "Stranka shrnuje puvod cechu, ozbrojene shareholders s primym podilem, risk-laden expeditions a cestovani warreny."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-03-moi-contracts-expensive-army-supply",
+      "subject": "Kontrakty, nabidky a armadni zasobovani v MoI",
+      "claim": "MoI potvrzuje, ze Trygalle neni levny uchazec o bezne zasobovaci kontrakty: neposilaji bidy, obecne stoji kralovske vykupne, ale jsou povazovani za schopne splnit presne najatou vec i pri nocnich logistickych podminkach.",
+      "evidenceKind": "character-discussion-and-planning",
+      "safeFromBook": [
+        "Coll/Estraysian resi jejich nove pusobeni v Darujhistanu a predchozi obtiznou dodavku penez Dujekovi.",
+        "Kruppe rika, ze Trygalle nedava bids, protoze by je ostatni podstrelili, a ze nejsou levni.",
+        "Diskuse se tyka caravan routes a tun tydne potrebnych k ziveni armad."
+      ],
+      "visualFacts": [
+        "Scena se odehrava v Broodove velitelskem stanu pri dlouhem jednani.",
+        "Crone v sousedni pasazi citi magii v taboristi, ale tento vjem neni sam o sobe Trygalle dukazem."
+      ],
+      "unknowns": [
+        "Text nedava presne sazby ani standardni smluvni formu.",
+        "Kruppe muze mit konflikt zajmu; jeho tvrzeni je postavni rec, ne neutralni auditorsky dokument.",
+        "Neni dokonceno, kolik z bezneho tydenniho objemu armadnich zasob realne zajisti Trygalle."
+      ],
+      "sources": [
+        {
+          "bookId": "moi",
+          "page": 187,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0187.txt",
+          "sceneContext": "Kruppe, Coll, Brood a dalsi resi ucast Trygalle pri zasobovani spojene armady.",
+          "evidenceSummary": "Trygalle je jmenovano jako nove mercantile enterprise; zazni predchozi doruceni penez Dujekovi, absence bidu, vysoka cena a spolehlivost na najatou vec."
+        },
+        {
+          "bookId": "moi",
+          "page": 188,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0188.txt",
+          "sceneContext": "Pokracovani jednani a Cronein pohled na tabor.",
+          "evidenceSummary": "Stranka zasazuje debatu do problemu caravan routes a tydennich tun potravin/materialu pro armady."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-04-moi-dangerous-delivery-and-labeled-cargo",
+      "subject": "Dodavky u armady, ztraty a viditelne znaceni nakladu",
+      "claim": "MoI ukazuje opakovane dodavky zasob pres kontaminovane warreny za cenu mrtvych koni, zmizelych shareholders a magie; zaroven v tabore existuji vodni sudy a ornate crates se sigilem Trygalle.",
+      "evidenceKind": "mixed-character-report-and-visual-observation",
+      "safeFromBook": [
+        "Predchozi dodavka prisla se ztracenymi shareholders, mrtvymi konmi a temer mrtvou merchant.",
+        "Nasledujici dodavka ma prinesene supplies vcetne pozadovaneho repelentu.",
+        "Jedna prichozi scena ukazuje horiici vuz, ochranou magii, vice vozu a obri vuz s mnoha zeleznymi koly a pres tricet dray horses.",
+        "V taboristi jsou vodni sudy a bedny se sigilem Trygalle."
+      ],
+      "visualFacts": [
+        "Trygalle wagon vyjizdi z fissure v cernem ohni.",
+        "Ochranna magicka nimbus chranici kone se trepi.",
+        "Obri voz velikosti domu jede na mnoha iron-spoked wheels a je odlehcen viditelnou magii.",
+        "Vodni sudy a ornate crates nesou Trygalle sigil."
+      ],
+      "unknowns": [
+        "Kruppeho zprava o predchozi dodavce je rec postavy; scena sama vsak nasledne potvrzuje realne riziko.",
+        "Neni jasne, zda jsou sigilovane bedny standardni pro vsechny zakazky.",
+        "Neni urceno, zda repelent skutecne dorazil v presnem objednanem objemu."
+      ],
+      "sources": [
+        {
+          "bookId": "moi",
+          "page": 491,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0491.txt",
+          "sceneContext": "Kruppe a Dujek cekaji na opozdenou dodavku v nemocnych warrenech.",
+          "evidenceSummary": "Kruppe popisuje minule ztraty a trva, ze Trygalle ctí kontrakty a doruci supplies."
+        },
+        {
+          "bookId": "moi",
+          "page": 495,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0495.txt",
+          "sceneContext": "Prichod Trygalle vozu z fissure v nebezpecnych podminkach.",
+          "evidenceSummary": "Scena vizualne doklada cerny ohen, ochranou magii, ztraty lidi/koni a obri prepravni vuz."
+        },
+        {
+          "bookId": "moi",
+          "page": 824,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0824.txt",
+          "sceneContext": "Itkovian prichazi k formalnimu mistu v malazanskem taboristi.",
+          "evidenceSummary": "Stranka pozoruje vodni sudy a ornate crates nesouci sigil Trygalle Trade Guild."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-05-moi-tellann-route-high-mage-capability",
+      "subject": "Warrenove trasy a vyjednani pristupu k Tellann",
+      "claim": "MoI ukazuje Trygalle jako cech, ktery aktivne vyjednava pristup k warrenum podle rizika a zrejme disponuje mimoobvyklymi prostredky k tvorbe portalu, vcetne predem nalezenych prostredku k Tellann.",
+      "evidenceKind": "character-negotiation",
+      "safeFromBook": [
+        "Haradas se pta Silverfox, zda muze cech pouzit Tellann jako cestu.",
+        "Silverfox varuje pred potencialnim nasilim a renegaty mezi T'lan Imass.",
+        "Haradas rika, ze riziko je zapocteno do usurious fees.",
+        "Silverfox usuzuje, ze cech musi byt veden cabal of High Mages, protoze ani mocni malazansti magove nepronikli tajemstvi Tellann."
+      ],
+      "visualFacts": [
+        "Scena je diplomaticka, nikoli akcni; klicove jsou Haradas, Silverfox a rozhovor o trase.",
+        "Nevyskytuje se zde detailni vizual portalu."
+      ],
+      "unknowns": [
+        "Silverfoxuv zaver o cabal of High Mages je hypoteza postavy.",
+        "Text nerika, kdo konkretne jsou founders ani presny mechanismus pruniku do Tellann.",
+        "Neni dokaz, ze Trygalle smi pouzivat vsechny warreny libovolne."
+      ],
+      "sources": [
+        {
+          "bookId": "moi",
+          "page": 844,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_3_memories_of_ice\\p0844.txt",
+          "sceneContext": "Haradas jedna se Silverfox o pouziti Tellann pro guildovni cestu.",
+          "evidenceSummary": "Stranka zachycuje vyjednani pristupu, varovani pred rizikem, fee/risk logiku a Silverfoxinu hypotezu o vysokomagickem vedeni cechu."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-06-bh-information-confidentiality-maps",
+      "subject": "Informace, utajeni zakazek a Surveyants/maps",
+      "claim": "BH rozsiruje Trygalle z ciste prepravni sluzby na purveyors of items and information; zakazky mohou byt duverne vlastnictvi cechu/klientu a rychly unik z warrenu zavisi na Surveyants a mapach, ktere se s kazdou misi zpresnuji.",
+      "evidenceKind": "character-observation-and-karpolan-statement",
+      "safeFromBook": [
+        "Apsalar uvazuje o Trygalle jako dodavatelich items and information.",
+        "Pardu shareholder mluvi o dodavce Coltainovi a dalsi dodavce altar stones do Ehrlitanu.",
+        "Karpolan odmita bezne prozrazovat detaily posledni mise kvuli duvernosti, za kterou klienti plati.",
+        "Karpolan rika, ze uspech cechu zavisi na Surveyants/maps a ze s kazdou misi jsou mapy uplnejsi."
+      ],
+      "visualFacts": [
+        "Pardu shareholders jsou zranene a vyslychane.",
+        "Pozdejsi scene s vrakem zahrnuje zniceny vuz se strzenym kolem, pomlacenou medenou strechou, kozenymi pruhy na zeleznych uchytech a vydesene shareholders."
+      ],
+      "unknowns": [
+        "Apsalarina formulace je jeji uvaha, i kdyz navazuje na vyslech.",
+        "Obsah 'unusual information' neni katalogizovan.",
+        "Mapy nejsou fyzicky popsany; pojem Surveyants neni zde detailne vysvetlen."
+      ],
+      "sources": [
+        {
+          "bookId": "bh",
+          "page": 159,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0159.txt",
+          "sceneContext": "Apsalar vyslycha zranenou Pardu spojenou s Trygalle.",
+          "evidenceSummary": "Apsalar identifikuje centrum operaci v Darujhistanu a uvazuje o items and information."
+        },
+        {
+          "bookId": "bh",
+          "page": 160,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0160.txt",
+          "sceneContext": "Pardu shareholder vysvetluje, proc byli v Ehrlitanu.",
+          "evidenceSummary": "Stranka potvrzuje shareholder guards, Coltaineovu dodavku a dalsi zasilku altar stones."
+        },
+        {
+          "bookId": "bh",
+          "page": 681,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0681.txt",
+          "sceneContext": "Paran a Karpolan u vraku Darpareth Vayd.",
+          "evidenceSummary": "Karpolan vysvetluje duvernost detailu misi jako placenou kvalitu."
+        },
+        {
+          "bookId": "bh",
+          "page": 718,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0718.txt",
+          "sceneContext": "Paran se pta Karpolana na rychly unik z warrenu.",
+          "evidenceSummary": "Karpolan tvrdi, ze po nalezeni cesty do warrenu jsou znami vztahy k dalsim a uspech zavisi na Surveyants/maps."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-07-bh-tth-carriage-durability-and-losses",
+      "subject": "Odolnost vozu a fatalni ztraty",
+      "claim": "BH a TTH opakovane ukazuji, ze Trygalle vozy jsou robustni, poskozene a stavene na extrémni zatez, ale ne nezničitelné; cesty maji realnou cenu v mrtvych konich, rozbitych vozech, zranenych magech a mrtvych shareholders.",
+      "evidenceKind": "visual-observation-and-aftermath",
+      "safeFromBook": [
+        "BH vrak ma chybejici kolo, battered copper roof, cut/gouged places a kozeny zbytky na attachment loops.",
+        "BH po navratu z warrenu uvadi ctyri nova kola, mrtve kone, tri rozdrcene shareholders a ctvrteho se zlomenym vazem.",
+        "TTH popisuje vuz v Darujhistanu s chybejicimi dvermi, krvi, odtrzenymi koncetinami, konmi pokrytymi potem a penou.",
+        "TTH pozorovatel soudi, ze vozy jsou stavene, aby prezily skoro cokoliv, ale vidi spaleniny, sekance, kousance, kyselinou poskozeny nater a war-wagon vzhled."
+      ],
+      "visualFacts": [
+        "Copper roof battered, peeled, cut, gouged.",
+        "Gaudy paint peeled away as if by acid.",
+        "Carriage blocked a narrow city lane and looked like it had been through a riot.",
+        "Trygalle horses mohou byt nezvykle apaticke vuci pachum/strachu, alespon v Gruntleho pozorovani."
+      ],
+      "unknowns": [
+        "Gruntleho zaver o konstrukci je jeho pozorovani a soud, ne technicky manual.",
+        "Neni jasne, zda apaticke chovani koni je trenink, magie, vycerpani nebo zvyk.",
+        "Neni uvedena opravarska cena ani standardni servisni postup."
+      ],
+      "sources": [
+        {
+          "bookId": "bh",
+          "page": 680,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0680.txt",
+          "sceneContext": "Paran narazi ve warrenu na vrak Trygalle carriage.",
+          "evidenceSummary": "Stranka zavadi tichy pruzkum vraku a identifikaci Trygalle."
+        },
+        {
+          "bookId": "bh",
+          "page": 681,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0681.txt",
+          "sceneContext": "Detailni pohled na vrak Darpareth Vayd.",
+          "evidenceSummary": "Popis chybejiciho kola, medene strechy, kozenych zbytku a Karpolanova identifikace ztracene trade mistress."
+        },
+        {
+          "bookId": "bh",
+          "page": 783,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_6_the_bonehunters\\p0783.txt",
+          "sceneContext": "Nasledky Paranovy cesty po opusteni Omtose Phellack.",
+          "evidenceSummary": "Trygalle carriage je i se ctyrmi novymi koly battered wreck; dva kone mrtvi, ctyri shareholders mrtvi."
+        },
+        {
+          "bookId": "tth",
+          "page": 123,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0123.txt",
+          "sceneContext": "Gruntle nachazi Trygalle carriage blokujici mestskou ulici.",
+          "evidenceSummary": "Scena dává krev, koncetiny, chybejici dvere, zpocene kone a reputaci nahlych nasilych prijezdu."
+        },
+        {
+          "bookId": "tth",
+          "page": 124,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0124.txt",
+          "sceneContext": "Gruntle obchazi vuz a hodnoti jeho konstrukci a rizika cechu.",
+          "evidenceSummary": "Stranka popisuje rivalitu s Caravanserai Guild, vysoky attrition rate, poskozeni vozu a apaticke kone."
+        }
+      ]
+    },
+    {
+      "id": "trygalle-08-tth-tcg-recruitment-stranding-bargain",
+      "subject": "Najimani shareholders, ztroskotani a pravomoc vyjednavat",
+      "claim": "TTH/TCG ukazuji Trygalle jako podnik, kde lze rychle dobrat shareholders pro konkretni zoufalou cestu, ale posadky mohou uvíznout bez mage nebo bez cesty domu; podle Faint mohou v nouzi vyjednavat s plnou podporou cechu a slibit free delivery, pokud se z toho dostanou.",
+      "evidenceKind": "character-action-and-character-statement",
+      "safeFromBook": [
+        "Master Quell a Faint dorazeji do office of the Trygalle Trade Guild a najdou tri ready and willing newfound shareholders.",
+        "Mappo plati za cestu; jeho reflexe explicitne vaze jeho coin na Quellovu bolest a cestu warreny.",
+        "TCG uvadi zkazky o misich koncicich katastrofou: mrtvy mage, nezname zeme, no way home, navrat polomrtvych nebo broken.",
+        "Precious rika Olar Ethil, ze Trygalle jsou stranded a ona nema silu vratit je domu.",
+        "Faint tvrdi, ze v nouzi mohou nabidnout free delivery, anything, anywhere, s podporou cechu, ktery dodrzi bargains do pismene."
+      ],
+      "visualFacts": [
+        "Office of the Trygalle Trade Guild je v TTH konkretni misto prichodu Quella a Faint.",
+        "Pri warren ceste posadka kontroluje leather straps, fastening rings a clasps na carriage.",
+        "V TCG jsou preživší spinavi, zraneni, bez vody a zavisli na improvizaci."
+      ],
+      "unknowns": [
+        "Faintina interpretace clanku je postavni vyrok; samotne zneni guildovnich articles neni predlozeno.",
+        "Nezname jsou formalni podminky naboru shareholders.",
+        "Free delivery je krizovy slib, ne dukaz standardni slevy nebo ceniku."
+      ],
+      "sources": [
+        {
+          "bookId": "tth",
+          "page": 358,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0358.txt",
+          "sceneContext": "Quell a Faint prichazeji do guildovni kancelare a narychlo prijimaji nove shareholders pro Mappovu potrebu.",
+          "evidenceSummary": "Stranka potvrzuje office, nahradni shareholders a casovy tlak konkretni zakazky."
+        },
+        {
+          "bookId": "tth",
+          "page": 752,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0752.txt",
+          "sceneContext": "Mappo premysli o zaplacene ceste a Quellove bolesti.",
+          "evidenceSummary": "Mappo explicitne vnima coin jako cenu za Quellovu bolest a sluzbu jeho potrebe."
+        },
+        {
+          "bookId": "tcg",
+          "page": 80,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0080.txt",
+          "sceneContext": "Precious jedna s Olar Ethil a prizna, ze Trygalle jsou stranded.",
+          "evidenceSummary": "Precious nema silu vratit skupinu domu a jedna o pomoc."
+        },
+        {
+          "bookId": "tcg",
+          "page": 240,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0240.txt",
+          "sceneContext": "Faint premysli o katastrofickych misich a navratech.",
+          "evidenceSummary": "Stranka popisuje mrtveho maga, ztracene skupiny a mozne rozbite navraty."
+        },
+        {
+          "bookId": "tcg",
+          "page": 241,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0241.txt",
+          "sceneContext": "Faint resi senioritu, vodu, Preciousinu magii a moznost gate home.",
+          "evidenceSummary": "Stranka ukazuje preziti bez vody, hierarchy/seniority shareholders a limity Preciousiny magie v mrtve zemi."
+        },
+        {
+          "bookId": "tcg",
+          "page": 523,
+          "pageTextPath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0523.txt",
+          "sceneContext": "Faint a Sweetest resi, cim mohou vyjednavat, pokud se chteji dostat domu.",
+          "evidenceSummary": "Faint tvrdi, ze mohou v nouzi nabidnout free delivery s plnou podporou Guild a ze Guild dodrzi bargains."
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Projit kandidaty v MoI p897 a MoI p1148-1150 pro detailni navaznost na doruceni Fiddlerovi/Bridgeburners, pokud hlavni bible potrebuje osobni prepravu po Coral.",
+    "Dohledat, zda 'Surveyants' a fyzicke mapy maji dalsi konkretni popisy mimo BH p718.",
+    "Overit TTH p112 jako jmenovity seznam Quell/Faint/Reccanto/Sweetest/Glanno/Amby/Jula a rozhodnout, zda patri do charakterove bible spis nez obchodni/logisticke.",
+    "DoD ma jen stopove Trygalle zminky; p92 a p1342 nebyly v teto davce plne zpracovany mimo vystupovou mapu.",
+    "TCG p765-766 potvrzuje Faint jako Trygalle pri pozdni armadni linii, ale nepridava zasadne novou logistiku; ponechano pro pripadny charakterovy audit.",
+    "Vedle literalniho 'Trygalle' muze byt cast aktivit skryta za 'carriage', 'shareholder', jmeny osob nebo 'guild'; tato davka neprosla cely korpus temito synonymy."
+  ]
+}

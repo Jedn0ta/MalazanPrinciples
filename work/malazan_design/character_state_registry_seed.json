@@ -1,0 +1,2769 @@
+{
+  "registryId": "malazan_character_state_registry_seed",
+  "status": "seed",
+  "purpose": "Book-spine-aware character state registry. This is the first structured bridge between canon bible notes and game UI/data.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "character_canon_bible_bridgeburners.md",
+      "character_canon_bible_gardens_of_the_moon.md",
+      "character_magic_audit_quick_ben.md",
+      "medicine_wounds_healing_death_bible.md",
+      "injury_state_model_seed.json",
+      "codex_entries_seed.json",
+      "chain_of_dogs_route_sequence_seed.json",
+      "chain_of_dogs_battle_order_seed.json",
+      "spoiler_era_policy_bible.md",
+      "spoiler_schema_seed.json",
+      "dialogue_register_seed.json"
+    ],
+    "rule": "Canon facts, era states and spoiler gates stay separate from game adaptation. Any uncertain visual, stat or reveal detail remains marked needs-audit.",
+    "copyrightNote": "Summaries are paraphrased; do not store long verbatim book passages in this registry."
+  },
+  "bookOrder": [
+    "none",
+    "gotm",
+    "dhg",
+    "moi",
+    "hoc",
+    "mt",
+    "bh",
+    "rg",
+    "tth",
+    "dod",
+    "tcg"
+  ],
+  "globalRules": [
+    "If player readThroughBook is earlier than a field's visibleFromBook, show fallback text or hide the field.",
+    "Mission era controls which body, portrait, allegiance and skill set can appear in the mission.",
+    "Reader spoiler setting controls how much explanatory text the codex and UI may reveal.",
+    "If a field is visible from the selected book but the campaign has not reached the relevant story beat, use storyBeatGate to keep the field hidden inside active play.",
+    "Do not leak spoilers through portrait filenames, visible debug labels, skill names, achievements or loading tips.",
+    "Scenario-tier characters can be present in a mission without being balanced as normal playable units."
+  ],
+  "tierModel": {
+    "mortal": "Normal mortal scale; can be playable in tactical combat.",
+    "exceptionalMortal": "Still mortal, but benchmarked above common soldiers.",
+    "mage": "Uses warrens or other magic; exact access must be separately audited.",
+    "highMage": "Strategic or battlefield-level mage; not balanced like a common unit.",
+    "ascendantOrElder": "Scenario force; changes rules rather than simply having higher numbers.",
+    "godOrDeckForce": "Systems-level or fate-level force; normally not a unit."
+  },
+  "injuryModelRef": {
+    "modelFile": "injury_state_model_seed.json",
+    "defaultTacticalStates": [
+      "healthy",
+      "scratched",
+      "wounded",
+      "bleeding",
+      "dying"
+    ],
+    "severeTacticalStates": [
+      "crippled",
+      "maimed",
+      "dead",
+      "story_locked_wound"
+    ],
+    "namedCharacterDeathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+    "genericHealingBoundary": "Generic HP healing cannot clear dead or story_locked_wound."
+  },
+  "characters": [
+    {
+      "characterId": "whiskeyjack",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "whiskeyjack_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_whiskeyjack_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Sergeant and central commander of the Darujhistan Bridgeburner squad; a worn veteran whose authority is quiet rather than ceremonial.",
+        "visualSafe": "Bearded veteran commander; compact, tired, soldierly, not flashy.",
+        "doNotContradict": [
+          "Do not make him young, clean, theatrical or defined only by a sword.",
+          "Do not remove the beard from current canon-facing art.",
+          "Do not show post-Coral state in a Gardens-era mission.",
+          "Do not erase the story-locked leg consequence with generic healing."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "frontlineCommander",
+        "tier": "exceptionalMortal",
+        "prototypeStats": {
+          "hp": 80,
+          "movement": 4,
+          "melee": 7,
+          "ranged": 4,
+          "magic": 0,
+          "stealth": 4,
+          "tactics": 9,
+          "resolve": 9
+        },
+        "coreSkills": [
+          "Hold The Line",
+          "Old Campaigner's Read",
+          "Mason's Eye",
+          "Shaved Knuckle"
+        ],
+        "injuryProfile": {
+          "usesInjuryStateModel": true,
+          "possibleMissionStates": [
+            "healthy",
+            "scratched",
+            "wounded",
+            "bleeding",
+            "crippled",
+            "dying",
+            "story_locked_wound"
+          ],
+          "persistentInjuryFlags": [
+            "whiskeyjack_leg"
+          ],
+          "deathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+          "gameplayNote": "Old wound may create risk or cost, but cannot be erased by generic healing."
+        }
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Whiskeyjack",
+          "portraitId": "whiskeyjack_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "moi-coral",
+          "displayName": "Whiskeyjack",
+          "portraitId": "whiskeyjack_moi",
+          "visibleFromBook": "moi",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "relationship.korlat",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "moi",
+          "fallback": "A later emotional bond is hidden by the selected book spine."
+        },
+        {
+          "field": "death.coral",
+          "gateType": "death",
+          "visibleFromBook": "moi",
+          "fallback": "Later fate hidden."
+        },
+        {
+          "field": "formerMasonContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Old life details hidden."
+        }
+      ],
+      "auditNotes": [
+        "GotM leg injury origin is now scene-audited in bridgeburner_whiskeyjack_leg_origin_seed.json.",
+        "MoI Coral death route is now scene-audited in bridgeburner_whiskeyjack_coral_route_seed.json.",
+        "Final hair/armor visual lock and all DOD/TTH late references still need separate scene audits."
+      ]
+    },
+    {
+      "characterId": "kalam_mekhar",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "kalam_mekhar_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_kalam_mekhar_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "A physically formidable Bridgeburner assassin and old operational partner of Quick Ben.",
+        "visualSafe": "Dark Seven Cities assassin; broad, powerful presence; twin long-knives; prototype long hair remains an art lock pending source audit.",
+        "doNotContradict": [
+          "Do not make him smaller or physically weaker than Quick Ben.",
+          "Do not give him generic rogue styling detached from Seven Cities context.",
+          "Do not turn him into a magical assassin."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "assassinStriker",
+        "tier": "exceptionalMortal",
+        "prototypeStats": {
+          "hp": 95,
+          "movement": 5,
+          "melee": 9,
+          "ranged": 5,
+          "magic": 0,
+          "stealth": 9,
+          "tactics": 8,
+          "resolve": 9
+        },
+        "coreSkills": [
+          "Twin Knives",
+          "Low Sprint",
+          "Silent Kill",
+          "Imperial Assassin's Read"
+        ],
+        "injuryProfile": {
+          "usesInjuryStateModel": true,
+          "possibleMissionStates": [
+            "healthy",
+            "scratched",
+            "wounded",
+            "bleeding",
+            "crippled",
+            "dying"
+          ],
+          "persistentInjuryFlags": [],
+          "deathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype"
+        }
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Kalam",
+          "portraitId": "kalam_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Kalam Mekhar",
+          "portraitId": "kalam_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "sevenCitiesPoliticalHistory",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dhg",
+          "fallback": "Seven Cities history hidden."
+        },
+        {
+          "field": "holyBookDryjhna",
+          "gateType": "itemMeaning",
+          "visibleFromBook": "dhg",
+          "fallback": "Later carried item hidden."
+        },
+        {
+          "field": "apsalarTravelContext",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "dhg",
+          "fallback": "Later travel relationship hidden."
+        }
+      ],
+      "auditNotes": [
+        "Audit exact early visual references for hair and clothing before final art bible lock."
+      ]
+    },
+    {
+      "characterId": "fiddler",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "fiddler_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_fiddler_sapper_gotm",
+        "codex_moranth_munitions_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Male Bridgeburner sapper; dangerous because of experience, nerves, munitions and old soldier intuition.",
+        "visualSafe": "Sapper gear, male veteran read; later era should look older with russet/greying beard.",
+        "doNotContradict": [
+          "Do not make Fiddler female.",
+          "Do not make him ranged-only; he also has close combat soldier capability.",
+          "Do not show the later Strings identity in early missions."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "sapperController",
+        "tier": "exceptionalMortal",
+        "prototypeStats": {
+          "hp": 75,
+          "movement": 4,
+          "melee": 5,
+          "ranged": 7,
+          "magic": 1,
+          "stealth": 5,
+          "tactics": 8,
+          "resolve": 9
+        },
+        "coreSkills": [
+          "Moranth Throw",
+          "Plant Charge",
+          "Close Cut",
+          "Sapper's Nerve"
+        ],
+        "injuryProfile": {
+          "usesInjuryStateModel": true,
+          "possibleMissionStates": [
+            "healthy",
+            "scratched",
+            "wounded",
+            "bleeding",
+            "crippled",
+            "dying"
+          ],
+          "persistentInjuryFlags": [],
+          "deathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+          "gameplayNote": "Sapper risk should create tactical injury pressure without changing canon fate."
+        }
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Fiddler",
+          "portraitId": "fiddler_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "bh-bonehunters",
+          "displayName": "Strings / Fiddler",
+          "portraitId": "fiddler_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "alias.strings",
+          "gateType": "alias",
+          "visibleFromBook": "bh",
+          "fallback": "Fiddler"
+        },
+        {
+          "field": "bonehuntersCommandBurden",
+          "gateType": "factionChange",
+          "visibleFromBook": "bh",
+          "fallback": "Later army role hidden."
+        },
+        {
+          "field": "deckCardScenes",
+          "gateType": "powerReveal",
+          "visibleFromBook": "bh",
+          "fallback": "Later Deck context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Audit early GotM visual details separately from later Bonehunters appearance."
+      ]
+    },
+    {
+      "characterId": "quick_ben",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "quick_ben_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_quick_ben_test_ben_gotm",
+        "codex_imperial_warren_game_model"
+      ],
+      "canon": {
+        "premiseSafe": "Secretive Bridgeburner mage and planner; dangerous partly because even allies do not know his full limits.",
+        "visualSafe": "Do not overdecorate as a generic wizard; prototype bald Test Ben is an art convention pending audit, not final canon proof.",
+        "doNotContradict": [
+          "Do not treat canon Quick Ben as a normal one-warren mage.",
+          "Do not reveal hidden power structure in early UI.",
+          "Do not make him physically larger or more martial than Kalam."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "mageTrickster",
+        "tier": "mage",
+        "prototypeVariant": "test_ben",
+        "prototypeStats": {
+          "hp": 60,
+          "movement": 4,
+          "melee": 2,
+          "ranged": 3,
+          "magic": 8,
+          "stealth": 5,
+          "tactics": 9,
+          "resolve": 7
+        },
+        "coreSkills": [
+          "Shaved Knuckle Reserve",
+          "Mage's Feint",
+          "Hidden Debt"
+        ],
+        "prototypeSpells": [
+          "Imperial Warren: Ash Step",
+          "Imperial Warren: Dead Road",
+          "Imperial Warren: Dust Veil"
+        ],
+        "prototypeSpellRefs": [
+          "test_ben_ash_step",
+          "test_ben_dead_road",
+          "test_ben_dust_veil"
+        ],
+        "injuryProfile": {
+          "usesInjuryStateModel": true,
+          "possibleMissionStates": [
+            "healthy",
+            "scratched",
+            "wounded",
+            "bleeding",
+            "dying"
+          ],
+          "persistentInjuryFlags": [],
+          "deathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+          "gameplayNote": "Prototype Test Ben is fragile by HP, but canon Quick Ben's hidden capacities remain spoiler-gated."
+        }
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Quick Ben",
+          "portraitId": "quick_ben_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "prototype",
+          "displayName": "Test Ben",
+          "portraitId": "test_ben_imperial_warren",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true,
+          "nonCanonVariant": true
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "hiddenPowerStructure",
+          "gateType": "powerReveal",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "A secretive Bridgeburner mage."
+        },
+        {
+          "field": "fullWarrenAccess",
+          "gateType": "powerReveal",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Warren access hidden."
+        },
+        {
+          "field": "lateAlliancesAndDebts",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later debts hidden."
+        }
+      ],
+      "auditNotes": [
+        "Must be audited against character_magic_audit_quick_ben.md before final power table.",
+        "Test Ben is a prototype simplification, not canon Quick Ben."
+      ]
+    },
+    {
+      "characterId": "mallet",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "moi",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "mallet_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_mallet_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Bridgeburner healer-soldier; not a temple-robed cleric and not physically mutilated without canon reason.",
+        "visualSafe": "Soldier-healer with field kit; intact body unless a specific era audit says otherwise.",
+        "doNotContradict": [
+          "Do not make him a generic priest.",
+          "Do not remove an arm or other limb without canon support.",
+          "Do not let healing erase story-critical wounds for free."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "combatHealer",
+        "tier": "mage",
+        "prototypeStats": {
+          "hp": 70,
+          "movement": 4,
+          "melee": 3,
+          "ranged": 3,
+          "magic": 6,
+          "stealth": 3,
+          "tactics": 6,
+          "resolve": 8
+        },
+        "coreSkills": [
+          "Field Stitch",
+          "Suppress Wound",
+          "Healer's Burden"
+        ],
+        "injuryProfile": {
+          "usesInjuryStateModel": true,
+          "possibleMissionStates": [
+            "healthy",
+            "scratched",
+            "wounded",
+            "bleeding",
+            "dying"
+          ],
+          "persistentInjuryFlags": [],
+          "healerActionIds": [
+            "bandage",
+            "field_stitch",
+            "DenulTouch"
+          ],
+          "deathPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+          "gameplayNote": "Healing can stabilize and reduce tactical states, but cannot freely erase story-locked wounds."
+        }
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Mallet",
+          "portraitId": "mallet_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "whiskeyjackLegGuilt",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later healer burden hidden."
+        }
+      ],
+      "auditNotes": [
+        "Audit Denul/healing mechanics and exact early appearance."
+      ]
+    },
+    {
+      "characterId": "hedge",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "sorry_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm",
+        "codex_moranth_munitions_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Bridgeburner sapper paired with Fiddler in the sabotage tradition.",
+        "visualSafe": "Field sapper; not a clean engineer.",
+        "doNotContradict": [
+          "Do not make him simply a duplicate Fiddler.",
+          "Do not reveal late unusual states in early missions."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "sapperBurst",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Pocket Sharper",
+          "Bad Idea",
+          "Double-Sapper Chain"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Hedge",
+          "portraitId": "hedge_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "death.coral",
+          "gateType": "death",
+          "visibleFromBook": "moi",
+          "fallback": "Later fate hidden."
+        },
+        {
+          "field": "ghostOrDeadBridgeburnerIntervention",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later state hidden."
+        }
+      ],
+      "auditNotes": [
+        "MoI death and BH ghost/dead Bridgeburner route is now scene-audited in bridgeburner_hedge_death_ghost_route_seed.json.",
+        "Later DOD/TCG Hedge route references still need separate scene audits before endgame lock."
+      ]
+    },
+    {
+      "characterId": "trotts",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "crokus_gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Barghast Bridgeburner; physical and cultural presentation must be non-generic.",
+        "visualSafe": "Barghast, woad/tattoos, filed teeth and charms/trophies; more ornamented than standard Malazan soldiers.",
+        "doNotContradict": [
+          "Do not make him a generic human brute.",
+          "Do not strip away Barghast visual identity.",
+          "Do not reveal his Coral route before the MoI gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "lineBreaker",
+        "tier": "exceptionalMortal",
+        "prototypeStats": {
+          "hp": 110,
+          "movement": 4,
+          "melee": 8,
+          "ranged": 5,
+          "magic": 0,
+          "stealth": 2,
+          "tactics": 4,
+          "resolve": 9
+        },
+        "coreSkills": [
+          "Barghast Break",
+          "Bone Charm Resolve",
+          "Threatening Advance"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Trotts",
+          "portraitId": "trotts_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterFate",
+          "gateType": "death",
+          "visibleFromBook": "moi",
+          "fallback": "Coral route hidden."
+        }
+      ],
+      "auditNotes": [
+        "MoI Coral route now has scene-level fallen confirmation; still needs focused Barghast visual and exact last-combat audit."
+      ]
+    },
+    {
+      "characterId": "picker",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "moi",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Bridgeburner corporal and survivor route candidate; sharp, competent and tied to Blend and Antsy's squad context.",
+        "visualSafe": "Bridgeburner corporal; crossbow/scarred-arm notes are MoI/later audit anchors, not final GotM art locks.",
+        "doNotContradict": [
+          "Do not make Picker decorative.",
+          "Do not turn her into a generic crossbow soldier.",
+          "Do not apply dead/ghost Bridgeburner state without a named route gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "corporalOverwatch",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Corporal's Mark",
+          "Crossbow Pin",
+          "Hard Read"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Picker",
+          "portraitId": "picker_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "moi-bridgeburners",
+          "displayName": "Picker",
+          "portraitId": "picker_moi",
+          "visibleFromBook": "moi",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "blendPairingDetails",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "moi",
+          "fallback": "Later squad pairing hidden."
+        },
+        {
+          "field": "laterSurvivorRoute",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later route hidden."
+        }
+      ],
+      "auditNotes": [
+        "Promoted from Bridgeburner route table as a supported registry seed.",
+        "Needs exact GotM/MoI scene audit before final visual, weapon and survivor route lock."
+      ]
+    },
+    {
+      "characterId": "blend",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "moi",
+      "firstMeaningfulRevealBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Bridgeburner whose defining trait is extreme stealth and quiet squad function around Picker and Antsy's context.",
+        "visualSafe": "Low-noise Bridgeburner stealth presentation; exact body, face and gear need MoI/later visual audit.",
+        "doNotContradict": [
+          "Do not make Blend a flashy assassin.",
+          "Do not make her a Kalam clone.",
+          "Do not expose her in GotM prototype party slots without a story gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "stealthSpotter",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Vanish In Plain Sight",
+          "Silent Mark",
+          "Shadowed Pair"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "moi-bridgeburners",
+          "displayName": "Blend",
+          "portraitId": "blend_moi",
+          "visibleFromBook": "moi",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "pickerPairingDetails",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "moi",
+          "fallback": "Later squad pairing hidden."
+        },
+        {
+          "field": "laterSurvivorRoute",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later route hidden."
+        }
+      ],
+      "auditNotes": [
+        "Promoted from Bridgeburner route table as a supported registry seed.",
+        "Needs exact MoI/later scene audit before final stealth mechanics or survivor route lock."
+      ]
+    },
+    {
+      "characterId": "antsy",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "moi",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Bridgeburner sergeant/gambler voice whose anxiety and complaint do not erase competence.",
+        "visualSafe": "Bridgeburner sergeant; exact GotM/MoI appearance and gambling/card cues need audit.",
+        "doNotContradict": [
+          "Do not make Antsy only a comic coward.",
+          "Do not reduce him to generic sergeant dialogue.",
+          "Do not apply Coral/dead/ghost outcome without a named route gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "squadStabilizer",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Call It",
+          "Gambler's Nerve",
+          "Keep The Line Moving"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Antsy",
+          "portraitId": "antsy_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "moi-bridgeburners",
+          "displayName": "Antsy",
+          "portraitId": "antsy_moi",
+          "visibleFromBook": "moi",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "pickerBlendSquadContext",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "moi",
+          "fallback": "Later squad command context hidden."
+        },
+        {
+          "field": "laterSurvivorRoute",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later route hidden."
+        }
+      ],
+      "auditNotes": [
+        "Promoted from Bridgeburner route table as a supported registry seed.",
+        "Needs exact GotM/MoI scene audit before final voice, rank and survivor route lock."
+      ]
+    },
+    {
+      "characterId": "detoran",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "moi",
+      "firstMeaningfulRevealBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "codexEntryIds": [
+        "codex_bridgeburners_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "MoI-era Bridgeburner, Napan and physically imposing; part of Antsy/Pick/Blend/Spindle squad context.",
+        "visualSafe": "Napan, physically imposing woman; exact height, build, gear and facial detail require MoI scene audit.",
+        "doNotContradict": [
+          "Do not make Detoran a generic Napan brute.",
+          "Do not erase that Detoran is a woman.",
+          "Do not reveal her Coral death before the MoI route gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "heavyBridgeburner",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Heavy Advance",
+          "Napan Mass",
+          "Hold Open The Breach"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "moi-bridgeburners",
+          "displayName": "Detoran",
+          "portraitId": "detoran_moi",
+          "visibleFromBook": "moi",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "coralRoute",
+          "gateType": "death",
+          "visibleFromBook": "moi",
+          "fallback": "Coral route hidden."
+        },
+        {
+          "field": "laterDeadBridgeburnerRoster",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later dead Bridgeburner context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Promoted from Bridgeburner route table as a supported registry seed.",
+        "MoI Coral route now has explicit death-scene evidence; still needs final visual/injury presentation lock."
+      ]
+    },
+    {
+      "characterId": "sorry_apsalar",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "sorry_gotm",
+      "codexEntryIds": [
+        "codex_sorry_apsalar_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Sorry is attached to Whiskeyjack's squad and is visibly wrong to those who know how to read danger.",
+        "visualSafe": "Young, unsettling, not harmless; early state must remain distinct from later Apsalar agency.",
+        "doNotContradict": [
+          "Do not make Sorry a normal recruit.",
+          "Do not replace her in canon records with a K'Chain Che'Malle.",
+          "Do not reveal all possession context before the selected book permits it."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "hiddenThreatOrSpecialCase",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Possession Shadow",
+          "Too Quiet",
+          "Perfect Knife"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Sorry",
+          "portraitId": "sorry_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Apsalar",
+          "portraitId": "apsalar_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "apsalarNameAndAgency",
+          "gateType": "identity",
+          "visibleFromBook": "dhg",
+          "fallback": "Sorry"
+        },
+        {
+          "field": "fullPossessionContext",
+          "gateType": "possession",
+          "visibleFromBook": "gotm",
+          "fallback": "Something about Sorry is wrong."
+        },
+        {
+          "field": "laterCutterRelationship",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later relationship hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs dedicated Sorry/Apsalar audit across GotM, DHG and later appearances."
+      ]
+    },
+    {
+      "characterId": "crokus_younghand",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "crokus_gotm",
+      "codexEntryIds": [
+        "codex_crokus_younghand_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Young Darujhistan thief tied to Kruppe's circle, Challice, Mammot and the Coin Bearer thread.",
+        "visualSafe": "Young thief, not later hardened Cutter.",
+        "doNotContradict": [
+          "Do not make early Crokus a veteran killer.",
+          "Do not use Cutter as the default name or emotional state in Gardens-era missions.",
+          "Do not make Oponn's influence a simple permanent buff."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "thiefFateCarrier",
+        "tier": "mortal",
+        "coreSkills": [
+          "Light Fingers",
+          "Coin Turn",
+          "Noble Daydream",
+          "Rooftop Slip"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Crokus",
+          "portraitId": "crokus_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "later",
+          "displayName": "Cutter",
+          "portraitId": "cutter_later",
+          "visibleFromBook": "hoc",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "alias.cutter",
+          "gateType": "alias",
+          "visibleFromBook": "hoc",
+          "fallback": "Crokus"
+        },
+        {
+          "field": "lateEmotionalState",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "tth",
+          "fallback": "Later life hidden."
+        }
+      ],
+      "auditNotes": [
+        "Audit Coin Bearer mechanics and exact first safe use of Cutter identity."
+      ]
+    },
+    {
+      "characterId": "kruppe",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "kruppe_gotm",
+      "codexEntryIds": [
+        "codex_kruppe_gotm",
+        "codex_phoenix_inn_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Verbose, hungry, threadbare Daru genius whose foolishness is a mask and whose dreams matter.",
+        "visualSafe": "Fat/plump, theatrical, sweating/hungry, threadbare rather than elegant.",
+        "doNotContradict": [
+          "Do not make Kruppe a weak joke unit.",
+          "Do not make him a normal projectile wizard.",
+          "Do not flatten his speech into empty comedy."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "socialFateController",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Sleight Of Mind",
+          "Dream Appointment",
+          "Incorrigible Aplomb",
+          "Eel's Errand"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Kruppe",
+          "portraitId": "kruppe_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "eelIdentityDetails",
+          "gateType": "identity",
+          "visibleFromBook": "gotm",
+          "fallback": "Kruppe knows more than he says."
+        },
+        {
+          "field": "laterKruulRelationship",
+          "gateType": "relationshipReveal",
+          "visibleFromBook": "tth",
+          "fallback": "Later divine context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs dedicated Kruppe/Eel audit, especially later TtH material."
+      ]
+    },
+    {
+      "characterId": "rallick_nom",
+      "entityType": "character",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "rallick_nom_gotm",
+      "codexEntryIds": [
+        "codex_rallick_nom_gotm",
+        "codex_assassins_guild_gotm",
+        "codex_otataral_material"
+      ],
+      "canon": {
+        "premiseSafe": "Darujhistan assassin tied to Murillio, Coll, Simtal and local assassin politics.",
+        "visualSafe": "Tall, dark-skinned, narrow-faced, black braided hair, purple cloak and silver clamshell brooch in audited Gardens material.",
+        "doNotContradict": [
+          "Do not make him a generic hooded rogue.",
+          "Do not scale him above Kalam globally; his context is Darujhistan assassin politics."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "cityAssassin",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Wall Watch",
+          "Guild Knife",
+          "Patient Strike"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Rallick Nom",
+          "portraitId": "rallick_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "otataralDustInteractions",
+          "gateType": "itemMeaning",
+          "visibleFromBook": "gotm",
+          "fallback": "Anti-magic details hidden until item audit."
+        }
+      ],
+      "auditNotes": [
+        "Otataral dust scene and item mechanics need targeted audit."
+      ]
+    },
+    {
+      "characterId": "anomander_rake",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "rake_gotm",
+      "codexEntryIds": [
+        "codex_anomander_rake_gotm",
+        "codex_deck_of_dragons_production"
+      ],
+      "canon": {
+        "premiseSafe": "Son of Darkness and Lord of Moon's Spawn; scenario-scale pressure above Darujhistan rather than a normal unit.",
+        "visualSafe": "Tiste Andii lord; exact full visual lock needs GotM/MoI/TtH audit.",
+        "doNotContradict": [
+          "Do not balance Rake as a normal party member.",
+          "Do not trivialize Dragnipur as ordinary loot.",
+          "Do not use late revelations in early tooltips."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "scenarioForce",
+        "tier": "ascendantOrElder",
+        "coreRules": [
+          "Presence changes mission conditions.",
+          "Dragnipur kills do not follow ordinary death or loot rules.",
+          "Playable control only in exceptional framed scenarios."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-moons-spawn",
+          "displayName": "Anomander Rake",
+          "portraitId": "rake_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "deepAndiiHistory",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "tth",
+          "fallback": "Ancient history hidden."
+        },
+        {
+          "field": "laterFate",
+          "gateType": "death",
+          "visibleFromBook": "tth",
+          "fallback": "Later fate hidden."
+        }
+      ],
+      "auditNotes": [
+        "Full Rake audit needs GotM, MoI and TtH before final attributes."
+      ]
+    },
+    {
+      "characterId": "tattersail",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_tattersail_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Imperial mage connected to Pale aftermath, Deck readings and the early magical catastrophe.",
+        "visualSafe": "Mage with soldier/cadre context, not generic high-fantasy sorceress.",
+        "doNotContradict": [
+          "Do not reveal later transformation/state before it is safe.",
+          "Do not detach her from Pale and Deck context."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "storyMageDeckReader",
+        "tier": "mage",
+        "coreSkills": [
+          "Deck Reading",
+          "Cadre Magic",
+          "Pale Survivor"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-pale",
+          "displayName": "Tattersail",
+          "portraitId": "tattersail_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterTransformation",
+          "gateType": "identity",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "gotm_tattersail_rebirth_implied_revealed",
+          "fallback": "Later state hidden until story reveal."
+        }
+      ],
+      "auditNotes": [
+        "Needs scene-level audit for transformation and Silverfox-related gate."
+      ]
+    },
+    {
+      "characterId": "adjunct_lorn",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_adjunct_lorn_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Laseen's Adjunct; carries imperial authority and mage-killer threat in the first campaign.",
+        "visualSafe": "Severe imperial agent, not a generic knight.",
+        "doNotContradict": [
+          "Do not make her a party soldier.",
+          "Do not reveal every imperial motive immediately."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "imperialScenarioAgent",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Adjunct Authority",
+          "Otataral Pressure",
+          "Imperial Mandate"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Adjunct Lorn",
+          "portraitId": "lorn_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "lateGotmFate",
+          "gateType": "death",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "gotm_lorn_fate_revealed",
+          "fallback": "First-book fate hidden until reached in story."
+        }
+      ],
+      "auditNotes": [
+        "Otataral sword/race/object interactions need item audit."
+      ]
+    },
+    {
+      "characterId": "tool",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_tool_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "T'lan Imass First Sword; an ancient entity attached to Lorn's first-book path.",
+        "visualSafe": "Undead Imass warrior; should not look like a normal skeleton soldier.",
+        "doNotContradict": [
+          "Do not balance Tool as a common melee unit.",
+          "Do not flatten Imass history into a generic undead trope."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "ancientScenarioAllyOrThreat",
+        "tier": "ascendantOrElder",
+        "coreRules": [
+          "May ignore ordinary morale and fatigue.",
+          "Should be scenario-gated."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm",
+          "displayName": "Tool",
+          "portraitId": "tool_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterImassArc",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later Imass story hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs Imass/T'lan/First Sword deep audit before final numbers."
+      ]
+    },
+    {
+      "characterId": "raest",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_raest_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Jaghut Tyrant threat in Gardens-era Darujhistan story.",
+        "visualSafe": "Ancient Jaghut/Tyrant presentation; final visual requires Jaghut audit.",
+        "doNotContradict": [
+          "Do not make Raest a normal boss with inflated HP only.",
+          "Do not let ordinary party combat solve him without scenario constraints."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "scenarioBossForce",
+        "tier": "ascendantOrElder",
+        "coreRules": [
+          "Requires scenario systems, not normal enemy AI.",
+          "Ordinary mortal attacks should be ineffective unless story conditions apply."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Raest",
+          "portraitId": "raest_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "endingState",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "gotm",
+          "fallback": "First-book outcome hidden until reached in story."
+        }
+      ],
+      "auditNotes": [
+        "Needs detailed boss-rule audit before implementation."
+      ]
+    },
+    {
+      "characterId": "tayschrenn",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_tayschrenn_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Imperial High Mage and strategic magical benchmark around Pale and imperial politics.",
+        "visualSafe": "High imperial mage; not normal squad wizard.",
+        "doNotContradict": [
+          "Do not treat him as a low-level combat caster.",
+          "Do not prematurely resolve later interpretations of his actions."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "imperialHighMageBenchmark",
+        "tier": "highMage",
+        "coreRules": [
+          "Scenario-scale magical pressure.",
+          "May define mission conditions rather than enter normal initiative."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-pale",
+          "displayName": "Tayschrenn",
+          "portraitId": "tayschrenn_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "dujekHiddenSupportContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dhg",
+          "reinterpretationGateId": "dhg_tayschrenn_dujek_shaved_knuckle_revealed",
+          "fallback": "Hidden-support context hidden."
+        },
+        {
+          "field": "protectWhiskeyjackCorrection",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "reinterpretationGateId": "bh_tayschrenn_protect_whiskeyjack_revealed",
+          "fallback": "Later Tayschrenn correction hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs focused Pale and later Dujek/Quick Ben context audit."
+      ]
+    },
+    {
+      "characterId": "dujek_onearm",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "codexEntryIds": [
+        "codex_dujek_onearm_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "High Fist / Onearm's Host command context; old trust network with Whiskeyjack and Bridgeburners.",
+        "visualSafe": "Imperial commander with veteran authority.",
+        "doNotContradict": [
+          "Do not make Dujek a normal squad unit in the Darujhistan prototype.",
+          "Do not reveal later political turns before the proper book gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "strategicCommander",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Mission-giver and strategic pressure rather than battlefield party member."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-onearms-host",
+          "displayName": "Dujek Onearm",
+          "portraitId": "dujek_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "hiddenSupportContext",
+          "gateType": "factionChange",
+          "visibleFromBook": "dhg",
+          "reinterpretationGateId": "dhg_tayschrenn_dujek_shaved_knuckle_revealed",
+          "fallback": "Later command politics hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs Dujek/Whiskeyjack/Tayschrenn political audit before campaign branching."
+      ]
+    },
+    {
+      "characterId": "coll",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "coll_gotm",
+      "codexEntryIds": [
+        "codex_coll_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Fallen and dispossessed Darujhistan noble whose public ruin is tied to Lady Simtal/Sinital, estate betrayal and Council restoration.",
+        "visualSafe": "Fallen noble / tavern-ruined Daru presence; exact face, clothing and later Council presentation need visual audit.",
+        "doNotContradict": [
+          "Do not reduce Coll to comic tavern drunkenness.",
+          "Do not restore him without estate and Council consequences.",
+          "Do not reveal later TtH-era civic context in GotM-safe UI."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "restorationAnchor",
+        "tier": "mortal",
+        "coreSkills": [
+          "Fallen House",
+          "Council Name",
+          "Restoration Track"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Coll",
+          "portraitId": "coll_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "tth-darujhistan",
+          "displayName": "Councillor Coll",
+          "portraitId": "coll_tth",
+          "visibleFromBook": "tth",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "estateRestorationOutcome",
+          "gateType": "factionChange",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "gotm_coll_estate_restoration_revealed",
+          "fallback": "Estate outcome hidden until the fete sequence resolves."
+        },
+        {
+          "field": "laterCouncilRole",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "tth",
+          "fallback": "Later Darujhistan Council role hidden."
+        }
+      ],
+      "auditNotes": [
+        "Personal dialogue profile is doc-crosschecked; exact line writing still needs scene-level audit.",
+        "Exact visual state and TtH Council context remain audit-gated."
+      ]
+    },
+    {
+      "characterId": "murillio",
+      "entityType": "character",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "murillio_gotm",
+      "codexEntryIds": [
+        "codex_murillio_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Darujhistan social actor, duelist and old-friend network member tied to Rallick, Coll, Kruppe and Crokus.",
+        "visualSafe": "Elegant Daru social duelist with rapier/main-gauche evidence; exact final portrait and later state need visual audit.",
+        "doNotContradict": [
+          "Do not make Murillio a frontline soldier.",
+          "Do not reduce him to a shallow fop or romance joke.",
+          "Do not reveal later TtH material in GotM-safe UI."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "socialDuelist",
+        "tier": "exceptionalMortal",
+        "coreSkills": [
+          "Courtly Entrance",
+          "Duelist's Measure",
+          "Old Friend's Risk"
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Murillio",
+          "portraitId": "murillio_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "tth-darujhistan",
+          "displayName": "Murillio",
+          "portraitId": "murillio_tth",
+          "visibleFromBook": "tth",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterFate",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "tth",
+          "fallback": "Later Darujhistan path hidden."
+        }
+      ],
+      "auditNotes": [
+        "Personal dialogue profile is doc-crosschecked; exact line writing still needs scene-level audit.",
+        "TtH material remains hidden behind later-book gates."
+      ]
+    },
+    {
+      "characterId": "vorcan",
+      "entityType": "character",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "dialogueProfileId": "vorcan_gotm",
+      "codexEntryIds": [
+        "codex_vorcan_gotm",
+        "codex_assassins_guild_gotm"
+      ],
+      "canon": {
+        "premiseSafe": "Darujhistan Guild Master / Master Assassin and High Mage-level assassination threat in the GotM contract crisis.",
+        "visualSafe": "Guild Master/Master Assassin presentation; mask, clothing, face and later-state visuals need focused audit.",
+        "doNotContradict": [
+          "Do not make Vorcan a normal rogue pack leader.",
+          "Do not separate her assassin role from her High Mage threat in GotM.",
+          "Do not expose exact Guild hierarchy, magic family or later state before audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "guildMasterHighMageAssassin",
+        "tier": "highMage",
+        "coreRules": [
+          "Scenario pressure through contract, witness control and assassin-guild escalation.",
+          "High Mage capability is a story-gated threat, not a generic spell list.",
+          "Not balanced as a standard patrol enemy."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Vorcan",
+          "portraitId": "vorcan_gotm",
+          "visibleFromBook": "gotm",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "highMageContractTargeting",
+          "gateType": "powerReveal",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "gotm_vorcan_high_mage_revealed",
+          "fallback": "Guild Master threat details hidden until the contract reveal."
+        },
+        {
+          "field": "laterState",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later Vorcan state hidden."
+        }
+      ],
+      "auditNotes": [
+        "Personal dialogue profile is doc-crosschecked; exact line writing still needs scene-level audit.",
+        "Exact magic family, mask/visual details and later state remain audit-gated."
+      ]
+    },
+    {
+      "characterId": "coltaine",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Wickan Fist of Crow Clan and central commander of the Chain of Dogs refugee march.",
+        "visualSafe": "Wickan warleader / Fist presentation; exact portrait and tattoo/insignia treatment need focused visual audit.",
+        "doNotContradict": [
+          "Do not make him a conquest-map general.",
+          "Do not detach his command from refugees, Wickans and the Seventh Army.",
+          "Do not reveal later cult or propaganda legacy in first-read DHG UI."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "chainCommander",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Defines route pressure, escort doctrine and morale rather than normal party balance.",
+          "Command decisions should preserve refugee-load and witness consequences."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Coltaine",
+          "portraitId": "coltaine_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "fallOutsideAren",
+          "gateType": "death",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final Chain outcome hidden until reached."
+        },
+        {
+          "field": "laterLegacy",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Coltaine legacy hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs dedicated visual, command doctrine and later legacy audit before lock."
+      ]
+    },
+    {
+      "characterId": "duiker",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Imperial Historian and primary witness lens for the Chain of Dogs.",
+        "visualSafe": "Historian attached to the campaign; exact age, gear and field-worn look need visual audit.",
+        "doNotContradict": [
+          "Do not make him a detached quest narrator outside the suffering column.",
+          "Do not turn witness function into omniscience.",
+          "Do not reveal later fate/return context before its book gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "chainWitness",
+        "tier": "mortal",
+        "coreRules": [
+          "Witness text, morale context and codex framing.",
+          "Can unlock accurate aftermath labels without becoming a main combat benchmark."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Duiker",
+          "portraitId": "duiker_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "arenWitnessOutcome",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final witness outcome hidden until reached."
+        },
+        {
+          "field": "laterReturnContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "hoc",
+          "fallback": "Later Duiker context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact later-state and narrator/witness surface audit."
+      ]
+    },
+    {
+      "characterId": "bult",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Veteran Wickan elder and commander at Coltaine's side during the Chain.",
+        "visualSafe": "Scarred Wickan veteran; exact features and wargear need source-backed visual audit.",
+        "doNotContradict": [
+          "Do not make him a generic advisor detached from Wickan command.",
+          "Do not soften his hard campaign role into comic relief."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "wickanVeteranCounsel",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Supports command, discipline and Wickan doctrine surfaces.",
+          "Best used as counsel/pressure rather than normal recruitable unit."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Bult",
+          "portraitId": "bult_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "arenOutcome",
+          "gateType": "death",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final Chain outcome hidden until reached."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact visual and final-state audit."
+      ]
+    },
+    {
+      "characterId": "lull",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Captain in the Chain whose face and conduct become tied to the campaign's exhaustion and soldierly cost.",
+        "visualSafe": "Scarred, field-worn officer; exact coloring, gear and wounds need visual audit.",
+        "doNotContradict": [
+          "Do not present him as clean parade command.",
+          "Do not separate him from refugee-column attrition."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "attritionCaptain",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Represents exhausted command, rear-guard strain and soldier morale.",
+          "Can carry injury/attrition state into mission text."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Lull",
+          "portraitId": "lull_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "arenOutcome",
+          "gateType": "death",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final Chain outcome hidden until reached."
+        }
+      ],
+      "auditNotes": [
+        "Needs focused casualty and visual audit."
+      ]
+    },
+    {
+      "characterId": "squint",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Aren bowman whose mercy shot becomes inseparable from the Chain's final witness moment.",
+        "visualSafe": "Aren bowman; exact face, age and kit need visual audit.",
+        "doNotContradict": [
+          "Do not make him a generic sniper hero detached from Coltaine's end.",
+          "Do not reveal the mercy-shot moment before the Aren story gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "finalWitnessBowman",
+        "tier": "mortal",
+        "coreRules": [
+          "Final witness/choice marker, not a normal ranged party build.",
+          "Used for codex and scene consequence after the Aren gate."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Squint",
+          "portraitId": "squint_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "coltaineMercyShot",
+          "gateType": "death",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final Aren action hidden until reached."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact final-scene and later guilt/context audit."
+      ]
+    },
+    {
+      "characterId": "pormqual",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "High Fist in Aren whose command failure frames part of the Chain's final catastrophe.",
+        "visualSafe": "High Fist / courtly command presentation; exact visual details need audit.",
+        "doNotContradict": [
+          "Do not make him an effective battlefield commander.",
+          "Do not simplify all Aren responsibility into one ungated tooltip before scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "failedHighFist",
+        "tier": "mortal",
+        "coreRules": [
+          "Command-failure pressure and political catastrophe.",
+          "Use for final Aren systems, not normal tactical leadership."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Pormqual",
+          "portraitId": "pormqual_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "finalCommandCrime",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final command failure hidden until reached."
+        }
+      ],
+      "auditNotes": [
+        "Needs Aren command structure and Mallick Rel influence audit."
+      ]
+    },
+    {
+      "characterId": "mallick_rel",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Jhistal priest and political manipulator attached to Aren/Pormqual and later imperial consequences.",
+        "visualSafe": "Jhistal priest / court manipulator presentation; exact look needs visual audit.",
+        "doNotContradict": [
+          "Do not make him a generic priest NPC.",
+          "Do not expose later imperial role before the proper book gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "politicalManipulator",
+        "tier": "mortal",
+        "coreRules": [
+          "Hidden-owner pressure, command corruption and later propaganda hooks.",
+          "Danger is political/systemic rather than normal combat stats."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Mallick Rel",
+          "portraitId": "mallick_rel_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-imperial",
+          "displayName": "Mallick Rel",
+          "portraitId": "mallick_rel_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterImperialConsequence",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Mallick Rel consequence hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs dedicated Jhistal, Aren and later imperial consequence audit."
+      ]
+    },
+    {
+      "characterId": "korbolo_dom",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Renegade Fist and major military antagonist of the Chain, later tied to Dogslayer and imperial-political consequences.",
+        "visualSafe": "Renegade commander; exact armor, face and banner presentation need visual audit.",
+        "doNotContradict": [
+          "Do not make him a mindless brute; DHG frames him as an able commander/tactician.",
+          "Do not reveal later imperial position before the proper book gate."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "renegadeCommander",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Strategic pursuit AI and battle pressure.",
+          "Should drive enemy planning rather than appear as a simple duel boss."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Korbolo Dom",
+          "portraitId": "korbolo_dom_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-imperial",
+          "displayName": "Korbolo Dom",
+          "portraitId": "korbolo_dom_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "dogslayerAndLaterImperialContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Korbolo Dom context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs Dogslayer, Aren aftermath and later imperial role audit."
+      ]
+    },
+    {
+      "characterId": "list",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Malazan soldier attached to the Chain whose experience is tied to exhaustion, witness and uncanny memory pressure around the campaign.",
+        "visualSafe": "Field-worn Malazan soldier; exact age, squad kit, injuries and haunted presentation need scene-level audit.",
+        "doNotContradict": [
+          "Do not make him a generic recruit with no witness function.",
+          "Do not turn uncanny memory material into free omniscience.",
+          "Do not reveal later interpretation before exact gates are audited."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "hauntedWitnessSoldier",
+        "tier": "mortal",
+        "coreRules": [
+          "Represents soldier-level attrition and half-understood historical pressure.",
+          "Can unlock constrained route warnings or memory-state text only after local story gates."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "List",
+          "portraitId": "list_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "uncannyMemoryContext",
+          "gateType": "powerReveal",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_mobile_city_scale_revealed",
+          "fallback": "List's uncanny context hidden until the Chain witness layer reveals it."
+        },
+        {
+          "field": "laterInterpretation",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later List interpretation hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact scene audit for rank, wounds, memory mechanics and fate before implementation lock."
+      ]
+    },
+    {
+      "characterId": "sormo_enath",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Wickan warlock/shaman figure bound to Coltaine's command and the spiritual pressure of the Chain.",
+        "visualSafe": "Wickan warlock presentation; exact age-state, body, markings and ritual kit need focused visual audit.",
+        "doNotContradict": [
+          "Do not model him as a generic warren mage.",
+          "Do not separate his power from Wickan spirits, Coltaine and the Chain's campaign context.",
+          "Do not give him unlimited combat spellcasting."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "wickanWarlockCounsel",
+        "tier": "mage",
+        "coreRules": [
+          "Spiritual reconnaissance, omen pressure and ritual consequence rather than ordinary spell-slot damage.",
+          "Magic surfaces should use Wickan spirit/ritual rules, not the Test Ben Imperial Warren list."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Sormo E'nath",
+          "portraitId": "sormo_enath_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "warlockNature",
+          "gateType": "powerReveal",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_coltaine_refugee_guardian_doctrine_revealed",
+          "fallback": "Wickan warlock nature hidden until the Chain command context is revealed."
+        },
+        {
+          "field": "finalState",
+          "gateType": "death",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+          "fallback": "Final Sormo E'nath state hidden until reached."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact Wickan magic audit before any spell list or portrait lock."
+      ]
+    },
+    {
+      "characterId": "nil",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Young Wickan warlock linked with Nether and the Chain's spirit/ritual layer.",
+        "visualSafe": "Young Wickan warlock; exact age, dress, markings and later look need visual audit.",
+        "doNotContradict": [
+          "Do not treat Nil as a normal academy mage.",
+          "Do not merge Nil and Nether into one interchangeable unit.",
+          "Do not expose later Bonehunter-era material in DHG-first UI."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "youngWickanWarlock",
+        "tier": "mage",
+        "coreRules": [
+          "Spirit sensing, ritual warnings and limited intervention.",
+          "Pairs mechanically with Nether while keeping separate identity and dialogue."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Nil",
+          "portraitId": "nil_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-bonehunters",
+          "displayName": "Nil",
+          "portraitId": "nil_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "wickanWarlockFunction",
+          "gateType": "powerReveal",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_coltaine_refugee_guardian_doctrine_revealed",
+          "fallback": "Nil's warlock function hidden until Wickan campaign context is revealed."
+        },
+        {
+          "field": "laterBonehunterContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Nil context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact DHG/BH state split and ritual capability audit."
+      ]
+    },
+    {
+      "characterId": "nether",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Young Wickan warlock linked with Nil and the Chain's spirit/ritual layer.",
+        "visualSafe": "Young Wickan warlock; exact age, dress, markings and later look need visual audit.",
+        "doNotContradict": [
+          "Do not treat Nether as a normal warren caster.",
+          "Do not merge Nether and Nil into one interchangeable unit.",
+          "Do not expose later Bonehunter-era material in DHG-first UI."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "youngWickanWarlock",
+        "tier": "mage",
+        "coreRules": [
+          "Spirit sensing, ritual warnings and limited intervention.",
+          "Pairs mechanically with Nil while keeping separate identity and dialogue."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Nether",
+          "portraitId": "nether_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-bonehunters",
+          "displayName": "Nether",
+          "portraitId": "nether_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "wickanWarlockFunction",
+          "gateType": "powerReveal",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_coltaine_refugee_guardian_doctrine_revealed",
+          "fallback": "Nether's warlock function hidden until Wickan campaign context is revealed."
+        },
+        {
+          "field": "laterBonehunterContext",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Nether context hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact DHG/BH state split and ritual capability audit."
+      ]
+    },
+    {
+      "characterId": "blistig",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Malazan Fist whose Seven Cities and later Bonehunter contexts must be kept book-era specific.",
+        "visualSafe": "Malazan officer/Fist presentation; exact uniform, age and later wear need visual audit.",
+        "doNotContradict": [
+          "Do not collapse DHG-era Blistig and later Bonehunter-era Blistig into one static personality card.",
+          "Do not reveal later bitterness, command friction or aftermath context in DHG-first surfaces.",
+          "Do not make him a clean heroic commander without attrition context."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "attritionScarredFist",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Officer pressure, survivor strain and later morale fracture hooks.",
+          "Era state must control dialogue and command modifiers."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Blistig",
+          "portraitId": "blistig_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-bonehunters",
+          "displayName": "Blistig",
+          "portraitId": "blistig_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterBonehunterState",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Blistig state hidden."
+        },
+        {
+          "field": "lateSeriesCommandFriction",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dod",
+          "fallback": "Late-series Blistig command friction hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact DHG/BH/DOD state split before any final dialogue profile."
+      ]
+    },
+    {
+      "characterId": "keneb",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Malazan officer whose Chain-era and later Bonehunter-era command roles need separate era states.",
+        "visualSafe": "Malazan officer/soldier presentation; exact rank markers, family context and later battlefield state need audit.",
+        "doNotContradict": [
+          "Do not use later rank or command context in DHG missions without a book gate.",
+          "Do not detach him from soldier-level responsibility and refugee/army pressure.",
+          "Do not turn him into a generic captain template."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "steadyFieldOfficer",
+        "tier": "exceptionalMortal",
+        "coreRules": [
+          "Small-unit command, evacuation discipline and morale stabilizer.",
+          "Later-era state can unlock stronger command actions only when the selected book spine permits it."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Keneb",
+          "portraitId": "keneb_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        },
+        {
+          "eraTag": "bh-bonehunters",
+          "displayName": "Keneb",
+          "portraitId": "keneb_bh",
+          "visibleFromBook": "bh",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterBonehunterCommand",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "bh",
+          "fallback": "Later Keneb command context hidden."
+        },
+        {
+          "field": "lateSeriesOutcome",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "Later Keneb outcome hidden."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact family, rank progression, command and final-state audit."
+      ]
+    },
+    {
+      "characterId": "nethpara",
+      "entityType": "character",
+      "sourceConfidence": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "firstMeaningfulRevealBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "codexEntryIds": [
+        "codex_chain_of_dogs_dhg"
+      ],
+      "canon": {
+        "premiseSafe": "Noble/refugee-side pressure figure in the Chain whose conduct helps expose class friction inside the column.",
+        "visualSafe": "Seven Cities noble/refugee presentation; exact clothing, age and body language need visual audit.",
+        "doNotContradict": [
+          "Do not make him a battlefield commander.",
+          "Do not reduce all refugee/noble friction to one person.",
+          "Do not treat his fear/self-interest as the whole moral meaning of the Chain."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "nobleFrictionPressure",
+        "tier": "mortal",
+        "coreRules": [
+          "Creates escort, ration, morale and command-friction events.",
+          "Used as social pressure inside route-state systems, not as normal combat balance."
+        ]
+      },
+      "eraStates": [
+        {
+          "eraTag": "dhg-seven-cities",
+          "displayName": "Nethpara",
+          "portraitId": "nethpara_dhg",
+          "visibleFromBook": "dhg",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "chainFrictionRole",
+          "gateType": "futureConsequence",
+          "visibleFromBook": "dhg",
+          "storyBeatGate": "dhg_chain_crossing_priority_revealed",
+          "fallback": "Nethpara's Chain friction role hidden until refugee priority conflict is revealed."
+        }
+      ],
+      "auditNotes": [
+        "Needs exact noble/refugee scene audit before final NPC dialogue or visual lock."
+      ]
+    }
+  ],
+  "paleCharacterStateLabels": {
+    "purpose": "Event-state labels for Pale-linked mages and special cases that need canon-safe UI handling before they become full character sheets.",
+    "codexEntryId": "codex_pale_special_states_gotm",
+    "sourcePolicy": {
+      "canonAuthority": [
+        "canon_evidence_index_seed.json",
+        "book_event_timeline_seed.json",
+        "character_canon_bible_gardens_of_the_moon.md",
+        "spoiler_schema_seed.json"
+      ],
+      "rule": "These labels describe book-derived state at or after Pale. They do not create recruitable characters, balanced combat builds or settled later-book explanations.",
+      "copyrightNote": "All text is paraphrased and keyed to evidence claim ids rather than storing book passages."
+    },
+    "gameRuleBoundary": [
+      "KNIHY/KANON fields say what the source supports.",
+      "HRA/ADAPTACE fields say how the tactical RPG may show or hide that state.",
+      "Any altered-state case must avoid flat dead/alive wording unless the label explicitly permits it.",
+      "Later revelations stay hidden behind book and story-beat gates."
+    ],
+    "labels": [
+      {
+        "stateLabelId": "pale_calot_battle_death_gotm",
+        "characterId": "calot",
+        "displayName": "Calot",
+        "bookLore": {
+          "state": "killed_at_pale",
+          "summary": "Calot is a named Pale mage casualty during the assault around Moon's Spawn and Tattersail.",
+          "canonStatus": "explicit",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not keep Calot alive in post-Pale active missions unless the mission is an alternate-history sandbox clearly separated from canon.",
+            "Do not make his death an anonymous background statistic; it is tied to Tattersail's Pale experience."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Killed at Pale",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "canon_event_locked",
+          "use": "Codex, flashback pressure, Tattersail memory context or Pale tutorial casualty marker."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "fallback": "Pale cadre casualty."
+        }
+      },
+      {
+        "stateLabelId": "pale_nightchill_apparent_death_gotm",
+        "characterId": "nightchill",
+        "displayName": "Nightchill",
+        "bookLore": {
+          "state": "apparently_killed_at_pale",
+          "summary": "Nightchill is presented in GotM as a named mage killed during the Pale catastrophe, but later identity/state implications must stay gated.",
+          "canonStatus": "explicit-with-later-gate",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not expose later identity or consequence details in a GotM-safe UI surface before the chosen read-through gate.",
+            "Do not treat the later implications as common mage resurrection."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Killed at Pale; later state hidden",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "canon_event_locked_with_later_reveal",
+          "use": "Pale casualty label and later-gated lore node, not a normal tactical unit."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "storyBeatGate": "gotm_pale_high_mage_deaths_revealed",
+          "futureRevealVisibleFromBook": "moi",
+          "futureReinterpretationGateIds": [
+            "moi_nightchill_hidden_depth_revealed"
+          ],
+          "fallback": "Pale cadre casualty; deeper nature hidden."
+        }
+      },
+      {
+        "stateLabelId": "pale_akaronys_battle_death_gotm",
+        "characterId": "akaronys",
+        "displayName": "A'Karonys",
+        "bookLore": {
+          "state": "killed_at_pale",
+          "summary": "A'Karonys is a named High Mage casualty in the Pale assault frame.",
+          "canonStatus": "explicit",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not keep A'Karonys available as a post-Pale imperial combat asset in canon missions.",
+            "Do not downgrade him into a common mage casualty if the UI is presenting named Pale losses."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Killed at Pale",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "canon_event_locked",
+          "use": "Strategic loss marker for the cost of Pale and imperial mage attrition."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "fallback": "Named Pale mage casualty."
+        }
+      },
+      {
+        "stateLabelId": "pale_hairlock_soulshifted_puppet_gotm",
+        "characterId": "hairlock",
+        "displayName": "Hairlock",
+        "bookLore": {
+          "state": "soul_shifted_puppet_after_pale",
+          "summary": "Hairlock survives Pale only through a dangerous soul-shifted puppet state tied to Chaos pressure, not through ordinary healing or resurrection.",
+          "canonStatus": "explicit-special-state",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm",
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not label Hairlock as simply alive, healed or recruitable after Pale.",
+            "Do not make soul-shifting a safe generic player spell.",
+            "Do not disconnect his state from the Bridgeburner/Pale catastrophe context."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Soul-shifted puppet",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "special_state_story_locked",
+          "use": "Story hazard, occult consequence, codex warning and possible mission pressure source."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "storyBeatGate": "gotm_hairlock_puppet_state_revealed",
+          "fallback": "Pale survivor in an altered state."
+        }
+      },
+      {
+        "stateLabelId": "pale_tattersail_transformed_after_conflagration_gotm",
+        "characterId": "tattersail",
+        "displayName": "Tattersail",
+        "bookLore": {
+          "state": "transformed_after_pale_conflagration",
+          "summary": "Tattersail is not a simple post-Pale survivor/death entry; GotM moves her through a later magical catastrophe and altered-state reveal path.",
+          "canonStatus": "explicit-special-state",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_tattersail_pale_cadre_deck_thyr_gotm",
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not present Tattersail as a standard playable mage after the conflagration without a mission-era override.",
+            "Do not reveal later altered-state implications before the story-beat gate.",
+            "Do not detach her from Pale, the Deck and cadre-mage context."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Transformed; later state hidden",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "special_state_story_locked",
+          "use": "Story mage, Deck reader, codex thread and book-gated transformation reveal."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "storyBeatGate": "gotm_tattersail_rebirth_implied_revealed",
+          "futureRevealVisibleFromBook": "moi",
+          "futureReinterpretationGateIds": [
+            "moi_silverfox_tattersail_rebirth_revealed",
+            "moi_silverfox_composite_souls_revealed",
+            "moi_silverfox_tlan_imass_gathering_revealed"
+          ],
+          "fallback": "Pale cadre mage; later state hidden."
+        }
+      },
+      {
+        "stateLabelId": "pale_bellurdan_gone_after_conflagration_gotm",
+        "characterId": "bellurdan",
+        "displayName": "Bellurdan",
+        "bookLore": {
+          "state": "gone_after_tattersail_conflagration",
+          "summary": "Bellurdan survives the immediate Pale assault but later belongs to the same special conflagration/altered-state problem as Tattersail, not a plain early casualty row.",
+          "canonStatus": "explicit-special-state",
+          "confidence": "corpus-sampled",
+          "evidenceClaimIds": [
+            "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+          ],
+          "doNotContradict": [
+            "Do not list Bellurdan as killed in the initial Pale exchange.",
+            "Do not treat his later fate as an ordinary battlefield death in early UI.",
+            "Do not expose later implications before their book and story gates."
+          ]
+        },
+        "gameAdaptation": {
+          "uiStateLabel": "Gone after later conflagration",
+          "allowedAsPartyUnit": false,
+          "deathPolicy": "special_state_story_locked",
+          "use": "Pale aftermath and Tattersail-linked consequence node, with later details hidden."
+        },
+        "spoiler": {
+          "safeVisibleFromBook": "gotm",
+          "storyBeatGate": "gotm_tattersail_bellurdan_conflagration_revealed",
+          "futureRevealVisibleFromBook": "moi",
+          "futureReinterpretationGateIds": [
+            "moi_silverfox_composite_souls_revealed"
+          ],
+          "fallback": "Survives Pale; later state hidden."
+        }
+      }
+    ]
+  },
+  "nextExpansionBatches": [
+    {
+      "batchId": "gotm_darujhistan_social_circle",
+      "characters": [
+        "mammot",
+        "challice",
+        "circle_breaker",
+        "lady_simtal"
+      ],
+      "reason": "Needed for Darujhistan NPCs, social quests and faction pressure."
+    },
+    {
+      "batchId": "gotm_imperial_and_deck_axis",
+      "characters": [
+        "ganoes_paran",
+        "topper",
+        "laseen",
+        "oponn",
+        "shadowthrone",
+        "cotillion"
+      ],
+      "reason": "Needed for Deck/fate, imperial framing and possession/assassination systems."
+    },
+    {
+      "batchId": "bridgeburners_extended",
+      "characters": [
+        "picker",
+        "blend",
+        "spindle",
+        "bluepearl",
+        "antsy",
+        "detoran",
+        "cuttle"
+      ],
+      "reason": "Needed before broad Bridgeburner roster missions and later campaign states."
+    },
+    {
+      "batchId": "power_benchmarks_all_series",
+      "characters": [
+        "karsa_orlong",
+        "icarium",
+        "mappo_runt",
+        "trull_sengar",
+        "tehol_beddict",
+        "brys_beddict",
+        "tavore_paran",
+        "karos_invictad",
+        "silchas_ruin",
+        "hood",
+        "mael",
+        "shadowthrone",
+        "cotillion"
+      ],
+      "reason": "Needed for later tier and ascendance model; must be spoiler-heavy and book-gated."
+    }
+  ],
+  "validationTodos": [
+    "Create automated validator for required spoiler fields.",
+    "Replace later-audit-required with exact book gates after targeted searches.",
+    "Add page/source references once the citation registry exists.",
+    "Build per-character visual audit records before final sprite prompts."
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "glossaryId": "term_glossary_seed",
+  "status": "seed",
+  "purpose": "Shared terminology registry for Malazan canon bibles, game systems, UI labels and Czech-facing design notes.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "languages_names_speech_registers_bible.md",
+      "magic_warrens_users_canon_bible.md",
+      "gods_ascendants_deck_canon_bible.md",
+      "moranth_munitions_canon_bible.md",
+      "item_canon_bible.md",
+      "organizations_military_units_canon_bible.md",
+      "places_geography_canon_bible.md",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "Prefer original English Malazan terms until an official Czech-translation audit exists. Do not invent pseudo-Malazan vocabulary.",
+    "copyrightNote": "Definitions are paraphrased summaries for design use, not book quotations."
+  },
+  "translationPolicy": {
+    "default": "keepOriginalEnglishTerm",
+    "czExplanation": "Use Czech explanation text beside the original term when needed.",
+    "doNotTranslateYet": [
+      "Warren",
+      "Hold",
+      "Deck of Dragons",
+      "Azath",
+      "Claw",
+      "Talon",
+      "Bridgeburners",
+      "Moranth",
+      "cusser",
+      "sharper",
+      "otataral"
+    ],
+    "reason": "These terms carry setting identity and may have official Czech renderings that must be audited before final localization."
+  },
+  "confidenceLabels": [
+    "explicit",
+    "supported",
+    "inferred",
+    "needs-audit",
+    "game-only"
+  ],
+  "terms": [
+    {
+      "termId": "warren",
+      "preferredDisplay": "Warren",
+      "category": "magic",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Magicka cesta, sila nebo oblast pouzivana k magii, cestovani, vnimani a zasahum do sveta. Neni to obecna mana.",
+      "gameUse": [
+        "spellSource",
+        "travelLayer",
+        "hazard",
+        "factionOrCharacterCapability"
+      ],
+      "doNotUseAs": [
+        "generic mana bar",
+        "free teleport",
+        "one-size-fits-all school of magic"
+      ],
+      "related": [
+        "elder_warren",
+        "imperial_warren",
+        "warren_draw",
+        "otataral"
+      ]
+    },
+    {
+      "termId": "elder_warren",
+      "preferredDisplay": "Elder Warren",
+      "category": "magic",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Starsi a nebezpecnejsi vrstva magie spojena s prastarymi silami a rasami. V ranem UI jen opatrne.",
+      "gameUse": [
+        "scenarioPressure",
+        "lateMagicTier",
+        "ancientHazard"
+      ],
+      "doNotUseAs": [
+        "ordinary player spell list in early prototype"
+      ],
+      "related": [
+        "warren",
+        "omthose_phellack",
+        "kurald_galain"
+      ]
+    },
+    {
+      "termId": "imperial_warren",
+      "preferredDisplay": "Imperial Warren",
+      "category": "magic",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "dhg",
+      "prototypeVisibleFromBook": "gotm",
+      "czExplanation": "Malazany vyuzivana cesta/vrstva pro presuny a vojenskou logistiku; v prototypu slouzi jako zjednoduseny Warren pro Test Bena.",
+      "gameUse": [
+        "testBenSpellSource",
+        "movementSpell",
+        "dustVeil",
+        "dangerousRoute"
+      ],
+      "doNotUseAs": [
+        "clean instant teleport",
+        "proof that Quick Ben is a normal one-warren mage"
+      ],
+      "spoilerNotes": "Prototype use before full book-era audit must be labelled Test Ben, not final canon Quick Ben.",
+      "related": [
+        "test_ben",
+        "warren",
+        "dead_road",
+        "test_ben_dead_road"
+      ]
+    },
+    {
+      "termId": "warren_draw",
+      "preferredDisplay": "Warren Draw",
+      "category": "game_mechanic_from_canon",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Riziko, ze otevreny Warren nebezpecne zareaguje s Moranth munici nebo jinou silou v okoli.",
+      "gameUse": [
+        "riskMarker",
+        "spellWarning",
+        "munitionInteraction"
+      ],
+      "doNotUseAs": [
+        "normal damage bonus",
+        "safe combo trigger"
+      ],
+      "related": [
+        "warren",
+        "moranth_munitions",
+        "cusser"
+      ]
+    },
+    {
+      "termId": "hold",
+      "preferredDisplay": "Hold",
+      "category": "metaphysics",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "mt",
+      "czExplanation": "Starsi nebo odlisny metafyzicky system vedle Deck/Houses; nepouzivat v prvni kampani bez spoileru.",
+      "gameUse": [
+        "lateMetaphysics",
+        "codexOnlyUntilUnlocked"
+      ],
+      "doNotUseAs": [
+        "synonym for Warren",
+        "early Darujhistan tutorial term"
+      ],
+      "related": [
+        "deck_of_dragons",
+        "tiles_cedance"
+      ]
+    },
+    {
+      "termId": "tiles_cedance",
+      "preferredDisplay": "Tiles / Cedance",
+      "category": "metaphysics",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "mt",
+      "czExplanation": "Letherii/late-book divinacni a mocensky system; pro GotM prototyp skryty.",
+      "gameUse": [
+        "lateSeriesCodex",
+        "nonDeckDivination"
+      ],
+      "doNotUseAs": [
+        "Deck of Dragons reskin"
+      ],
+      "related": [
+        "hold",
+        "deck_of_dragons"
+      ]
+    },
+    {
+      "termId": "deck_of_dragons",
+      "preferredDisplay": "Deck of Dragons",
+      "category": "deck_fate",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Balicek a system roli/sil, ktery neni jen obycejna tarotova pomucka. Muze odhalovat nebo formovat vztahy moci.",
+      "gameUse": [
+        "prophecy",
+        "fatePressure",
+        "codex",
+        "strategicEvent"
+      ],
+      "doNotUseAs": [
+        "random card loot",
+        "simple tarot minigame"
+      ],
+      "related": [
+        "house",
+        "master_of_the_deck",
+        "ascendant"
+      ]
+    },
+    {
+      "termId": "house",
+      "preferredDisplay": "House",
+      "category": "deck_fate",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Struktura v Decku a souvisejicich rolich; neni totaz co slechty dum nebo obycejna frakce.",
+      "gameUse": [
+        "deckRole",
+        "fateAlignment",
+        "codex"
+      ],
+      "doNotUseAs": [
+        "noble house without context"
+      ],
+      "related": [
+        "deck_of_dragons",
+        "deck_role"
+      ]
+    },
+    {
+      "termId": "master_of_the_deck",
+      "preferredDisplay": "Master of the Deck",
+      "category": "deck_fate",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "moi",
+      "czExplanation": "Specificka vysoka role vztazena k Decku; v ranem GotM UI nema byt prozrazena.",
+      "gameUse": [
+        "lateCharacterState",
+        "strategicDeckAuthority"
+      ],
+      "doNotUseAs": [
+        "generic card reader title"
+      ],
+      "spoilerNotes": "Needs strict character-state gating.",
+      "related": [
+        "deck_of_dragons",
+        "ganoes_paran"
+      ]
+    },
+    {
+      "termId": "ascendant",
+      "preferredDisplay": "Ascendant",
+      "category": "power_tier",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Bytost na mocenske urovni mimo bezne smrtelniky; nemusi automaticky byt buh.",
+      "gameUse": [
+        "tierModel",
+        "scenarioForce",
+        "codex"
+      ],
+      "doNotUseAs": [
+        "high level mortal",
+        "synonym for god"
+      ],
+      "related": [
+        "god",
+        "elder_god",
+        "scenario_force"
+      ]
+    },
+    {
+      "termId": "god",
+      "preferredDisplay": "God",
+      "category": "power_tier",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Buh nebo bozska sila; vztah k uctivani, Ascendantum a realmum je slozity.",
+      "gameUse": [
+        "scenarioPressure",
+        "worshipSystem",
+        "lateCodex"
+      ],
+      "doNotUseAs": [
+        "invincible stat block"
+      ],
+      "related": [
+        "ascendant",
+        "elder_god",
+        "worship"
+      ]
+    },
+    {
+      "termId": "elder_god",
+      "preferredDisplay": "Elder God",
+      "category": "power_tier",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Starsi bozska/metafyzicka vrstva. Pouzivat opatrne, casto se silnymi spoilery podle kontextu.",
+      "gameUse": [
+        "ancientPressure",
+        "lateCodex",
+        "scenarioOnly"
+      ],
+      "doNotUseAs": [
+        "ordinary boss category"
+      ],
+      "related": [
+        "god",
+        "ascendant",
+        "k_rul"
+      ]
+    },
+    {
+      "termId": "azath",
+      "preferredDisplay": "Azath",
+      "category": "place_metaphysics",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Dum/struktura/system schopny veznit mocne bytosti a fungovat jako portal ci rovnovazny mechanismus. Neni obycejna budova.",
+      "gameUse": [
+        "containment",
+        "portal",
+        "scenarioRule",
+        "lateMapSystem"
+      ],
+      "doNotUseAs": [
+        "generic haunted house"
+      ],
+      "related": [
+        "finnest",
+        "raest",
+        "tremorlor"
+      ]
+    },
+    {
+      "termId": "finnest",
+      "preferredDisplay": "Finnest",
+      "category": "item_metaphysics",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Mocensky/metafyzicky objekt ci uloziste spojene s velkou silou; konkretni vyznam se musi gateovat podle pribehu.",
+      "gameUse": [
+        "scenarioObjective",
+        "containmentItem",
+        "codex"
+      ],
+      "doNotUseAs": [
+        "generic key item"
+      ],
+      "related": [
+        "azath",
+        "raest"
+      ]
+    },
+    {
+      "termId": "bridgeburners",
+      "preferredDisplay": "Bridgeburners",
+      "category": "organization",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Legendarni, zdecimovana malazska jednotka/veteranske jadro. V prvni kampani mortalni covert jednotka, ne uz myticky pozdejsi stav.",
+      "gameUse": [
+        "partyIdentity",
+        "oldCampaignersPassive",
+        "dialogueRegister"
+      ],
+      "doNotUseAs": [
+        "territory conquest faction",
+        "generic heroic knights"
+      ],
+      "spoilerNotes": "Later ghost/ascendant implications are gated.",
+      "related": [
+        "onearms_host",
+        "whiskeyjack",
+        "fiddler"
+      ]
+    },
+    {
+      "termId": "onearms_host",
+      "preferredDisplay": "Onearm's Host",
+      "category": "organization",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Dujekova genabackanska malazska armada; Bridgeburners nejsou totez co cela host.",
+      "gameUse": [
+        "strategicContext",
+        "commandSource",
+        "campaignPressure"
+      ],
+      "doNotUseAs": [
+        "synonym for Bridgeburners"
+      ],
+      "related": [
+        "bridgeburners",
+        "dujek_onearm"
+      ]
+    },
+    {
+      "termId": "claw",
+      "preferredDisplay": "Claw",
+      "category": "organization",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Laseenina/imperialni tajna policie, spioni a vrazi. Ne kazdy vrah je Claw.",
+      "gameUse": [
+        "covertEnemy",
+        "assassinAI",
+        "imperialThreat"
+      ],
+      "doNotUseAs": [
+        "public regiment",
+        "all assassins everywhere"
+      ],
+      "spoilerNotes": "Full identity may require storyBeatGate in missions.",
+      "related": [
+        "talon",
+        "kalam_mekhar",
+        "malazan_claw_cell"
+      ]
+    },
+    {
+      "termId": "talon",
+      "preferredDisplay": "Talon",
+      "category": "organization",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "dhg",
+      "czExplanation": "Danceruv starsi covert system; historicky a politicky odlisny od Claw.",
+      "gameUse": [
+        "laterCovertLore",
+        "hiddenProtection",
+        "spoilerGatedFaction"
+      ],
+      "doNotUseAs": [
+        "Claw reskin",
+        "public guild"
+      ],
+      "related": [
+        "claw",
+        "dancer",
+        "cotillion"
+      ]
+    },
+    {
+      "termId": "torrud_cabal",
+      "preferredDisplay": "T'orrud Cabal",
+      "category": "organization",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Skryta magicka moc Darujhistanu, odlisna od verejne rady. Baruk je dulezity, ale ne jediny prvek.",
+      "gameUse": [
+        "hiddenCityPower",
+        "wardSystem",
+        "questGate"
+      ],
+      "doNotUseAs": [
+        "public mage guild",
+        "shopkeeper faction"
+      ],
+      "related": [
+        "baruk",
+        "darujhistan",
+        "cabal_ward"
+      ]
+    },
+    {
+      "termId": "assassins_guild",
+      "preferredDisplay": "Assassins' Guild",
+      "category": "organization",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Darujhistanska moc vrahu a kontraktu; neni to Claw a Vorcan neni obycejny boss.",
+      "gameUse": [
+        "urbanAmbusherAI",
+        "contractSystem",
+        "roofRoutes"
+      ],
+      "doNotUseAs": [
+        "low-level rogue guild only"
+      ],
+      "related": [
+        "vorcan",
+        "rallick_nom",
+        "darujhistan_guild_assassin"
+      ]
+    },
+    {
+      "termId": "eel_network",
+      "preferredDisplay": "Eel / Phoenix Inn Network",
+      "category": "organization",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Skryta informacni a spolecenska sit kolem Darujhistanu; nesmi se tvarit jako formalni gildovni frakce.",
+      "gameUse": [
+        "rumorWeb",
+        "messageDrop",
+        "socialHub"
+      ],
+      "doNotUseAs": [
+        "uniformed faction",
+        "rest-only inn UI"
+      ],
+      "spoilerNotes": "Eel identity and exact network functions need careful story gating.",
+      "related": [
+        "kruppe",
+        "phoenix_inn",
+        "circle_breaker"
+      ]
+    },
+    {
+      "termId": "moranth",
+      "preferredDisplay": "Moranth",
+      "category": "people_faction",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Tajemna spojenecka/odlisna kultura spjata s munitions a barevnymi skupinami; nemluvi jako bezni Malazani.",
+      "gameUse": [
+        "munitionOrigin",
+        "alliedMystery",
+        "languageRegister"
+      ],
+      "doNotUseAs": [
+        "cosmetic bomb brand",
+        "generic goblin/engineer faction"
+      ],
+      "related": [
+        "moranth_munitions",
+        "moranth_language"
+      ]
+    },
+    {
+      "termId": "moranth_munitions",
+      "preferredDisplay": "Moranth Munitions",
+      "category": "item_weapon_family",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Nebezpecna alchymicka/vybusna munice spojena s Moranth a malazskymi sappery. Neni to kouzlo ani nekonecna munice.",
+      "gameUse": [
+        "sapperItems",
+        "blastRadius",
+        "terrainDamage",
+        "friendlyFire"
+      ],
+      "doNotUseAs": [
+        "infinite grenade resource",
+        "spell damage type"
+      ],
+      "related": [
+        "cusser",
+        "sharper",
+        "cracker",
+        "burner",
+        "flamer",
+        "smoker",
+        "sparker",
+        "grenado",
+        "redbolt",
+        "warren_draw"
+      ]
+    },
+    {
+      "termId": "cusser",
+      "preferredDisplay": "Cusser",
+      "category": "munition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Tezka, velmi niciva Moranth munice. Ve hre vzacna a s velkym rizikem friendly fire.",
+      "gameUse": [
+        "heavyBlast",
+        "breach",
+        "antiMonster",
+        "rareSapperResource"
+      ],
+      "doNotUseAs": [
+        "common grenade"
+      ],
+      "related": [
+        "moranth_munitions",
+        "warren_draw"
+      ]
+    },
+    {
+      "termId": "sharper",
+      "preferredDisplay": "Sharper",
+      "category": "munition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "dhg",
+      "prototypeVisibleFromBook": "gotm",
+      "czExplanation": "Protipechotni Moranth munice spojovana se strepinami a sapper praxi.",
+      "gameUse": [
+        "antiPersonnel",
+        "splashDamage",
+        "sapperThrow"
+      ],
+      "doNotUseAs": [
+        "fire bomb",
+        "stun grenade by default"
+      ],
+      "related": [
+        "moranth_munitions",
+        "fiddler"
+      ]
+    },
+    {
+      "termId": "cracker",
+      "preferredDisplay": "Cracker",
+      "category": "munition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "bh",
+      "czExplanation": "Demolicni/breaching munice; ne obecny stun efekt.",
+      "gameUse": [
+        "breach",
+        "wallDamage",
+        "objectDestruction"
+      ],
+      "doNotUseAs": [
+        "generic stun grenade"
+      ],
+      "related": [
+        "moranth_munitions",
+        "breach"
+      ]
+    },
+    {
+      "termId": "burner",
+      "preferredDisplay": "Burner",
+      "category": "munition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "dhg",
+      "czExplanation": "Incendiary Moranth munice. Presny rozdil proti Flamer vyzaduje audit.",
+      "gameUse": [
+        "fireAreaDenial",
+        "burningTile",
+        "otataralHeatRisk"
+      ],
+      "doNotUseAs": [
+        "generic magic fire spell"
+      ],
+      "related": [
+        "flamer",
+        "moranth_munitions",
+        "otataral"
+      ]
+    },
+    {
+      "termId": "flamer",
+      "preferredDisplay": "Flamer",
+      "category": "munition",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Incendiary munice zminovana v sapper kontextu; vztah k Burner se musi rozlisit auditem.",
+      "gameUse": [
+        "incendiaryVariant",
+        "auditBeforeFinalStats"
+      ],
+      "doNotUseAs": [
+        "fully locked separate item before audit"
+      ],
+      "related": [
+        "burner",
+        "moranth_munitions"
+      ]
+    },
+    {
+      "termId": "smoker",
+      "preferredDisplay": "Smoker",
+      "category": "munition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "bh",
+      "czExplanation": "Munice/sapper prvek pro kour nebo kryt; presne mechaniky jeste auditovat.",
+      "gameUse": [
+        "smoke",
+        "lineOfSightBlock",
+        "escape"
+      ],
+      "doNotUseAs": [
+        "poison cloud by default"
+      ],
+      "related": [
+        "moranth_munitions",
+        "smoke"
+      ]
+    },
+    {
+      "termId": "sparker",
+      "preferredDisplay": "Sparker",
+      "category": "munition_tool",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Termin se vyskytuje ve vice kontextech; muze byt municni soucast nebo zapalovaci nastroj podle sceny.",
+      "gameUse": [
+        "ignitionTool",
+        "auditBeforeUse"
+      ],
+      "doNotUseAs": [
+        "locked damage munition before audit"
+      ],
+      "related": [
+        "moranth_munitions",
+        "plant_charge"
+      ]
+    },
+    {
+      "termId": "grenado",
+      "preferredDisplay": "Grenado",
+      "category": "munition_form",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "bh",
+      "czExplanation": "Granatova forma/nosic; nemusi byt samostatny efektovy typ, payload muze byt sharper/burner/cusser apod.",
+      "gameUse": [
+        "carrierForm",
+        "thrownMunition"
+      ],
+      "doNotUseAs": [
+        "separate damage family without payload"
+      ],
+      "related": [
+        "sharper",
+        "burner",
+        "cusser"
+      ]
+    },
+    {
+      "termId": "redbolt",
+      "preferredDisplay": "Redbolt",
+      "category": "munition_ammunition",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "tcg",
+      "czExplanation": "Pozdni specialni munice/bolt spojeny s Moranth zasobami. Neni to energeticky projektil ani kouzlo; pred TCG skryvat.",
+      "gameUse": [
+        "lateSpecialAmmunition",
+        "antiArmor",
+        "bookGatedTooltip"
+      ],
+      "doNotUseAs": [
+        "energy projectile",
+        "early campaign ammunition",
+        "generic fire arrow"
+      ],
+      "related": [
+        "moranth_munitions",
+        "munition_quarrel",
+        "tcg_gate"
+      ]
+    },
+    {
+      "termId": "otataral",
+      "preferredDisplay": "Otataral",
+      "category": "material_magic_counter",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Material spojeny s potlacenim nebo narusenim magie/Warrenu; velmi dulezity proti magum.",
+      "gameUse": [
+        "antiMagic",
+        "mageCounter",
+        "hazard",
+        "itemMaterial"
+      ],
+      "doNotUseAs": [
+        "ordinary orange metal",
+        "simple magic resistance percentage"
+      ],
+      "related": [
+        "warren",
+        "otataral_sword",
+        "mage"
+      ]
+    },
+    {
+      "termId": "shaved_knuckle_in_the_hole",
+      "preferredDisplay": "Shaved Knuckle in the Hole",
+      "category": "phrase_mechanic",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Fraze pro skrytou rezervu, posledni pojistku nebo tajny proti-tah. Ve hre idealni jako contingency/reaction mechanika.",
+      "gameUse": [
+        "reserveAction",
+        "delayedInterrupt",
+        "hiddenBackup"
+      ],
+      "doNotUseAs": [
+        "normal attack",
+        "generic luck buff"
+      ],
+      "related": [
+        "whiskeyjack",
+        "quick_ben",
+        "kalam_mekhar"
+      ]
+    },
+    {
+      "termId": "mission_era",
+      "preferredDisplay": "missionEra",
+      "category": "game_schema",
+      "canonStatus": "game-only",
+      "safeVisibleFromBook": "none",
+      "czExplanation": "Datove pole urcujici, v jake knizni/casove ere se mise odehrava. Oddelene od toho, kolik knih hrac cetl.",
+      "gameUse": [
+        "spoilerSystem",
+        "contentValidation",
+        "characterStateSelection"
+      ],
+      "doNotUseAs": [
+        "reader spoiler setting"
+      ],
+      "related": [
+        "reader_spoiler_setting",
+        "visible_from_book",
+        "story_beat_gate"
+      ]
+    },
+    {
+      "termId": "visible_from_book",
+      "preferredDisplay": "visibleFromBook",
+      "category": "game_schema",
+      "canonStatus": "game-only",
+      "safeVisibleFromBook": "none",
+      "czExplanation": "Datove pole rikajici, od ktere prectene knihy se smi zobrazit konkretni informace.",
+      "gameUse": [
+        "spoilerGate",
+        "tooltipFiltering",
+        "codexFiltering"
+      ],
+      "doNotUseAs": [
+        "proof that event happens in that book"
+      ],
+      "related": [
+        "safe_visible_from_book",
+        "reader_spoiler_setting"
+      ]
+    },
+    {
+      "termId": "story_beat_gate",
+      "preferredDisplay": "storyBeatGate",
+      "category": "game_schema",
+      "canonStatus": "game-only",
+      "safeVisibleFromBook": "none",
+      "czExplanation": "Datove pole pro spoiler uvnitr teze knihy: i kdyz hrac oznacil knihu jako prectenou, mise nemusi byt pribehem tak daleko.",
+      "gameUse": [
+        "campaignProgressGate",
+        "intraBookSpoilerProtection"
+      ],
+      "doNotUseAs": [
+        "replacement for visibleFromBook"
+      ],
+      "related": [
+        "mission_era",
+        "visible_from_book"
+      ]
+    },
+    {
+      "termId": "darujhistan",
+      "preferredDisplay": "Darujhistan",
+      "category": "place",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Velke genabackanske mesto se zjevnou politikou a skrytymi mocemi. Prototyp ho nesmi zredukovat na bitevni arenu.",
+      "gameUse": [
+        "firstPrototypeCity",
+        "urbanStealth",
+        "socialHub",
+        "factionLayer"
+      ],
+      "doNotUseAs": [
+        "generic medieval town",
+        "territory conquest board"
+      ],
+      "related": [
+        "torrud_cabal",
+        "assassins_guild",
+        "eel_network",
+        "k_ruls_temple"
+      ]
+    },
+    {
+      "termId": "k_ruls_temple",
+      "preferredDisplay": "K'rul's Temple",
+      "category": "place",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Stary darujhistansky chram/spojeni se starsi mocenskou vrstvou. Pozdejsi stav jako bar musi byt era-gated.",
+      "gameUse": [
+        "oldTempleMap",
+        "hiddenPower",
+        "warrenPressure"
+      ],
+      "doNotUseAs": [
+        "ordinary tavern in gotm unless era-audited"
+      ],
+      "related": [
+        "k_rul",
+        "darujhistan",
+        "elder_god"
+      ]
+    },
+    {
+      "termId": "moons_spawn",
+      "preferredDisplay": "Moon's Spawn",
+      "category": "place_scenario_force",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "czExplanation": "Rakeova letici hora/pevnost; scenario tlak nad Genabackis, ne bezna lokace pro prvni mapu.",
+      "gameUse": [
+        "scenarioPressure",
+        "backgroundThreat",
+        "lateMap"
+      ],
+      "doNotUseAs": [
+        "ordinary dungeon"
+      ],
+      "related": [
+        "anomander_rake",
+        "tiste_andii"
+      ]
+    },
+    {
+      "termId": "scenario_force",
+      "preferredDisplay": "Scenario Force",
+      "category": "game_design",
+      "canonStatus": "game-only",
+      "safeVisibleFromBook": "none",
+      "czExplanation": "Herni oznaceni pro bytosti/udalosti, ktere meni pravidla mise misto toho, aby mely jen vyssi HP.",
+      "gameUse": [
+        "rake",
+        "raest",
+        "azath",
+        "moonSpawn"
+      ],
+      "doNotUseAs": [
+        "normal enemy tier"
+      ],
+      "related": [
+        "ascendant",
+        "god",
+        "raest"
+      ]
+    }
+  ],
+  "validationRules": [
+    {
+      "ruleId": "term_missing_display",
+      "severity": "error",
+      "description": "Every term must define preferredDisplay."
+    },
+    {
+      "ruleId": "canon_term_missing_visibility",
+      "severity": "error",
+      "description": "Every canon or supported term must define safeVisibleFromBook."
+    },
+    {
+      "ruleId": "game_only_term_used_as_canon",
+      "severity": "error",
+      "description": "Terms marked game-only must not be cited as book facts."
+    },
+    {
+      "ruleId": "needs_audit_used_in_ui_without_flag",
+      "severity": "warning",
+      "description": "Terms marked needs-audit must show an internal audit flag before final UI."
+    },
+    {
+      "ruleId": "translation_locked_without_audit",
+      "severity": "warning",
+      "description": "Do not finalize Czech translations for protected Malazan terms until official translation audit."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add missing character names and demonyms after focused source audits.",
+    "Create dialogue_style_guide_bible.md using this glossary.",
+    "Create UI term filters so player-facing text uses preferredDisplay and spoiler gates.",
+    "Replace ad hoc spell/item labels in seed files with termId references where useful."
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schemaId": "malazan_mundane_utility_kit_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Turn ordinary book-supported tools into grounded tactical RPG mechanics without making them magical, weightless or universally available.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/item_canon_bible.md",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_weapon_maintenance_whetstone_oilcloth_dhg_moi",
+      "claim_satchel_container_military_sapper_surgical_gotm_bh",
+      "claim_rope_hooks_military_climbing_moi_bh",
+      "claim_lantern_hooded_light_risk_bh",
+      "claim_surgical_satchel_instruments_bh"
+    ],
+    "quotePolicy": "Paraphrase evidence only; keep page/search anchors short."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "mundane_tools_are_not_magic",
+      "bookLore": "Whetstones, oilcloth, satchels, ropes, hooks, lanterns and surgical tools are practical objects shown in concrete scenes.",
+      "gameAdaptation": "Use them to unlock preparation, traversal, light, carry and stabilization rules, but never as spell-like cooldowns."
+    },
+    {
+      "ruleId": "containers_carry_risk",
+      "bookLore": "Satchels may hold ordinary supply gear, sapper munitions or specialist instruments depending on context.",
+      "gameAdaptation": "Inventory slots need weight, noise, heat, breakage or inspection risk when carrying dangerous kit."
+    },
+    {
+      "ruleId": "light_reveals_both_ways",
+      "bookLore": "Lanterns create useful light, but in tactical scenes they also mark positions and create hazards.",
+      "gameAdaptation": "Reveal-shadow actions must also increase detection, smoke, fuel use or ignition risk."
+    },
+    {
+      "ruleId": "medicine_is_not_full_heal",
+      "bookLore": "Surgical instruments imply procedure, expertise and danger rather than instant combat restoration.",
+      "gameAdaptation": "Field surgery can stabilize, examine or reduce deterioration; Denul or other healing systems remain separate."
+    }
+  ],
+  "utilityFamilies": [
+    {
+      "familyId": "weapon_maintenance_kit",
+      "bookLore": {
+        "canonSummary": "Oiled whetstones and oilcloth support ordinary care of blades and crossbow gear.",
+        "doNotContradict": [
+          "Do not make maintenance instant magic.",
+          "Do not make all weapons self-repairing.",
+          "Do not imply every character carries the same kit."
+        ],
+        "evidenceClaimIds": ["claim_weapon_maintenance_whetstone_oilcloth_dhg_moi"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["camp_maintenance", "crossbow_weather_protection", "edge_preparation"],
+        "uiPolicy": "Show as a camp/preparation icon or inventory tool, not a combat spell.",
+        "riskModel": ["time_cost", "noise_if_rushed", "limited_field_use"]
+      }
+    },
+    {
+      "familyId": "container_satchel_kit",
+      "bookLore": {
+        "canonSummary": "Satchels and pouches appear as standard supply, sapper and specialist containers.",
+        "doNotContradict": [
+          "Do not make satchels weightless storage.",
+          "Do not hide munitions without risk.",
+          "Do not collapse surgical, sapper and supply containers into one icon in final UI."
+        ],
+        "evidenceClaimIds": ["claim_satchel_container_military_sapper_surgical_gotm_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["quick_slots", "munition_carry_risk", "specialist_tool_access"],
+        "uiPolicy": "Use container subtypes and risk badges for dangerous contents.",
+        "riskModel": ["weight", "inspection", "heat_or_breakage"]
+      }
+    },
+    {
+      "familyId": "rope_hooks_traversal_kit",
+      "bookLore": {
+        "canonSummary": "Ropes and hooks support tactical climbing and dangerous crossings after setup.",
+        "doNotContradict": [
+          "Do not make rope a teleport.",
+          "Do not allow climbing without anchor or setup.",
+          "Do not ignore carried weight and gear recovery."
+        ],
+        "evidenceClaimIds": ["claim_rope_hooks_military_climbing_moi_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["climb_wall", "cross_gap", "anchor_route"],
+        "uiPolicy": "Show anchor points, setup turns and recovery state.",
+        "riskModel": ["fall_risk", "noise", "gear_weight"]
+      }
+    },
+    {
+      "familyId": "lantern_light_kit",
+      "bookLore": {
+        "canonSummary": "Lanterns and hooded lanterns create controlled light but also tactical exposure and fire risk.",
+        "doNotContradict": [
+          "Do not make light free stealth vision.",
+          "Do not ignore smoke, fuel or ignition risk.",
+          "Do not make hooded lanterns modern flashlights."
+        ],
+        "evidenceClaimIds": ["claim_lantern_hooded_light_risk_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["reveal_shadow", "signal_position", "ignite_or_expose"],
+        "uiPolicy": "Display light cone, detection ring and fuel or hazard state together.",
+        "riskModel": ["detected_by_enemy", "fuel_cost", "fire_hazard"]
+      }
+    },
+    {
+      "familyId": "field_surgery_kit",
+      "bookLore": {
+        "canonSummary": "Surgical instruments carried in a satchel support specialist procedures and risk-aware examination.",
+        "doNotContradict": [
+          "Do not make surgery a full heal.",
+          "Do not replace Denul healing with a generic medkit.",
+          "Do not let untrained characters perform specialist procedures without risk."
+        ],
+        "evidenceClaimIds": ["claim_surgical_satchel_instruments_bh"]
+      },
+      "gameAdaptation": {
+        "primaryUses": ["stabilize_bleeding", "extract_foreign_body", "diagnose_dangerous_wound"],
+        "uiPolicy": "Show as a risky action with skill requirement, time cost and wound-state consequence.",
+        "riskModel": ["infection_risk", "procedure_time", "requires_skill"]
+      }
+    }
+  ],
+  "utilityObjects": [
+    {
+      "objectId": "whetstone_oilcloth_care",
+      "itemId": "whetstone_oilcloth_kit",
+      "familyId": "weapon_maintenance_kit",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_weapon_maintenance_whetstone_oilcloth_dhg_moi"],
+      "bookLore": {
+        "canonSummary": "Whetstone and oilcloth support practical weapon and crossbow care in travel/camp contexts.",
+        "visualBasis": "Small stone, dark oilcloth wrap, simple cord or leather tie.",
+        "unknowns": ["Exact kit bundle is a game abstraction combining several mundane maintenance references."]
+      },
+      "gameAdaptation": {
+        "role": "maintenance and preparation tool",
+        "allowedMechanics": ["restore_minor_durability", "protect_crossbow_from_weather", "camp_preparation_bonus"],
+        "blockedMechanics": ["instant_repair", "universal_toolkit", "combat_spell_repair"],
+        "defaultVisibility": "visible from DHG maintenance contexts"
+      }
+    },
+    {
+      "objectId": "satchel_pouch_container",
+      "itemId": "pouch_satchel_hidden_compartment",
+      "familyId": "container_satchel_kit",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_satchel_container_military_sapper_surgical_gotm_bh"],
+      "bookLore": {
+        "canonSummary": "Satchels and pouches are practical containers whose contents and risks depend on role and scene.",
+        "visualBasis": "Plain leather or military supply satchel; no magical bag visual by default.",
+        "unknowns": ["Hidden compartments remain a gameplay abstraction until a narrower scene audit supports exact forms."]
+      },
+      "gameAdaptation": {
+        "role": "inventory and dangerous-kit container",
+        "allowedMechanics": ["quick_slot_capacity", "munition_carry_risk", "specialist_tool_container"],
+        "blockedMechanics": ["weightless_inventory", "hidden_munition_any_container", "universal_toolkit"],
+        "defaultVisibility": "visible from GotM supply satchel contexts"
+      }
+    },
+    {
+      "objectId": "rope_hooks_route_tool",
+      "itemId": "rope_hooks_climbing_gear",
+      "familyId": "rope_hooks_traversal_kit",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": ["claim_rope_hooks_military_climbing_moi_bh"],
+      "bookLore": {
+        "canonSummary": "Rope and hooks enable tactical climbs and crossings after setup, anchoring and carrying effort.",
+        "visualBasis": "Coiled rope with iron hook or grapnel, shown as carried gear.",
+        "unknowns": ["Exact Darujhistan prototype climbing kit needs a city-rooftop audit."]
+      },
+      "gameAdaptation": {
+        "role": "terrain traversal tool",
+        "allowedMechanics": ["setup_climb_route", "cross_gap_with_anchor", "recover_rope"],
+        "blockedMechanics": ["free_climb", "teleport_rope", "weightless_inventory"],
+        "defaultVisibility": "visible from MOI military climbing contexts"
+      }
+    },
+    {
+      "objectId": "hooded_lantern_light_tool",
+      "itemId": "lantern_hooded_lamp_fire_kit",
+      "familyId": "lantern_light_kit",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_lantern_hooded_light_risk_bh"],
+      "bookLore": {
+        "canonSummary": "Lanterns can focus or lower light and create tactical visibility, but fire and exposure remain risks.",
+        "visualBasis": "Small hooded or shuttered lantern with low amber light; no modern beam.",
+        "unknowns": ["Earlier-book lantern handling should be searched before GotM/DHG mission use."]
+      },
+      "gameAdaptation": {
+        "role": "light and risk tool",
+        "allowedMechanics": ["reveal_shadow_tiles", "signal_position", "ignite_nearby_hazard"],
+        "blockedMechanics": ["stealth_without_light_cost", "free_reveal_button", "modern_flashlight_visual"],
+        "defaultVisibility": "visible from BH lantern contexts"
+      }
+    },
+    {
+      "objectId": "surgical_satchel_kit",
+      "itemId": "field_surgery_kit",
+      "familyId": "field_surgery_kit",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": ["claim_surgical_satchel_instruments_bh"],
+      "bookLore": {
+        "canonSummary": "A surgical satchel and instruments support specialist procedures, not generic battlefield healing.",
+        "visualBasis": "Leather satchel, small polished metal tools, tongs or wrapped instruments.",
+        "unknowns": ["Army field-surgery norms and healer kit contents need a separate medicine audit."]
+      },
+      "gameAdaptation": {
+        "role": "wound stabilization and specialist procedure kit",
+        "allowedMechanics": ["stabilize_bleeding", "slow_wound_deterioration", "extract_foreign_body"],
+        "blockedMechanics": ["field_surgery_full_heal", "generic_medkit", "denul_replacement"],
+        "defaultVisibility": "visible from BH surgical satchel contexts"
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "tooltips_separate_evidence_and_mechanics",
+      "bookLore": "A book tooltip names the scene-supported object and its context.",
+      "gameAdaptation": "A mechanic tooltip names added rules such as setup turns, fuel, detection, weight or skill checks."
+    },
+    {
+      "ruleId": "level_editor_needs_anchor_points",
+      "bookLore": "Rope and lantern use depends on physical situation.",
+      "gameAdaptation": "Level objects need anchor points, light blockers, fuel hazards and carry constraints before final implementation."
+    },
+    {
+      "ruleId": "dangerous_contents_are_visible_to_rules",
+      "bookLore": "Sapper and surgical satchels are different specialist containers.",
+      "gameAdaptation": "The inventory system must tag dangerous contents instead of hiding risk inside generic pouch capacity."
+    }
+  ],
+  "auditBacklog": [
+    "Search GotM/DHG for lantern and rope contexts before enabling them in first-book Darujhistan missions.",
+    "Split ordinary pouch, sapper satchel, supply satchel and surgical satchel into visual subtypes after scene audit.",
+    "Build a medicine-specific tool model that separates mundane surgery, Denul, High Denul and camp care.",
+    "Audit badges, seals, tokens and unit marks before revealing `seal_token_badge_unit_mark`."
+  ]
+}

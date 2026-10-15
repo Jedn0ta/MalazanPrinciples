@@ -1,0 +1,216 @@
+{
+  "schemaId": "malazan_azath_house_system_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused Azath House system model separating containment, gates, named Houses, guardians, house death/residue and map/portal implications from ordinary prisons, death routes, loot chests or fast-travel hubs.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/non_normal_death_entity_state_model_seed.json",
+      "work/malazan_design/death_afterlife_state_model_seed.json",
+      "work/malazan_design/places_geography_canon_bible.md",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_azath_containment_not_death_route_gotm_bh",
+      "claim_azath_named_houses_gate_network_dhg_bh",
+      "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+    ],
+    "nonNormalFamilyId": "azath_containment",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "azath_is_not_death",
+      "bookLore": "Azath can contain powers and entities, but it is not Hood's Gate or ordinary death passage.",
+      "gameAdaptation": "Azath outcomes use containment, lock, gate or scenario-resolution states, not corpse/resurrection states."
+    },
+    {
+      "ruleId": "azath_is_not_ordinary_prison",
+      "bookLore": "Azath Houses are power systems with grounds, guardians, gates, portals and containment beyond mundane imprisonment.",
+      "gameAdaptation": "Do not use normal lockpicking, prison keys or jail-break UI for Azath."
+    },
+    {
+      "ruleId": "named_houses_differ",
+      "bookLore": "Darujhistan's Finnest House, Tremorlor and Deadhouse share Azath nature but appear in different story and geography contexts.",
+      "gameAdaptation": "Each House needs its own map object, gate logic and spoiler gate."
+    },
+    {
+      "ruleId": "azath_gate_is_not_fast_travel",
+      "bookLore": "Azath-linked gates and paths are dangerous, rare and story-bound.",
+      "gameAdaptation": "Block open-world fast travel, menu teleport and reliable escape-button behavior."
+    }
+  ],
+  "azathSystemLayers": [
+    {
+      "layerId": "containment_and_power_check",
+      "displayName": "Containment And Power Check",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_azath_containment_not_death_route_gotm_bh",
+        "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Azath can take or contain dangerous powers such as the Finnest and threaten powerful shapeshifters or Ascendant-scale forces.",
+        "visibleFacts": ["containment", "power-checking", "grounds/House agency"],
+        "hiddenFacts": ["full portal network", "Kellanved/Dancer mapping", "House death residue"],
+        "doNotContradict": ["Do not model as normal damage.", "Do not model as ordinary jail."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["scenario_resolution", "boss_lock", "map_hazard", "objective_gate"],
+        "blockedSurface": ["kill_xp_reward", "lockpick_prison", "portable_banish_button"],
+        "uiPolicy": "Show as scenario containment and power lock, not a prison cell."
+      }
+    },
+    {
+      "layerId": "gate_and_network_logic",
+      "displayName": "Gate And Network Logic",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_azath_named_houses_gate_network_dhg_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "DHG/BH connect named Azath Houses to gates, wider network knowledge and difficult route planning.",
+        "visibleFacts": ["Tremorlor gate plan", "Deadhouse relation", "named Houses share Azath nature"],
+        "hiddenFacts": ["full map of every House", "Shadowthrone/Kellanved mastery details", "late dead/left Houses"],
+        "doNotContradict": ["Do not make a stable player fast-travel menu.", "Do not expose BH mapping in DHG first-read UI."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["story_gate", "dangerous_route", "mission_exit_if_unlocked"],
+        "blockedSurface": ["fast_travel_hub", "safe_escape_button", "map_anywhere_teleport"],
+        "uiPolicy": "Show as rare story gate with uncertainty and risk."
+      }
+    },
+    {
+      "layerId": "dead_or_damaged_house_residue",
+      "displayName": "Dead Or Damaged House Residue",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_azath_containment_not_death_route_gotm_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "BH supports the death of an Azath House releasing forces, energies and residue beyond normal prisoners.",
+        "visibleFacts": ["House death has residue", "released forces may include more than denizens", "control can fail"],
+        "hiddenFacts": ["specific dead/left House consequences by later book", "Letheras and other later local details"],
+        "doNotContradict": ["Do not treat dead House as empty ruin.", "Do not use generic dungeon-collapse rules."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["late_hazard_state", "residue_pressure", "release_event"],
+        "blockedSurface": ["empty_ruin_loot", "standard_collapse", "ordinary_prison_break"],
+        "uiPolicy": "Use late book-gated residue and containment-failure language."
+      }
+    }
+  ],
+  "azathHouseProfiles": [
+    {
+      "houseId": "darujhistan_finnest_house",
+      "displayName": "Darujhistan Finnest House",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm",
+        "claim_azath_containment_not_death_route_gotm_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "The Darujhistan Azath/Finnest House arises in relation to Raest's Finnest and resolves a threat through Azath containment.",
+        "roleTags": ["containment", "finnest", "darujhistan", "scenario_resolution"],
+        "notSameAs": ["ordinary_house", "loot_chest", "Hood_gate"],
+        "unknowns": ["Exact later residence/Finnest House context needs TTH/BH follow-up."]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["boss_resolution_gate", "map_objective", "codex_entry"],
+        "blockedUses": ["enterable_loot_dungeon_by_default", "kill_raest_with_hp_only", "portable_finnest_storage"],
+        "uiPolicy": "Show as Azath/Finnest containment site, not ordinary building."
+      }
+    },
+    {
+      "houseId": "tremorlor",
+      "displayName": "Tremorlor",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_azath_named_houses_gate_network_dhg_bh",
+        "claim_azath_containment_not_death_route_gotm_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Tremorlor is a fabled Azath House in Raraku tied to the Path of Hands, shapeshifter convergence, gate logic and Icarium/Mappo stakes.",
+        "roleTags": ["gate", "containment", "path_of_hands", "raraku", "shapeshifters"],
+        "notSameAs": ["safe_rest_stop", "fast_travel_hub", "ordinary_desert_ruin"],
+        "unknowns": ["Full Tremorlor sequence needs a DHG scene-level route and chamber audit."]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["dangerous_story_gate", "convergence_objective", "containment_hazard"],
+        "blockedUses": ["safe_escape_button", "menu_fast_travel", "reliable_map_portal"],
+        "uiPolicy": "Show as dangerous Azath objective with containment and gate stakes."
+      }
+    },
+    {
+      "houseId": "malaz_city_deadhouse",
+      "displayName": "Malaz City Deadhouse",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_azath_named_houses_gate_network_dhg_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Deadhouse is a Malaz City Azath House linked to gate planning, Kellanved/Dancer history and later Malaz City danger.",
+        "roleTags": ["deadhouse", "malaz_city", "gate_destination", "shadowthrone_history"],
+        "notSameAs": ["ordinary_safehouse", "tavern", "fast_travel_spawn"],
+        "unknowns": ["Kalam/BH Deadhouse sequence and guardian handling need later focused audit."]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["story_destination", "late_escape_route_if_gated", "dangerous_landmark"],
+        "blockedUses": ["safe_spawn_point", "ordinary_hideout", "click_to_return_home"],
+        "uiPolicy": "Show as dangerous Azath House, not a safe hub."
+      }
+    }
+  ],
+  "guardianAndGroundRules": [
+    {
+      "ruleId": "grounds_can_act",
+      "bookLore": "Azath grounds can take or threaten powers before ordinary entry.",
+      "gameAdaptation": "Model grounds as active hazard/containment area, not decorative yard."
+    },
+    {
+      "ruleId": "guardian_context_required",
+      "bookLore": "Some Houses have guardians or guardian-like roles, but each requires local evidence.",
+      "gameAdaptation": "Do not spawn generic Azath guardians without House-specific audit."
+    },
+    {
+      "ruleId": "house_agency_is_not_npc_dialogue",
+      "bookLore": "Azath presence or agency is sensed or inferred through containment/gate behavior.",
+      "gameAdaptation": "Avoid turning the House into a quest-giver unless a scene specifically supports it."
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_non_normal_family",
+      "requiresFamilyId": "azath_containment",
+      "bookLore": "Azath belongs to the non-normal entity-state model as containment, not death.",
+      "gameAdaptation": "All Azath effects must use containment/gate/residue families before UI labels render."
+    },
+    {
+      "ruleId": "connect_to_place_bible",
+      "requiresPlaceFiles": ["places_geography_canon_bible.md"],
+      "bookLore": "Each Azath House is also a place with local geography and history.",
+      "gameAdaptation": "Level/mission maps must use the correct House profile rather than one generic Azath prefab."
+    },
+    {
+      "ruleId": "connect_to_spoiler_spine",
+      "requiresVisibleFromBook": "bh",
+      "bookLore": "Azath mapping, failure and death/residue knowledge expands in later books.",
+      "gameAdaptation": "Hide BH mapping/residue layers before BH."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit full Tremorlor sequence in DHG before final gate mechanics.",
+    "Scene-audit Deadhouse/Kalam/BH guardian context before Malaz City mission use.",
+    "Scene-audit Darujhistan Finnest House later residence/context before TTH Darujhistan UI.",
+    "Add dead/left Azath House local models for later books after place audits.",
+    "Add visual locks for Azath: living/rooted/House/grounds containment, not dungeon chest or teleport portal."
+  ]
+}

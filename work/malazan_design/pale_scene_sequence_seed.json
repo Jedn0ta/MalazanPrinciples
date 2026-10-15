@@ -1,0 +1,617 @@
+{
+  "contentId": "malazan_pale_scene_sequence_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Scene-order audit for the Pale sequence in Gardens of the Moon, separating book reading order from event chronology and providing storyBeatGate ids for UI/state gating.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "canon_evidence_index_seed.json",
+      "book_event_timeline_seed.json",
+      "character_state_registry_seed.json",
+      "codex_runtime_surface_seed.json",
+      "work/malazan_corpus/gotm_pages.jsonl"
+    ],
+    "rule": "This file orders and gates already-evidenced Pale scenes. It does not replace canon evidence claims and does not quote long book passages.",
+    "copyrightNote": "Scene notes are paraphrased summaries tied to page/evidence refs."
+  },
+  "bookId": "gotm",
+  "timelineEventId": "event_gotm_pale_fall",
+  "auditStatus": "corpus-sampled",
+  "sequenceRules": [
+    "bookSceneOrder follows the order a reader encounters the scenes in GotM.",
+    "eventChronologyOrder follows in-world chronology.",
+    "A storyBeatGate is safe for UI only after the scene represented by that gate has been reached in active play.",
+    "Later-book explanations remain outside this GotM scene sequence unless explicitly marked futureRevealVisibleFromBook."
+  ],
+  "chapterBoundaryAudit": {
+    "status": "corpus-sampled",
+    "rule": "Chapter windows are extracted from visible CHAPTER markers in gotm_pages.jsonl. They are page-window bounds for validation, not precise paragraph offsets.",
+    "chapterWindows": [
+      {
+        "chapterId": "gotm_chapter_02",
+        "chapterNumber": 2,
+        "pageStart": 50,
+        "pageEnd": 91,
+        "role": "Primary Pale chapter. Contains the post-battle aftermath and the embedded return to the command council and assault."
+      },
+      {
+        "chapterId": "gotm_chapter_03",
+        "chapterNumber": 3,
+        "pageStart": 92,
+        "pageEnd": 124,
+        "role": "Immediate aftermath follow-up for Bellurdan, Nightchill mourning and Tattersail/Tayschrenn pressure."
+      },
+      {
+        "chapterId": "gotm_chapter_04",
+        "chapterNumber": 4,
+        "pageStart": 125,
+        "pageEnd": 168,
+        "role": "Bridgeburner/Tattersail follow-up, including Hairlock puppet instability and Chaos risk context."
+      },
+      {
+        "chapterId": "gotm_chapter_10",
+        "chapterNumber": 10,
+        "pageStart": 319,
+        "pageEnd": 345,
+        "role": "Tattersail/Bellurdan/T'lan Imass deadening-field consequence window."
+      },
+      {
+        "chapterId": "gotm_chapter_16",
+        "chapterNumber": 16,
+        "pageStart": 480,
+        "pageEnd": 504,
+        "role": "Later GotM reflection implying Tattersail's altered state beyond ordinary death."
+      },
+      {
+        "chapterId": "gotm_chapter_18",
+        "chapterNumber": 18,
+        "pageStart": 522,
+        "pageEnd": 545,
+        "role": "Late GotM command report window for Dujek's Pale/Old Guard update."
+      }
+    ],
+    "sceneMembership": [
+      {
+        "sceneId": "gotm_pale_after_battle_hairlock_ruined",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Opening Chapter Two aftermath."
+      },
+      {
+        "sceneId": "gotm_pale_after_battle_bridgeburners_reach_hairlock",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Still within the Chapter Two post-battle aftermath."
+      },
+      {
+        "sceneId": "gotm_pale_command_council_tayschrenn_rake_plan",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Two embeds the pre-assault council after first showing aftermath."
+      },
+      {
+        "sceneId": "gotm_pale_assault_mages_positioned",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Two assault positioning."
+      },
+      {
+        "sceneId": "gotm_pale_assault_calot_hairlock_struck",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Two assault casualty beat."
+      },
+      {
+        "sceneId": "gotm_pale_assault_nightchill_akaronys_deaths",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Two High Mage casualty beat."
+      },
+      {
+        "sceneId": "gotm_pale_aftermath_price_named",
+        "chapterIds": [
+          "gotm_chapter_02"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Two closes the immediate Pale-cost frame."
+      },
+      {
+        "sceneId": "gotm_pale_hairlock_soulshift_result",
+        "chapterIds": [
+          "gotm_chapter_02",
+          "gotm_chapter_04"
+        ],
+        "boundaryStatus": "cross-chapter-followup",
+        "notes": "The puppet/soul-shift result is first visible in Chapter Two, while Chaos/path risk is explained later in Chapter Four."
+      },
+      {
+        "sceneId": "gotm_pale_bellurdan_mourning_nightchill",
+        "chapterIds": [
+          "gotm_chapter_03"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Three follow-up confirms Bellurdan survived the initial assault."
+      },
+      {
+        "sceneId": "gotm_pale_tattersail_bellurdan_conflagration",
+        "chapterIds": [
+          "gotm_chapter_10"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Ten consequence window, separate from the initial Pale assault."
+      },
+      {
+        "sceneId": "gotm_pale_tattersail_rebirth_implied",
+        "chapterIds": [
+          "gotm_chapter_16"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Sixteen later implication, not a full later-book explanation."
+      },
+      {
+        "sceneId": "gotm_pale_dujek_reports_old_guard_gone",
+        "chapterIds": [
+          "gotm_chapter_18"
+        ],
+        "boundaryStatus": "within-single-chapter",
+        "notes": "Chapter Eighteen command update."
+      }
+    ]
+  },
+  "storyBeatGates": [
+    {
+      "storyBeatGate": "gotm_pale_hairlock_ruined_after_battle_revealed",
+      "firstSupportedBySceneId": "gotm_pale_after_battle_hairlock_ruined",
+      "meaning": "Hairlock is visibly ruined after Pale and ordinary survival is already doubtful."
+    },
+    {
+      "storyBeatGate": "gotm_pale_bridgeburners_hairlock_deal_revealed",
+      "firstSupportedBySceneId": "gotm_pale_after_battle_bridgeburners_reach_hairlock",
+      "meaning": "The Ninth Squad Bridgeburners are present for Hairlock and Tattersail recognizes there is some arrangement beyond burial."
+    },
+    {
+      "storyBeatGate": "gotm_pale_command_council_rake_plan_revealed",
+      "firstSupportedBySceneId": "gotm_pale_command_council_tayschrenn_rake_plan",
+      "meaning": "The attack plan against Moon's Spawn and its dangerous assumptions are visible to the reader."
+    },
+    {
+      "storyBeatGate": "gotm_pale_mages_positioned_revealed",
+      "firstSupportedBySceneId": "gotm_pale_assault_mages_positioned",
+      "meaning": "Tattersail's cadre and the other High Mages are positioned for the assault."
+    },
+    {
+      "storyBeatGate": "gotm_pale_calot_hairlock_strike_revealed",
+      "firstSupportedBySceneId": "gotm_pale_assault_calot_hairlock_struck",
+      "meaning": "Calot's death and Hairlock's catastrophic strike from the plain are revealed."
+    },
+    {
+      "storyBeatGate": "gotm_pale_high_mage_deaths_revealed",
+      "firstSupportedBySceneId": "gotm_pale_assault_nightchill_akaronys_deaths",
+      "meaning": "Nightchill and A'Karonys are shown as named High Mage casualties while Bellurdan survives the immediate exchange."
+    },
+    {
+      "storyBeatGate": "gotm_pale_aftermath_price_revealed",
+      "firstSupportedBySceneId": "gotm_pale_aftermath_price_named",
+      "meaning": "Pale is framed as fallen at the cost of Onearm's Host and four mages, not as a clean victory."
+    },
+    {
+      "storyBeatGate": "gotm_hairlock_puppet_state_revealed",
+      "firstSupportedBySceneId": "gotm_pale_hairlock_soulshift_result",
+      "meaning": "Hairlock's puppet body and soul-shifted special state are visible."
+    },
+    {
+      "storyBeatGate": "gotm_bellurdan_mourning_nightchill_revealed",
+      "firstSupportedBySceneId": "gotm_pale_bellurdan_mourning_nightchill",
+      "meaning": "Bellurdan survives Pale, mourns Nightchill and remains wounded/scorched rather than an initial Pale death."
+    },
+    {
+      "storyBeatGate": "gotm_tattersail_bellurdan_conflagration_revealed",
+      "firstSupportedBySceneId": "gotm_pale_tattersail_bellurdan_conflagration",
+      "meaning": "Tattersail and Bellurdan are consumed in a later magical conflagration, not the initial Pale assault."
+    },
+    {
+      "storyBeatGate": "gotm_tattersail_rebirth_implied_revealed",
+      "firstSupportedBySceneId": "gotm_pale_tattersail_rebirth_implied",
+      "meaning": "Later GotM text implies Tattersail's state has changed beyond an ordinary death."
+    },
+    {
+      "storyBeatGate": "gotm_pale_old_guard_gone_reported",
+      "firstSupportedBySceneId": "gotm_pale_dujek_reports_old_guard_gone",
+      "meaning": "Dujek reports Bellurdan and Tattersail as gone and frames the High Mage aftermath politically."
+    }
+  ],
+  "sceneBeats": [
+    {
+      "sceneId": "gotm_pale_after_battle_hairlock_ruined",
+      "bookSceneOrder": 1,
+      "eventChronologyOrder": 6,
+      "bookId": "gotm",
+      "pageRefs": [
+        51,
+        52
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 51,
+          "anchorQuery": "deeper silence",
+          "supports": "Tattersail's immediate post-Pale field state is established before Hairlock speaks."
+        },
+        {
+          "page": 52,
+          "anchorQuery": "destroyed him from the hips",
+          "supports": "Hairlock is ruined after Pale while still making sorcerous efforts to survive."
+        }
+      ],
+      "sceneSummary": "Tattersail encounters the devastated post-Pale field and Hairlock horribly ruined but not yet dead.",
+      "linkedClaimIds": [
+        "claim_pale_fall_onearms_host_mage_losses_gotm",
+        "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_hairlock_ruined_after_battle_revealed"
+      ],
+      "canonBoundary": "This reveals Hairlock's ruined state, not the full puppet/soul-shift result.",
+      "gameAdaptationUse": "Use as early battlefield aftermath marker and injured-special-state foreshadowing."
+    },
+    {
+      "sceneId": "gotm_pale_after_battle_bridgeburners_reach_hairlock",
+      "bookSceneOrder": 2,
+      "eventChronologyOrder": 7,
+      "bookId": "gotm",
+      "pageRefs": [
+        54,
+        55
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 54,
+          "anchorQuery": "Ninth squad, the Second",
+          "supports": "Tattersail identifies the soldiers around Hairlock as Bridgeburners."
+        },
+        {
+          "page": 54,
+          "anchorQuery": "burial detail",
+          "supports": "Tattersail understands the arriving squad is not simply there to bury Hairlock."
+        }
+      ],
+      "sceneSummary": "Whiskeyjack, Quick Ben and Kalam reach Hairlock; Tattersail recognizes they are Bridgeburners and that Hairlock has made an arrangement.",
+      "linkedClaimIds": [
+        "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm",
+        "claim_bridgeburner_pale_tunnel_collapse_losses_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_bridgeburners_hairlock_deal_revealed"
+      ],
+      "canonBoundary": "This supports Bridgeburner involvement with Hairlock, not a safe explanation of soul-shifting yet.",
+      "gameAdaptationUse": "Use for inspect-panel hinting that Hairlock is a Bridgeburner-linked special case."
+    },
+    {
+      "sceneId": "gotm_pale_command_council_tayschrenn_rake_plan",
+      "bookSceneOrder": 3,
+      "eventChronologyOrder": 1,
+      "bookId": "gotm",
+      "pageRefs": [
+        64,
+        65,
+        69,
+        70
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 65,
+          "anchorQuery": "we're attacking Moon's Spawn today",
+          "supports": "Dujek announces the attack frame."
+        },
+        {
+          "page": 69,
+          "anchorQuery": "four High Mages and a single cadre",
+          "supports": "Hairlock frames the attack's imbalance against Rake."
+        }
+      ],
+      "sceneSummary": "The command council frames the attack on Moon's Spawn, identifies Rake as the threat and exposes the plan's dangerous assumptions.",
+      "linkedClaimIds": [
+        "claim_tayschrenn_high_mage_pale_ambiguous_politics_gotm_bh",
+        "claim_dujek_onearm_high_fist_old_guard_rebel_command_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_command_council_rake_plan_revealed"
+      ],
+      "canonBoundary": "This supports ambiguity and risk around Tayschrenn, not a final verdict on later reinterpretations.",
+      "gameAdaptationUse": "Use for strategic briefing, danger framing and High Mage benchmark context."
+    },
+    {
+      "sceneId": "gotm_pale_assault_mages_positioned",
+      "bookSceneOrder": 4,
+      "eventChronologyOrder": 2,
+      "bookId": "gotm",
+      "pageRefs": [
+        71,
+        72
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 71,
+          "anchorQuery": "On the centre hill stood",
+          "supports": "The other High Mages are positioned and identified before the assault deaths."
+        },
+        {
+          "page": 71,
+          "anchorQuery": "Nightchill, raven-haired",
+          "supports": "Nightchill is explicitly identified before her casualty beat."
+        }
+      ],
+      "sceneSummary": "Tattersail's reduced cadre and the three other High Mages are positioned for the assault; Nightchill, Bellurdan and A'Karonys are identified before casualties occur.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+        "claim_tayschrenn_high_mage_pale_ambiguous_politics_gotm_bh"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_mages_positioned_revealed"
+      ],
+      "canonBoundary": "This only identifies participants and risk; it does not yet reveal the deaths.",
+      "gameAdaptationUse": "Use for pre-battle unit/state setup in any Pale tutorial or codex timeline."
+    },
+    {
+      "sceneId": "gotm_pale_assault_calot_hairlock_struck",
+      "bookSceneOrder": 5,
+      "eventChronologyOrder": 3,
+      "bookId": "gotm",
+      "pageRefs": [
+        75
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 75,
+          "anchorQuery": "Calot had faced the plain",
+          "supports": "Calot's defensive orientation shows the fatal attack came from the plain."
+        },
+        {
+          "page": 75,
+          "anchorQuery": "Hairlock had been struck from the plain",
+          "supports": "Hairlock's catastrophic injury is tied to the same wrong-direction strike."
+        }
+      ],
+      "sceneSummary": "Calot is killed while defending Tattersail and Hairlock is struck from the plain rather than from Moon's Spawn.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+        "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_calot_hairlock_strike_revealed"
+      ],
+      "canonBoundary": "This supports Calot as a battlefield death and Hairlock as catastrophically struck, not the later puppet result.",
+      "gameAdaptationUse": "Use to unlock Calot casualty label and Hairlock special-state warning."
+    },
+    {
+      "sceneId": "gotm_pale_assault_nightchill_akaronys_deaths",
+      "bookSceneOrder": 6,
+      "eventChronologyOrder": 4,
+      "bookId": "gotm",
+      "pageRefs": [
+        76
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 76,
+          "anchorQuery": "Nightchill limb",
+          "supports": "Nightchill's visible death is shown in the assault frame."
+        },
+        {
+          "page": 76,
+          "anchorQuery": "Bellurdan arrived",
+          "supports": "Bellurdan is active after Nightchill is killed and is not an initial death here."
+        }
+      ],
+      "sceneSummary": "Nightchill and A'Karonys are killed in the assault frame, while Bellurdan remains active and survives the immediate exchange.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_high_mage_deaths_revealed"
+      ],
+      "canonBoundary": "This is GotM-safe for apparent/visible casualty labels but must not expose later Nightchill implications.",
+      "gameAdaptationUse": "Use to unlock Nightchill/A'Karonys visible casualty labels with later gates still closed."
+    },
+    {
+      "sceneId": "gotm_pale_aftermath_price_named",
+      "bookSceneOrder": 7,
+      "eventChronologyOrder": 5,
+      "bookId": "gotm",
+      "pageRefs": [
+        77
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 77,
+          "anchorQuery": "Pale had fallen",
+          "supports": "The immediate battle outcome is explicitly named."
+        },
+        {
+          "page": 77,
+          "anchorQuery": "price was Onearm's Host",
+          "supports": "The scene frames the victory as costly rather than clean."
+        }
+      ],
+      "sceneSummary": "Pale has fallen, but the scene frames the price as Onearm's Host and four mages while Bellurdan mourns Nightchill.",
+      "linkedClaimIds": [
+        "claim_pale_fall_onearms_host_mage_losses_gotm",
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_aftermath_price_revealed"
+      ],
+      "canonBoundary": "This locks the costly-victory framing and Bellurdan's immediate survival.",
+      "gameAdaptationUse": "Use for Pale aftermath inspect panels and anti-clean-victory mission framing."
+    },
+    {
+      "sceneId": "gotm_pale_hairlock_soulshift_result",
+      "bookSceneOrder": 8,
+      "eventChronologyOrder": 8,
+      "bookId": "gotm",
+      "pageRefs": [
+        88,
+        125,
+        126
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 88,
+          "anchorQuery": "Soul shifting",
+          "supports": "Hairlock's new state is described through soul shifting."
+        },
+        {
+          "page": 125,
+          "anchorQuery": "body of a puppet",
+          "supports": "Later discussion explains the destabilizing puppet-body state."
+        }
+      ],
+      "sceneSummary": "Hairlock's soul-shifted puppet state and later Chaos/path risk are established through GotM scenes.",
+      "linkedClaimIds": [
+        "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_hairlock_puppet_state_revealed"
+      ],
+      "canonBoundary": "This permits puppet-state UI but not generic resurrection or safe player soul-shifting.",
+      "gameAdaptationUse": "Use for Hairlock state tooltip, danger marker and Chaos-adjacent codex warning."
+    },
+    {
+      "sceneId": "gotm_pale_bellurdan_mourning_nightchill",
+      "bookSceneOrder": 9,
+      "eventChronologyOrder": 9,
+      "bookId": "gotm",
+      "pageRefs": [
+        99,
+        100,
+        101
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 100,
+          "anchorQuery": "I will survive these wounds",
+          "supports": "Bellurdan explicitly survives his Pale wounds after the battle."
+        },
+        {
+          "page": 101,
+          "anchorQuery": "raise Nightchill's barrow",
+          "supports": "Bellurdan's mourning and Nightchill burial intent are established."
+        }
+      ],
+      "sceneSummary": "Tattersail finds Bellurdan wounded, mourning Nightchill and planning a barrow, confirming he is not an initial Pale casualty.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_bellurdan_mourning_nightchill_revealed"
+      ],
+      "canonBoundary": "This supports Bellurdan's immediate survival and grief, not his later fate.",
+      "gameAdaptationUse": "Use for Bellurdan early-state label and Nightchill mourning context."
+    },
+    {
+      "sceneId": "gotm_pale_tattersail_bellurdan_conflagration",
+      "bookSceneOrder": 10,
+      "eventChronologyOrder": 10,
+      "bookId": "gotm",
+      "pageRefs": [
+        325,
+        328
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 325,
+          "anchorQuery": "Tattersail,' Bellurdan said",
+          "supports": "Tattersail and Bellurdan meet in the later consequence scene."
+        },
+        {
+          "page": 328,
+          "anchorQuery": "opened her Warren",
+          "supports": "Tattersail's action leads into the magical conflagration."
+        }
+      ],
+      "sceneSummary": "Tattersail and Bellurdan meet in the T'lan Imass deadening field and are consumed in the later magical conflagration.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+        "claim_tattersail_pale_cadre_deck_thyr_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_tattersail_bellurdan_conflagration_revealed"
+      ],
+      "canonBoundary": "This unlocks the conflagration event, not all later identity/rebirth explanation.",
+      "gameAdaptationUse": "Use for Bellurdan gone-after-conflagration label and Tattersail altered-state lock."
+    },
+    {
+      "sceneId": "gotm_pale_tattersail_rebirth_implied",
+      "bookSceneOrder": 11,
+      "eventChronologyOrder": 11,
+      "bookId": "gotm",
+      "pageRefs": [
+        498
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 498,
+          "anchorQuery": "trail of small prints",
+          "supports": "Later GotM reflection implies a transformed/reborn Tattersail state."
+        }
+      ],
+      "sceneSummary": "Later GotM reflection implies Tattersail's state has changed beyond ordinary death.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_tattersail_rebirth_implied_revealed"
+      ],
+      "canonBoundary": "This is still GotM-level implication and must not import later-book full explanations.",
+      "gameAdaptationUse": "Use to unlock Tattersail transformed-state wording while keeping later context hidden."
+    },
+    {
+      "sceneId": "gotm_pale_dujek_reports_old_guard_gone",
+      "bookSceneOrder": 12,
+      "eventChronologyOrder": 12,
+      "bookId": "gotm",
+      "pageRefs": [
+        540
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 540,
+          "anchorQuery": "last happy when Bellurdan",
+          "supports": "Dujek reports the Bellurdan/Tattersail loss as part of the late Pale command update."
+        },
+        {
+          "page": 540,
+          "anchorQuery": "Old Guard gone",
+          "supports": "The report frames the loss through Old Guard attrition."
+        }
+      ],
+      "sceneSummary": "Dujek later reports Bellurdan and Tattersail as gone and places their loss inside the wider Old Guard and Pale aftermath frame.",
+      "linkedClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+        "claim_bridgeburner_pale_survivor_rumours_and_disbanding_gotm",
+        "claim_dujek_onearm_high_fist_old_guard_rebel_command_gotm"
+      ],
+      "unlocksStoryBeatGates": [
+        "gotm_pale_old_guard_gone_reported"
+      ],
+      "canonBoundary": "This supports a later report layer, not a full metaphysical explanation of Tattersail's state.",
+      "gameAdaptationUse": "Use for later GotM codex commentary and Dujek/command aftermath UI."
+    }
+  ],
+  "nextProductionSteps": [
+    "Replace remaining Pale placeholder storyBeatGate values with the gates in this file.",
+    "Promote Pale timeline audit only after this sequence is checked against chapter boundaries and all linked UI gates resolve.",
+    "Add later-book gates for Nightchill, Silverfox and broader Old Guard reinterpretation separately."
+  ]
+}

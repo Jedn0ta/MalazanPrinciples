@@ -1,0 +1,205 @@
+{
+  "batchId": "batch-06-climate-biomes-environment",
+  "status": "pending-parent-review",
+  "scope": "Canon-only climate, biomes, landscape types, seasonality, drought, rain, forests, steppes, deserts, wetlands, ice fields, seas, and ecological conditions that affect people, animals, or armies. Excludes warrens/magic as environment claims.",
+  "findingCount": 8,
+  "findings": [
+    {
+      "id": "climate-biome-001",
+      "claim": "Hissar sits at a sharp ecological edge: heavy coastal rain can flood streets and gardens, but the city remains culturally and physically oriented toward inland drylands and desert scrub rather than the nearby Sahul Sea.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0043.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0043.txt",
+      "pdfPage": 43,
+      "paraphrase": "Duiker walks through Hissar under a downpour: water torrents down cobbled slopes, awnings sag, rain strips flowers from gardens, and salt can be tasted on his lips from the sea. Yet the narration says Hissar is born of inland drylands and deserts, spiritually turned away from the sea, and the city edge quickly gives way to desert scrub and dung-stained water.",
+      "regionOrPlace": "Hissar, near the Sahul Sea",
+      "environmentType": "coastal desert-edge city; rainstorm; dryland transition",
+      "physicalSensoryDetails": [
+        "Ankle-deep rainwater torrents run down cobbled slopes.",
+        "Salt taste on lips signals the nearby sea.",
+        "Ochre leaves, stripped flowers, broken cobbles, pottery, and desert scrub mark abrupt urban-to-dryland transition."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The rain empties streets, leaves merchants watching from cramped storefronts, and turns the city edge into shin-deep dirty water; the broader dryland setting shapes Hissar's identity despite its port role.",
+      "observerOrSpeaker": "Duiker",
+      "uncertainty": "This is a storm scene, not a full seasonal climate description; frequency of such coastal rain is not established.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "How often do Sahul Sea weather currents bring rain into Hissar?",
+        "How does Hissar manage drainage between palace districts, gardens, and desert-scrub outskirts?"
+      ]
+    },
+    {
+      "id": "climate-biome-002",
+      "claim": "Genabackan tall-grass prairie can generate dense biting-insect pressure that directly affects animals and armies, requiring grease-and-lemongrass protection around sensitive areas.",
+      "bookId": "moi",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0486.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0486.txt",
+      "pdfPage": 486,
+      "paraphrase": "On a tall-grass prairie east of Saltoan, midges form grainy black clouds over faded green grass. Oxen bellow in their yokes with their eyes clustered by insects; Rhivi smear grease mixed with crushed lemongrass seeds around eyes, ears, nose, and mouth, a method also used by soldiers.",
+      "regionOrPlace": "Tall-grass prairie east of Saltoan",
+      "environmentType": "prairie/steppe with seasonal or local biting-insect swarm",
+      "physicalSensoryDetails": [
+        "Grainy black clouds of midges tumble over faded, wavering green grass.",
+        "Oxen's eyes are covered with insect clusters.",
+        "The protective unguent is pungent and greasy."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "Biting insects distress yoked oxen and force Rhivi, Brood's soldiers, and animals to use protective smears; unprotected Malazan soldiers attract the swarm.",
+      "observerOrSpeaker": "The Mhybe observing Rhivi, oxen, and soldiers",
+      "uncertainty": "The passage does not say whether the midge outbreak is seasonal, weather-driven, or tied to army/livestock density.",
+      "safeFromBook": "moi",
+      "unresolvedQuestions": [
+        "Is lemongrass-grease insect protection a Rhivi invention or a broader prairie practice?",
+        "Are midge swarms predictable enough to shape campaign timing?"
+      ]
+    },
+    {
+      "id": "climate-biome-003",
+      "claim": "Raraku is a wind-scoured desert that preserves and repeatedly reveals ancient coastal, forest, mining, and maritime strata, making the current wasteland an ecological palimpsest of former seas and forests.",
+      "bookId": "hoc",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0333.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0333.txt",
+      "pdfPage": 333,
+      "paraphrase": "Karsa reflects on Raraku's endless dry winds, old beach ridges, stone-hard shells, hidden springs, basins where sand periodically reveals petrified ships, cedar-trunk cemeteries turned to stone, fossil cliffs, ancient cleared forest stumps, dock pilings, quarries, roads, and underground-rooted trees.",
+      "regionOrPlace": "Raraku",
+      "environmentType": "arid desert/wasteland; fossil coastal landscape",
+      "physicalSensoryDetails": [
+        "Endless dry winds make shell armor moan.",
+        "Beach ridges and stone-hard shells mark a former coast.",
+        "Sand periodically strips away to reveal petrified ships and fossil remains."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The desert reshapes Karsa physically, weathering his skin, tightening his muscles, and narrowing his eyes; inhabitants rely on hidden springs and knowledge of buried routes and relics.",
+      "observerOrSpeaker": "Karsa/Toblakai reflecting on Leoman's knowledge",
+      "uncertainty": "Some details are from Leoman's reported knowledge as filtered through Karsa's reflection; the timing and exact locations of all features are not mapped.",
+      "safeFromBook": "hoc",
+      "unresolvedQuestions": [
+        "How many ancient shorelines are represented by the beach ridges?",
+        "How predictable are the sand-stripping events that expose petrified ships?"
+      ]
+    },
+    {
+      "id": "climate-biome-004",
+      "claim": "A dense redwood-and-cedar valley near Silver Lake creates a dark, low-game forest environment where supplies run down and domesticated animals deteriorate on poor fallback forage.",
+      "bookId": "hoc",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0091.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0091.txt",
+      "pdfPage": 91,
+      "paraphrase": "Karsa's party moves through a redwood and cedar valley showing no clearing or logging. The thick canopy leaves little game, the days pass in diffuse gloom, supplies dwindle, horses grow lean on marginal plants, and dogs eat rotten wood, berries, and beetles.",
+      "regionOrPlace": "Redwood and cedar valley near Silver Lake",
+      "environmentType": "dense montane/valley forest",
+      "physicalSensoryDetails": [
+        "Thick canopy creates diffuse gloom.",
+        "Treefalls are the main openings in the forest.",
+        "Sun-warmed bedrock and mossy patches provide temporary relief after wet travel."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "Stealth improves because the party leaves the trail and stays hidden in deep forest, but food scarcity weakens horses and dogs and pressures the travelers' supplies.",
+      "observerOrSpeaker": "Narration following Karsa's Teblor party",
+      "uncertainty": "The passage describes a short route segment; it does not establish whether low game is normal for the whole valley or a local condition under thick canopy.",
+      "safeFromBook": "hoc",
+      "unresolvedQuestions": [
+        "Is the absence of clearing due to lowlander avoidance, terrain, or cultural boundaries?",
+        "How long can horses survive on the listed fallback forage in this forest?"
+      ]
+    },
+    {
+      "id": "climate-biome-005",
+      "claim": "The Chain of Dogs crosses a riverine oxbow landscape where marsh, mud, livestock density, and blood-soaked ground turn movement and refugee encampment into a severe logistical and sanitary problem.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0358.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0358.txt",
+      "pdfPage": 358,
+      "paraphrase": "Duiker sees a sloping field with wagons full of wounded, wheels sunk in blood-soaked mud, cattle packed shoulder to shoulder, flies and rhizan over the herd, and a strip of marsh bridged by wooden slats before a crowded oxbow island holding tens of thousands of refugees.",
+      "regionOrPlace": "Ford road and oxbow island during the Chain of Dogs",
+      "environmentType": "riverine marsh/oxbow wetland under mass movement stress",
+      "physicalSensoryDetails": [
+        "Wagon wheels sink deep into blood-soaked mud.",
+        "Swampy pools gleam red.",
+        "Marsh is crossed by wooden slats; cattle and wounded wagons crowd the route."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The marsh bottleneck, mud, wounded, livestock, and refugees make movement slow and dangerous, while insects and scavenging birds intensify the sanitary pressure.",
+      "observerOrSpeaker": "Duiker",
+      "uncertainty": "The scene is shaped by battle and refugee traffic, so not all red water or mud conditions are purely natural wetland features.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "How permanent is the wooden-slat marsh crossing?",
+        "Would the oxbow island support normal settlement outside war conditions?"
+      ]
+    },
+    {
+      "id": "climate-biome-006",
+      "claim": "At the same riverine battlefield, marsh grasses, dead leadwood, oxbow channels, hills, and ford roads structure tactics by forcing armies to skirt wetland edges and shaping cavalry and infantry routes.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0373.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0373.txt",
+      "pdfPage": 373,
+      "paraphrase": "From a weathered wall, Duiker sees marsh grasses filling an old oxbow channel, dead leadwood on the far side, slopes leading to a steep hill, and armies positioned across these features. Nearby dust from hills marks fighting around a village and the road to the ford.",
+      "regionOrPlace": "Old oxbow channel near L'enbarl and the ford",
+      "environmentType": "wetland-edge battlefield; oxbow channel, marsh, hill, ford road",
+      "physicalSensoryDetails": [
+        "Marsh grasses fill the old oxbow channel.",
+        "A narrow stand of dead leadwood separates marsh from slope.",
+        "Dust rises in a gold haze beyond hills and refugees."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The landscape channels movement around the ford and village road, offers vantage from old walls and hills, and creates wetland edges that armies must use or avoid.",
+      "observerOrSpeaker": "Duiker and List",
+      "uncertainty": "This finding uses battlefield interpretation from observed positions; exact tactical maps are not supplied.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "How deep or passable is the marsh grass portion of the oxbow channel?",
+        "Was the dead leadwood stand a natural wetland feature or a product of earlier disturbance?"
+      ]
+    },
+    {
+      "id": "climate-biome-007",
+      "claim": "Malaz City is characterized in one sailor-soldier description as a rotten, bug-ridden coastal swamp, with brisk sea approach, spray, seagulls, and an island horizon shaping arrival by ship.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0753.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0753.txt",
+      "pdfPage": 753,
+      "paraphrase": "As Kalam and Salk Elan approach Malaz by ship, seagulls appear after a long absence, the sky is clear, wind is brisk, spray hits the cloaked men at the bow, and Kalam describes Malaz City as a pigsty by the sea, a rotten, festering, bug-ridden swamp.",
+      "regionOrPlace": "Sea approach to Malaz City",
+      "environmentType": "coastal island/swamp city; maritime approach",
+      "physicalSensoryDetails": [
+        "Brisk steady wind and rhythmic spray strike the forecastle.",
+        "Seagulls mark proximity to land.",
+        "The city is described as rotten, festering, bug-ridden, and swamp-like."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The sea approach governs arrival timing and visibility; local environmental reputation frames expectations of discomfort, decay, and insects.",
+      "observerOrSpeaker": "Kalam and Salk Elan",
+      "uncertainty": "Kalam's swamp description is blunt and possibly colored by personal contempt, though it still reflects a recognizable environmental reputation.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "Which parts of Malaz City are actual swamp versus metaphorical filth?",
+        "How do tides and wetlands affect Malaz harbour infrastructure?"
+      ]
+    },
+    {
+      "id": "climate-biome-008",
+      "claim": "Northern tundra near the ice fields is an open low-growth landscape with small birds, midge clouds, and a distant gleaming ice edge, forming a cold biome distinct from forest, prairie, and desert zones.",
+      "bookId": "tcg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0646.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0646.txt",
+      "pdfPage": 646,
+      "paraphrase": "Silchas Ruin and Tulas walk north through tundra stretching on all sides. Small birds move among low growth, midges lift from the path, and a gleaming white line in the distance marks the edge of the ice fields.",
+      "regionOrPlace": "Northern tundra near ice fields",
+      "environmentType": "tundra and ice-field margin",
+      "physicalSensoryDetails": [
+        "Low growth extends across open tundra.",
+        "Small birds and spinning midge clouds occupy the path.",
+        "A distant white gleam marks the ice-field edge."
+      ],
+      "effectOnPeopleAnimalsOrArmies": "The open tundra exposes travelers to long sightlines and low cover while still supporting insects and small birds; the ice-field margin signals harsher terrain ahead.",
+      "observerOrSpeaker": "Narration following Silchas Ruin and Tulas Shorn",
+      "uncertainty": "The passage does not specify temperature, season, or exact geography beyond tundra and ice-field proximity.",
+      "safeFromBook": "tcg",
+      "unresolvedQuestions": [
+        "Is the midge presence seasonal thaw evidence?",
+        "How far is the tundra path from the ice fields' actual edge?"
+      ]
+    }
+  ],
+  "notes": [
+    "All findings are paraphrased from local corpus pages; no web sources were used.",
+    "Warren or explicitly magical environments were avoided as primary evidence.",
+    "The batch favors environmental conditions that visibly affect travel, animals, refugees, soldiers, or city life."
+  ]
+}

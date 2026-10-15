@@ -1,0 +1,276 @@
+{
+  "schemaId": "malazan_healing_capability_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Separate mundane care, surgery, Denul, High Denul, salves/elixirs and healer scarcity into book-grounded capability bands that feed the injury state model.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/injury_state_model_seed.json",
+      "work/malazan_design/mundane_utility_kit_model_seed.json",
+      "work/malazan_design/warren_magic_system_full.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_mallet_squad_healer_denul_gotm",
+      "claim_denul_healing_limited_resource",
+      "claim_surgical_satchel_instruments_bh",
+      "claim_denul_army_healer_hospital_scarcity_bh",
+      "claim_high_denul_capability_and_limits_dhg_bh_moi",
+      "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh",
+      "claim_healing_substances_salve_elixir_ointment_poultice_bh_tth"
+    ],
+    "injuryModelRef": "injury_state_model_seed.json",
+    "quotePolicy": "Paraphrase evidence only; keep page/search anchors short."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "healing_is_plural",
+      "bookLore": "Healing includes Denul, High Denul, witches, warlocks, salves, surgery, cleaning, sealing, hospitals and field care depending on scene.",
+      "gameAdaptation": "Use separate capability bands with different requirements, costs and failure states."
+    },
+    {
+      "ruleId": "high_denul_is_rare_not_default",
+      "bookLore": "High Denul supports powerful healing, but access and specific injury context matter. BH p975 contemplates regeneration; the poisoned dead-flesh dispute on p637 does not establish a universal ban. Story gates are game rules, not book facts.",
+      "gameAdaptation": "HighDenulIntervention remains story/mission-gated and cannot become a common combat cooldown."
+    },
+    {
+      "ruleId": "mundane_care_stabilizes",
+      "bookLore": "Surgery, cleaning, sealing and instruments can matter without being Warren healing.",
+      "gameAdaptation": "Field care should stabilize, slow deterioration or enable later treatment rather than erase severe injury."
+    },
+    {
+      "ruleId": "healer_capacity_matters",
+      "bookLore": "Healers can be scarce, exhausted, overwhelmed or unavailable.",
+      "gameAdaptation": "Campaign systems must track healer strain, hospital access and triage priority."
+    }
+  ],
+  "capabilityBands": [
+    {
+      "bandId": "mundane_stabilization",
+      "bookLore": {
+        "canonSummary": "Basic stabilization and wound care are practical actions distinct from Warren healing.",
+        "doNotContradict": [
+          "Do not make bandages full healing.",
+          "Do not remove story wounds with mundane care.",
+          "Do not ignore infection or blood loss risk."
+        ],
+        "evidenceClaimIds": [
+          "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+        ]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["bandage"],
+        "primaryUses": ["stabilize_bleeding", "buy_time", "prepare_for_healer"],
+        "uiPolicy": "Show as stabilization and timer control, not HP restoration.",
+        "riskModel": ["requires_time", "can_fail_under_pressure", "does_not_clear_maimed"]
+      }
+    },
+    {
+      "bandId": "field_surgery",
+      "bookLore": {
+        "canonSummary": "Surgery, wound closure and specialist instruments can save function or prevent worsening, often with risk and knowledge requirements.",
+        "doNotContradict": [
+          "Do not make surgery safe by default.",
+          "Do not replace Denul with surgery.",
+          "Do not allow untrained surgery without risk."
+        ],
+        "evidenceClaimIds": [
+          "claim_surgical_satchel_instruments_bh",
+          "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+        ]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["field_stitch"],
+        "primaryUses": ["field_stitch", "seal_wound", "reduce_infection_risk"],
+        "uiPolicy": "Require tool access, skill, time and visible failure risk.",
+        "riskModel": ["pain", "blood_loss", "infection", "needs_followup_healing"]
+      }
+    },
+    {
+      "bandId": "denul_field_healing",
+      "bookLore": {
+        "canonSummary": "Denul healing exists and is used by specialists such as Mallet or army healers, but skill, strain and availability matter.",
+        "doNotContradict": [
+          "Do not give Denul to every mage.",
+          "Do not use Denul as resurrection.",
+          "Do not let Denul erase story-locked wounds."
+        ],
+        "evidenceClaimIds": [
+          "claim_mallet_squad_healer_denul_gotm",
+          "claim_denul_healing_limited_resource",
+          "claim_denul_army_healer_hospital_scarcity_bh"
+        ]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["DenulTouch"],
+        "primaryUses": ["close_wound", "reduce_bleeding", "stabilize_dying", "sense_wrongness"],
+        "uiPolicy": "Show warren strain and healer focus; avoid clean white-magic visuals.",
+        "riskModel": ["healer_strain", "warren_attention", "insufficient_skill", "interference"]
+      }
+    },
+    {
+      "bandId": "high_denul_intervention",
+      "bookLore": {
+        "canonSummary": "High Denul can handle severe restoration in some contexts but remains rare and not absolute.",
+        "doNotContradict": [
+          "Do not make High Denul a common party skill.",
+          "Do not regenerate everything by default.",
+          "Assess poison, dead tissue and missing parts by scene; do not assume universal regeneration or universal impossibility."
+        ],
+        "evidenceClaimIds": [
+          "claim_high_denul_capability_and_limits_dhg_bh_moi",
+          "claim_denul_healing_limited_resource"
+        ]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["HighDenulIntervention"],
+        "primaryUses": ["restore_function_when_story_allows", "stabilize_maimed", "rare_reconstruction"],
+        "uiPolicy": "Lock behind specialist, mission, resource and spoiler gates.",
+        "riskModel": ["rare_access", "high_strain", "case_specific_tissue_limit", "story_gate"]
+      }
+    },
+    {
+      "bandId": "salve_elixir_preparation",
+      "bookLore": {
+        "canonSummary": "Healing substances and prepared remedies exist, including Denul-linked elixirs and High Denul preparations.",
+        "doNotContradict": [
+          "Do not make all salves generic health potions.",
+          "Do not make carried remedies prove full Denul practice.",
+          "Do not ignore origin, dose or specialist preparation."
+        ],
+        "evidenceClaimIds": [
+          "claim_healing_substances_salve_elixir_ointment_poultice_bh_tth"
+        ]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": [],
+        "primaryUses": ["support_healing_action", "reduce_pain_or_infection", "emergency_preparation"],
+        "uiPolicy": "Show as support item requiring context, not a standalone full-heal potion.",
+        "riskModel": ["limited_stock", "misuse", "wrong_wound_type", "source_gate"]
+      }
+    }
+  ],
+  "capabilityObjects": [
+    {
+      "objectId": "basic_bandage_stabilization",
+      "bandId": "mundane_stabilization",
+      "itemId": "field_surgery_kit",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"],
+      "bookLore": {
+        "canonSummary": "Basic care and wound closure can prevent worsening but are not magical restoration.",
+        "visualBasis": "Plain cloth, pressure, stitching or improvised field care.",
+        "unknowns": ["Exact army bandage kit and standard issue contents need a military medicine audit."]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["bandage"],
+        "allowedMechanics": ["stabilize_bleeding", "delay_dying_timer", "prepare_evacuate"],
+        "blockedMechanics": ["full_heal_medkit", "resurrection", "story_wound_clear"],
+        "defaultVisibility": "visible as practical treatment once wound system is active"
+      }
+    },
+    {
+      "objectId": "surgical_satchel_procedure",
+      "bandId": "field_surgery",
+      "itemId": "field_surgery_kit",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_surgical_satchel_instruments_bh",
+        "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Surgical tools and procedures support dangerous treatment that can require healer backup.",
+        "visualBasis": "Leather satchel, polished tools, tongs, stitching and blood-control preparation.",
+        "unknowns": ["Final toolkit visuals need split between Samar Dev specialist gear and military field care."]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["field_stitch"],
+        "allowedMechanics": ["seal_wound", "remove_foreign_body", "reduce_infection_risk"],
+        "blockedMechanics": ["full_heal_medkit", "denul_replacement", "safe_surgery_without_skill"],
+        "defaultVisibility": "visible from BH surgical satchel contexts"
+      }
+    },
+    {
+      "objectId": "denul_healer_field_touch",
+      "bandId": "denul_field_healing",
+      "itemId": null,
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_mallet_squad_healer_denul_gotm",
+        "claim_denul_healing_limited_resource"
+      ],
+      "bookLore": {
+        "canonSummary": "Mallet and other Denul healers support magical healing, but not consequence-free repair.",
+        "visualBasis": "GotM p538 shows examination with a spoon-shaped blade, contact at the chest and closed eyes. No mandatory aura colour is specified.",
+        "unknowns": ["Universal colour, casting symbol and residue are unestablished. Later glow scenes must retain their separate book gates."]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["DenulTouch"],
+        "allowedMechanics": ["clear_wounded", "stabilize_bleeding", "stabilize_dying", "sense_wrong_wound"],
+        "blockedMechanics": ["resurrection", "story_wound_clear", "all_mages_can_heal"],
+        "defaultVisibility": "visible for audited Denul users only"
+      }
+    },
+    {
+      "objectId": "high_denul_specialist_intervention",
+      "bandId": "high_denul_intervention",
+      "itemId": null,
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_high_denul_capability_and_limits_dhg_bh_moi"],
+      "bookLore": {
+        "canonSummary": "High Denul may remove scarring or restore function, but only through rare specialist access and not against every damage type.",
+        "visualBasis": "No final VFX lock; should read as major intervention, not routine combat cast.",
+        "unknowns": ["Exact High Denul capability ladder needs scene-by-scene audit."]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": ["HighDenulIntervention"],
+        "allowedMechanics": ["restore_function_story_gate", "stabilize_maimed", "rare_reconstruction"],
+        "blockedMechanics": ["common_cooldown_heal", "automatic_tissue_restoration", "story_fate_override"],
+        "defaultVisibility": "hidden unless a High Denul specialist or story gate is available"
+      }
+    },
+    {
+      "objectId": "prepared_salve_elixir_support",
+      "bandId": "salve_elixir_preparation",
+      "itemId": null,
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_healing_substances_salve_elixir_ointment_poultice_bh_tth"],
+      "bookLore": {
+        "canonSummary": "Elixirs, salves, ointments, tinctures and poultices can support treatment but do not prove generic potion healing.",
+        "visualBasis": "Small wrapped jars, vials, salves or temple-linked preparations; no bright green potion default.",
+        "unknowns": ["Each substance needs origin, dose and visual audit before itemization."]
+      },
+      "gameAdaptation": {
+        "injuryActionIds": [],
+        "allowedMechanics": ["support_healer_roll", "reduce_pain", "reduce_infection_risk"],
+        "blockedMechanics": ["generic_health_potion", "instant_full_heal", "denul_practitioner_by_item"],
+        "defaultVisibility": "visible only as support preparation until split into audited items"
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "injury_actions_are_authoritative",
+      "bookLore": "Capability bands must not invent wound states outside the injury model.",
+      "gameAdaptation": "Any active healing button must map to known injury_state_model healingActionIds."
+    },
+    {
+      "ruleId": "healer_strain_is_visible",
+      "bookLore": "Healers can be exhausted or unavailable.",
+      "gameAdaptation": "UI should show strain, hospital capacity, action time or unavailable healer state."
+    },
+    {
+      "ruleId": "substances_are_support_not_solution",
+      "bookLore": "Healing preparations exist in context.",
+      "gameAdaptation": "Treat salves/elixirs as support layers until each item is audited."
+    }
+  ],
+  "auditBacklog": [
+    "Build a Denul/High Denul user registry and per-character capability table.",
+    "Scene-audit Mallet's exact healing limits in GotM/MOI/BH/TTH.",
+    "Split Soliel/Shedenul, Poliel/disease and temple healer roles from Denul army practice.",
+    "Create visual and icon rules for Denul, High Denul, salves and surgery without generic green-heal language."
+  ]
+}

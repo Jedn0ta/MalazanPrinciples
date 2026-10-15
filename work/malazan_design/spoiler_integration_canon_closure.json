@@ -1,0 +1,77 @@
+{
+  "schemaId": "malazan_spoiler_integration_canon_closure",
+  "status": "complete",
+  "version": "1.0.0",
+  "completedOn": "2026-10-09",
+  "purpose": "Final book-bible audit of reader-spine gates and fail-closed handling across every declared player-visible lore surface.",
+  "authority": [
+    "spoiler_schema_seed.json",
+    "character_audit_master_queue.json",
+    "character_audit_all_remaining_closure.json",
+    "canon_evidence_index_seed.json"
+  ],
+  "bookOrder": ["none", "gotm", "dhg", "moi", "hoc", "mt", "bh", "rg", "tth", "dod", "tcg"],
+  "specialGatePolicies": {
+    "later-audit-required": {
+      "readerVisibility": "never-visible",
+      "resolution": "Use a local fallback when present; otherwise omit the entire field or surface.",
+      "reason": "An unresolved exact book gate cannot be converted into a guessed spoiler threshold."
+    },
+    "missing-or-unrecognized-gate": {
+      "readerVisibility": "never-visible",
+      "resolution": "Block rendering and emit an editor validation error.",
+      "reason": "Fail closed rather than leak through malformed metadata."
+    },
+    "none": {
+      "readerVisibility": "premise-only",
+      "resolution": "Only explicitly premise-safe material may render before a book is selected."
+    }
+  },
+  "axisRules": [
+    "Reader knowledge and mission era are independent axes.",
+    "A later reader setting may reveal commentary but never changes the historical body, portrait, equipment, allegiance or ability state loaded by the mission era.",
+    "A field must pass reader-book, mission-era and story-beat gates; failure of any one gate selects a safe fallback or hides the field.",
+    "Internal ids, filenames and debug labels never count as safe fallbacks.",
+    "Game adaptation text is never evidence for book canon and cannot raise a canon field's visibility."
+  ],
+  "surfacePolicies": [
+    {"surface": "characterName", "authorityFiles": ["name_registry_seed.json", "character_state_registry_seed.json"], "fallbackMode": "earlier-safe-name-or-generic-role", "knowledgeAxis": "reader-book-plus-story-beat", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "portrait", "authorityFiles": ["character_state_registry_seed.json", "character_visual_audit_schema_seed.json"], "fallbackMode": "era-safe-portrait-or-hidden-silhouette", "knowledgeAxis": "reader-book-plus-visual-state", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "statusPanel", "authorityFiles": ["character_state_registry_seed.json", "injury_state_model_seed.json", "death_afterlife_state_model_seed.json"], "fallbackMode": "era-safe-status-or-hidden", "knowledgeAxis": "reader-book-plus-story-beat", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "skillName", "authorityFiles": ["warren_spell_catalog_seed.json", "warren_spell_runtime_loadout_seed.json", "character_state_registry_seed.json"], "fallbackMode": "generic-capability-label-or-hidden", "knowledgeAxis": "reader-book-plus-unlock", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "skillTooltip", "authorityFiles": ["warren_spell_catalog_seed.json", "warren_spell_runtime_loadout_seed.json", "codex_runtime_surface_seed.json"], "fallbackMode": "mechanics-only-safe-text-or-hidden", "knowledgeAxis": "reader-book-plus-unlock", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "itemName", "authorityFiles": ["item_registry_seed.json", "name_registry_seed.json"], "fallbackMode": "generic-object-name-or-hidden", "knowledgeAxis": "reader-book-plus-item-meaning", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "itemTooltip", "authorityFiles": ["item_registry_seed.json", "item_material_visual_audit_seed.json"], "fallbackMode": "observed-material-description-or-hidden", "knowledgeAxis": "reader-book-plus-item-meaning", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "factionName", "authorityFiles": ["organizations_military_units_scene_catalog.md", "name_registry_seed.json"], "fallbackMode": "observed-role-or-neutral-affiliation", "knowledgeAxis": "reader-book-plus-faction-reveal", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "codexEntry", "authorityFiles": ["codex_entries_seed.json", "codex_runtime_surface_seed.json", "codex_schema_seed.json"], "fallbackMode": "premise-layer-or-hidden-entry", "knowledgeAxis": "reader-book-plus-reinterpretation-gate", "missionEraPolicy": "required-for-mission-panels", "internalIdPolicy": "hidden"},
+    {"surface": "questSummary", "authorityFiles": ["quest_schema_seed.json", "darujhistan_mission_seed_gotm.json"], "fallbackMode": "current-objective-only", "knowledgeAxis": "reader-book-plus-story-beat", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "dialogueLine", "authorityFiles": ["dialogue_register_seed.json", "mission_text_seed_darujhistan_gotm.json", "narrative_voice_dialogue_canon_closure.md"], "fallbackMode": "speaker-safe-line-or-omit", "knowledgeAxis": "reader-book-plus-speaker-knowledge", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "loadingTip", "authorityFiles": ["spoiler_schema_seed.json"], "fallbackMode": "disabled-until-dedicated-registry", "knowledgeAxis": "reader-book", "missionEraPolicy": "not-applicable-until-authored", "internalIdPolicy": "hidden", "runtimeDisabledUntilImplemented": true},
+    {"surface": "achievement", "authorityFiles": ["spoiler_schema_seed.json"], "fallbackMode": "disabled-until-dedicated-registry", "knowledgeAxis": "reader-book-plus-outcome", "missionEraPolicy": "required-when-authored", "internalIdPolicy": "hidden", "runtimeDisabledUntilImplemented": true},
+    {"surface": "mapLabel", "authorityFiles": ["geography_settlements_routes_scene_catalog.md", "name_registry_seed.json"], "fallbackMode": "era-safe-place-name-or-unlabelled", "knowledgeAxis": "reader-book-plus-discovery", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "editorPreview", "authorityFiles": ["spoiler_schema_seed.json", "codex_runtime_surface_seed.json"], "fallbackMode": "same-filter-as-player-preview", "knowledgeAxis": "selected-preview-reader-book", "missionEraPolicy": "required", "internalIdPolicy": "editor-only-separate-pane"},
+    {"surface": "debugOverlayVisibleToPlayer", "authorityFiles": ["spoiler_schema_seed.json", "name_registry_seed.json"], "fallbackMode": "disabled-in-player-build", "knowledgeAxis": "reader-book", "missionEraPolicy": "required-if-enabled", "internalIdPolicy": "forbidden", "runtimeDisabledUntilImplemented": true}
+  ],
+  "supplementalSurfacePolicies": [
+    {"surface": "missionObjective", "authorityFiles": ["darujhistan_mission_seed_gotm.json", "mission_text_seed_darujhistan_gotm.json"], "fallbackMode": "current-step-only", "knowledgeAxis": "story-beat", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "enemyLabel", "authorityFiles": ["name_registry_seed.json", "npc_archetypes_darujhistan_seed.json"], "fallbackMode": "generic-observed-role", "knowledgeAxis": "discovery-plus-reader-book", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "witnessLabel", "authorityFiles": ["name_registry_seed.json", "npc_archetypes_darujhistan_seed.json"], "fallbackMode": "generic-observed-role", "knowledgeAxis": "discovery-plus-reader-book", "missionEraPolicy": "required", "internalIdPolicy": "hidden"},
+    {"surface": "hiddenOwner", "authorityFiles": ["darujhistan_mission_seed_gotm.json", "name_registry_seed.json"], "fallbackMode": "neutral-contact-or-unknown", "knowledgeAxis": "story-beat-plus-reader-book", "missionEraPolicy": "required", "internalIdPolicy": "hidden"}
+  ],
+  "auditMetrics": {
+    "topLevelJsonFilesAudited": 69,
+    "bookGateFieldsAudited": 2440,
+    "failClosedUnknownGateFields": 25,
+    "premiseOnlyGateFields": 7,
+    "declaredRequiredSurfaces": 16,
+    "supplementalMissionSurfaces": 4,
+    "validatorsAtClosure": 67
+  },
+  "completionBoundary": {
+    "bookBible": "complete-at-bounded-ten-book-scope",
+    "runtimeImplementation": "deferred-game-production",
+    "remainingCanonRows": 0,
+    "remainingSpoilerAuditRows": 0,
+    "rule": "A later correction may amend evidence or a gate without reopening the completed architecture."
+  }
+}

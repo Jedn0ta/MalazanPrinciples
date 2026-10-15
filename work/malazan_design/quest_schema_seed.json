@@ -1,0 +1,154 @@
+{
+  "schemaId": "malazan_quest_schema_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Validation-oriented schema seed for Malazan mission and quest records that separate book lore from game adaptation.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "quest_and_mission_adaptation_bible.md",
+      "spoiler_era_policy_bible.md",
+      "spoiler_schema_seed.json",
+      "canon_evidence_index_seed.json",
+      "book_event_timeline_seed.json",
+      "npc_archetypes_darujhistan_seed.json",
+      "name_registry_seed.json",
+      "warren_residue_model_seed.json"
+    ],
+    "rule": "Mission data may translate canon into playable rules, but must keep source relationship, bookLore, gameAdaptation and spoiler fallbacks explicit."
+  },
+  "allowedSourceRelationships": [
+    "book-scene",
+    "book-window",
+    "canon-compatible-insert",
+    "prototype-test"
+  ],
+  "allowedSourceConfidence": [
+    "needs-audit",
+    "doc-crosschecked",
+    "corpus-sampled",
+    "scene-audited",
+    "locked"
+  ],
+  "requiredMissionFields": [
+    "missionId",
+    "status",
+    "title",
+    "purpose",
+    "sourceRelationship",
+    "missionEra",
+    "safeVisibleFromBook",
+    "readerSpoilerDefault",
+    "sourceConfidence",
+    "canonOutcomePolicy",
+    "sourcePolicy",
+    "bookLore",
+    "gameAdaptation",
+    "spoilerSafety"
+  ],
+  "requiredBookLoreFields": [
+    "bookContext",
+    "canonLimits",
+    "unknowns",
+    "evidenceClaimIds",
+    "timelineEventIds",
+    "fanAuditStatus"
+  ],
+  "requiredGameAdaptationFields": [
+    "questShapes",
+    "publicFace",
+    "hiddenOwners",
+    "npcArchetypeIds",
+    "socialHeatTracks",
+    "rewardTypes",
+    "consequenceTypes"
+  ],
+  "requiredHiddenOwnerFields": [
+    "ownerId",
+    "visibleFromBook",
+    "storyBeatGate",
+    "fallbackLabel"
+  ],
+  "requiredSocialHeatTracks": [
+    "public",
+    "estate",
+    "guild",
+    "hiddenPower",
+    "imperialExposure"
+  ],
+  "playerFacingStringPaths": [
+    "title",
+    "purpose",
+    "objectives.primary[].displayText",
+    "objectives.optional[].displayText",
+    "enemies[].displayName",
+    "map.zones[].displayName"
+  ],
+  "nameRecordReferencePaths": [
+    "party.startPositions[].nameRecordId",
+    "enemies[].nameRecordId",
+    "enemies[].spoilerSafeDisplay.undiscoveredNameRecordId",
+    "enemies[].spoilerSafeDisplay.discoveredNameRecordId",
+    "civilianAndWitnessLayer.lanes[].nameRecordIds"
+  ],
+  "validatorRules": [
+    {
+      "ruleId": "mission_required_fields",
+      "severity": "error",
+      "description": "Mission records must include required top-level fields."
+    },
+    {
+      "ruleId": "book_lore_game_adaptation_split",
+      "severity": "error",
+      "description": "Mission records must include separate bookLore and gameAdaptation objects."
+    },
+    {
+      "ruleId": "source_relationship_known",
+      "severity": "error",
+      "description": "Mission sourceRelationship must be one of the allowed source relationship values."
+    },
+    {
+      "ruleId": "hidden_owner_has_fallback",
+      "severity": "error",
+      "description": "Every hidden owner must have a spoiler-safe fallbackLabel."
+    },
+    {
+      "ruleId": "evidence_claims_resolve",
+      "severity": "error",
+      "description": "bookLore.evidenceClaimIds must resolve against canon_evidence_index_seed.json."
+    },
+    {
+      "ruleId": "timeline_events_resolve",
+      "severity": "error",
+      "description": "bookLore.timelineEventIds must resolve against book_event_timeline_seed.json."
+    },
+    {
+      "ruleId": "npc_archetypes_resolve",
+      "severity": "error",
+      "description": "gameAdaptation, enemy and witness-layer npcArchetypeIds must resolve against npc_archetypes_darujhistan_seed.json."
+    },
+    {
+      "ruleId": "name_records_resolve",
+      "severity": "error",
+      "description": "Mission character, enemy and witness display nameRecordIds must resolve against name_registry_seed.json."
+    },
+    {
+      "ruleId": "magic_heat_policy_refs_resolve",
+      "severity": "error",
+      "description": "Magic heat policy residue ids must resolve against warren_residue_model_seed.json and track deltas must use declared social heat tracks."
+    },
+    {
+      "ruleId": "social_heat_tracks_present",
+      "severity": "warning",
+      "description": "Missions using social heat should define the required Darujhistan heat tracks."
+    },
+    {
+      "ruleId": "forbidden_labels_not_player_facing",
+      "severity": "error",
+      "description": "Forbidden spoiler labels must not appear in player-facing mission strings."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add quest result text validation against dialogue_register_seed.json.",
+    "Add schema variants for book-scene and canon-compatible-insert missions after scene audits begin."
+  ]
+}

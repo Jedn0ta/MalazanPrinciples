@@ -1,0 +1,244 @@
+{
+  "schemaId": "malazan_bridgeburner_whiskeyjack_coral_route_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "MoI Coral route model for Whiskeyjack, separating his living commander state, persistent leg consequence, Kallor death scene, Korlat/Dujek/Mallet aftermath and late Fallen gates.",
+  "sourcePolicy": {
+    "sourceStatus": "scene-audited",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/bridgeburner_named_route_table_seed.json",
+      "work/malazan_design/bridgeburner_dead_ghost_state_model_seed.json",
+      "work/malazan_design/bridgeburner_whiskeyjack_leg_origin_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/character_canon_bible_bridgeburners.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_moi_whiskeyjack_coral_death_leg_kallor_route"
+    ],
+    "routeTableRef": "bridgeburner_named_route_table_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only; do not store long direct book passages."
+  },
+  "bookId": "moi",
+  "safeVisibleFromBook": "moi",
+  "sceneId": "moi_whiskeyjack_coral_route",
+  "sceneScope": {
+    "bookLore": "MoI gives a multi-step route for Whiskeyjack: persistent leg trouble before Coral, Kallor's betrayal, the leg failing during the duel, immediate death, protective aftermath framing and Moon's Spawn interment.",
+    "gameAdaptation": "Use this model to keep GotM Whiskeyjack living, MoI pre-Coral Whiskeyjack living with a story-locked injury, and post-Coral Whiskeyjack dead/fallen only after the MoI story gate."
+  },
+  "sceneBeats": [
+    {
+      "beatId": "moi_leg_healed_badly_before_campaign",
+      "pageRefs": [74],
+      "excerptNeighborhoodAnchors": [
+        "How fares the leg",
+        "healed badly",
+        "serious attention"
+      ],
+      "bookLore": "Early MoI directly presents the leg as a badly healed problem that Mallet wants to treat and Whiskeyjack postpones.",
+      "gameAdaptation": "The leg can be a persistent story wound or tactical risk; it cannot be removed by a generic heal action."
+    },
+    {
+      "beatId": "moi_leg_private_pain_and_mallet_pressure",
+      "pageRefs": [77, 79],
+      "excerptNeighborhoodAnchors": [
+        "aching leg",
+        "bad leg",
+        "gave me the time"
+      ],
+      "bookLore": "Whiskeyjack privately suffers from the leg and Mallet keeps pressing for treatment while Whiskeyjack delays it for command concerns.",
+      "gameAdaptation": "Use as command-pressure flavor and injury-state evidence, not as a player-curable side quest unless the story explicitly permits failure."
+    },
+    {
+      "beatId": "moi_visual_leg_state_at_parley",
+      "pageRefs": [86],
+      "excerptNeighborhoodAnchors": [
+        "grey-bearded",
+        "left leg",
+        "not in the stirrup"
+      ],
+      "bookLore": "The parley scene gives an external visual lock: a grey-bearded, solidly built officer with an awkward left leg position.",
+      "gameAdaptation": "MoI-era portrait and animation may show restrained leg stiffness without turning him into a feeble or comic figure."
+    },
+    {
+      "beatId": "moi_kallor_betrayal_and_leg_failure",
+      "pageRefs": [1036],
+      "excerptNeighborhoodAnchors": [
+        "Whiskeyjack stood",
+        "Which buckled",
+        "sliver of bone"
+      ],
+      "bookLore": "During Kallor's betrayal, Whiskeyjack blocks him and the old leg fails during the critical lunge.",
+      "gameAdaptation": "The death gate must preserve both Kallor's attack and the leg consequence; do not flatten the scene into an ordinary duel loss."
+    },
+    {
+      "beatId": "moi_korlat_immediate_death_recognition",
+      "pageRefs": [1038],
+      "excerptNeighborhoodAnchors": [
+        "poorly mended leg",
+        "He's dead"
+      ],
+      "bookLore": "Korlat's immediate aftermath explicitly connects the poorly mended leg with Whiskeyjack's death.",
+      "gameAdaptation": "Use for MoI-gated emotional/codex text only; do not leak in GotM or DHG tactical UI."
+    },
+    {
+      "beatId": "moi_dujek_korlat_public_aftermath",
+      "pageRefs": [1132, 1133],
+      "excerptNeighborhoodAnchors": [
+        "three fallen Malazans",
+        "shattered leg",
+        "broke after",
+        "broken leg must",
+        "truth strike home"
+      ],
+      "bookLore": "The post-battle public account around Dujek, Korlat, Tayschrenn, Stonny and Mallet shows that the leg timing matters and that the presented account is emotionally and politically loaded.",
+      "gameAdaptation": "Do not treat Korlat's protective account as a simple combat-log truth; the game needs scene-specific narration or spoiler-gated codex handling."
+    },
+    {
+      "beatId": "moi_moon_spawn_interment",
+      "pageRefs": [1134, 1141],
+      "excerptNeighborhoodAnchors": [
+        "interred in Moon's Spawn",
+        "dead among the Bridgeburners",
+        "body was gone"
+      ],
+      "bookLore": "Rake asks that Whiskeyjack, the two marines and selected dead Bridgeburners be interred in Moon's Spawn, and later the body is gone from the field ceremony.",
+      "gameAdaptation": "Use Moon's Spawn interment as a specific MoI burial state; never make it a loot tomb, repeatable shrine or generic ghost spawn."
+    },
+    {
+      "beatId": "moi_quick_ben_late_scene_confirms_leg_chain",
+      "pageRefs": [1144],
+      "excerptNeighborhoodAnchors": [
+        "It was his leg",
+        "Gave out",
+        "Shattered in that garden",
+        "Mallet"
+      ],
+      "bookLore": "Quick Ben later names the leg failure, traces it back to Darujhistan and frames Mallet's guilt without making Mallet's care a simple failure button.",
+      "gameAdaptation": "Use for codex and character-sheet unlocks after MoI; Mallet should not gain a generic blame debuff in earlier missions."
+    }
+  ],
+  "routeReconciliations": [
+    {
+      "routeId": "route_whiskeyjack",
+      "characterId": "whiskeyjack",
+      "registryCharacterId": "whiskeyjack",
+      "safeVisibleFromBook": "moi",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": [
+        "claim_moi_whiskeyjack_coral_death_leg_kallor_route",
+        "claim_whiskeyjack_leg_persistent_consequence",
+        "claim_fallen_bridgeburners_whiskeyjack_late_presence_dod"
+      ],
+      "bookLore": {
+        "routeSummary": "Whiskeyjack is a living GotM/MoI commander with a persistent leg injury; at Coral the leg fails during his defense against Kallor, after which he is dead/fallen and later DOD Fallen framing remains separately late-gated.",
+        "stateSequence": [
+          "living_gotm_party",
+          "living_moi_campaign",
+          "dead_or_fallen_late",
+          "fallen_presence_dod"
+        ],
+        "certainty": "explicit_moi_death_scene_with_leg_consequence",
+        "notSameAs": [
+          "ordinary duel loss",
+          "healed commander",
+          "generic ghost commander",
+          "early ascendant"
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "GotM living commander",
+          "MoI living commander before Coral death gate",
+          "story-locked leg consequence",
+          "MoI-gated Coral death aftermath",
+          "DOD-gated Fallen presence"
+        ],
+        "blockedUses": [
+          "gotm_ghost_portrait",
+          "generic_ghost_commander",
+          "erase_leg_with_generic_heal",
+          "all_bridgeburners_dead_flag"
+        ],
+        "uiPolicy": "Whiskeyjack remains alive in GotM and MoI pre-Coral surfaces; death, interment and Fallen language require explicit story/book gates."
+      }
+    }
+  ],
+  "consequenceProtections": [
+    {
+      "protectionId": "moi_mallet_guilt_is_not_generic_failure",
+      "displayName": "Mallet",
+      "registryCharacterId": "mallet",
+      "pageRefs": [74, 79, 1133, 1144],
+      "bookLore": "Mallet repeatedly wants to treat the leg and is later devastated by what the wound means; the text does not make him a careless generic healer.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "mallet_generic_failed_healer",
+          "erase_whiskeyjack_leg",
+          "generic_full_heal_solution"
+        ],
+        "uiPolicy": "Mallet's guilt is MoI/BH-style character consequence, not an early-game penalty label."
+      }
+    },
+    {
+      "protectionId": "moi_korlat_account_is_scene_specific",
+      "displayName": "Korlat",
+      "registryCharacterId": null,
+      "pageRefs": [1132, 1133],
+      "bookLore": "Korlat's account of the shattered leg after death conflicts with nearby observations and should be treated as scene-specific protective framing.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "combat_log_literalism",
+          "erase_leg_consequence",
+          "ordinary_duel_loss"
+        ],
+        "uiPolicy": "Do not reduce the aftermath to a single neutral combat log."
+      }
+    },
+    {
+      "protectionId": "moi_interment_is_not_late_ascension",
+      "displayName": "Moon's Spawn interment",
+      "registryCharacterId": null,
+      "pageRefs": [1134, 1144],
+      "bookLore": "MoI interment in Moon's Spawn is a burial/tribute state, while late Fallen or ascension framing has separate later-book gates.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "early_ascendant",
+          "generic_ghost_commander",
+          "repeatable_shrine_buff"
+        ],
+        "uiPolicy": "MoI burial visuals must not unlock DOD Fallen mechanics or early ascendant labels."
+      }
+    }
+  ],
+  "misuseBlocks": [
+    {
+      "blockId": "no_gotm_death_spoiler",
+      "bookLore": "Whiskeyjack is a living commander in GotM and pre-Coral MoI context.",
+      "gameAdaptation": "GotM/DHG UI must not reveal Coral death, Moon's Spawn interment or Fallen Bridgeburner language."
+    },
+    {
+      "blockId": "no_generic_heal_erases_leg",
+      "bookLore": "The leg persists despite Mallet's concern and becomes decisive at Coral.",
+      "gameAdaptation": "No ordinary heal, rest or status cleanse may remove the story-locked leg consequence."
+    },
+    {
+      "blockId": "no_ordinary_duel_flattening",
+      "bookLore": "Kallor's betrayal, Whiskeyjack's intervention and the leg failure are all part of the death route.",
+      "gameAdaptation": "Do not present the scene as Kallor simply outdueling Whiskeyjack in neutral combat."
+    },
+    {
+      "blockId": "no_moon_spawn_loot_or_ghost_spawn",
+      "bookLore": "Moon's Spawn interment is a specific mourning and sarcophagus context.",
+      "gameAdaptation": "Do not turn the interment into a loot chest, repeatable ghost encounter or shrine buff."
+    }
+  ],
+  "auditBacklog": [
+    "Use bridgeburner_whiskeyjack_leg_origin_seed.json for the GotM injury origin; add final visual-production locks before sprite/animation work.",
+    "Add Korlat/Whiskeyjack relationship route with spoiler-safe dialogue handling.",
+    "Audit the two marines killed with Whiskeyjack before naming them in any UI.",
+    "Audit DOD Fallen Bridgeburner appearance separately before any late mythic portrait or ability."
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "contentId": "malazan_chain_of_dogs_route_sequence_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Route-state and campaign-pressure audit for the Chain of Dogs in Deadhouse Gates, separating DHG book lore from game adaptation rules for a future Seven Cities campaign.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "canon_evidence_index_seed.json",
+      "book_event_timeline_seed.json",
+      "spoiler_schema_seed.json",
+      "work/malazan_corpus/dhg_pages.jsonl"
+    ],
+    "rule": "This file records DHG route-state beats and does not replace canon evidence claims. Book lore is kept in bookLore; mechanics are kept in gameAdaptation.",
+    "copyrightNote": "Route notes are paraphrased summaries tied to page refs and short search anchors."
+  },
+  "bookId": "dhg",
+  "timelineEventId": "event_dhg_seven_cities_campaign_window",
+  "auditStatus": "corpus-sampled",
+  "routeRules": [
+    "The Chain of Dogs is a refugee-column survival campaign, not a territory-conquest campaign.",
+    "Book-facing output is safe only from read-through DHG unless a later reinterpretation gate explicitly says otherwise.",
+    "Later myth, cult, imperial propaganda and Wickan persecution material must stay outside this DHG route seed until later gates are added.",
+    "This seed captures route-state pressure and major turning points; it is not yet a complete battle-by-battle tactical timeline."
+  ],
+  "routeStateTracks": [
+    {
+      "trackId": "refugee_load",
+      "bookLoreMeaning": "The column's civilian burden shapes almost every command choice.",
+      "gameAdaptationUse": "Campaign pressure meter for civilians, wagons, wounded, children and noble friction."
+    },
+    {
+      "trackId": "military_attrition",
+      "bookLoreMeaning": "The Seventh, Wickans, marines and loyal auxiliaries are steadily spent protecting the column.",
+      "gameAdaptationUse": "Persistent army-resource track; losses reduce escort capacity and tactical options."
+    },
+    {
+      "trackId": "pursuit_pressure",
+      "bookLoreMeaning": "Kamist Reloe, Korbolo Dom, city legions and tribes repeatedly constrain Coltaine's route.",
+      "gameAdaptationUse": "Strategic AI timer that creates forced marches, ambush windows and rear-guard missions."
+    },
+    {
+      "trackId": "supply_and_water",
+      "bookLoreMeaning": "Food, water, herd loss and extraordinary resupply matter as survival facts.",
+      "gameAdaptationUse": "Resource layer for morale, movement penalties, starvation states and emergency relief events."
+    },
+    {
+      "trackId": "witness_and_legacy",
+      "bookLoreMeaning": "Duiker's witnessing and later naming/mythic pressure are part of the campaign's moral weight.",
+      "gameAdaptationUse": "Quest-record and codex framing track; do not turn it into simple victory score."
+    }
+  ],
+  "storyBeatGates": [
+    {
+      "storyBeatGate": "dhg_coltaine_refugee_guardian_doctrine_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_training_refugee_guardian_doctrine",
+      "meaning": "Coltaine is already shaping the Seventh to guard refugees before the full march begins."
+    },
+    {
+      "storyBeatGate": "dhg_hissar_fall_refugee_train_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_hissar_fall_and_sialk_pressure",
+      "meaning": "Hissar/Sialk pressure turns the army into a moving refugee shield."
+    },
+    {
+      "storyBeatGate": "dhg_chain_mobile_city_scale_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_mobile_city_scale",
+      "meaning": "The column becomes a massive moving city rather than a normal army march."
+    },
+    {
+      "storyBeatGate": "dhg_chain_crossing_priority_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_crossing_priority_and_noble_friction",
+      "meaning": "Coltaine prioritizes wagons, wounded, livestock and refugees over noble privilege."
+    },
+    {
+      "storyBeatGate": "dhg_chain_aren_destination_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_aren_distance_named",
+      "meaning": "Aren becomes the desperate strategic destination, not a safe nearby haven."
+    },
+    {
+      "storyBeatGate": "dhg_chain_vathar_strategy_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_vathar_strategy_locked",
+      "meaning": "The River Vathar route and its wasteland risk become central to survival."
+    },
+    {
+      "storyBeatGate": "dhg_chain_vathar_column_exhaustion_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_vathar_column_stretched",
+      "meaning": "The Chain is visibly exhausted, stretched and physically fragile."
+    },
+    {
+      "storyBeatGate": "dhg_chain_vathar_crossing_losses_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_vathar_crossing_slaughter",
+      "meaning": "Vathar Crossing becomes a catastrophic refugee-loss marker."
+    },
+    {
+      "storyBeatGate": "dhg_chain_bylan_refugees_sanimon_approach_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_bylan_refugees_sanimon_approach",
+      "meaning": "The Chain keeps absorbing new refugees as it approaches the Sanimon valley crisis."
+    },
+    {
+      "storyBeatGate": "dhg_chain_trygalle_relief_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_trygalle_relief",
+      "meaning": "Extraordinary outside relief brings food and water but does not remove the campaign's danger."
+    },
+    {
+      "storyBeatGate": "dhg_chain_sanimon_khundryl_intervention_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_sanimon_hammer_anvil_khundryl",
+      "meaning": "Sanimon Valley becomes a near-trap broken by Khundryl intervention."
+    },
+    {
+      "storyBeatGate": "dhg_chain_running_battle_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_running_battle_after_sanimon",
+      "meaning": "The late march is a sustained running battle, not a sequence of isolated skirmishes."
+    },
+    {
+      "storyBeatGate": "dhg_chain_aren_gate_anxiety_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_aren_gate_uncertainty",
+      "meaning": "Even near Aren, rescue is uncertain."
+    },
+    {
+      "storyBeatGate": "dhg_chain_fall_outside_aren_revealed",
+      "firstSupportedByRouteBeatId": "dhg_chain_fall_outside_aren",
+      "meaning": "The Chain culminates outside Aren in betrayal, witness trauma and Coltaine's final mercy shot."
+    }
+  ],
+  "routeBeats": [
+    {
+      "routeBeatId": "dhg_chain_training_refugee_guardian_doctrine",
+      "bookRouteOrder": 1,
+      "campaignStateOrder": 1,
+      "bookId": "dhg",
+      "pageRefs": [
+        108,
+        111
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 108,
+          "anchorQuery": "I create Malazan refugees",
+          "supports": "The Seventh is drilled against refugee chaos before the full crisis peaks."
+        },
+        {
+          "page": 111,
+          "anchorQuery": "providing cover for the soldiers",
+          "supports": "Coltaine's Lancers and soldiers are trained around recovering/guarding refugee bodies."
+        }
+      ],
+      "bookLore": {
+        "summary": "Coltaine uses harsh exercises to teach the Seventh that protecting refugees will be a battlefield problem, not a soft rear-area duty.",
+        "canonBoundary": "This supports refugee-guardian doctrine; it does not yet establish the named Chain of Dogs."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Tutorialize escort priorities, civilian panic, blocked movement and command discipline.",
+        "forbiddenUse": "Do not portray the refugee burden as optional loot or a side objective."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "military_attrition"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_coltaine_refugee_guardian_doctrine_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_hissar_fall_and_sialk_pressure",
+      "bookRouteOrder": 2,
+      "campaignStateOrder": 2,
+      "bookId": "dhg",
+      "pageRefs": [
+        219,
+        238
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 219,
+          "anchorQuery": "burdened with ten thousand refugees",
+          "supports": "The post-Hissar force is already described as wounded and burdened with refugees."
+        },
+        {
+          "page": 238,
+          "anchorQuery": "Sialk was",
+          "supports": "The wider coastal-city collapse constrains the route and removes easy refuge."
+        }
+      ],
+      "bookLore": {
+        "summary": "After Hissar and Sialk collapse into rebellion pressure, Coltaine's force becomes responsible for huge numbers of Malazan refugees while moving inland.",
+        "canonBoundary": "This supports the crisis geography and refugee burden, not exact total numbers for the whole route."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Set campaign map pressure: lost cities behind, hostile forces nearby, civilians attached.",
+        "forbiddenUse": "Do not present Hissar/Sialk as secure hubs after this point in the DHG route."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "pursuit_pressure"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_hissar_fall_refugee_train_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_mobile_city_scale",
+      "bookRouteOrder": 3,
+      "campaignStateOrder": 3,
+      "bookId": "dhg",
+      "pageRefs": [
+        237,
+        238
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 237,
+          "anchorQuery": "Two score thousand refugees",
+          "supports": "Duiker's view marks the overwhelming scale of the refugee column."
+        },
+        {
+          "page": 238,
+          "anchorQuery": "trail Coltaine's army and the refugees had made",
+          "supports": "The route is visible as an army-and-refugee trail, not a clean military march."
+        }
+      ],
+      "bookLore": {
+        "summary": "Duiker encounters the scale of the train and understands the route as a vast moving civilian-military mass.",
+        "canonBoundary": "This supports a huge route-state scale but remains page-local; final numeric modeling needs later audit."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Represent the campaign as a moving city with wagon lanes, cattle, wounded and social conflict.",
+        "forbiddenUse": "Do not reduce the Chain to a four-character party trek."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "supply_and_water",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_mobile_city_scale_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_crossing_priority_and_noble_friction",
+      "bookRouteOrder": 4,
+      "campaignStateOrder": 4,
+      "bookId": "dhg",
+      "pageRefs": [
+        358,
+        361
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 358,
+          "anchorQuery": "encamped the refugees",
+          "supports": "The crossing problem includes crowded refugee massing."
+        },
+        {
+          "page": 361,
+          "anchorQuery": "wagons cross",
+          "supports": "Coltaine sets crossing priorities around wagons, wounded, livestock and refugees."
+        }
+      ],
+      "bookLore": {
+        "summary": "Coltaine's river/crossing command decisions reveal a hard hierarchy of survival needs and expose noble friction inside the column.",
+        "canonBoundary": "This supports a specific logistics-priority scene, not a universal law for every later crossing."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use crossing missions with priority queues and noble interference as campaign objectives.",
+        "forbiddenUse": "Do not make noble complaints mechanically equal to refugee survival."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "military_attrition",
+        "supply_and_water"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_crossing_priority_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_aren_distance_named",
+      "bookRouteOrder": 5,
+      "campaignStateOrder": 5,
+      "bookId": "dhg",
+      "pageRefs": [
+        393
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 393,
+          "anchorQuery": "Aren",
+          "supports": "Aren is named as the route's destination in command discussion."
+        },
+        {
+          "page": 393,
+          "anchorQuery": "Two hundred leagues",
+          "supports": "The route to Aren is framed as extreme distance, not immediate safety."
+        }
+      ],
+      "bookLore": {
+        "summary": "Aren becomes the named destination, but its distance makes the plan desperate rather than reassuring.",
+        "canonBoundary": "This establishes destination pressure; it does not guarantee Aren's aid."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Expose Aren as a distant campaign objective with hope/uncertainty values.",
+        "forbiddenUse": "Do not show Aren as a guaranteed friendly base from the moment it is named."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "pursuit_pressure",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_aren_destination_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_vathar_strategy_locked",
+      "bookRouteOrder": 6,
+      "campaignStateOrder": 6,
+      "bookId": "dhg",
+      "pageRefs": [
+        509,
+        582
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 509,
+          "anchorQuery": "arrive at Vathar two days before it",
+          "supports": "Coltaine defines the Vathar timing as a strategic contest."
+        },
+        {
+          "page": 582,
+          "anchorQuery": "We march for the River Vathar",
+          "supports": "The command decision locks the march toward Vathar."
+        }
+      ],
+      "bookLore": {
+        "summary": "The River Vathar becomes the next decisive route objective, with enemy timing and the later wasteland risk explicitly tied to survival.",
+        "canonBoundary": "This supports Vathar as strategic route hinge, not a safe rest point."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use enemy-race timers, forced-march fatigue and river/wasteland planning.",
+        "forbiddenUse": "Do not make Vathar merely a normal map node with full recovery."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "pursuit_pressure",
+        "supply_and_water"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_vathar_strategy_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_vathar_column_stretched",
+      "bookRouteOrder": 7,
+      "campaignStateOrder": 7,
+      "bookId": "dhg",
+      "pageRefs": [
+        582,
+        615
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 582,
+          "anchorQuery": "Coltaine's Chain of Dogs was over an Imperia league long",
+          "supports": "The Chain's physical length is described during the Vathar-route phase."
+        },
+        {
+          "page": 615,
+          "anchorQuery": "The Chain of Dogs was stretched",
+          "supports": "The exhausted column is described as strained and stretched."
+        }
+      ],
+      "bookLore": {
+        "summary": "Near the Vathar route, the Chain is visibly long, exhausted and stretched, with dust and strain marking the whole column.",
+        "canonBoundary": "This supports exhaustion/length state, not exact map scale for every segment."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Represent column length as separated tactical sectors and strained escort coverage.",
+        "forbiddenUse": "Do not use one compact party formation for Chain battles."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "military_attrition",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_vathar_column_exhaustion_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_vathar_crossing_slaughter",
+      "bookRouteOrder": 8,
+      "campaignStateOrder": 8,
+      "bookId": "dhg",
+      "pageRefs": [
+        656,
+        711,
+        712
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 656,
+          "anchorQuery": "The entire ford was packed with refugees",
+          "supports": "The crossing itself is crowded with refugees under catastrophic pressure."
+        },
+        {
+          "page": 711,
+          "anchorQuery": "Vathar Crossing",
+          "supports": "The massacre receives a named event frame."
+        },
+        {
+          "page": 712,
+          "anchorQuery": "Over twenty thousand refugees",
+          "supports": "The aftermath emphasizes catastrophic refugee losses."
+        }
+      ],
+      "bookLore": {
+        "summary": "Vathar Crossing marks a catastrophic refugee slaughter and a moral wound in the route, not a normal hard battle won or lost.",
+        "canonBoundary": "This supports catastrophic loss and aftermath; casualty accounting still needs a deeper dedicated audit before numeric game balance."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a major campaign trauma gate affecting morale, army capacity and witness text.",
+        "forbiddenUse": "Do not reward the event as a conventional victory screen."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "military_attrition",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_vathar_crossing_losses_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_bylan_refugees_sanimon_approach",
+      "bookRouteOrder": 9,
+      "campaignStateOrder": 9,
+      "bookId": "dhg",
+      "pageRefs": [
+        738,
+        739
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 738,
+          "anchorQuery": "The pathetic herd accompanying the Chain of Dogs died",
+          "supports": "Supply/herd collapse deepens late-route deprivation."
+        },
+        {
+          "page": 739,
+          "anchorQuery": "numbers swollen by new refugees",
+          "supports": "The Chain absorbs still more refugees before Sanimon."
+        }
+      ],
+      "bookLore": {
+        "summary": "After Vathar, the column loses herd support yet continues to swell with new refugees near Bylan and the Sanimon approach.",
+        "canonBoundary": "This supports worsening supply/refugee state, not a complete census."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Escalate supply scarcity while adding civilian-protection pressure.",
+        "forbiddenUse": "Do not let late-route relief permanently reset the refugee crisis."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "refugee_load",
+        "supply_and_water",
+        "pursuit_pressure"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_bylan_refugees_sanimon_approach_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_trygalle_relief",
+      "bookRouteOrder": 10,
+      "campaignStateOrder": 10,
+      "bookId": "dhg",
+      "pageRefs": [
+        743,
+        744
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 743,
+          "anchorQuery": "Trygalle Trade Guild",
+          "supports": "The relief event is identified through the Trygalle Trade Guild."
+        },
+        {
+          "page": 744,
+          "anchorQuery": "I bring you food. I bring you water.",
+          "supports": "Karpolan's delivery directly supplies food and water."
+        }
+      ],
+      "bookLore": {
+        "summary": "Karpolan Demesand and the Trygalle Trade Guild deliver food and water by extraordinary means, providing relief without ending the campaign's danger.",
+        "canonBoundary": "This supports a specific relief event, not ordinary reliable logistics for the Chain."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a rare event that reduces immediate starvation/water crisis while preserving pursuit pressure.",
+        "forbiddenUse": "Do not turn Trygalle delivery into a normal shop or repeatable resupply loop."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "supply_and_water",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_trygalle_relief_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_sanimon_hammer_anvil_khundryl",
+      "bookRouteOrder": 11,
+      "campaignStateOrder": 11,
+      "bookId": "dhg",
+      "pageRefs": [
+        749,
+        751,
+        752
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 749,
+          "anchorQuery": "The Khundryl",
+          "supports": "Khundryl forces appear in numbers during the Sanimon approach."
+        },
+        {
+          "page": 751,
+          "anchorQuery": "hammer of Korbolo Dom and the anvil",
+          "supports": "The Chain is framed as trapped between converging forces."
+        },
+        {
+          "page": 752,
+          "anchorQuery": "We have it, Blackwing.",
+          "supports": "Khundryl intervention receives its answer after the battle."
+        }
+      ],
+      "bookLore": {
+        "summary": "At Sanimon, the Chain is nearly crushed between enemy forces before Khundryl intervention changes the battle's shape.",
+        "canonBoundary": "This supports a decisive intervention and near-trap; exact troop movement remains future battle-order audit."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Build a multi-front tactical mission where outside intervention changes win/loss conditions.",
+        "forbiddenUse": "Do not make the Khundryl a generic allied cavalry button before this reveal."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "pursuit_pressure",
+        "military_attrition",
+        "witness_and_legacy"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_sanimon_khundryl_intervention_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_running_battle_after_sanimon",
+      "bookRouteOrder": 12,
+      "campaignStateOrder": 12,
+      "bookId": "dhg",
+      "pageRefs": [
+        767
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 767,
+          "anchorQuery": "running battle over forty hours long",
+          "supports": "The late route is a continuous running battle."
+        },
+        {
+          "page": 767,
+          "anchorQuery": "from behind",
+          "supports": "The Chain is attacked repeatedly from multiple directions."
+        }
+      ],
+      "bookLore": {
+        "summary": "After Sanimon, the beleaguered Chain is struck again and again in a long running battle from multiple directions.",
+        "canonBoundary": "This supports continuous pursuit-pressure pacing, not a single isolated encounter."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use chained encounters with no full recovery and rear/flank threat spawns.",
+        "forbiddenUse": "Do not give the player clean camp resets between every late-route fight."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "pursuit_pressure",
+        "military_attrition",
+        "refugee_load"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_running_battle_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_aren_gate_uncertainty",
+      "bookRouteOrder": 13,
+      "campaignStateOrder": 13,
+      "bookId": "dhg",
+      "pageRefs": [
+        781
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 781,
+          "anchorQuery": "Aren's gates will open to you",
+          "supports": "Even near Aren, the question of rescue remains uncertain."
+        }
+      ],
+      "bookLore": {
+        "summary": "As the Chain nears Aren, the possibility that the gates will not open remains a live fear.",
+        "canonBoundary": "This supports rescue uncertainty, not knowledge of final betrayal before the event."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Keep late-campaign hope ambiguous in UI and dialogue until the final gate reveal.",
+        "forbiddenUse": "Do not spoil the final outcome through early objective labels."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "witness_and_legacy",
+        "refugee_load"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_aren_gate_anxiety_revealed"
+      ]
+    },
+    {
+      "routeBeatId": "dhg_chain_fall_outside_aren",
+      "bookRouteOrder": 14,
+      "campaignStateOrder": 14,
+      "bookId": "dhg",
+      "pageRefs": [
+        804,
+        809
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 804,
+          "anchorQuery": "greatest crime ever committed by a Malazan High Fist",
+          "supports": "Duiker frames the final scene as a catastrophic command crime."
+        },
+        {
+          "page": 809,
+          "anchorQuery": "like a Hood-damned prayer",
+          "supports": "Squint's act and name become a charged witness moment."
+        }
+      ],
+      "bookLore": {
+        "summary": "Outside Aren, the Chain's end becomes a betrayal and witness trauma, with the city army watching and Squint's mercy shot becoming part of the moral record.",
+        "canonBoundary": "This supports the DHG final route-state outcome; later propaganda, cult and Wickan persecution remain later-gated."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as final DHG campaign state gate for defeat-with-witnessing, not a standard win/loss battle.",
+        "forbiddenUse": "Do not allow a power-fantasy rescue route unless an alternate-history mode is explicitly labeled non-canon."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "routeStateTags": [
+        "witness_and_legacy",
+        "military_attrition",
+        "refugee_load"
+      ],
+      "unlocksStoryBeatGates": [
+        "dhg_chain_fall_outside_aren_revealed"
+      ]
+    }
+  ],
+  "nextProductionSteps": [
+    "Use chain_of_dogs_battle_order_seed.json as the battle layer below this route-state file.",
+    "Use chain_of_dogs_battle_phase_seed.json for first phase-level models across all 8 battle-order beats before implementing individual battles.",
+    "Add later reinterpretation gates for BH/DOD legacy, cult, propaganda and Wickan persecution material.",
+    "Wire these storyBeatGates into Seven Cities campaign UI only after DHG route mission surfaces exist."
+  ]
+}

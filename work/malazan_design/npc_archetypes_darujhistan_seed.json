@@ -1,0 +1,801 @@
+{
+  "schemaId": "malazan_npc_archetypes_darujhistan_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured Darujhistan NPC archetypes for GotM-era missions, with book lore separated from game adaptation.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "everyday_life_law_class_religion_bible.md",
+      "dialogue_register_seed.json",
+      "organizations_military_units_canon_bible.md",
+      "places_geography_canon_bible.md",
+      "canon_evidence_index_seed.json",
+      "spoiler_schema_seed.json"
+    ],
+    "defaultMissionEra": "gotm-darujhistan",
+    "defaultSafeVisibleFromBook": "gotm",
+    "quotePolicy": "Paraphrase only. Do not store long book text.",
+    "separationRule": "bookLore records what is established or cautiously inferred from the books; gameAdaptation records mechanics derived from that lore."
+  },
+  "requiredArchetypeFields": [
+    "npcArchetypeId",
+    "status",
+    "safeVisibleFromBook",
+    "missionEraDefault",
+    "socialLayerId",
+    "dialogueProfileId",
+    "bookLore",
+    "gameAdaptation",
+    "knowledgeScope",
+    "doesNotKnow",
+    "witnessType",
+    "alarmBehavior",
+    "spoilerRules",
+    "evidenceClaimIds",
+    "fanAuditStatus"
+  ],
+  "socialLayers": [
+    "civic_public",
+    "noble_estate",
+    "inn_circle",
+    "assassins_guild",
+    "torrud_cabal"
+  ],
+  "archetypes": [
+    {
+      "npcArchetypeId": "daru_inn_regular",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "inn_circle",
+      "dialogueProfileId": "daru_inn_regular_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Darujhistan inn life can carry rumor, observation and local social pressure. The Phoenix Inn is a meaningful social node, not a neutral shop screen.",
+        "visualBasis": "Ordinary Daru urban clothing and tavern practicality; exact staff costume and commoner dress require later visual audit.",
+        "doNotContradict": [
+          "Do not make every inn regular comic like Kruppe.",
+          "Do not let an inn regular know Cabal plans, divine stakes or imperial command structure."
+        ],
+        "unknowns": [
+          "Exact Phoenix Inn staff roles, food and drink details need scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "rumor witness and social contact",
+        "questUses": [
+          "overheard route clue",
+          "cover identity",
+          "tail detection",
+          "low-grade rumor heat",
+          "safe meeting if social heat is low"
+        ],
+        "interactionRules": [
+          "Can identify who entered or who was watched.",
+          "May trade a partial rumor for coin, favor or safety.",
+          "Reports obvious violence later instead of instantly fighting."
+        ],
+        "mechanicTags": [
+          "rumor",
+          "witness",
+          "social_heat",
+          "local_contact"
+        ]
+      },
+      "knowledgeScope": [
+        "local faces",
+        "tavern traffic",
+        "small rumors",
+        "visible watchers",
+        "public fear"
+      ],
+      "doesNotKnow": [
+        "torrud_cabal_plans",
+        "imperial_squad_objective",
+        "ascendant_interference",
+        "full_assassin_contract_chain"
+      ],
+      "witnessType": "street_witness",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "adds rumor heat",
+        "onOpenViolence": "flees or hides; later rumor report",
+        "onBribeOrFavor": "may delay or soften rumor"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Inn regular",
+        "hideFieldsUntilGate": [
+          "hiddenPatrons",
+          "futureCityContext"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_phoenix_inn_social_node_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_estate_servant",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "noble_estate",
+      "dialogueProfileId": "daru_servant_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Darujhistan noble and estate plots include named household servants, access control, message movement and quiet witnesses, but exact hierarchy remains unaudited.",
+        "visualBasis": "Practical estate service clothing; less armored and less ornate than nobles or guards. Exact cut, colors and rank signs are not locked.",
+        "doNotContradict": [
+          "Do not invent a detailed servant hierarchy as canon before audit.",
+          "Do not make servants omniscient about noble, guild or Cabal secrets."
+        ],
+        "unknowns": [
+          "Estate household roles, titles and schedules need direct scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "quiet route keeper and delayed witness",
+        "questUses": [
+          "servants' passage clue",
+          "guest list hint",
+          "locked door warning",
+          "quiet report after mission",
+          "estate disguise pressure"
+        ],
+        "interactionRules": [
+          "Sees movement inside private space.",
+          "Often reports to a superior later rather than attacking.",
+          "May help if the party avoids blood and protects them from blame."
+        ],
+        "mechanicTags": [
+          "estate_access",
+          "delayed_alarm",
+          "servant_route",
+          "reputation"
+        ]
+      },
+      "knowledgeScope": [
+        "guest arrivals",
+        "locked rooms",
+        "household moods",
+        "servant corridors",
+        "visible blood or broken locks"
+      ],
+      "doesNotKnow": [
+        "all_assassin_contracts",
+        "cabal_membership",
+        "imperial_operation",
+        "divine_context"
+      ],
+      "witnessType": "servant",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "warns or avoids the intruder",
+        "onOpenViolence": "flees and reports later",
+        "onQuietHelp": "can reduce estate heat if protected"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Estate servant",
+        "hideFieldsUntilGate": [
+          "namedEmployerSecrets",
+          "futureEstateOutcome"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_turban_orr_council_noble_actor_gotm",
+        "claim_darujhistan_servants_household_message_networks_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_city_guard",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "civic_public",
+      "dialogueProfileId": "daru_guard_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Darujhistan public order and guarded spaces include gate guards, house guards, private security and strict legal/social limits, but exact law procedure and patrol doctrine are not yet locked.",
+        "visualBasis": "Visible civic guard presence, practical weapons and city colors still need visual audit.",
+        "doNotContradict": [
+          "Do not make guards omniscient police.",
+          "Do not make every guard tied to the Assassins' Guild, Cabal or nobles by default."
+        ],
+        "unknowns": [
+          "Exact guard commands, uniforms, ranks, watch rotations and legal procedures need scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "public-space alarm and line-of-sight pressure",
+        "questUses": [
+          "patrol cone",
+          "challenge trespass",
+          "public violence response",
+          "route denial",
+          "bribe or misdirection only if later economy audit permits"
+        ],
+        "interactionRules": [
+          "Challenges obvious trespass or drawn weapons.",
+          "Does not instantly know hidden faction identity.",
+          "Can raise public alarm that changes exits and crowd behavior."
+        ],
+        "mechanicTags": [
+          "public_alarm",
+          "patrol",
+          "line_of_sight",
+          "reputation_heat"
+        ]
+      },
+      "knowledgeScope": [
+        "public disturbance",
+        "visible weapons",
+        "restricted doors",
+        "obvious bodies",
+        "known local troublemakers"
+      ],
+      "doesNotKnow": [
+        "hidden_cabal_response",
+        "guild_contract_owner",
+        "bridgeburner_identity",
+        "ancient_threat_context"
+      ],
+      "witnessType": "guard",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "challenge or follow",
+        "onOpenViolence": "raise public alarm and pursue",
+        "onLostSight": "search last known position"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "City guard",
+        "hideFieldsUntilGate": [
+          "specificPoliticalPatron",
+          "laterCityLawContext"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_darujhistan_guards_law_and_private_security_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_noble_agent",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "noble_estate",
+      "dialogueProfileId": "daru_noble_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Darujhistan noble and council politics use invitations, reputation, private agents and indirect pressure. Turban Orr, Lady Simtal, Coll and Murillio anchor this layer.",
+        "visualBasis": "Polished urban noble or agent presentation; exact colors and garments need visual audit before final art.",
+        "doNotContradict": [
+          "Do not write nobles as generic quest givers.",
+          "Do not make social polish equal harmlessness.",
+          "Do not expose later Coll status before the proper gate."
+        ],
+        "unknowns": [
+          "Exact address forms and title usage need dialogue audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "estate pressure, social access and reputation risk",
+        "questUses": [
+          "invitation gate",
+          "blackmail route",
+          "reputation wager",
+          "estate access",
+          "contract rumor"
+        ],
+        "interactionRules": [
+          "Threatens through civility and social leverage.",
+          "Can block a route without drawing a weapon.",
+          "May know one contract or scandal, not the whole city plan."
+        ],
+        "mechanicTags": [
+          "social_pressure",
+          "estate_access",
+          "reputation",
+          "contract_hint"
+        ]
+      },
+      "knowledgeScope": [
+        "estate rivalries",
+        "public titles",
+        "invitations",
+        "debt rumors",
+        "social vulnerability"
+      ],
+      "doesNotKnow": [
+        "full_guild_hierarchy",
+        "cabal_strategy",
+        "imperial_mine_plan",
+        "ascendant_interference"
+      ],
+      "witnessType": "noble_witness",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "records slight and raises reputation heat",
+        "onOpenViolence": "summons guards or private muscle if available",
+        "onSocialWin": "opens one route while closing another"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Noble agent",
+        "hideFieldsUntilGate": [
+          "exactContractOwner",
+          "futureCouncilState"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_turban_orr_council_noble_actor_gotm",
+        "claim_coll_simtal_estate_council_reversal_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "guild_roof_watcher",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "assassins_guild",
+      "dialogueProfileId": "guild_assassin_daru_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "The Darujhistan Assassins' Guild is a real covert power. Its actors should be local, professional and contract-aware, not generic rogue enemies.",
+        "visualBasis": "Quiet movement, rooftop/route practicality and concealed violence; exact Guild clothing requires visual audit.",
+        "doNotContradict": [
+          "Do not make Guild assassins sound like Kalam.",
+          "Do not turn contract work into honor duels.",
+          "Do not reveal the contract owner before the story gate."
+        ],
+        "unknowns": [
+          "Exact Guild rank structure, route signs and internal terms need deeper audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "rooftop observer, counter-contract trigger and stealth enemy",
+        "questUses": [
+          "ambush",
+          "warning",
+          "counter-contract",
+          "roof route contest",
+          "silent witness"
+        ],
+        "interactionRules": [
+          "Tracks interference with a contract.",
+          "May withdraw to report instead of fighting to death.",
+          "Treats roofs and alleys as native terrain."
+        ],
+        "mechanicTags": [
+          "stealth_enemy",
+          "contract_pressure",
+          "roof_route",
+          "counter_assassin"
+        ]
+      },
+      "knowledgeScope": [
+        "contract target",
+        "roof routes",
+        "local marks",
+        "guild pressure",
+        "ambush exits"
+      ],
+      "doesNotKnow": [
+        "full_imperial_strategy",
+        "all_cabal_plans",
+        "gods_actual_moves",
+        "bridgeburner_later_fate"
+      ],
+      "witnessType": "guild_watcher",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "marks target or shadows",
+        "onContractInterference": "starts counter-contract pressure",
+        "onOpenViolence": "withdraws if reporting is more useful than fighting"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Guild watcher",
+        "hideFieldsUntilGate": [
+          "contractOwner",
+          "guildHierarchy"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_assassins_guild_power_base_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "cabal_observer",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "torrud_cabal",
+      "dialogueProfileId": "daru_cabal_mage_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "The T'orrud Cabal is hidden mage power tied to Darujhistan's deeper defenses and must remain distinct from the civic council and from ordinary shop alchemists.",
+        "visualBasis": "Restrained urban mage or alchemist bearing; exact Cabal signs, robes and residences need scene audit.",
+        "doNotContradict": [
+          "Do not make Cabal observers generic wizard guards.",
+          "Do not give ordinary citizens Cabal-level explanations.",
+          "Do not overexplain Baruk or the Cabal in early UI."
+        ],
+        "unknowns": [
+          "Cabal membership, role boundaries and exact public cover identities need a dedicated audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "hidden-power observer and warren-risk responder",
+        "questUses": [
+          "warren disturbance response",
+          "codex hint",
+          "route lock",
+          "hidden watcher",
+          "mage-pressure escalation"
+        ],
+        "interactionRules": [
+          "Responds to visible magic, ancient pressure and threats to hidden city assets.",
+          "Speaks indirectly and withholds causes.",
+          "Can change the tactical map by closing or opening hidden routes."
+        ],
+        "mechanicTags": [
+          "hidden_power_attention",
+          "warren_detection",
+          "route_lock",
+          "mage_witness"
+        ]
+      },
+      "knowledgeScope": [
+        "warren disturbance",
+        "mage politics",
+        "hidden city pressure",
+        "ancient threat signs",
+        "dangerous objects"
+      ],
+      "doesNotKnow": [
+        "every_street_rumor",
+        "all_guild_contracts",
+        "full_bridgeburner_plan",
+        "later_series_revelations"
+      ],
+      "witnessType": "mage_witness",
+      "alarmBehavior": {
+        "onVisibleMagic": "adds hidden power attention",
+        "onAncientObjectDisturbed": "locks or redirects a route",
+        "onDirectThreat": "withdraws, wards or escalates through unseen channels"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Hidden city mage",
+        "hideFieldsUntilGate": [
+          "cabalMembershipDetails",
+          "barukPrivateContext",
+          "futureCityContext"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_torrud_cabal_hidden_mage_power_gotm",
+        "claim_darujhistan_city_council_mage_context_later"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_market_vendor",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "civic_public",
+      "dialogueProfileId": "daru_merchant_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Darujhistan civic life and contract politics include coin, coppers, silver coins and gold jakatas, but exact market detail and currency scale are not yet locked.",
+        "visualBasis": "Urban working merchant with portable goods or stall objects. Specific wares, coin display and signs need economy and visual audit.",
+        "doNotContradict": [
+          "Do not import Letherii debt culture into GotM Darujhistan.",
+          "Do not establish final prices before currency audit."
+        ],
+        "unknowns": [
+          "Coin names, prices, market locations and common goods need focused audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "public rumor, supply and low-grade witness",
+        "questUses": [
+          "minor supplies",
+          "rumor purchase",
+          "street direction",
+          "crowd cover",
+          "public witness"
+        ],
+        "interactionRules": [
+          "May trade in provisional price tiers, not final coin values.",
+          "Knows customers and street changes.",
+          "Avoids dangerous hidden faction claims."
+        ],
+        "mechanicTags": [
+          "merchant",
+          "public_witness",
+          "rumor",
+          "economy_needs_audit"
+        ]
+      },
+      "knowledgeScope": [
+        "street traffic",
+        "customers",
+        "ordinary rumors",
+        "visible trouble",
+        "rough price expectation"
+      ],
+      "doesNotKnow": [
+        "guild_contracts",
+        "cabal_plans",
+        "imperial_mission",
+        "divine_context"
+      ],
+      "witnessType": "street_witness",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "talks to nearby locals",
+        "onOpenViolence": "abandons stall and raises rumor heat",
+        "onPayment": "shares harmless route or rumor"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Vendor",
+        "hideFieldsUntilGate": [
+          "finalCurrencyRules",
+          "laterEconomicSystems"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_darujhistan_currency_jakatas_coppers_contract_payments_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_messenger_runner",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "civic_public",
+      "dialogueProfileId": "daru_thief_gotm",
+      "bookLore": {
+        "canonStatus": "inferred",
+        "summary": "Darujhistan's estates, council politics, inns and covert networks imply message movement, but a full courier profession profile is not yet audited.",
+        "visualBasis": "Lightly equipped urban runner. Specific livery, message tubes or house signs need audit.",
+        "doNotContradict": [
+          "Do not make a messenger know the hidden content of every message.",
+          "Do not make all messengers thieves or Guild agents."
+        ],
+        "unknowns": [
+          "Named messenger/courier examples and message practices need search."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "moving witness and timed-objective carrier",
+        "questUses": [
+          "intercept message",
+          "protect messenger",
+          "follow route",
+          "deliver forged note",
+          "learn timing"
+        ],
+        "interactionRules": [
+          "Knows route and recipient more often than content.",
+          "Can create timed pressure without combat.",
+          "May use alleys and crowd routes."
+        ],
+        "mechanicTags": [
+          "timed_objective",
+          "route_knowledge",
+          "moving_witness",
+          "message"
+        ]
+      },
+      "knowledgeScope": [
+        "routes",
+        "recipients",
+        "delivery timing",
+        "street blockages",
+        "safe shortcuts"
+      ],
+      "doesNotKnow": [
+        "message_true_meaning",
+        "full_political_chain",
+        "cabal_strategy",
+        "imperial_operation"
+      ],
+      "witnessType": "street_witness",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "runs faster or changes route",
+        "onInterception": "shouts or flees if not silenced socially",
+        "onAid": "may reveal route timing"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Messenger",
+        "hideFieldsUntilGate": [
+          "messageOwner",
+          "hiddenRecipient"
+        ]
+      },
+      "evidenceClaimIds": [],
+      "fanAuditStatus": "needs-audit"
+    },
+    {
+      "npcArchetypeId": "daru_fete_reveler",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "civic_public",
+      "dialogueProfileId": "daru_inn_regular_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Gedderone Fete is a major GotM-era Darujhistan public event with street decorations, crowds, outlanders, noble invitations and social cover; exact religious and civic details still need a deeper rite audit.",
+        "visualBasis": "Festival public clothing and small celebratory tokens; exact colors, masks, banners or rites are not locked.",
+        "doNotContradict": [
+          "Do not make festival crowds explain divine machinery.",
+          "Do not turn public religion into one universal church system."
+        ],
+        "unknowns": [
+          "Gedderone Fete sequence, public rites and crowd movement need direct audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "crowd cover, rumor noise and public-risk amplifier",
+        "questUses": [
+          "crowd concealment",
+          "noise mask",
+          "public witness confusion",
+          "festival route",
+          "low-accuracy rumor"
+        ],
+        "interactionRules": [
+          "Can hide movement but increase unpredictability.",
+          "Witness reports are noisy and incomplete.",
+          "Does not grant divine mechanics by default."
+        ],
+        "mechanicTags": [
+          "crowd",
+          "festival",
+          "noise_cover",
+          "public_belief"
+        ]
+      },
+      "knowledgeScope": [
+        "public mood",
+        "festival routes",
+        "rumors",
+        "crowd movement",
+        "visible commotion"
+      ],
+      "doesNotKnow": [
+        "true_divine_interference",
+        "possession_details",
+        "cabal_strategy",
+        "assassin_contract_owner"
+      ],
+      "witnessType": "crowd_witness",
+      "alarmBehavior": {
+        "onSuspiciousMovement": "may ignore or misread",
+        "onOpenViolence": "panic spreads and sightlines break",
+        "onDisguise": "crowd cover improves if movement stays nonviolent"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Reveler",
+        "hideFieldsUntilGate": [
+          "trueDivineContext",
+          "festivalSpecificRites"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_gedderone_fete_public_spring_city_event_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "npcArchetypeId": "daru_priest_contact",
+      "status": "seed",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "socialLayerId": "civic_public",
+      "dialogueProfileId": "daru_cabal_mage_gotm",
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Priests, cults, public belief and divine interference matter in Darujhistan-era material. Mammot is explicitly revealed as High Priest of D'riss and Cabal member, but priest roles must stay separate from generic RPG healer logic.",
+        "visualBasis": "Restrained religious or scholarly public presence; exact cult symbols and robes require audit.",
+        "doNotContradict": [
+          "Do not make every priest a healing vendor.",
+          "Do not expose Oponn, possession or Deck mechanics through ordinary priest dialogue without a gate.",
+          "Do not conflate priest identity with Cabal identity unless a named character audit supports it."
+        ],
+        "unknowns": [
+          "Mammot, D'riss, Gedderone and public cult details need focused evidence claims."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "belief, omen and refuge contact under spoiler gates",
+        "questUses": [
+          "refuge",
+          "omen interpretation",
+          "public-belief clue",
+          "ritual object warning",
+          "limited healing only if character-specific audit permits"
+        ],
+        "interactionRules": [
+          "Can discuss public belief without revealing true divine mechanics.",
+          "May misinterpret or avoid deeper god/Ascendant truths.",
+          "Use as social/lore contact before using as mechanical healer."
+        ],
+        "mechanicTags": [
+          "belief",
+          "refuge",
+          "omen",
+          "spoiler_sensitive"
+        ]
+      },
+      "knowledgeScope": [
+        "public belief",
+        "omens",
+        "festival meaning",
+        "local fear",
+        "ritual caution"
+      ],
+      "doesNotKnow": [
+        "full_ascendant_plans",
+        "possession_truth_before_gate",
+        "deck_full_mechanics",
+        "all_cabal_plans"
+      ],
+      "witnessType": "belief_witness",
+      "alarmBehavior": {
+        "onSuspiciousMagic": "warns, retreats or alerts a trusted contact",
+        "onSacrilege": "raises social/religious heat",
+        "onRespectfulInquiry": "offers partial, spoiler-safe interpretation"
+      },
+      "spoilerRules": {
+        "visibleFromBook": "gotm",
+        "fallbackLabel": "Priest contact",
+        "hideFieldsUntilGate": [
+          "godSpecificTruth",
+          "possessionContext",
+          "deckMechanics"
+        ]
+      },
+      "evidenceClaimIds": [
+        "claim_mammot_high_priest_driss_torrud_cabal_gotm"
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    }
+  ],
+  "validatorRules": [
+    {
+      "ruleId": "book_lore_game_adaptation_split",
+      "severity": "error",
+      "description": "Every archetype must have separate bookLore and gameAdaptation objects."
+    },
+    {
+      "ruleId": "dialogue_profile_known_or_pending",
+      "severity": "warning",
+      "description": "Every dialogueProfileId should exist in dialogue_register_seed.json or be marked pending in audit notes."
+    },
+    {
+      "ruleId": "no_omniscient_ordinary_npc",
+      "severity": "error",
+      "description": "Ordinary civic, inn, servant and market archetypes must not know hidden Cabal, divine or imperial-operation truths by default."
+    },
+    {
+      "ruleId": "needs_audit_stays_visible",
+      "severity": "warning",
+      "description": "Inferred civic, servant, guard, market, messenger, fete and priest details remain needs-audit until direct scene passes."
+    }
+  ],
+  "nextProductionSteps": [
+    "Connect these archetypes to darujhistan_mission_seed_gotm.json witness and alarm data.",
+    "Create quest_and_mission_adaptation_bible.md with mission templates that use social heat, witnesses and hidden-power attention.",
+    "Add full audits for guard ranks/law procedure, servant hierarchy, Gedderone rite details and currency scale.",
+    "Add a small validator for dialogueProfileId references, evidenceClaimIds and spoiler-safe knowledge scopes."
+  ]
+}

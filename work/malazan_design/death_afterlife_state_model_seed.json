@@ -1,0 +1,278 @@
+{
+  "schemaId": "malazan_death_afterlife_state_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first death and afterlife state model layered above injury states, separating dying rescue windows, ordinary Hood's Gate death, named story exceptions, soul-vessel renewal and late Hood-realm disruptions.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/injury_state_model_seed.json",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_hood_gate_death_threshold_gotm_dhg",
+      "claim_paran_oponn_death_interruption_gotm",
+      "claim_sormo_soul_renewal_without_hood_gates_dhg",
+      "claim_hood_realm_closed_dead_march_tth_dod",
+      "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+    ],
+    "injuryModelRef": "injury_state_model_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "dying_is_not_dead",
+      "bookLore": "The books repeatedly distinguish imminent death, dying bodies and souls that have or have not passed Hood's Gate.",
+      "gameAdaptation": "Use dying as a time-limited rescue window, not as automatic death."
+    },
+    {
+      "ruleId": "death_is_not_healing_problem",
+      "bookLore": "Once death has passed into Hood/Hood's Gate framing, ordinary healing is not the right category.",
+      "gameAdaptation": "Dead state cannot be cleared by DenulTouch, bandages, rest or generic resurrection."
+    },
+    {
+      "ruleId": "exceptions_are_story_specific",
+      "bookLore": "Paran, Sormo, Pale altered states and late Hood-realm changes are specific metaphysical/story cases.",
+      "gameAdaptation": "Every exception requires evidence id, book gate, story gate and visible anti-generic-resurrection block."
+    },
+    {
+      "ruleId": "late_hood_realm_changes_are_spoilers",
+      "bookLore": "TTH/DOD alter the reader's understanding of Hood's realm and the dead.",
+      "gameAdaptation": "Hide late death-realm changes before their book spine gate."
+    }
+  ],
+  "deathStateAxes": [
+    {
+      "axisId": "mortal_dying_window",
+      "displayName": "Mortal Dying Window",
+      "sourceStatus": "doc-crosschecked",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_hood_gate_death_threshold_gotm_dhg"],
+      "linkedInjuryStateIds": ["dying", "bleeding"],
+      "bookLore": {
+        "canonSummary": "Characters can be minutes or moments from Hood's Gate while still not dead, leaving space for urgent intervention.",
+        "sourceKind": "mortal_threshold",
+        "limits": ["short rescue window", "requires immediate action", "not normal combat capacity"],
+        "unknowns": ["Exact timer length is scene-specific, not a fixed canon number."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "death_timer",
+        "allowedUses": ["death_timer", "carry_to_healer", "urgent_stabilization"],
+        "blockedMechanics": ["instant_death_on_zero_hp", "ignore_dying_state", "free_recovery_after_combat"],
+        "uiPolicy": "Show as dying/near Hood's Gate, not dead."
+      }
+    },
+    {
+      "axisId": "ordinary_hood_gate_death",
+      "displayName": "Ordinary Hood's Gate Death",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_hood_gate_death_threshold_gotm_dhg"],
+      "linkedInjuryStateIds": ["dead"],
+      "bookLore": {
+        "canonSummary": "Hood's Gate/Gates functions as a common death passage image, with the dead gone and the living left with the grief of passage.",
+        "sourceKind": "death_passage",
+        "limits": ["not all death metaphysics are exhausted by Hood", "ordinary healing does not reverse it", "individual cultures may frame it differently"],
+        "unknowns": ["Full Hood theology and non-human afterlives need later all-book audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "canon_death",
+        "allowedUses": ["remove_from_mission", "memorial_state", "story_locked_death"],
+        "blockedMechanics": ["generic_resurrection", "Denul_revive", "lootable_respawn_marker"],
+        "uiPolicy": "Use book-gated death markers and avoid resurrection button language."
+      }
+    },
+    {
+      "axisId": "interrupted_before_gate",
+      "displayName": "Interrupted Before Hood's Gate",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_paran_oponn_death_interruption_gotm"],
+      "linkedInjuryStateIds": ["dead", "story_locked_wound"],
+      "bookLore": {
+        "canonSummary": "Paran's early death interruption is tied to Oponn meddling before he passes Hood's Gate.",
+        "sourceKind": "ascendant_intervention",
+        "limits": ["named case", "external power", "not repeatable by party healer"],
+        "unknowns": ["Exact metaphysics of Oponn's intervention need a Paran/Oponn audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "story_exception",
+        "allowedUses": ["scripted_return", "ascendant_debt_flag", "story_state_change"],
+        "blockedMechanics": ["universal_death_save", "luck_meter_revive", "common_revive_spell"],
+        "uiPolicy": "Show only as named story exception with spoiler-safe fallback."
+      }
+    },
+    {
+      "axisId": "soul_vessel_renewal",
+      "displayName": "Soul Vessel Renewal",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": ["claim_sormo_soul_renewal_without_hood_gates_dhg"],
+      "linkedInjuryStateIds": ["dead", "story_locked_wound"],
+      "bookLore": {
+        "canonSummary": "Sormo E'nath's renewal/soul-vessel case is framed as a soul not passing Hood's Gates or renewal without that passage.",
+        "sourceKind": "soul_transfer_or_renewal",
+        "limits": ["culture/context specific", "not ordinary resurrection", "requires story/prophecy gate"],
+        "unknowns": ["Rhivi/Wickan/Spiritwalker parallels and exact soul mechanics require deeper audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "story_rebirth_exception",
+        "allowedUses": ["codex_state", "story_return", "soul_vessel_flag"],
+        "blockedMechanics": ["reincarnation_class_feature", "generic_resurrection", "player_cast_renewal"],
+        "uiPolicy": "Gate at DHG and mark as special renewal, not a normal death cure."
+      }
+    },
+    {
+      "axisId": "apparent_death_altered_state",
+      "displayName": "Apparent Death / Altered State",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_pale_mage_casualty_names_and_apparent_deaths_gotm"],
+      "linkedInjuryStateIds": ["dead", "story_locked_wound"],
+      "bookLore": {
+        "canonSummary": "Pale cases such as Hairlock, Tattersail, Bellurdan and Nightchill show that apparent death labels can later resolve into special altered states.",
+        "sourceKind": "apparent_or_altered_death",
+        "limits": ["character-specific", "book-gated reinterpretation", "not common mage resurrection"],
+        "unknowns": ["Each Pale altered state still requires scene-level audit before final UI wording."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "spoiler_gated_state_label",
+        "allowedUses": ["apparent_death_label", "future_reinterpretation_gate", "special_state_tooltip"],
+        "blockedMechanics": ["common_mage_resurrection", "automatic_survival_reveal", "generic_undead_state"],
+        "uiPolicy": "Use first-read apparent death labels until later book/scene gates unlock reinterpretation."
+      }
+    },
+    {
+      "axisId": "late_hood_realm_disruption",
+      "displayName": "Late Hood-Realm Disruption",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "evidenceClaimIds": ["claim_hood_realm_closed_dead_march_tth_dod"],
+      "linkedInjuryStateIds": ["dead"],
+      "bookLore": {
+        "canonSummary": "TTH/DOD introduce later disruptions: Hood's realm/gate is not functioning as an ordinary open passage, and the dead can march like an army.",
+        "sourceKind": "late_death_metaphysics",
+        "limits": ["late-book spoiler", "not GotM/DHG default", "requires TTH/DOD context"],
+        "unknowns": ["Full Rake/Hood/Dragnipur/Bridgeburner dead sequence needs TTH/DOD/TCG scene audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "late_spoiler_death_realm",
+        "allowedUses": ["late_codex_layer", "dead_army_story_state", "Hood_gate_closed_flag"],
+        "blockedMechanics": ["early_ui_leak", "all_dead_are_recruitable", "ordinary_necromancer_army"],
+        "uiPolicy": "Hide before TTH; use fallback such as late changes in death's realm are hidden."
+      }
+    }
+  ],
+  "deathRouteStates": [
+    {
+      "routeStateId": "alive_injured",
+      "bookLore": "Living but injured, not yet in death metaphysics.",
+      "gameAdaptation": {
+        "injuryStateIds": ["scratched", "wounded", "bleeding", "crippled", "maimed"],
+        "allowedTransitions": ["dying_threshold", "recovered_or_stabilized"],
+        "blockedTransitions": ["generic_resurrection"]
+      }
+    },
+    {
+      "routeStateId": "dying_threshold",
+      "bookLore": "Near Hood's Gate but not passed through.",
+      "gameAdaptation": {
+        "injuryStateIds": ["dying"],
+        "allowedTransitions": ["stabilized", "ordinary_death_passage", "story_exception_before_gate"],
+        "blockedTransitions": ["auto_stand_up_after_combat"]
+      }
+    },
+    {
+      "routeStateId": "ordinary_death_passage",
+      "bookLore": "Passed into ordinary death framing.",
+      "gameAdaptation": {
+        "injuryStateIds": ["dead"],
+        "allowedTransitions": ["memorial_or_story_locked", "specific_spoiler_exception_only"],
+        "blockedTransitions": ["DenulTouch", "bandage", "rest", "generic_resurrection"]
+      }
+    },
+    {
+      "routeStateId": "story_exception_before_gate",
+      "bookLore": "A named power interrupts passage before Hood's Gate.",
+      "gameAdaptation": {
+        "injuryStateIds": ["dead", "story_locked_wound"],
+        "allowedTransitions": ["story_return_with_debt", "ascendant_marked_state"],
+        "blockedTransitions": ["party_skill_repeat"]
+      }
+    },
+    {
+      "routeStateId": "soul_renewal_exception",
+      "bookLore": "Soul-vessel or renewal exception without ordinary passage through Hood's Gates.",
+      "gameAdaptation": {
+        "injuryStateIds": ["dead", "story_locked_wound"],
+        "allowedTransitions": ["new_body_or_vessel_story_state"],
+        "blockedTransitions": ["generic_reincarnation"]
+      }
+    },
+    {
+      "routeStateId": "late_realm_disruption",
+      "bookLore": "Later-book Hood-realm disruption changes the condition of the dead.",
+      "gameAdaptation": {
+        "injuryStateIds": ["dead"],
+        "allowedTransitions": ["late_codex_layer", "dead_army_story_state"],
+        "blockedTransitions": ["pre_tth_display"]
+      }
+    }
+  ],
+  "namedCharacterDeathRules": [
+    {
+      "ruleId": "prototype_named_party_no_random_death",
+      "bookLore": "Named canon characters have book-era fates and cannot be killed randomly without breaking the story spine.",
+      "gameAdaptation": "Prototype tactical defeat should use incapacitated, extracted, captured or mission-failed states unless a canon event gate is active.",
+      "requires": ["bookEventGate", "spoilerGate", "missionEraMatch", "explicitNarrativeMode"]
+    },
+    {
+      "ruleId": "death_label_must_be_book_safe",
+      "bookLore": "Some apparent deaths are later reinterpreted.",
+      "gameAdaptation": "UI must render first-read labels until later gates unlock altered-state or late-death-realm information.",
+      "requires": ["safeVisibleFromBook", "storyBeatGate", "fallback"]
+    },
+    {
+      "ruleId": "no_generic_resurrection",
+      "bookLore": "Returns from death are special metaphysical cases, not a common healer service.",
+      "gameAdaptation": "No item, Denul action, High Denul action or temple service may clear dead unless this model has an explicit route exception.",
+      "requires": ["evidenceClaimId", "routeStateId", "blockedMechanics"]
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_injury_dead_dying",
+      "requiresInjuryStateIds": ["dying", "dead", "story_locked_wound"],
+      "bookLore": "Death metaphysics sits above the existing wound ladder.",
+      "gameAdaptation": "Use injury states for tactical condition and death route states for canon consequence."
+    },
+    {
+      "ruleId": "connect_to_character_state_registry",
+      "requiresPolicy": "named_canon_party_members_do_not_die_randomly_in_prototype",
+      "bookLore": "Named characters need book-gated fate handling.",
+      "gameAdaptation": "Character sheets and mission results must use this model before writing death fields."
+    },
+    {
+      "ruleId": "connect_to_spoiler_spine",
+      "requiresVisibleFromBook": "tth",
+      "bookLore": "Late Hood-realm disruption is not first-read GotM/DHG knowledge.",
+      "gameAdaptation": "Hide late Hood-realm layers before TTH."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit Hood, Hood's Realm, Hood's Gate and High House Death across BH/TTH/DOD/TCG.",
+    "Create separate Dragnipur death/chain/soul route model before Rake/TTH implementation.",
+    "Create Azath containment model; do not mix it with Hood's Gate.",
+    "Audit T'lan Imass, undead, ghosts and Bridgeburner dead as separate entity states.",
+    "Add production codex entries and render tests for death route states once mission UI needs them."
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "schemaId": "malazan_character_audit_master_queue",
+  "status": "complete",
+  "bookScope": [
+    "gotm",
+    "dhg",
+    "moi",
+    "hoc",
+    "mt",
+    "bh",
+    "rg",
+    "tth",
+    "dod",
+    "tcg"
+  ],
+  "spoilerPolicy": "Findings remain book-gated in source records; this queue contains no plot summaries.",
+  "auditFields": [
+    "identity",
+    "people_and_culture",
+    "body_and_silhouette",
+    "face_hair_beard_scars",
+    "posture_and_movement",
+    "clothing_and_equipment",
+    "unit_or_institution",
+    "speech_profile",
+    "knowledge_by_book",
+    "relationships",
+    "state_route",
+    "death_absence_transformation_ascendance",
+    "visual_sources",
+    "spoiler_gate",
+    "game_adaptation_separate"
+  ],
+  "characters": [
+    {
+      "characterId": "adjunct_lorn",
+      "displayName": "adjunct_lorn",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "adjunct_lorn"
+    },
+    {
+      "characterId": "blistig",
+      "displayName": "blistig",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "blistig"
+    },
+    {
+      "characterId": "bluepearl",
+      "displayName": "bluepearl",
+      "source": [
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "bluepearl"
+    },
+    {
+      "characterId": "challice",
+      "displayName": "challice",
+      "source": [
+        "character_audit_gotm_darujhistan_social_circle.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "expansionBatches": [
+        "gotm_darujhistan_social_circle"
+      ]
+    },
+    {
+      "characterId": "ganoes_paran",
+      "displayName": "ganoes_paran",
+      "source": [
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis"
+      ]
+    },
+    {
+      "characterId": "karos_invictad",
+      "displayName": "karos_invictad",
+      "source": [
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "karos_invictad"
+    },
+    {
+      "characterId": "keneb",
+      "displayName": "keneb",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "keneb"
+    },
+    {
+      "characterId": "korbolo_dom",
+      "displayName": "korbolo_dom",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "korbolo_dom"
+    },
+    {
+      "characterId": "laseen",
+      "displayName": "laseen",
+      "source": [
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis"
+      ]
+    },
+    {
+      "characterId": "list",
+      "displayName": "list",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "list"
+    },
+    {
+      "characterId": "lull",
+      "displayName": "lull",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "lull"
+    },
+    {
+      "characterId": "mael",
+      "displayName": "mael",
+      "source": [
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "mael"
+    },
+    {
+      "characterId": "mallick_rel",
+      "displayName": "mallick_rel",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "mallick_rel"
+    },
+    {
+      "characterId": "nether",
+      "displayName": "nether",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "nether"
+    },
+    {
+      "characterId": "nethpara",
+      "displayName": "nethpara",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "nethpara"
+    },
+    {
+      "characterId": "nil",
+      "displayName": "nil",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "nil"
+    },
+    {
+      "characterId": "pormqual",
+      "displayName": "pormqual",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "pormqual"
+    },
+    {
+      "characterId": "quick_ben",
+      "displayName": "quick_ben",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "quick_ben"
+    },
+    {
+      "characterId": "silchas_ruin",
+      "displayName": "silchas_ruin",
+      "source": [
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "silchas_ruin"
+    },
+    {
+      "characterId": "sorry_apsalar",
+      "displayName": "sorry_apsalar",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "sorry_apsalar"
+    },
+    {
+      "characterId": "squint",
+      "displayName": "squint",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "squint"
+    },
+    {
+      "characterId": "tattersail",
+      "displayName": "tattersail",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tattersail"
+    },
+    {
+      "characterId": "topper",
+      "displayName": "topper",
+      "source": [
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis"
+      ]
+    },
+    {
+      "characterId": "lorn",
+      "displayName": "Lorn",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Adjunct authority, Otataral mechanics.",
+      "entityDisposition": "alias",
+      "canonicalCharacterId": "adjunct_lorn"
+    },
+    {
+      "characterId": "spindle",
+      "displayName": "Spindle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Weird mage/soldier edge case.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "spindle"
+    },
+    {
+      "characterId": "antsy",
+      "displayName": "antsy",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Veteran infantry, logistical/survival flavor.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "antsy"
+    },
+    {
+      "characterId": "blend",
+      "displayName": "blend",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Full",
+      "rosterNote": "Stealth, infiltration, scout logic.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "blend"
+    },
+    {
+      "characterId": "detoran",
+      "displayName": "detoran",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Heavy infantry presence.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "detoran"
+    },
+    {
+      "characterId": "dujek_onearm",
+      "displayName": "dujek_onearm",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Strategic / Advanced NPC",
+      "rosterNote": "Army command, campaign layer.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "dujek_onearm"
+    },
+    {
+      "characterId": "hedge",
+      "displayName": "hedge",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Full",
+      "rosterNote": "Sapper counterpart to Fiddler; explosive risk profile.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "hedge"
+    },
+    {
+      "characterId": "mallet",
+      "displayName": "mallet",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Healer, Denul-linked design, battlefield sustain.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "mallet"
+    },
+    {
+      "characterId": "picker",
+      "displayName": "picker",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Full",
+      "rosterNote": "Veteran infantry, later leadership potential.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "picker"
+    },
+    {
+      "characterId": "tayschrenn",
+      "displayName": "tayschrenn",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Boss / Advanced NPC",
+      "rosterNote": "Imperial High Mage benchmark.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tayschrenn"
+    },
+    {
+      "characterId": "trotts",
+      "displayName": "trotts",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Bridgeburners And Malazan Soldiers",
+      "recommendedDepth": "Full",
+      "rosterNote": "Barghast identity, brute presence, oath/ritual hooks.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "trotts"
+    },
+    {
+      "characterId": "baudin",
+      "displayName": "Baudin",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Protector/agent, brutal survival.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "baudin"
+    },
+    {
+      "characterId": "felisin_paran",
+      "displayName": "Felisin Paran",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "High narrative importance, trauma and transformation.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "felisin_paran"
+    },
+    {
+      "characterId": "heboric_light_touch",
+      "displayName": "Heboric Light Touch",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full",
+      "rosterNote": "Ex-priest, hands/otataral/Jade mechanics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "heboric_light_touch"
+    },
+    {
+      "characterId": "icarium",
+      "displayName": "Icarium",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Boss / Full Special",
+      "rosterNote": "Must be constrained by memory/rage rules, not ordinary balance.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "icarium"
+    },
+    {
+      "characterId": "kulp",
+      "displayName": "Kulp",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Mage, Warren travel, party utility.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "kulp"
+    },
+    {
+      "characterId": "leoman_of_the_flails",
+      "displayName": "Leoman of the Flails",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Boss / Advanced NPC",
+      "rosterNote": "Desert commander, tactical threat.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "leoman_of_the_flails"
+    },
+    {
+      "characterId": "mappo_runt",
+      "displayName": "Mappo Runt",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full",
+      "rosterNote": "Trell protector, endurance, grief/oath mechanics.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "mappo_runt"
+    },
+    {
+      "characterId": "shaik",
+      "displayName": "Sha'ik",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Strategic / Boss",
+      "rosterNote": "Rebellion, prophecy, Mantle-like identity.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "shaik"
+    },
+    {
+      "characterId": "truth",
+      "displayName": "Truth",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Soldier arc, naval/Seven Cities context.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "truth"
+    },
+    {
+      "characterId": "bult",
+      "displayName": "bult",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Wickan veteran, command support.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "bult"
+    },
+    {
+      "characterId": "coltaine",
+      "displayName": "coltaine",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Strategic / Full",
+      "rosterNote": "Command, Wickan warleader, campaign morale.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "coltaine"
+    },
+    {
+      "characterId": "duiker",
+      "displayName": "duiker",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "Historian, witness mechanics, Chain of Dogs lens.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "duiker"
+    },
+    {
+      "characterId": "sormo_enath",
+      "displayName": "sormo_enath",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Deadhouse Gates Core",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Wickan warlock/magic, spirit mechanics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "sormo_enath"
+    },
+    {
+      "characterId": "adjuncts_army_marines",
+      "displayName": "Adjunct's army marines",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Squad template expansion.",
+      "entityDisposition": "collective",
+      "canonicalCharacterId": null
+    },
+    {
+      "characterId": "badalle",
+      "displayName": "Badalle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Strategic / Full Special",
+      "rosterNote": "Words, children, Forkrul context.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "badalle"
+    },
+    {
+      "characterId": "gesler",
+      "displayName": "Gesler",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Continue transformation arc.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "gesler"
+    },
+    {
+      "characterId": "grub",
+      "displayName": "Grub",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "Future command/magic potential.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "grub"
+    },
+    {
+      "characterId": "sinn",
+      "displayName": "Sinn",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Boss / Full Special",
+      "rosterNote": "Dangerous mage, instability, fire.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "sinn"
+    },
+    {
+      "characterId": "stormy",
+      "displayName": "Stormy",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Continue Gesler/Stormy arc.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "stormy"
+    },
+    {
+      "characterId": "tavore",
+      "displayName": "Tavore",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Strategic / Full",
+      "rosterNote": "Endgame command mystery.",
+      "entityDisposition": "alias",
+      "canonicalCharacterId": "tavore_paran"
+    },
+    {
+      "characterId": "the_crippled_god",
+      "displayName": "The Crippled God",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "God / Scenario",
+      "rosterNote": "Not ordinary combat; objective/moral axis.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "the_crippled_god"
+    },
+    {
+      "characterId": "fiddler",
+      "displayName": "fiddler",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Dust Of Dreams / The Crippled God Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Late-series veteran/sapper/Deck resonance.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "fiddler"
+    },
+    {
+      "characterId": "quick_ben_test_ben",
+      "displayName": "Quick Ben / Test Ben",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "First Playable Core",
+      "recommendedDepth": "Full",
+      "rosterNote": "Warren systems, hidden reserve, Shaved Knuckle logic.",
+      "entityDisposition": "prototype",
+      "canonicalCharacterId": "quick_ben"
+    },
+    {
+      "characterId": "kalam_mekhar",
+      "displayName": "kalam_mekhar",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "First Playable Core",
+      "recommendedDepth": "Full",
+      "rosterNote": "Clawcraft, assassination, stealth, Seven Cities identity.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "kalam_mekhar"
+    },
+    {
+      "characterId": "whiskeyjack",
+      "displayName": "whiskeyjack",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "First Playable Core",
+      "recommendedDepth": "Full",
+      "rosterNote": "Command anchor, Bridgeburner identity, tactical discipline.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "whiskeyjack"
+    },
+    {
+      "characterId": "caladan_brood",
+      "displayName": "Caladan Brood",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Later source-check; campaign-scale power.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "caladan_brood"
+    },
+    {
+      "characterId": "cotillion",
+      "displayName": "Cotillion",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Possession, Shadow, divine intervention.",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis",
+        "power_benchmarks_all_series"
+      ]
+    },
+    {
+      "characterId": "crone",
+      "displayName": "Crone",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Strategic / Advanced NPC",
+      "rosterNote": "Great Raven, Rake's network/communication.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "crone"
+    },
+    {
+      "characterId": "hounds_of_shadow",
+      "displayName": "Hounds of Shadow",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Boss",
+      "rosterNote": "Monster pressure, pursuit, scenario terror.",
+      "entityDisposition": "collective",
+      "canonicalCharacterId": null
+    },
+    {
+      "characterId": "oponn",
+      "displayName": "Oponn",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Strategic / Mantle",
+      "rosterNote": "Chance mechanics, Coin Bearer rules.",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis"
+      ]
+    },
+    {
+      "characterId": "shadowthrone",
+      "displayName": "Shadowthrone",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_imperial_deck_axis.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Strategic / Boss",
+      "rosterNote": "Indirect god play, deals, manipulation.",
+      "expansionBatches": [
+        "gotm_imperial_and_deck_axis",
+        "power_benchmarks_all_series"
+      ]
+    },
+    {
+      "characterId": "anomander_rake",
+      "displayName": "anomander_rake",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Tier 7 outlier; Dragnipur, Tiste Andii lord, scenario force.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "anomander_rake"
+    },
+    {
+      "characterId": "raest",
+      "displayName": "raest",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Jaghut Tyrant; not normal combat balance.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "raest"
+    },
+    {
+      "characterId": "tool",
+      "displayName": "tool",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Ascendants, Powers, And Monsters",
+      "recommendedDepth": "Full / Boss / Advanced NPC",
+      "rosterNote": "T'lan Imass, ancient warrior, later playable potential.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tool"
+    },
+    {
+      "characterId": "baruk",
+      "displayName": "Baruk",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Strategic / Advanced NPC",
+      "rosterNote": "High alchemist/mage, Darujhistan power broker.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "baruk"
+    },
+    {
+      "characterId": "circle_breaker",
+      "displayName": "Circle Breaker",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_darujhistan_social_circle.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Strategic",
+      "rosterNote": "Spy/network mechanics.",
+      "expansionBatches": [
+        "gotm_darujhistan_social_circle"
+      ]
+    },
+    {
+      "characterId": "lady_simtal",
+      "displayName": "Lady Simtal",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_darujhistan_social_circle.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Strategic",
+      "rosterNote": "City politics/social infiltration.",
+      "expansionBatches": [
+        "gotm_darujhistan_social_circle"
+      ]
+    },
+    {
+      "characterId": "mammot",
+      "displayName": "Mammot",
+      "source": [
+        "character_roster.md",
+        "character_audit_gotm_darujhistan_social_circle.md"
+      ],
+      "status": "gotm-scene-audited-all-series-open",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Scholar/magic support, Crokus link.",
+      "expansionBatches": [
+        "gotm_darujhistan_social_circle"
+      ]
+    },
+    {
+      "characterId": "serrat",
+      "displayName": "Serrat",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Boss / Advanced NPC",
+      "rosterNote": "Tiste Andii assassin pressure.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "serrat"
+    },
+    {
+      "characterId": "turban_orr",
+      "displayName": "Turban Orr",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Strategic",
+      "rosterNote": "City politics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "turban_orr"
+    },
+    {
+      "characterId": "coll",
+      "displayName": "coll",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Noble/fallen noble social and faction hooks.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "coll"
+    },
+    {
+      "characterId": "crokus_younghand",
+      "displayName": "crokus_younghand",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Full",
+      "rosterNote": "Low combat, high Oponn/Mantle/fate mechanics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "crokus_younghand"
+    },
+    {
+      "characterId": "kruppe",
+      "displayName": "kruppe",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "Oponn, dreams, misdirection, impossible luck. Avoid normal fighter design.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "kruppe"
+    },
+    {
+      "characterId": "murillio",
+      "displayName": "murillio",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Social duelist, Daru faction links.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "murillio"
+    },
+    {
+      "characterId": "rallick_nom",
+      "displayName": "rallick_nom",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Full",
+      "rosterNote": "Assassin benchmark below Kalam, strong Darujhistan combat role.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "rallick_nom"
+    },
+    {
+      "characterId": "vorcan",
+      "displayName": "vorcan",
+      "source": [
+        "character_state_registry_seed.json",
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Gardens Of The Moon: Darujhistan / Early Game",
+      "recommendedDepth": "Boss / Advanced NPC",
+      "rosterNote": "Assassin master, Rallick/Kalam comparison point.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "vorcan"
+    },
+    {
+      "characterId": "bottle",
+      "displayName": "Bottle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Squad mage, spirit/animal magic.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "bottle"
+    },
+    {
+      "characterId": "corabb_bhilan_thenualas",
+      "displayName": "Corabb Bhilan Thenu'alas",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Extreme Oponn/luck soldier design.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "corabb_bhilan_thenualas"
+    },
+    {
+      "characterId": "cuttle",
+      "displayName": "Cuttle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Sappercraft.",
+      "expansionBatches": [
+        "bridgeburners_extended"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "cuttle"
+    },
+    {
+      "characterId": "gamet",
+      "displayName": "Gamet",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Strategic / Advanced NPC",
+      "rosterNote": "Command and army transition.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "gamet"
+    },
+    {
+      "characterId": "leoman",
+      "displayName": "Leoman",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Boss / Strategic",
+      "rosterNote": "Continue desert commander profile.",
+      "entityDisposition": "alias",
+      "canonicalCharacterId": "leoman_of_the_flails"
+    },
+    {
+      "characterId": "lostara_yil",
+      "displayName": "Lostara Yil",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Continue Seven Cities profile.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "lostara_yil"
+    },
+    {
+      "characterId": "pearl",
+      "displayName": "Pearl",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Claw/Warren profile.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "pearl"
+    },
+    {
+      "characterId": "samar_dev",
+      "displayName": "Samar Dev",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Scholar/mage/companion role.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "samar_dev"
+    },
+    {
+      "characterId": "smiles",
+      "displayName": "Smiles",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Assassin/soldier edge.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "smiles"
+    },
+    {
+      "characterId": "tarr",
+      "displayName": "Tarr",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Squad soldier.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tarr"
+    },
+    {
+      "characterId": "tavore_paran",
+      "displayName": "Tavore Paran",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "House Of Chains / Bonehunters Planning Targets",
+      "recommendedDepth": "Strategic / Full",
+      "rosterNote": "Command, opacity, army systems.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tavore_paran"
+    },
+    {
+      "characterId": "bauchelain",
+      "displayName": "Bauchelain",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Advanced NPC / Boss",
+      "rosterNote": "Necromantic power.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "bauchelain"
+    },
+    {
+      "characterId": "brukhalian",
+      "displayName": "Brukhalian",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Grey Swords command.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "brukhalian"
+    },
+    {
+      "characterId": "gruntle",
+      "displayName": "Gruntle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Mortal-to-divine pressure, Trake link.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "gruntle"
+    },
+    {
+      "characterId": "itkovian",
+      "displayName": "Itkovian",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "Shield Anvil, compassion as mechanics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "itkovian"
+    },
+    {
+      "characterId": "kallor",
+      "displayName": "Kallor",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Ancient cursed king, dangerous outlier.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "kallor"
+    },
+    {
+      "characterId": "karnadas",
+      "displayName": "Karnadas",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Destriant magic.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "karnadas"
+    },
+    {
+      "characterId": "korbal_broach",
+      "displayName": "Korbal Broach",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Boss",
+      "rosterNote": "Horror/necromancy.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "korbal_broach"
+    },
+    {
+      "characterId": "lady_envy",
+      "displayName": "Lady Envy",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Boss / Advanced NPC",
+      "rosterNote": "High power, not ordinary balance.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "lady_envy"
+    },
+    {
+      "characterId": "silverfox",
+      "displayName": "Silverfox",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Strategic / Scenario",
+      "rosterNote": "Multiple souls, T'lan Imass stakes.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "silverfox"
+    },
+    {
+      "characterId": "stonny_menackis",
+      "displayName": "Stonny Menackis",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Hard survivor, soldier/mercenary profile.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "stonny_menackis"
+    },
+    {
+      "characterId": "toc_the_younger",
+      "displayName": "Toc the Younger",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Memories Of Ice Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Continue profile from earlier.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "toc_the_younger"
+    },
+    {
+      "characterId": "brys_beddict",
+      "displayName": "Brys Beddict",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Elite duelist benchmark.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "brys_beddict"
+    },
+    {
+      "characterId": "bugg",
+      "displayName": "Bugg",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Strategic / Scenario",
+      "rosterNote": "Hidden power, do not expose as normal unit too early.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "bugg"
+    },
+    {
+      "characterId": "fear_sengar",
+      "displayName": "Fear Sengar",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Edur warrior/leadership.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "fear_sengar"
+    },
+    {
+      "characterId": "iron_bars",
+      "displayName": "Iron Bars",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full / Boss",
+      "rosterNote": "Crimson Guard benchmark.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "iron_bars"
+    },
+    {
+      "characterId": "rhulad_sengar",
+      "displayName": "Rhulad Sengar",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Boss / Full Special",
+      "rosterNote": "Rebirth/death rules, sword curse.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "rhulad_sengar"
+    },
+    {
+      "characterId": "seren_pedac",
+      "displayName": "Seren Pedac",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Acquitor, social/strategic skills.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "seren_pedac"
+    },
+    {
+      "characterId": "shurq_elalle",
+      "displayName": "Shurq Elalle",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Undead/rogue utility.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "shurq_elalle"
+    },
+    {
+      "characterId": "tehol_beddict",
+      "displayName": "Tehol Beddict",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Strategic / Full",
+      "rosterNote": "Economy, sabotage, intellect, not standard combat.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "tehol_beddict"
+    },
+    {
+      "characterId": "trull_sengar",
+      "displayName": "Trull Sengar",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Spear, honor, tragedy, elite warrior.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "trull_sengar"
+    },
+    {
+      "characterId": "udinaas",
+      "displayName": "Udinaas",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Midnight Tides / Lether Planning Targets",
+      "recommendedDepth": "Full / Strategic",
+      "rosterNote": "Witness, survival, Wyval/Lether context.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "udinaas"
+    },
+    {
+      "characterId": "beak",
+      "displayName": "Beak",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Full / Scenario",
+      "rosterNote": "Candles/Warren sacrifice; unique magic system.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "beak"
+    },
+    {
+      "characterId": "endest_silann",
+      "displayName": "Endest Silann",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Advanced NPC / Scenario",
+      "rosterNote": "Elder Tiste magic and endurance.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "endest_silann"
+    },
+    {
+      "characterId": "hellian",
+      "displayName": "Hellian",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Squad command through chaos, morale/comedy mechanics.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "hellian"
+    },
+    {
+      "characterId": "hood",
+      "displayName": "Hood",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "God / Scenario",
+      "rosterNote": "Death as direct power; never ordinary stat block.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "hood"
+    },
+    {
+      "characterId": "karsa_orlong",
+      "displayName": "Karsa Orlong",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Boss / Full",
+      "rosterNote": "Continue arc.",
+      "expansionBatches": [
+        "power_benchmarks_all_series"
+      ],
+      "entityDisposition": "character",
+      "canonicalCharacterId": "karsa_orlong"
+    },
+    {
+      "characterId": "nimander_golit",
+      "displayName": "Nimander Golit",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Full / Advanced NPC",
+      "rosterNote": "Tiste Andii successor arc.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "nimander_golit"
+    },
+    {
+      "characterId": "skulldeath",
+      "displayName": "Skulldeath",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Advanced NPC",
+      "rosterNote": "Marine profile.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "skulldeath"
+    },
+    {
+      "characterId": "spinnock_durav",
+      "displayName": "Spinnock Durav",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Full",
+      "rosterNote": "Tiste Andii warrior, duel endurance.",
+      "entityDisposition": "character",
+      "canonicalCharacterId": "spinnock_durav"
+    },
+    {
+      "characterId": "traveller_dassem",
+      "displayName": "Traveller / Dassem",
+      "source": [
+        "character_roster.md",
+        "character_audit_all_remaining_closure.json"
+      ],
+      "status": "closed-conservative-source-audit",
+      "rosterSection": "Reaper's Gale / Toll The Hounds Planning Targets",
+      "recommendedDepth": "Boss / Scenario",
+      "rosterNote": "Swordmaster/Ascendant-level pressure.",
+      "entityDisposition": "identity-route",
+      "canonicalCharacterId": "traveller_dassem"
+    }
+  ],
+  "summary": {
+    "totalRecords": 121,
+    "priorSceneAudited": 10,
+    "closedConservativeSourceAudit": 111,
+    "remainingOpen": 0
+  }
+}

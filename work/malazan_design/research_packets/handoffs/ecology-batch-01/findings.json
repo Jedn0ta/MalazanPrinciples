@@ -1,0 +1,350 @@
+{
+  "topic": "Fauna a flora jako knizni podklad pro atlas",
+  "status": "pending-parent-review",
+  "searchedBooks": ["gotm", "dhg", "moi", "hoc", "mt", "bh", "rg", "tth", "dod", "tcg"],
+  "method": {
+    "basis": "Ctena existujici ecology_canon_bible.md a ecology_life_culture_registry_seed.json ve sdilenem projektu; vybrane slabe popsane polozky byly overeny literalnim hledanim aliasu napric deseti knihami a ctenim zdrojovych stran s kontextem.",
+    "searchTool": "tools/search_malazan_corpus.py --help, potom literalni dotazy: leadwood/leadwoods; jegura/cactus; bhederin/bhederins; tenag/okral/agkor; doplnkove cteni stran pro bhed/bhederin kontext.",
+    "limits": "Strany jsou extrahovane PDF strany, ne tiskova cisla. Pozdejsi nenalez neni absence. Uvedene zavery jsou kandidati pro parent review, ne kanonicky uzaver."
+  },
+  "findings": [
+    {
+      "id": "eco-atlas-001",
+      "subject": "leadwood / leadwoods",
+      "claim": "Leadwood je dolozen jako skutecny strom/porost, ne pouze material: v pameti Felisin oddeluje rad zelenolistych leadwoodu jizdarnu od vinic, zatimco u Chain of Dogs scena pracuje s mrtvym porostem leadwoodu u starych ramen/mokradu jako s terennim okrajem.",
+      "evidenceKind": "pozorovani vypravece + takticke scenove ukotveni",
+      "safeFromBook": "gotm pro prirovnani, dhg pro prime prostredi",
+      "visualFacts": [
+        "zelenolistny rad stromu u vinic/jizdarenskeho prostoru",
+        "mrtvy uzky porost/skeletalni stromy u marsh grasses/stareho oxbow kanalu",
+        "leadwood muze byt dost bezny nebo kulturne znamy na prirovnani ozdobeneho stromu a na predmet jako lavice"
+      ],
+      "unknowns": [
+        "tvar listu, kura, vyska a sezonnost nejsou v overenych scenach pevne popsany",
+        "neni jiste, zda mrtve leadwoody u Chain of Dogs reprezentuji typicky habitat nebo jen lokalni stav",
+        "materialove vlastnosti leadwood lavice nejsou v teto sade popsany"
+      ],
+      "sources": [
+        {
+          "bookId": "dhg",
+          "page": 9,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0009.txt",
+          "sceneContext": "Felisinina vzpominka na rodinne prostredi pred ztratou pohodli a postaveni.",
+          "evidenceSummary": "Vypravec ukotvuje rad zelenolistych leadwoodu mezi jizdarnou a rodinnymi vinicemi."
+        },
+        {
+          "bookId": "dhg",
+          "page": 373,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0373.txt",
+          "sceneContext": "Duiker sleduje teren kolem ostrova/stareho ramene behem vojenskeho postupu.",
+          "evidenceSummary": "Za marsh grasses je uzky porost mrtvych leadwoodu pred svahem a pahorkem."
+        },
+        {
+          "bookId": "dhg",
+          "page": 375,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0375.txt",
+          "sceneContext": "Tithansi lukostrelci se snazi vyuzit leadwoodovy porost jako kryt.",
+          "evidenceSummary": "Porost leadwoodu funguje jako takticka hrana u mokradu; vypravec jej popisuje spolu s vysokou travou a mrtvymi stromy."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-002",
+      "subject": "jegura cactus / cactus blade",
+      "claim": "Jegura je dolozena jako kaktusova rostlina s cepelemi/blady, jejichz stava se aplikuje na rany a silne znecitlivuje; vypravec zaroven uvadi hranici bezpecneho pouziti, takze nejde o beznou dekorativni poustni rostlinu.",
+      "evidenceKind": "prime osetreni rany + vypravecsky limit ucinku",
+      "safeFromBook": "dhg",
+      "visualFacts": [
+        "Mappo nese v zavazadle cepel/blade jegura cactus",
+        "stava se vytlaci primo na rany",
+        "ucinek je rychle znecitliveni; prilis casty ucinek se muze rozsirit na srdce a plice",
+        "soubezne pritahuje mouchy nebo aspon zhorsuje jejich zajem o ranu"
+      ],
+      "unknowns": [
+        "celkovy tvar kaktusu, kvet, barva tela a prirozene stanoviste nejsou touto scenou popsany",
+        "neni jiste, zda pozdejsi 'weeping jegurra cactus' je stejna taxonomicka rostlina, pripravek, nebo kulturne odlisna varianta",
+        "neni overeno, jak je rostlina sbirana a pripravovana pred ulozenim do vaku"
+      ],
+      "sources": [
+        {
+          "bookId": "dhg",
+          "page": 83,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0083.txt",
+          "sceneContext": "Mappo a Icarium jsou pronasledovani Soletaken; Mappo ma zanetlive rany a pripravuje se na lezeni.",
+          "evidenceSummary": "Mappo vytahuje cepel jegura kaktusu, vytlaci stavu na rany; vypravec popise znecitliveni a nebezpeci pri castejsim pouziti."
+        },
+        {
+          "bookId": "bh",
+          "page": 887,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0887.txt",
+          "sceneContext": "Pozdejsi zminka o weeping jegurra cactus, pripravovanem ritualne/samanisticky.",
+          "evidenceSummary": "Scena doklada existenci pojmenovane cactus varianty/pripravku, ale bez jisteho propojeni s DHG lecivou jegurou."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-003",
+      "subject": "bhederin",
+      "claim": "Bhederin jsou velka husta/hunata stadni zvirata s humped reddish-brown zady v GotM, masovou migraci po plani a silnou vazbou na Rhivi; pozdejsi sceni v BH upresnuji, ze pusobi mohutne, rychleji a obratneji nez vypadaji, s byky chranicimi samice a telata.",
+      "evidenceKind": "prime pozorovani + lovecka scena + postavovy vyrok Samar Dev/Karsy",
+      "safeFromBook": "gotm",
+      "visualFacts": [
+        "temne, mohutne tvary v prachu; humped reddish-brown, dust-caked zada",
+        "huge shaggy creatures; stada mohou byt legendarne obrovska",
+        "Rhivi se mohou pohybovat mezi nimi a na jejich zadech; zvirata to ignoruji jako tick-birds",
+        "v BH jsou v aspen parkland/glade popsani jako big hulking shapes; presto rychli a obratni",
+        "byci chrani samice a telata; zvirata mohou srazit/tramplovat cloveka a kone"
+      ],
+      "unknowns": [
+        "presny tvar hlavy, rohu/parohu a ocasu neni v techto scenach pevne uzamcen",
+        "neni jiste, zda vsechna zbarveni odpovidaji GotM prasnemu kontextu nebo obecnemu vzhledu",
+        "migracni motiv je v BH vylozen dvema ruznymi hypotezami: Samar Dev uvazuje o stare pameti, Karsa o travni vyzive"
+      ],
+      "sources": [
+        {
+          "bookId": "gotm",
+          "page": 493,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0493.txt",
+          "sceneContext": "Paran je obklopen prachovou stenou a stadnim pohybem na vnitrozemskych planich.",
+          "evidenceSummary": "Vypravec popisuje obrovska hunata zvirata, hrbata reddish-brown prachem pokryta zada a masivni stada."
+        },
+        {
+          "bookId": "gotm",
+          "page": 494,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0494.txt",
+          "sceneContext": "Rhivi vystupuji ze stada kolem Parana.",
+          "evidenceSummary": "Bhederin slouzi jako pohyblive prostredi Rhivi; jezdci/bojovnici se objevuji na jejich zadech a zvirata je snaseji."
+        },
+        {
+          "bookId": "bh",
+          "page": 619,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0619.txt",
+          "sceneContext": "Samar Dev a Karsa pozoruji stada v aspen parkland na konci horkeho obdobi.",
+          "evidenceSummary": "Samar Dev zaznamena rozpad velkych stad na mensi skupiny a predklada hypotezu o stare migracni pameti; Karsa kontruje vyzivou travy."
+        },
+        {
+          "bookId": "bh",
+          "page": 621,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0621.txt",
+          "sceneContext": "Karsa planuje ulovit bhederin; Samar Dev upozornuje na riziko.",
+          "evidenceSummary": "Dialog rozlisuje herd animal, byci ochranu samic/telat, rychlost a obratnost, i schopnost srazit a podupat cloveka/kone."
+        },
+        {
+          "bookId": "bh",
+          "page": 623,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0623.txt",
+          "sceneContext": "Karsa provokuje stado v mokrade/glade.",
+          "evidenceSummary": "Stado se rozprchne v hluku a lame krovi; dva byci vyrazi proti nemu, obrovske postavy s rudym okrajem oci."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-004",
+      "subject": "bhederin - kultura lovu a materialni vyuziti",
+      "claim": "Bhederin nejsou jen zvireci kulisa: text je opakovane spojuje s kuzi, masem, kostmi, dung palivem, lebkami/rohy ve stromech a loveckymi zpusoby; pro atlas je vhodne zaznamenat zvire i souvisejici krajinu a materialni kulturu oddelene od spekulativni anatomie.",
+      "evidenceKind": "materialni uziti + kulturni/terenni pozorovani",
+      "safeFromBook": "dhg/gotm, rozsiren BH",
+      "visualFacts": [
+        "bhederin hide se nosi jako plaste nebo obaly a pouziva na knihy/material",
+        "lebky a parohy/antlers jsou osazene ve sentinel trees; nektere stare kusy obrostlo drevo",
+        "lovci zpracovavaji mrtva zvirata az na kost, vari kosti a udi maso",
+        "bhederin dung muze slouzit jako bezkoury/uzitkovy ohen v Jhag Odhan scenach"
+      ],
+      "unknowns": [
+        "zda 'antlers' u sentinel trees patri vzdy bhederin nebo i jinym zviratum neni z textu jednoznacne",
+        "presna technologie zpracovani kuze/kosti se lisi dle kultury a sceny",
+        "neni uzamcena jedna kulturni interpretace: Rhivi, fringe hunters, Teblor/Karsa a armadni logistika pouzivaji zvirata odlisne"
+      ],
+      "sources": [
+        {
+          "bookId": "dhg",
+          "page": 77,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0077.txt",
+          "sceneContext": "Kalam drzi starou knihu spojovanou se Sha'ik/Dryjhna.",
+          "evidenceSummary": "Kniha ma bhederin-hide binding, cimz je dolozeno materialni pouziti kuze."
+        },
+        {
+          "bookId": "bh",
+          "page": 620,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0620.txt",
+          "sceneContext": "Samar Dev pozoruje kmenove krajinne prvky u lone/sentinel trees a pohrebist.",
+          "evidenceSummary": "Fetishe, antlers a bhederin skulls ve vetvich, nekdy obrostle drevem; nearby cemeteries a platformy s hide-wrapped corpses."
+        },
+        {
+          "bookId": "bh",
+          "page": 620,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0620.txt",
+          "sceneContext": "O nekolik dni driv cestovatele minuli misto velke porazky stada.",
+          "evidenceSummary": "Casti stada byly hnané ze srazu, lovci bourali maso, zeny udirny/smoke-fires a meat racks."
+        },
+        {
+          "bookId": "hoc",
+          "page": 817,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0817.txt",
+          "sceneContext": "Karsa pouziva zasoby z Jhag Odhan na cestovni ohen.",
+          "evidenceSummary": "Bhederin dung je zmineno jako palivo pro ohen; jde o materialni/prostredovy detail, ne anatomii."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-005",
+      "subject": "tenag",
+      "claim": "Tenag je nejbezpecnejsi cist jako staroveke/Imass megafauna: v MoI se zminuje jako vyhubena lovem vedle ranag a ay, v MT existuje jako zive/rituálně dostupne tele v oddelenem Imass prostoru, a v DoD je spojena s kostmi, rozbitymi rohy, tusks a vzpominkou na bull tenag s pronikavym troubenim.",
+      "evidenceKind": "Imass vzpominka + archeologicka scena + vyrok/prekad postavy",
+      "safeFromBook": "moi pro motiv vyhubeni; mt/dod pro pozdejsi konkretizaci",
+      "visualFacts": [
+        "tenag jsou spojeny se stady a telaty",
+        "DoD sinkhole uvadi bones, shattered horns a tusks u bhed a tenag; bull tenag ma shrill trumpeting",
+        "Toolova vize mluvi o tusked tenag",
+        "tenag bones mohou byt stavebni/materialni soucasti obydli v TCG"
+      ],
+      "unknowns": [
+        "neni pevne rozliseno, ktere kosti/rohy/tusks patri bhed a ktere tenag v DoD archeologickem popisu",
+        "presna podoba tela, srsti, hlavy a velikostni pomer k bhederin nejsou uzamceny",
+        "v MT a DoD muze jit o jinou rovinu/prostor/pamet nez beznou soucasnou faunu"
+      ],
+      "sources": [
+        {
+          "bookId": "moi",
+          "page": 5,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0005.txt",
+          "sceneContext": "Bonecaster reflektuje davne lovy a prazdnou tundru.",
+          "evidenceSummary": "Tenag jsou jmenovany jako lovem vyhubene spolu s ranag; zanik tenag prispeje k hladu ay."
+        },
+        {
+          "bookId": "mt",
+          "page": 794,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0794.txt",
+          "sceneContext": "Ulshun pres Founda zprostredkuje hostinu v Imass/road prostoru.",
+          "evidenceSummary": "Hostina ma byt z tenag calf; doklad telat a konzumace, ale ve specifickem prostoru a pres preklad."
+        },
+        {
+          "bookId": "dod",
+          "page": 707,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0707.txt",
+          "sceneContext": "Tool rozpoznava prastare lovecke blinds/runs a sinkhole s pozustatky hromadnych honu.",
+          "evidenceSummary": "Pod skalberry trees maji byt bhed a tenag kosti, rozbite rohy/tusks a chert spear-points."
+        },
+        {
+          "bookId": "dod",
+          "page": 708,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0708.txt",
+          "sceneContext": "Toolova bolestna Imass pamet nad vyhynulymi lovnymi zviraty.",
+          "evidenceSummary": "Po generacich lovu tenag, okral a ay zmizi; text zmini shrill trumpeting bull tenag a bhed nahrazene mensimi cousins, bhederin."
+        },
+        {
+          "bookId": "dod",
+          "page": 870,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0870.txt",
+          "sceneContext": "Tool formuluje touhu po navratu k vysnene/zaslouzene minulosti.",
+          "evidenceSummary": "Tenag je v jeho vizi tusked; jde o postavovy vyrok touhy, ne neutralni zoologicky popis."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-006",
+      "subject": "okral / de nek okral",
+      "claim": "Okral lze opatrne evidovat jako plains bear, ale veci zvané de nek okral nejsou automaticky normalni okral: TtH explicitne preklada okral jako plains bear a soucasne rika, ze pozorovane zvire bylo prilis velke a dlouhonohy odlisne; DoD sinkhole spojuje okral s plains bears sledujicimi bhed stada a s vyhynutim v danem ekologickem komplexu.",
+      "evidenceKind": "jazykovy vyklad postavy + archeologicka/vzpominkova scena",
+      "safeFromBook": "moi jako jmeno/forma; tth/dod pro ekologii",
+      "visualFacts": [
+        "okral = plains bear podle Travellerova vykladu Imass slova",
+        "pozorovane de nek okral ma byt 'not an okral': prilis velke, nohy prilis dlouhe",
+        "okral/plains bears mohli sledovat bhed stada a nekdy spadnout do stampede/hunt pasti",
+        "okral muze byt dost nebezpecny, aby postava zminila mauling"
+      ],
+      "unknowns": [
+        "bezna podoba okral jako plains bear neni detailne popsana",
+        "de nek okral muze byt bozi/prastara/predatorska varianta, ne bezny druh",
+        "vztah okral, ty'nath okral a pozdejsich Hounds of Darkness neni vhodne michat do bezne fauny bez samostatneho spoiler auditu"
+      ],
+      "sources": [
+        {
+          "bookId": "tth",
+          "page": 1076,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1076.txt",
+          "sceneContext": "Samar Dev, Karsa a Traveller po setkani s mohutnym zverem probiraji Imass slova.",
+          "evidenceSummary": "Traveller vysvetluje, ze okral znamena plains bear, ale konkretni zvire nebyl okral, protoze bylo prilis velke a dlouhonohy stavene na honeni koristi."
+        },
+        {
+          "bookId": "tth",
+          "page": 1077,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1077.txt",
+          "sceneContext": "Traveller spekuluje o navracejicich se starych bozich valky a predatornich prostredich.",
+          "evidenceSummary": "De nek okral je zasazen do uvahy o tom, ze bozi formy mohly vychazet z dominantnich predatoru prostredi; jde o hypotezu postavy."
+        },
+        {
+          "bookId": "dod",
+          "page": 707,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0707.txt",
+          "sceneContext": "Tool cte archeologii hromadnych Imass lovu.",
+          "evidenceSummary": "Okral/plains bears sledovali bhed herds a nekdy byli zachyceni ve stampedes, zvlast kdyz se pouzival ohen."
+        },
+        {
+          "bookId": "dod",
+          "page": 708,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0708.txt",
+          "sceneContext": "Toolova Imass pamet nad vyhubenou krajinou.",
+          "evidenceSummary": "Po generacich lovu zmizi tenag, okral a ay spolu s vetsim zivotem v ekosystemu."
+        },
+        {
+          "bookId": "dod",
+          "page": 871,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0871.txt",
+          "sceneContext": "Tool v konfliktu s Tocem popisuje sve lovecke zkusenosti.",
+          "evidenceSummary": "Postava tvrdi, ze byla mauled by an okral; doklada nebezpecnost, ale neni neutralni popis anatomie."
+        }
+      ]
+    },
+    {
+      "id": "eco-atlas-007",
+      "subject": "agkor",
+      "claim": "Agkor zatim nelze kreslit jako uzamceny taxon: knihy jej davaji do Imass/Tarthenal pameti a jmen/forem, v MoI se rika, ze agkor chodili s bhederin a nesdileli s ay, v DoD je agkor soucast Toolovy touhy po navratu ke ztracenym herd/ecology, ale vzhled zustava temer neznami.",
+      "evidenceKind": "postavova pamet + seznamovy/onomasticky dukaz",
+      "safeFromBook": "moi",
+      "visualFacts": [
+        "agkor je jmenovany vedle ranag, ay, tenag, okral a bhederin v pradavne ekologii",
+        "agkor 'walk with the bhederin' podle MoI bonecaster vyroku",
+        "jmeno se objevuje i v Imass/Soletaken souvislostech, takze muze byt druhove i kulturne/forme zatizene"
+      ],
+      "unknowns": [
+        "zadna overena scena zde neposkytuje anatomii, barvu, velikost ani chovani mimo vztah k bhederin/ay",
+        "neni jasne, zda agkor je zive zvire, Soletaken forma, jmeno klanu/osoby, nebo vice techto veci podle kontextu",
+        "pro atlas zatim jen kandidat/silhouette placeholder, ne hotovy vizual"
+      ],
+      "sources": [
+        {
+          "bookId": "moi",
+          "page": 5,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0005.txt",
+          "sceneContext": "Bonecaster premysli nad odpovednosti Imass lovu a prazdnou tundrou.",
+          "evidenceSummary": "Agkor jsou uvedeni jako ti, kdo chodi s bhederin a nesdileji s ay; ekologicka vazba je jasna, vzhled ne."
+        },
+        {
+          "bookId": "moi",
+          "page": 286,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0286.txt",
+          "sceneContext": "Baaljaggova dlouha pamet jmenuje starodavne skupiny/formy.",
+          "evidenceSummary": "Forest-dwelling agkor jsou uvedeni mezi jmeny, ktera nesou vyznam v ay pameti; neni to zoologicky popis."
+        },
+        {
+          "bookId": "dod",
+          "page": 870,
+          "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0870.txt",
+          "sceneContext": "Tool touzi projit do vysnene/ztracene minulosti.",
+          "evidenceSummary": "Agkor je jmenovan s herd animals a predatory fauna, ale vyrok je nostalgicka touha postavy, ne fyzicka scena."
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Leadwood: najit vic stran o lavicich/materialu a rozhodnout, zda jde o tvrdost, barvu nebo pouze lokalni drevo.",
+    "Jegura/jegurra: overit, zda DHG jegura cactus a BH weeping jegurra cactus patri ke stejne rostline nebo jen sdileji jmeno.",
+    "Bhederin: provest cileny audit stran s 'bhederin blades', 'horns', 'antlers', 'bull/cow/calf' a oddelit jiste anatomicke znaky od metafor.",
+    "Tenag: dohledat vsechny 'bhed' a 'tenag' sceny a rozlisit bhed vs tenag vs bhederin, zejmena rohy/tusks a velikost.",
+    "Okral: samostatne oddelit normalni plains bear, de nek okral a ty'nath okral/Hounds spoiler material.",
+    "Agkor: neprodukovat finalni kresbu bez dalsiho auditu, protoze soucasne dukazy jsou vztahove a pametove, ne anatomicke."
+  ],
+  "sceneEvidenceComplete": ["leadwood", "jegura cactus", "bhederin", "tenag", "okral"],
+  "furtherCandidates": ["agkor", "bhed vs bhederin distinction", "weeping jegurra cactus", "ty'nath okral"]
+}

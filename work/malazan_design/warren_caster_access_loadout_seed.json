@@ -1,0 +1,848 @@
+{
+  "schemaId": "malazan_warren_caster_access_loadout_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first caster access and loadout rules for the warren spell catalog. This prevents every mage from receiving every warren and keeps Test Ben separate from canon Quick Ben.",
+  "sourcePolicy": {
+    "sourceStatus": "doc-crosschecked",
+    "canonAuthority": [
+      "work/malazan_design/magic_warrens_users_canon_bible.md",
+      "work/malazan_design/character_magic_audit_quick_ben.md",
+      "work/malazan_design/warren_spell_catalog_seed.json",
+      "work/malazan_design/warren_cost_residue_detection_bible.md",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_quick_ben_high_mage_late_context_not_test_ben_limit",
+      "claim_imperial_warren_grey_ash_dead_travel_dhg",
+      "claim_imperial_prepared_stone_entry_exit_dhg",
+      "claim_imperial_warren_intruded_breach_kchain_speculation_bh",
+      "claim_denul_healing_limited_resource"
+    ],
+    "quotePolicy": "Use paraphrase and page/search anchors elsewhere; do not store long direct book passages in this seed."
+  },
+  "globalRules": {
+    "bookLore": [
+      "A caster may sense, identify, resist or travel through a warren without being a full practitioner of that warren.",
+      "DHG pp437-439,532-533 distinguish Quick Ben's prepared stone, Kalam's activation and deliberate exit within that journey. These events do not grant Kalam ordinary warren casting or prove that only mages can operate every magical item.",
+      "Most mortal mages are narrow-access users, not Quick Ben-style multi-warren actors.",
+      "Quick Ben's breadth is exceptional, hidden and later-gated.",
+      "Test Ben is a prototype stand-in and not canon Quick Ben.",
+      "High Denul, elder warrens, Holds, divine power, otataral and Deck/Tile forces are not ordinary spell-list unlocks."
+    ],
+    "gameAdaptation": [
+      "Every playable spell loadout must name its caster model.",
+      "A loadout may only contain spell archetypes from warrens allowed by that caster model.",
+      "A caster model can grant identification or resistance without granting cast access.",
+      "Prototype Test Ben may use Imperial Warren spell archetypes only.",
+      "Prepared-item activation uses the item's own permissions and script; it never grants the user the item's maker-level prepared_token or cast access. A travelling passenger is likewise not automatically a caster.",
+      "Canon Quick Ben later loadouts must remain hidden behind book/mission gates until his character audit is resumed."
+    ],
+    "forbiddenFlattening": [
+      "Do not give every mage Quick Ben's breadth.",
+      "Do not treat Quick Ben's recognition of a warren as proof of full command.",
+      "Do not make Test Ben reveal canon Quick Ben's secrets in early UI.",
+      "Do not make Denul a generic cleric tree.",
+      "Do not make High Denul a normal level-up upgrade.",
+      "Do not turn elder or divine forces into ordinary player spell schools."
+    ]
+  },
+  "accessModes": [
+    {
+      "accessModeId": "cast",
+      "description": "Can deliberately work spell archetypes from this warren at the declared depth and risk."
+    },
+    {
+      "accessModeId": "identify",
+      "description": "Can recognize, name or analyze a warren or residue without necessarily being able to cast it."
+    },
+    {
+      "accessModeId": "resist",
+      "description": "Can resist or survive pressure from this warren better than an ordinary witness."
+    },
+    {
+      "accessModeId": "travel_or_route",
+      "description": "Can use a warren as route, passage or spatial relation under specific conditions."
+    },
+    {
+      "accessModeId": "prepared_token",
+      "description": "Maker access: can bind an effect to a prepared token, signal or contingency. Activating another caster's item is a separate item permission and does not grant this maker access or spontaneous casting."
+    },
+    {
+      "accessModeId": "scenario_only",
+      "description": "Can appear in scripted or scenario contexts but should not become an ordinary combat button."
+    }
+  ],
+  "casterModels": [
+    {
+      "casterModelId": "test_ben_imperial_only",
+      "displayName": "Test Ben - Imperial Warren Prototype",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Prototype stand-in only; not evidence that canon Quick Ben is an Imperial Warren specialist.",
+      "gameAdaptation": "Single-warren tactical mage for the prototype. Uses Imperial Warren for sensing, ash movement, sealing and limited force.",
+      "access": [
+        {
+          "warrenId": "imperial_warren",
+          "modes": ["cast", "identify", "travel_or_route"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": [
+        "Quick Ben multi-warren breadth",
+        "later Shadow debt",
+        "later contingency token network"
+      ]
+    },
+    {
+      "casterModelId": "canon_quick_ben_later_gated",
+      "displayName": "Canon Quick Ben - Later Gated",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Quick Ben is an exceptional, secretive multi-warren actor. Full access must be built scene-by-scene.",
+      "gameAdaptation": "Not a normal loadout. Unlocks are hidden, mission-gated and often framed as contingencies rather than open spell buttons.",
+      "access": [
+        {
+          "warrenId": "imperial_warren",
+          "modes": ["cast", "identify", "travel_or_route"],
+          "maxDepth": "breach"
+        },
+        {
+          "warrenId": "driss",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "sere",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "hoods_warren",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "breach"
+        },
+        {
+          "warrenId": "mockra",
+          "modes": ["identify", "resist"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "rashan",
+          "modes": ["identify", "resist"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "ruse",
+          "modes": ["identify"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "tennes",
+          "modes": ["prepared_token"],
+          "maxDepth": "scenario"
+        }
+      ],
+      "hiddenFromEarlyUi": [
+        "driss",
+        "sere",
+        "hoods_warren",
+        "mockra",
+        "rashan",
+        "ruse",
+        "tennes"
+      ],
+      "mustNotExpose": [
+        "full list of souls/warrens before later audit",
+        "recognition as full command",
+        "generic multi-class wizard framing"
+      ]
+    },
+    {
+      "casterModelId": "imperial_high_mage_later_gated",
+      "displayName": "Imperial Warren High Mage - Later Gated",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Imperial Warren use exists in later military/logistics contexts; user list and limits need audit.",
+      "gameAdaptation": "Scenario support or NPC-only Imperial Warren access until individual users are audited.",
+      "access": [
+        {
+          "warrenId": "imperial_warren",
+          "modes": ["cast", "identify", "travel_or_route", "scenario_only"],
+          "maxDepth": "breach"
+        }
+      ],
+      "hiddenFromEarlyUi": ["imperial_warren"],
+      "mustNotExpose": ["clean fast travel", "comfortable route use"]
+    },
+    {
+      "casterModelId": "denul_practitioner",
+      "displayName": "Denul Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Denul is healing-associated, but healing remains limited by skill, condition and circumstance.",
+      "gameAdaptation": "Stabilization and field recovery; cannot revive the dead or clear story-locked wounds.",
+      "access": [
+        {
+          "warrenId": "denul",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["High Denul as normal upgrade", "resurrection"]
+    },
+    {
+      "casterModelId": "squad_healer",
+      "displayName": "Squad Healer",
+      "canonStatus": "scene-audited",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Bridgeburner field healing exists through Mallet context, but it is practical, limited and costly.",
+      "gameAdaptation": "Mallet-style battlefield stabilization and wound triage.",
+      "access": [
+        {
+          "warrenId": "denul",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["cleric robe fantasy", "full heal spam"]
+    },
+    {
+      "casterModelId": "army_healer",
+      "displayName": "Army Healer Pool",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Army healing pools and witches/salves appear in later battlefield contexts.",
+      "gameAdaptation": "Strategic or camp-layer healing support, not a single controllable tactical caster by default.",
+      "access": [
+        {
+          "warrenId": "denul",
+          "modes": ["cast", "identify", "scenario_only"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["army_pool_detail"],
+      "mustNotExpose": ["infinite campaign healing"]
+    },
+    {
+      "casterModelId": "high_denul_specialist",
+      "displayName": "High Denul Specialist",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "High Denul is rare and exceptional; exact user limits require scene audit.",
+      "gameAdaptation": "Scenario-grade restoration with strict scarcity and consequence.",
+      "access": [
+        {
+          "warrenId": "high_denul",
+          "modes": ["cast", "scenario_only"],
+          "maxDepth": "ritual"
+        }
+      ],
+      "hiddenFromEarlyUi": ["high_denul"],
+      "mustNotExpose": ["normal level-up healing"]
+    },
+    {
+      "casterModelId": "scenario_healer",
+      "displayName": "Scenario Healer",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Some healing exists only in specific story or camp circumstances.",
+      "gameAdaptation": "Non-repeatable mission/campaign intervention.",
+      "access": [
+        {
+          "warrenId": "high_denul",
+          "modes": ["scenario_only"],
+          "maxDepth": "ritual"
+        }
+      ],
+      "hiddenFromEarlyUi": ["high_denul"],
+      "mustNotExpose": ["combat button restoration"]
+    },
+    {
+      "casterModelId": "mockra_practitioner",
+      "displayName": "Mockra Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Calot's GotM Mockra supports defensive assistance; later practitioners demonstrate mind/perception effects. Family membership alone does not grant every later working.",
+      "gameAdaptation": "Morale, reaction and attention disruption with social and residue risk.",
+      "access": [
+        {
+          "warrenId": "mockra",
+          "modes": ["cast", "identify", "resist"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["visible purple psychic bolts as default"]
+    },
+    {
+      "casterModelId": "mind_worker",
+      "displayName": "Mind Worker",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "A broad role label for subtle Mockra-like work until individual users are audited.",
+      "gameAdaptation": "NPC or specialist role for suggestion, panic and fugue pressure.",
+      "access": [
+        {
+          "warrenId": "mockra",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["unresistable mind control"]
+    },
+    {
+      "casterModelId": "meanas_practitioner",
+      "displayName": "Meanas Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": "Meanas supports illusion and warren passage. Kulp's group-scale possibilities and exceptional ship transit must not become a blanket ban on travel.",
+      "gameAdaptation": "Concealment, decoys and perception tricks; separately audit travel access and costs rather than granting a free teleport button.",
+      "access": [
+        {
+          "warrenId": "meanas",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["identity with the whole Kurald Emurlahn realm", "free universal teleportation"]
+    },
+    {
+      "casterModelId": "illusion_worker",
+      "displayName": "Illusion Worker",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": "Role label for deception-heavy Meanas use until specific users are audited.",
+      "gameAdaptation": "NPC or party-support concealment specialist.",
+      "access": [
+        {
+          "warrenId": "meanas",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["external-power reality feats as ordinary novice illusion"]
+    },
+    {
+      "casterModelId": "quick_ben_later_gated",
+      "displayName": "Quick Ben Exception Alias",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Alias used by the catalog to mark warren access that belongs only to later-gated Quick Ben handling.",
+      "gameAdaptation": "Resolver redirects to canon_quick_ben_later_gated and keeps early UI hidden.",
+      "access": [
+        {
+          "warrenId": "driss",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "sere",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "hoods_warren",
+          "modes": ["cast", "travel_or_route"],
+          "maxDepth": "breach"
+        },
+        {
+          "warrenId": "mockra",
+          "modes": ["identify", "resist"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "meanas",
+          "modes": ["identify", "resist"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "ruse",
+          "modes": ["identify"],
+          "maxDepth": "thread"
+        },
+        {
+          "warrenId": "tennes",
+          "modes": ["prepared_token"],
+          "maxDepth": "scenario"
+        }
+      ],
+      "hiddenFromEarlyUi": ["all_non_imperial_warren_access"],
+      "mustNotExpose": ["normal mage access"]
+    },
+    {
+      "casterModelId": "rashan_practitioner",
+      "displayName": "Rashan Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Rashan is darkness/shadow-associated and historically complicated.",
+      "gameAdaptation": "Darkness, sight-cutting and assassin-cover work with cult/history risk.",
+      "access": [
+        {
+          "warrenId": "rashan",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["automatic Shadowthrone allegiance"]
+    },
+    {
+      "casterModelId": "shadow_cult_worker",
+      "displayName": "Shadow Cult Worker",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "hoc",
+      "bookLore": "Seven Cities Rashan/Shadow cult context exists but needs character and faction audit.",
+      "gameAdaptation": "NPC cult specialist only until faction audit.",
+      "access": [
+        {
+          "warrenId": "rashan",
+          "modes": ["cast", "identify", "scenario_only"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["cult_detail"],
+      "mustNotExpose": ["generic shadow priest"]
+    },
+    {
+      "casterModelId": "assassin_mage",
+      "displayName": "Assassin Mage",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Assassin-linked darkness and light theft need individual audit.",
+      "gameAdaptation": "NPC threat model using darkness, sight cutting and pressure rather than universal invisibility.",
+      "access": [
+        {
+          "warrenId": "rashan",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["assassin_caster_detail"],
+      "mustNotExpose": ["universal invisibility"]
+    },
+    {
+      "casterModelId": "driss_practitioner",
+      "displayName": "D'riss Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": "D'riss is Path of Stone in existing notes and Quick Ben audit.",
+      "gameAdaptation": "Stone routes, cover and obstacle pressure.",
+      "access": [
+        {
+          "warrenId": "driss",
+          "modes": ["cast", "identify", "travel_or_route"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["Tennes/Burn equivalence"]
+    },
+    {
+      "casterModelId": "stone_priest",
+      "displayName": "Stone Priest",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Stone/priestly D'riss contexts exist but need deeper role audit.",
+      "gameAdaptation": "NPC or scenario specialist for stone locks and walls.",
+      "access": [
+        {
+          "warrenId": "driss",
+          "modes": ["cast", "identify", "scenario_only"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["priest_role_detail"],
+      "mustNotExpose": ["generic earth cleric"]
+    },
+    {
+      "casterModelId": "telas_practitioner",
+      "displayName": "Telas Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Telas is fire-associated, with High Telas/Tellann distinctions requiring audit.",
+      "gameAdaptation": "Fire pressure, heat scars and ignition risk with friendly-fire.",
+      "access": [
+        {
+          "warrenId": "telas",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["harmless firebolt spam"]
+    },
+    {
+      "casterModelId": "battle_mage",
+      "displayName": "Battle Mage",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Battlefield cadre sorcery exists, but individual access must be specified.",
+      "gameAdaptation": "Generic NPC/role model for direct battlefield spells; each instance must declare one primary warren.",
+      "access": [
+        {
+          "warrenId": "telas",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "thyr",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["all-warrens artillery mage"]
+    },
+    {
+      "casterModelId": "thyr_practitioner",
+      "displayName": "Thyr Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Thyr is light-associated; Tattersail uses Thyr in GotM context.",
+      "gameAdaptation": "Reveal, glare and mark support until scene audit deepens exact forms.",
+      "access": [
+        {
+          "warrenId": "thyr",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["Kurald Thyrllan equivalence"]
+    },
+    {
+      "casterModelId": "sere_practitioner",
+      "displayName": "Sere Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Sere/Serc is sky-associated; Sere vs Serc terminology needs edition/audit care.",
+      "gameAdaptation": "High-route, wind and fall-pressure handling; not free flight.",
+      "access": [
+        {
+          "warrenId": "sere",
+          "modes": ["cast", "identify", "travel_or_route"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["ordinary permanent flight"]
+    },
+    {
+      "casterModelId": "ruse_practitioner",
+      "displayName": "Ruse Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Ruse is path of the sea/water; High Ruse can be violent and pressurized.",
+      "gameAdaptation": "Water pressure, wet terrain and pull effects with terrain limits.",
+      "access": [
+        {
+          "warrenId": "ruse",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["harmless water healing"]
+    },
+    {
+      "casterModelId": "sea_mage",
+      "displayName": "Sea Mage",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Role label for Ruse users until individual user audit.",
+      "gameAdaptation": "NPC/specialist water-pressure caster tied to wet or maritime contexts.",
+      "access": [
+        {
+          "warrenId": "ruse",
+          "modes": ["cast", "identify", "scenario_only"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["sea_mage_detail"],
+      "mustNotExpose": ["dry-map universal water power"]
+    },
+    {
+      "casterModelId": "tennes_practitioner",
+      "displayName": "Tennes Practitioner",
+      "canonStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": "Tennes is land/Burn-associated and not simply D'riss.",
+      "gameAdaptation": "Land pressure, root/ground sensing and scenario earth force.",
+      "access": [
+        {
+          "warrenId": "tennes",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": [],
+      "mustNotExpose": ["generic druid kit"]
+    },
+    {
+      "casterModelId": "burn_aligned_worker",
+      "displayName": "Burn-Aligned Worker",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Burn/Tennes power is dangerous and context-heavy; Brood-scale implications must not become ordinary.",
+      "gameAdaptation": "Scenario-only land/Burn pressure.",
+      "access": [
+        {
+          "warrenId": "tennes",
+          "modes": ["scenario_only", "identify"],
+          "maxDepth": "ritual"
+        }
+      ],
+      "hiddenFromEarlyUi": ["burn_detail"],
+      "mustNotExpose": ["Brood-level force as normal mage skill"]
+    },
+    {
+      "casterModelId": "hood_aspected_worker",
+      "displayName": "Hood-Aspected Worker",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "moi",
+      "bookLore": "Hood's Warren is death-associated, but not all death/undead content is Hood magic.",
+      "gameAdaptation": "Death pressure and corpse/death-residue scenario work, with heavy risk.",
+      "access": [
+        {
+          "warrenId": "hoods_warren",
+          "modes": ["cast", "identify", "scenario_only"],
+          "maxDepth": "gate"
+        }
+      ],
+      "hiddenFromEarlyUi": ["hood_detail"],
+      "mustNotExpose": ["generic necromancer pet control"]
+    },
+    {
+      "casterModelId": "deadsmell_later_gated",
+      "displayName": "Deadsmell - Later Gated",
+      "canonStatus": "needs-audit",
+      "safeVisibleFromBook": "bh",
+      "bookLore": "Deadsmell has later healer/death-flavored context that needs separate character audit.",
+      "gameAdaptation": "Deferred character-specific model; not available in GotM prototype.",
+      "access": [
+        {
+          "warrenId": "denul",
+          "modes": ["cast", "identify"],
+          "maxDepth": "gate"
+        },
+        {
+          "warrenId": "hoods_warren",
+          "modes": ["identify", "scenario_only"],
+          "maxDepth": "thread"
+        }
+      ],
+      "hiddenFromEarlyUi": ["all_deadsmell_detail"],
+      "mustNotExpose": ["early Bridgeburner healer replacement"]
+    }
+  ],
+  "characterCasterProfiles": [
+    {
+      "characterId": "test_ben",
+      "displayName": "Test Ben",
+      "profileType": "prototype",
+      "safeVisibleFromBook": "gotm",
+      "casterModelIds": ["test_ben_imperial_only"],
+      "startingLoadoutId": "loadout_test_ben_imperial_field",
+      "hiddenLoadoutIds": [],
+      "bookLoreBoundary": "Prototype stand-in; does not canonize Quick Ben's early UI."
+    },
+    {
+      "characterId": "quick_ben",
+      "displayName": "Quick Ben",
+      "profileType": "canon_later_gated",
+      "safeVisibleFromBook": "moi",
+      "casterModelIds": ["canon_quick_ben_later_gated"],
+      "startingLoadoutId": null,
+      "hiddenLoadoutIds": ["loadout_quick_ben_later_route_exception"],
+      "bookLoreBoundary": "Full Quick Ben loadout deferred until all-series character audit."
+    },
+    {
+      "characterId": "mallet",
+      "displayName": "Mallet",
+      "profileType": "bridgeburner_healer",
+      "safeVisibleFromBook": "gotm",
+      "casterModelIds": ["squad_healer"],
+      "startingLoadoutId": "loadout_mallet_denul_field",
+      "hiddenLoadoutIds": [],
+      "bookLoreBoundary": "Field healer/soldier; not a generic priest."
+    },
+    {
+      "characterId": "tattersail",
+      "displayName": "Tattersail",
+      "profileType": "gotm_mage",
+      "safeVisibleFromBook": "gotm",
+      "casterModelIds": ["thyr_practitioner"],
+      "startingLoadoutId": "loadout_tattersail_thyr_seed",
+      "hiddenLoadoutIds": [],
+      "bookLoreBoundary": "Thyr association is safe; full combat spell set still needs later character audit."
+    },
+    {
+      "characterId": "calot",
+      "displayName": "Calot",
+      "profileType": "gotm_mage_state_label",
+      "safeVisibleFromBook": "gotm",
+      "casterModelIds": ["mockra_practitioner"],
+      "startingLoadoutId": "loadout_calot_mockra_seed",
+      "hiddenLoadoutIds": [],
+      "bookLoreBoundary": "Pale-state use only; not a normal recruitable build yet."
+    },
+    {
+      "characterId": "kulp",
+      "displayName": "Kulp",
+      "profileType": "dhg_mage",
+      "safeVisibleFromBook": "dhg",
+      "casterModelIds": ["meanas_practitioner"],
+      "startingLoadoutId": "loadout_kulp_meanas_seed",
+      "hiddenLoadoutIds": [],
+      "bookLoreBoundary": "Limited by Meanas; do not upgrade into full Quick Ben-style breadth."
+    }
+  ],
+  "spellLoadouts": [
+    {
+      "loadoutId": "loadout_test_ben_imperial_field",
+      "displayName": "Imperial Field Control",
+      "casterModelId": "test_ben_imperial_only",
+      "safeVisibleFromBook": "gotm",
+      "spellArchetypeIds": [
+        "imperial_warren_sense",
+        "imperial_ash_step",
+        "imperial_dust_veil",
+        "imperial_seal",
+        "imperial_dust_lance"
+      ],
+      "lockedOutSpellArchetypeIds": [
+        "driss_wall_pass",
+        "sere_high_route",
+        "hood_death_passage",
+        "mockra_false_certainty",
+        "meanas_decoy_tile"
+      ],
+      "gameplayPurpose": "Prototype tactical mage without revealing Quick Ben's full canon.",
+      "uiRevealPolicy": "Show only Imperial Warren spell labels and risks."
+    },
+    {
+      "loadoutId": "loadout_quick_ben_later_route_exception",
+      "displayName": "Later Route Exception",
+      "casterModelId": "canon_quick_ben_later_gated",
+      "safeVisibleFromBook": "moi",
+      "spellArchetypeIds": [
+        "imperial_dead_road",
+        "driss_wall_pass",
+        "sere_high_route",
+        "hood_death_passage"
+      ],
+      "lockedOutSpellArchetypeIds": [],
+      "gameplayPurpose": "Mission-gated route problem solver, not an ordinary memorized spell bar.",
+      "uiRevealPolicy": "Hide until the exact mission/book gate; reveal effect after use when possible."
+    },
+    {
+      "loadoutId": "loadout_mallet_denul_field",
+      "displayName": "Field Denul",
+      "casterModelId": "squad_healer",
+      "safeVisibleFromBook": "gotm",
+      "spellArchetypeIds": [
+        "denul_stabilize",
+        "denul_clean_seal",
+        "denul_pain_quiet"
+      ],
+      "lockedOutSpellArchetypeIds": [
+        "high_denul_restore_function",
+        "high_denul_life_hold"
+      ],
+      "gameplayPurpose": "Stabilize and manage wounds without erasing story consequences.",
+      "uiRevealPolicy": "Show wound-state limits clearly."
+    },
+    {
+      "loadoutId": "loadout_tattersail_thyr_seed",
+      "displayName": "Thyr Seed",
+      "casterModelId": "thyr_practitioner",
+      "safeVisibleFromBook": "gotm",
+      "spellArchetypeIds": [
+        "thyr_reveal_trace",
+        "thyr_glare_break",
+        "thyr_light_mark"
+      ],
+      "lockedOutSpellArchetypeIds": [],
+      "gameplayPurpose": "Light/reveal support placeholder until full Tattersail audit.",
+      "uiRevealPolicy": "Mark as needs-audit where used outside Pale/GotM context."
+    },
+    {
+      "loadoutId": "loadout_calot_mockra_seed",
+      "displayName": "Mockra Seed",
+      "casterModelId": "mockra_practitioner",
+      "safeVisibleFromBook": "gotm",
+      "spellArchetypeIds": [
+        "mockra_guard_support"
+      ],
+      "lockedOutSpellArchetypeIds": ["mockra_false_certainty", "mockra_panic_thread", "mockra_reaction_break", "mockra_sensory_veil", "mockra_mind_shock"],
+      "gameplayPurpose": "Pale-state defensive assistance from GotM pp74-75. Do not backfill Calot with later users' skills; exact mechanics remain adaptation.",
+      "uiRevealPolicy": "Do not expose later Pale reinterpretation through spell text."
+    },
+    {
+      "loadoutId": "loadout_kulp_meanas_seed",
+      "displayName": "Meanas Seed",
+      "casterModelId": "meanas_practitioner",
+      "safeVisibleFromBook": "dhg",
+      "spellArchetypeIds": [
+        "meanas_false_edge",
+        "meanas_decoy_tile",
+        "meanas_hidden_step"
+      ],
+      "lockedOutSpellArchetypeIds": ["meanas_mist_cover"],
+      "gameplayPurpose": "Proposed illusion support, not Kulp's exhaustive named canon kit. Bottle's later mist working stays gated; Kulp's actual warren transit requires a separate route mechanic.",
+      "uiRevealPolicy": "Do not describe as Kurald Emurlahn or clean teleportation."
+    }
+  ],
+  "comboAccessRules": [
+    {
+      "comboAccessId": "sapper_hidden_charge_access",
+      "comboId": "sapper_hidden_charge",
+      "requiredNonMagicRole": "sapper",
+      "allowedCasterModelIds": [
+        "meanas_practitioner",
+        "rashan_practitioner",
+        "mockra_practitioner",
+        "canon_quick_ben_later_gated"
+      ],
+      "bookLoreBoundary": "Magic hides or delays response; Moranth munition remains material."
+    },
+    {
+      "comboAccessId": "imperial_extraction_access",
+      "comboId": "imperial_extraction_under_fire",
+      "requiredCasterModelIds": [
+        "test_ben_imperial_only",
+        "canon_quick_ben_later_gated"
+      ],
+      "bookLoreBoundary": "Imperial Warren extraction is costly, ugly and residue-heavy."
+    },
+    {
+      "comboAccessId": "wound_hold_access",
+      "comboId": "wound_hold_and_retreat",
+      "requiredCasterModelIds": [
+        "squad_healer",
+        "denul_practitioner"
+      ],
+      "allowedRouteCasterModelIds": [
+        "test_ben_imperial_only",
+        "sere_practitioner",
+        "canon_quick_ben_later_gated"
+      ],
+      "bookLoreBoundary": "Denul holds the wound; route magic extracts; neither removes persistent consequences."
+    }
+  ],
+  "openAudits": [
+    "Promote scene-audited caster profiles only after individual character audits resume.",
+    "Build Bottle-specific access outside normal warren categories; do not flatten him into Meanas only.",
+    "Audit Pearl/Salk Elan, L'oric, Deadsmell, Derudan, Caladan Brood and other users before final loadouts.",
+    "Add UI spoiler tests so hidden Quick Ben access cannot leak through disabled spell icons.",
+    "Create separate divine, Deck, Hold, Tile and elder-warren access schemas."
+  ]
+}

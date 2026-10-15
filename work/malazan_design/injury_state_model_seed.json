@@ -1,0 +1,450 @@
+{
+  "schemaId": "malazan_injury_state_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured wound, healing, strain and death-state model derived from the medicine/wounds bible.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "medicine_wounds_healing_death_bible.md",
+      "canon_evidence_index_seed.json",
+      "character_state_registry_seed.json",
+      "attribute_model.md",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "HP is a game convenience; wound states, persistent injuries and story death flags carry the canon-facing consequence layer.",
+    "quotePolicy": "No book quotations; all summaries are paraphrased."
+  },
+  "requiredStateFields": [
+    "injuryStateId",
+    "severity",
+    "bookLore",
+    "gameAdaptation",
+    "healingRoutes",
+    "cannotBeClearedBy",
+    "uiRules",
+    "auditStatus"
+  ],
+  "injuryStates": [
+    {
+      "injuryStateId": "healthy",
+      "severity": 0,
+      "bookLore": {
+        "canonStatus": "game-adaptation",
+        "summary": "A tactical baseline state, not a canon claim that a soldier is unwounded forever."
+      },
+      "gameAdaptation": {
+        "combatEffect": "none",
+        "turnEffect": "normal_action_budget",
+        "persistence": "mission_local"
+      },
+      "healingRoutes": [
+        "rest"
+      ],
+      "cannotBeClearedBy": [],
+      "uiRules": {
+        "icon": "none",
+        "statusBarColor": "normal",
+        "showInCharacterSheet": false
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "scratched",
+      "severity": 1,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Minor harm, fatigue and pain exist but do not define a campaign consequence."
+      },
+      "gameAdaptation": {
+        "combatEffect": "minor_or_none",
+        "turnEffect": "normal_action_budget",
+        "persistence": "clears_after_short_rest"
+      },
+      "healingRoutes": [
+        "rest",
+        "bandage",
+        "minor_field_care"
+      ],
+      "cannotBeClearedBy": [],
+      "uiRules": {
+        "icon": "small_wound_tick",
+        "statusBarColor": "normal",
+        "showInCharacterSheet": false
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "wounded",
+      "severity": 2,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "A soldier or assassin can keep functioning while wounded, but pain and lost capacity matter."
+      },
+      "gameAdaptation": {
+        "combatEffect": "minus_accuracy_or_defense",
+        "turnEffect": "normal_action_budget_with_penalty",
+        "persistence": "mission_local_or_short_rest"
+      },
+      "healingRoutes": [
+        "field_stitch",
+        "DenulTouch",
+        "rest"
+      ],
+      "cannotBeClearedBy": [
+        "morale_only_effect"
+      ],
+      "uiRules": {
+        "icon": "wounded_tick",
+        "statusBarColor": "wounded",
+        "showInCharacterSheet": true
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "bleeding",
+      "severity": 3,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Blood loss and battlefield urgency require stabilization; wounded characters cannot simply wait forever."
+      },
+      "gameAdaptation": {
+        "combatEffect": "damage_or_death_timer_each_round",
+        "turnEffect": "action_budget_reduced_if_not_stabilized",
+        "persistence": "mission_local_until_stabilized"
+      },
+      "healingRoutes": [
+        "bandage",
+        "field_stitch",
+        "DenulTouch",
+        "carry_to_healer"
+      ],
+      "cannotBeClearedBy": [
+        "ordinary_rest_during_combat",
+        "command_buff"
+      ],
+      "uiRules": {
+        "icon": "bleed_drop",
+        "statusBarColor": "critical",
+        "showInCharacterSheet": true,
+        "showTurnTimer": true
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "crippled",
+      "severity": 4,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "A serious limb, movement or functional injury may persist beyond a single exchange."
+      },
+      "gameAdaptation": {
+        "combatEffect": "movement_or_skill_lock",
+        "turnEffect": "reduced_movement_or_reaction",
+        "persistence": "mission_and_possible_campaign_flag"
+      },
+      "healingRoutes": [
+        "DenulTouch",
+        "HighDenul",
+        "long_rest",
+        "story_treatment"
+      ],
+      "cannotBeClearedBy": [
+        "bandage_only",
+        "minor_field_care",
+        "generic_hp_heal"
+      ],
+      "uiRules": {
+        "icon": "crippled_limb",
+        "statusBarColor": "critical",
+        "showInCharacterSheet": true
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "maimed",
+      "severity": 5,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Severe bodily loss or major damage can remain as a lasting state even when healers save a life."
+      },
+      "gameAdaptation": {
+        "combatEffect": "major_skill_or_body_function_loss",
+        "turnEffect": "character_specific",
+        "persistence": "campaign_flag"
+      },
+      "healingRoutes": [
+        "HighDenul_when_story_allows",
+        "rare_ritual_or_divine_intervention",
+        "prosthetic_or_adaptation_later"
+      ],
+      "cannotBeClearedBy": [
+        "DenulTouch_basic",
+        "bandage",
+        "ordinary_rest",
+        "generic_hp_heal"
+      ],
+      "uiRules": {
+        "icon": "maimed_mark",
+        "statusBarColor": "critical",
+        "showInCharacterSheet": true,
+        "requiresTooltip": true
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "injuryStateId": "dying",
+      "severity": 6,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "A dying character is not dead yet, but ordinary action is gone and immediate intervention matters."
+      },
+      "gameAdaptation": {
+        "combatEffect": "cannot_act",
+        "turnEffect": "death_timer",
+        "persistence": "mission_critical"
+      },
+      "healingRoutes": [
+        "urgent_field_stitch",
+        "DenulTouch",
+        "HighDenul",
+        "story_intervention"
+      ],
+      "cannotBeClearedBy": [
+        "morale",
+        "ordinary_rest",
+        "command_buff",
+        "minor_salve"
+      ],
+      "uiRules": {
+        "icon": "dying_hourglass",
+        "statusBarColor": "near_death",
+        "showInCharacterSheet": true,
+        "showTurnTimer": true
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "dead",
+      "severity": 7,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Death is not a normal healing problem; unusual returns or altered death states require specific story, metaphysical or spoiler-gated rules."
+      },
+      "gameAdaptation": {
+        "combatEffect": "removed_from_mission",
+        "turnEffect": "none",
+        "persistence": "story_or_save_state"
+      },
+      "healingRoutes": [
+        "none_by_default",
+        "specific_story_rule_only"
+      ],
+      "cannotBeClearedBy": [
+        "DenulTouch_basic",
+        "HighDenul_by_default",
+        "bandage",
+        "rest",
+        "generic_resurrection"
+      ],
+      "uiRules": {
+        "icon": "death_mark",
+        "statusBarColor": "dead",
+        "showInCharacterSheet": true,
+        "requiresSpoilerGateForNamedCanonCharacters": true
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "injuryStateId": "story_locked_wound",
+      "severity": 8,
+      "bookLore": {
+        "canonStatus": "supported",
+        "summary": "Some wounds are part of a named character's book-era state and cannot be removed by ordinary gameplay."
+      },
+      "gameAdaptation": {
+        "combatEffect": "character_specific",
+        "turnEffect": "character_specific",
+        "persistence": "era_state_flag"
+      },
+      "healingRoutes": [
+        "temporary_suppression",
+        "story_gate",
+        "specific_audited_treatment"
+      ],
+      "cannotBeClearedBy": [
+        "generic_hp_heal",
+        "basic_Denul",
+        "rest",
+        "mission_end_auto_recover"
+      ],
+      "uiRules": {
+        "icon": "locked_wound",
+        "statusBarColor": "special",
+        "showInCharacterSheet": true,
+        "requiresTooltip": true
+      },
+      "auditStatus": "doc-crosschecked"
+    }
+  ],
+  "healingActions": [
+    {
+      "healingActionId": "bandage",
+      "healingKind": "mundaneStabilization",
+      "userRequirement": "trained_soldier_or_better",
+      "canClear": [
+        "scratched"
+      ],
+      "canStabilize": [
+        "bleeding"
+      ],
+      "cannotAffect": [
+        "maimed",
+        "dead",
+        "story_locked_wound"
+      ],
+      "cost": {
+        "actionPoints": 1,
+        "inventory": "bandage_or_field_kit"
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "healingActionId": "field_stitch",
+      "healingKind": "fieldSurgery",
+      "userRequirement": "healer_or_field_medic",
+      "canClear": [
+        "scratched",
+        "wounded"
+      ],
+      "canStabilize": [
+        "bleeding",
+        "dying"
+      ],
+      "cannotAffect": [
+        "dead",
+        "story_locked_wound"
+      ],
+      "cost": {
+        "actionPoints": 2,
+        "risk": "pain_or_failed_stabilization"
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "healingActionId": "DenulTouch",
+      "healingKind": "DenulHealing",
+      "userRequirement": "Denul_healer",
+      "canClear": [
+        "scratched",
+        "wounded",
+        "bleeding"
+      ],
+      "canStabilize": [
+        "crippled",
+        "dying"
+      ],
+      "cannotAffect": [
+        "dead",
+        "story_locked_wound"
+      ],
+      "cost": {
+        "strain": 1,
+        "warrenAttention": "low_to_medium"
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "healingActionId": "HighDenulIntervention",
+      "healingKind": "HighDenulHealing",
+      "userRequirement": "HighDenul_specialist",
+      "canClear": [
+        "wounded",
+        "bleeding",
+        "crippled"
+      ],
+      "canStabilize": [
+        "maimed",
+        "dying"
+      ],
+      "cannotAffect": [
+        "dead_by_default",
+        "major_spoiler_fate"
+      ],
+      "cost": {
+        "strain": 3,
+        "rarity": "high",
+        "storyGateRequired": true
+      },
+      "auditStatus": "needs-audit"
+    }
+  ],
+  "persistentInjuryFlags": [
+    {
+      "persistentInjuryId": "whiskeyjack_leg",
+      "characterId": "whiskeyjack",
+      "firstVisibleFromBook": "gotm",
+      "laterConsequenceVisibleFromBook": "moi",
+      "bookLore": {
+        "summary": "Whiskeyjack's leg originates in the GotM Sinital estate/Raest chaos, is treated but not fully cleared by Mallet, and persists into later consequences.",
+        "evidenceClaimIds": [
+          "claim_gotm_whiskeyjack_leg_origin_sinital_estate",
+          "claim_whiskeyjack_leg_persistent_consequence",
+          "claim_moi_whiskeyjack_coral_death_leg_kallor_route"
+        ]
+      },
+      "gameAdaptation": {
+        "gotmEffect": [
+          "minor_mobility_risk",
+          "pain_event_possible"
+        ],
+        "laterEffect": [
+          "story_locked_wound",
+          "do_not_clear_with_generic_heal"
+        ],
+        "temporarySuppressionAllowed": true
+      },
+      "spoilerRules": {
+        "hideLaterConsequenceUntilBook": "moi",
+        "fallback": "Old wound."
+      },
+      "auditStatus": "scene-audited"
+    }
+  ],
+  "namedCharacterDeathPolicy": {
+    "defaultPrototypeRule": "named_canon_party_members_do_not_die_randomly_in_prototype",
+    "allowedPrototypeFallback": "incapacitated_or_extracted",
+    "storyDeathRequires": [
+      "bookEventGate",
+      "spoilerGate",
+      "missionEraMatch",
+      "explicitNarrativeMode"
+    ]
+  },
+  "validationRules": [
+    {
+      "ruleId": "injury_state_required_fields",
+      "severity": "error",
+      "description": "Every injury state must include requiredStateFields."
+    },
+    {
+      "ruleId": "dead_not_healed_by_default",
+      "severity": "error",
+      "description": "Dead state must not be clearable by default healing actions."
+    },
+    {
+      "ruleId": "story_locked_wound_not_generic_healable",
+      "severity": "error",
+      "description": "Story locked wounds must not be cleared by generic HP healing."
+    },
+    {
+      "ruleId": "persistent_injury_has_spoiler_rules",
+      "severity": "error",
+      "description": "Persistent named-character injuries need spoiler rules."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add resolver tests for character-state injury profiles.",
+    "Add wound and healer strain output to mission resolution.",
+    "Create HUD icon prompts for healthy, wounded, bleeding, crippled, dying and locked wound states."
+  ]
+}

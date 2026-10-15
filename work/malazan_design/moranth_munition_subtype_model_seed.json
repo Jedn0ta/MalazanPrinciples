@@ -1,0 +1,679 @@
+{
+  "schemaId": "malazan_moranth_munition_subtype_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured bridge between canon-first Moranth munition notes and tactical RPG implementation, with book lore and game adaptation kept separate.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/moranth_munitions_canon_bible.md",
+      "work/malazan_design/warfare_armies_tactics_canon_bible.md",
+      "work/malazan_design/item_canon_bible.md",
+      "work/malazan_design/item_visual_bible.md",
+      "work/malazan_design/term_glossary_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/codex_entries_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/warren_residue_model_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells"
+    ],
+    "sourceStatus": "doc-crosschecked",
+    "rule": "bookLore records what the books establish or require us not to contradict. gameAdaptation records prototype rules that make those constraints playable.",
+    "quotePolicy": "Paraphrase only; do not store long quoted book text."
+  },
+  "bookLoreRules": [
+    "Moranth munitions are material/alchemical ordnance, not Warren spells.",
+    "Munition names are not interchangeable.",
+    "A grenado is a carrier/body/form in many contexts and must not become a default payload type.",
+    "Sappers and trained soldiers handle these weapons differently from ordinary characters.",
+    "Friendly fire, mishandling, scarcity and tactical fear are canon-facing constraints.",
+    "Warrens can interact dangerously with Moranth explosive force, but this is not a safe universal damage combo.",
+    "Otataral, heat, fire and magic interactions are sensitive later-book material and require spoiler gates."
+  ],
+  "gameSafetyRules": [
+    "Every damaging munition previews direct, splash and friendly-fire tiles before confirmation.",
+    "Inventory counts are finite and scenario-owned.",
+    "Throwing, planting, arming and disarming are separate verbs.",
+    "Damage/radius numbers are prototype tuning and must not be treated as canon scale.",
+    "Subtype visuals can be provisional, but icons must not erase subtype distinctions.",
+    "If a subtype is only name-supported or context-limited, expose it through scripted use or hidden/audit UI rather than ordinary loot."
+  ],
+  "sharedRiskFlags": [
+    "friendly_fire",
+    "handling_risk",
+    "scarce_resource",
+    "noise_alarm",
+    "civilian_or_structural_consequence",
+    "warren_draw_risk",
+    "otataral_heat_risk"
+  ],
+  "deliveryForms": [
+    {
+      "deliveryFormId": "throw",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": {
+        "canonSummary": "Thrown munition use is supported by sapper field scenes, especially after Seven Cities/Bonehunter contexts.",
+        "doNotContradict": [
+          "Do not let every character throw munitions safely."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Arc/range action with blast preview and minimum-safe-range checks.",
+        "requires": [
+          "sapper_training_or_high_risk_override"
+        ]
+      }
+    },
+    {
+      "deliveryFormId": "plant",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "Darujhistan sabotage supports hidden planted mines/charges under streets.",
+        "doNotContradict": [
+          "Do not make mine placement consequence-free in an occupied city."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Place armed or timed charge on current/adjacent tile, then resolve timer, trigger or detection.",
+        "requires": [
+          "sapper_training"
+        ]
+      }
+    },
+    {
+      "deliveryFormId": "munition_quarrel",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": {
+        "canonSummary": "Fiddler has quarrel-mounted Moranth munitions in Seven Cities contexts.",
+        "doNotContradict": [
+          "Do not let ordinary arrows or bows fire heavy munitions."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Crossbow/quarrel payload action for selected sapper weapons.",
+        "requires": [
+          "sapper_crossbow",
+          "payload_fit"
+        ]
+      }
+    },
+    {
+      "deliveryFormId": "grenado_body",
+      "termId": "grenado",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "Grenado can mean the grenade-like body/carrier rather than a single payload effect.",
+        "doNotContradict": [
+          "Do not make grenado a separate damage type unless payload is known."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Carrier form displayed as payload-first item label, such as Sharper Grenado.",
+        "requires": [
+          "identified_payload"
+        ]
+      }
+    },
+    {
+      "deliveryFormId": "wall_breaker_bundle",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "canonSummary": "Later wall-breaker use combines munitions for breach work under high risk.",
+        "doNotContradict": [
+          "Do not expose advanced wall-breaker procedures in GotM-only UI."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Scenario charge assembled from breach payloads and possibly cussers.",
+        "requires": [
+          "mission_unlock",
+          "sapper_training",
+          "setup_time"
+        ]
+      }
+    },
+    {
+      "deliveryFormId": "mine_payload",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "GotM Darujhistan mine planning supports hidden payloads such as Sparkers, Flamers and a Cusser.",
+        "doNotContradict": [
+          "Do not expose every mine payload as a normal inventory grenade."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Scripted or sapper-planted hidden charge state.",
+        "requires": [
+          "arming_time",
+          "trigger_rule"
+        ]
+      }
+    }
+  ],
+  "subtypes": [
+    {
+      "munitionSubtypeId": "cusser",
+      "termId": "cusser",
+      "itemId": "cusser",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A cusser is a heavy, feared, high-yield Moranth munition suitable for major breach, monster, building or desperate battlefield effects.",
+        "doNotContradict": [
+          "Do not make cussers common.",
+          "Do not make cussers equivalent to sharpers.",
+          "Do not allow casual point-blank use without self-destruction risk."
+        ],
+        "unknowns": [
+          "Exact color/marking and subtype visual distinction still need scene-by-scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "rare_heavy_blast_breach",
+        "deliveryModes": [
+          "plant",
+          "mine_payload",
+          "munition_quarrel",
+          "wall_breaker_bundle"
+        ],
+        "primaryEffects": [
+          "large_direct_blast",
+          "splash_damage",
+          "terrain_break",
+          "extreme_noise"
+        ],
+        "riskFlags": [
+          "friendly_fire",
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm",
+          "civilian_or_structural_consequence",
+          "warren_draw_risk"
+        ],
+        "prototypeTuning": {
+          "rarity": "rare",
+          "rangeLabel": "5-7",
+          "radiusLabel": "2",
+          "directDamageLabel": "100",
+          "splashDamageLabel": "60",
+          "minimumSafeRangeLabel": "3",
+          "terrainDamage": "high",
+          "handlingRisk": "extreme"
+        }
+      },
+      "interactionRules": {
+        "warrenDraw": "allowed_as_rare_high_risk_combo",
+        "otataralHeat": "later_book_warning_required",
+        "terrain": "can destroy or collapse selected breach objects"
+      },
+      "auditNotes": [
+        "Use in prototype as scenario-limited sapper resource, not normal loot."
+      ]
+    },
+    {
+      "munitionSubtypeId": "sharper",
+      "termId": "sharper",
+      "itemId": "sharper",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "prototypeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A sharper is an anti-personnel fragmentation munition associated with sapper handling and shrapnel effects.",
+        "doNotContradict": [
+          "Do not make sharpers harmless crowd control.",
+          "Do not make sharpers smoke or fire payloads.",
+          "Do not remove shrapnel/friendly-fire danger."
+        ],
+        "unknowns": [
+          "GotM-only availability for player-facing subtype name needs direct audit; prototype may use it as an abstract sapper throw label."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "anti_personnel_sapper_throw",
+        "deliveryModes": [
+          "throw",
+          "grenado_body",
+          "munition_quarrel"
+        ],
+        "primaryEffects": [
+          "direct_damage",
+          "adjacent_splash_damage",
+          "cluster_punish"
+        ],
+        "riskFlags": [
+          "friendly_fire",
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm"
+        ],
+        "prototypeTuning": {
+          "rarity": "limited",
+          "rangeLabel": "7",
+          "radiusLabel": "1",
+          "directDamageLabel": "50",
+          "splashDamageLabel": "25",
+          "minimumSafeRangeLabel": "3_disabled_for_throw",
+          "terrainDamage": "low",
+          "handlingRisk": "high"
+        }
+      },
+      "interactionRules": {
+        "fiddlerSpecial": "baseline ranged special; melee attack remains separate",
+        "blastPreview": "target tile full damage, adjacent tiles half damage",
+        "nearCaster": "do not treat as magic; use warren draw only if a warren is opened nearby"
+      },
+      "auditNotes": [
+        "Current prototype request maps Fiddler's special throw to this role. Keep lore UI spoiler-safe if read-through is GotM only."
+      ]
+    },
+    {
+      "munitionSubtypeId": "cracker",
+      "termId": "cracker",
+      "itemId": "cracker",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "prototypeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A cracker is breach/demolition munition, especially for stone, masonry, walls and foundations.",
+        "doNotContradict": [
+          "Do not treat crackers as generic small firecrackers.",
+          "Do not make crackers the default anti-personnel throw.",
+          "Do not ignore directional or placement logic."
+        ],
+        "unknowns": [
+          "Exact earliest UI-safe naming and object silhouette need scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "placed_directional_breach",
+        "deliveryModes": [
+          "plant",
+          "wall_breaker_bundle"
+        ],
+        "primaryEffects": [
+          "wall_damage",
+          "object_break",
+          "stone_chip_splash"
+        ],
+        "riskFlags": [
+          "friendly_fire",
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm",
+          "civilian_or_structural_consequence"
+        ],
+        "prototypeTuning": {
+          "rarity": "limited",
+          "rangeLabel": "adjacent_or_place",
+          "radiusLabel": "1_directional",
+          "directDamageLabel": "35",
+          "splashDamageLabel": "15",
+          "terrainDamage": "high_directional",
+          "handlingRisk": "high"
+        }
+      },
+      "interactionRules": {
+        "placement": "requires wall, floor, foundation or heavy object target for full value",
+        "combo": "can support cusser wall-breaker logic after book gate permits"
+      },
+      "auditNotes": [
+        "Existing item registry gameUse includes stun/panic; this model narrows cracker toward breach first."
+      ]
+    },
+    {
+      "munitionSubtypeId": "burner",
+      "termId": "burner",
+      "itemId": "burner",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "prototypeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A burner is an incendiary Moranth munition associated with fire, burning victims, area danger and heat-sensitive contexts.",
+        "doNotContradict": [
+          "Do not treat burners as generic magic fire spells.",
+          "Do not ignore spreading fire and environmental danger.",
+          "Do not make otataral/fire/magic interactions safe."
+        ],
+        "unknowns": [
+          "Burner/flamer distinction needs focused subtype audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "incendiary_area_denial",
+        "deliveryModes": [
+          "throw",
+          "grenado_body",
+          "plant"
+        ],
+        "primaryEffects": [
+          "burning_tile",
+          "damage_over_time",
+          "wood_object_ignite",
+          "light_smoke"
+        ],
+        "riskFlags": [
+          "friendly_fire",
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm",
+          "otataral_heat_risk"
+        ],
+        "prototypeTuning": {
+          "rarity": "limited",
+          "rangeLabel": "5",
+          "radiusLabel": "1",
+          "directDamageLabel": "35",
+          "dotDamageLabel": "15_per_round",
+          "terrainDamage": "medium_fire",
+          "handlingRisk": "high"
+        }
+      },
+      "interactionRules": {
+        "otataralHeat": "hidden until hoc unless generic danger fallback is used",
+        "environment": "can ignite flammable props and deny tiles"
+      },
+      "auditNotes": [
+        "Can share first prototype rule implementation with flamer while keeping separate lore records."
+      ]
+    },
+    {
+      "munitionSubtypeId": "flamer",
+      "termId": "flamer",
+      "itemId": "flamer",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "explicit",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A flamer is an incendiary Moranth munition named in Darujhistan mine planning and later field/quarrel contexts.",
+        "doNotContradict": [
+          "Do not treat a flamer as a weak torch effect.",
+          "Do not silently merge flamer and burner in canon-facing text.",
+          "Do not ignore quarrel or mine payload contexts."
+        ],
+        "unknowns": [
+          "Exact mechanical and visual difference from burner remains open."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "incendiary_burst",
+        "deliveryModes": [
+          "mine_payload",
+          "throw",
+          "munition_quarrel"
+        ],
+        "primaryEffects": [
+          "flame_wash",
+          "direct_fire_damage",
+          "short_splash_fire"
+        ],
+        "riskFlags": [
+          "friendly_fire",
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm",
+          "otataral_heat_risk"
+        ],
+        "prototypeTuning": {
+          "rarity": "limited",
+          "rangeLabel": "5-7",
+          "radiusLabel": "1",
+          "directDamageLabel": "45",
+          "splashDamageLabel": "20",
+          "terrainDamage": "medium_fire",
+          "handlingRisk": "high"
+        }
+      },
+      "interactionRules": {
+        "prototypeSimplification": "may reuse burner fire code, but UI/lore must preserve flamer as distinct term",
+        "otataralHeat": "later spoiler-gated detail"
+      },
+      "auditNotes": [
+        "Separate item_registry id exists with GotM gate; keep tooltip distinct from Burner and do not use as generic fire bomb."
+      ]
+    },
+    {
+      "munitionSubtypeId": "smoker",
+      "termId": "smoker",
+      "itemId": "smoker",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "prototypeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "A smoker is a Moranth munition used in tactical assault/entry contexts; smoke or concealment is strongly supported but exact behavior needs audit.",
+        "doNotContradict": [
+          "Do not make smokers damaging explosives unless a checked scene supports it.",
+          "Do not treat smokers as magical invisibility.",
+          "Do not expose later marine handling details in GotM-only lore."
+        ],
+        "unknowns": [
+          "Exact duration, color, density and damage/no-damage behavior need scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "smoke_concealment",
+        "deliveryModes": [
+          "throw",
+          "grenado_body"
+        ],
+        "primaryEffects": [
+          "line_of_sight_block",
+          "stealth_entry",
+          "retreat_cover"
+        ],
+        "riskFlags": [
+          "handling_risk",
+          "scarce_resource",
+          "noise_alarm"
+        ],
+        "prototypeTuning": {
+          "rarity": "limited",
+          "rangeLabel": "5",
+          "radiusLabel": "2",
+          "directDamageLabel": "0",
+          "durationRoundsLabel": "2",
+          "terrainDamage": "none",
+          "handlingRisk": "medium"
+        }
+      },
+      "interactionRules": {
+        "sight": "blocks or reduces cone-of-sight, not magical stealth",
+        "combo": "supports Kalam approach or Fiddler bomb escape"
+      },
+      "auditNotes": [
+        "Prototype may use generic smoke behavior while exact lore tooltip remains hidden before BH."
+      ]
+    },
+    {
+      "munitionSubtypeId": "sparker",
+      "termId": "sparker",
+      "itemId": null,
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "needs-audit",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "canonSummary": "Sparker appears in Darujhistan mine planning, but the term is context-sensitive and also appears in non-munition lighting/tool contexts.",
+        "doNotContradict": [
+          "Do not assume every sparker reference is a Moranth munition.",
+          "Do not finalize sparker as a normal damage item before audit.",
+          "Do not expose as ordinary inventory loot."
+        ],
+        "unknowns": [
+          "Needs focused GotM mine-plan audit to decide whether it is igniter, small blast, fire-starting charge or another payload."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "scripted_mine_or_ignition_component",
+        "deliveryModes": [
+          "mine_payload",
+          "plant"
+        ],
+        "primaryEffects": [
+          "scripted_charge_link",
+          "audit_locked_effect"
+        ],
+        "riskFlags": [
+          "handling_risk",
+          "scarce_resource",
+          "warren_draw_risk"
+        ],
+        "prototypeTuning": {
+          "rarity": "scenario",
+          "rangeLabel": "placed",
+          "radiusLabel": "audit",
+          "directDamageLabel": "audit",
+          "terrainDamage": "audit",
+          "handlingRisk": "audit"
+        }
+      },
+      "interactionRules": {
+        "availability": "scripted Darujhistan mine plan only until audited",
+        "ui": "hide exact payload effect if not scene-audited"
+      },
+      "auditNotes": [
+        "This is intentionally not a general attack item."
+      ]
+    },
+    {
+      "munitionSubtypeId": "redbolt",
+      "termId": "redbolt",
+      "itemId": "redbolt",
+      "codexEntryId": "codex_moranth_munitions_gotm",
+      "sourceConfidence": "supported",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "bookLore": {
+        "canonSummary": "Redbolt is late-series special ammunition named alongside munition stocks and described as bolt-like heavy ordnance.",
+        "doNotContradict": [
+          "Do not turn redbolts into energy projectiles.",
+          "Do not expose redbolt lore before TCG.",
+          "Do not treat redbolt as a Moranth explosive subtype until audited."
+        ],
+        "unknowns": [
+          "Relationship to Moranth munitions/ammunition family still needs deeper audit."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "late_special_ammunition",
+        "deliveryModes": [
+          "munition_quarrel"
+        ],
+        "primaryEffects": [
+          "anti_armor_ammunition_locked"
+        ],
+        "riskFlags": [
+          "scarce_resource"
+        ],
+        "prototypeTuning": {
+          "rarity": "locked",
+          "rangeLabel": "audit",
+          "radiusLabel": "none",
+          "directDamageLabel": "audit",
+          "terrainDamage": "none",
+          "handlingRisk": "audit"
+        }
+      },
+      "interactionRules": {
+        "availability": "hide before TCG; use only after late ammunition gate"
+      },
+      "auditNotes": [
+        "Scene table anchors redbolt in TCG; glossary term exists, but final mechanic still needs audit."
+      ]
+    }
+  ],
+  "prototypeCombos": [
+    {
+      "comboId": "fiddler_sharper_throw_escape",
+      "safeVisibleFromBook": "gotm",
+      "bookLoreStatus": "game-abstraction",
+      "gameAdaptation": {
+        "actors": [
+          "fiddler"
+        ],
+        "requires": [
+          "sharper",
+          "line_of_sight_or_arc",
+          "target_tile_not_within_minimum_range"
+        ],
+        "effects": [
+          "50 direct damage label",
+          "25 adjacent splash damage label",
+          "friendly fire preview",
+          "noise/alarm increase"
+        ]
+      },
+      "auditNotes": [
+        "Gameplay rule derives from sapper role and current prototype requirements; exact damage is non-canon."
+      ]
+    },
+    {
+      "comboId": "fiddler_planted_charge_double_escape",
+      "safeVisibleFromBook": "gotm",
+      "bookLoreStatus": "game-abstraction",
+      "gameAdaptation": {
+        "actors": [
+          "fiddler"
+        ],
+        "requires": [
+          "plant",
+          "armed_charge",
+          "end_of_round_timer"
+        ],
+        "effects": [
+          "double remaining movement after planting",
+          "blast preview remains visible",
+          "charge detonates at round end unless disarmed or triggered"
+        ]
+      },
+      "auditNotes": [
+        "The escape movement is a tactical abstraction for sapper nerve and prepared withdrawal."
+      ]
+    },
+    {
+      "comboId": "test_ben_warren_draw_trap",
+      "safeVisibleFromBook": "gotm",
+      "bookLoreStatus": "high-risk-derived",
+      "gameAdaptation": {
+        "actors": [
+          "test_ben",
+          "fiddler"
+        ],
+        "requires": [
+          "armed_munition",
+          "imperial_warren_thread",
+          "story_or_skill_gate"
+        ],
+        "effects": [
+          "possible blast amplification",
+          "caster strain",
+          "attention gain",
+          "fray gain",
+          "misfire or backlash chance"
+        ]
+      },
+      "auditNotes": [
+        "Must be rare and dangerous. Never present as a clean spell-bomb combo."
+      ]
+    }
+  ],
+  "auditBacklog": [
+    "Build per-book scene table for every named munition occurrence.",
+    "Resolve item_registry gates that are prototype-friendly but canon-early uncertain.",
+    "Create visual locks for each subtype and carrier form.",
+    "Add exact icon rules to item_visual_bible.md after visual audit.",
+    "Resolve redbolt relationship to munition family.",
+    "Resolve burner/flamer distinction and sparker role."
+  ]
+}

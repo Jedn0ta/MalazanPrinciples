@@ -1,0 +1,117 @@
+{
+  "schemaId": "malazan_moranth_sparker_ambiguity_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused audit model for the ambiguous term Sparker, separating GotM mine-plan usage from ordinary lighting/fire-starting tools.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/moranth_munition_scene_table_seed.json",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/moranth_munitions_canon_bible.md",
+      "work/malazan_design/term_glossary_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "rule": "Sparker may be a Moranth mine-plan payload in the Darujhistan sabotage context, but the word alone is not proof of a munition."
+  },
+  "bookLore": {
+    "munitionContext": {
+      "canonSummary": "In GotM Darujhistan mine planning, Fiddler names Sparkers among planned mines with Flamers and a Cusser.",
+      "evidenceSceneIds": [
+        "gotm_page_360_darujhistan_mine_plan"
+      ],
+      "supportedTraits": [
+        "mine_plan_context",
+        "scripted_sapper_sabotage",
+        "Moranth_munition_context_by_association"
+      ],
+      "unknowns": [
+        "Whether mine-plan Sparkers are igniters, triggers, small blast charges, fire-starting payloads or a distinct mine subtype.",
+        "Exact object form.",
+        "Whether Sparkers should ever be inventory items."
+      ]
+    },
+    "nonMunitionContexts": {
+      "canonSummary": "Several uses of sparker/sparkers are ordinary lighting or fire-starting devices, including gas-lamp, spring-tube, resin-box and lamp-lighting contexts.",
+      "evidenceSceneIds": [
+        "gotm_page_594_sparker_lamp_ambiguity",
+        "tth_page_546_sparker_tube_lighting_tool",
+        "tcg_page_136_resin_sparker_lighting_tool",
+        "tcg_page_430_sparker_lamp_work_tool"
+      ],
+      "supportedTraits": [
+        "ordinary_lighting_tool",
+        "fire_starting_device",
+        "context_sensitive_term"
+      ],
+      "doNotContradict": [
+        "Do not treat every sparker as Moranth munition.",
+        "Do not make Sparker a normal explosive inventory item before a scene-audited mine-plan lock.",
+        "Do not use gas-lamp sparker visuals for the mine-plan payload without marking it as a game abstraction."
+      ]
+    }
+  },
+  "gameAdaptation": {
+    "classificationPolicy": {
+      "munitionSparker": "scripted_mine_payload_or_ignition_component",
+      "ordinarySparker": "lighting_tool_or_fire_starter",
+      "defaultInventoryExposure": "hidden",
+      "tooltipRule": "Use Sparker only with context label: Mine Sparker, Lamp Sparker or Fire Sparker. Never show generic Sparker as a combat item."
+    },
+    "prototypeRules": [
+      {
+        "ruleId": "darujhistan_mine_sparker",
+        "allowedContext": "gotm_darujhistan_mine_plan",
+        "visibleFromBook": "gotm",
+        "effectPolicy": "scripted_or_audit_locked",
+        "uiLabel": "Mine Sparker",
+        "notes": "May appear as mission setup component, not as ordinary throwable."
+      },
+      {
+        "ruleId": "ordinary_lamp_sparker",
+        "allowedContext": "city_prop_or_camp_prop",
+        "visibleFromBook": "gotm",
+        "effectPolicy": "non_combat_lighting_tool",
+        "uiLabel": "Lamp Sparker",
+        "notes": "May support lamps, writing scenes or props; no blast radius."
+      }
+    ],
+    "iconPolicy": {
+      "munitionIcon": "Small sealed igniter/mine component with one tiny spark, audit-locked.",
+      "ordinaryToolIcon": "Long pole, tube or small box depending prop context; keep separate from munition icon.",
+      "forbidden": [
+        "generic lightning bolt",
+        "grenade icon",
+        "spell spark",
+        "normal inventory bomb"
+      ]
+    }
+  },
+  "requiredRegistryActions": [
+    {
+      "actionId": "keep_sparker_without_item_id",
+      "targetFile": "moranth_munition_subtype_model_seed.json",
+      "status": "done",
+      "note": "Sparker remains without itemId and uses scripted/audit-locked role."
+    },
+    {
+      "actionId": "do_not_add_sparker_item_yet",
+      "targetFile": "item_registry_seed.json",
+      "status": "done",
+      "note": "No normal Sparker item record exists; this prevents generic explosive exposure."
+    },
+    {
+      "actionId": "keep_icon_spec_audit_locked",
+      "targetFile": "moranth_munition_icon_spec_seed.json",
+      "status": "done",
+      "note": "Icon spec marks Sparker as audit-locked scripted mine component."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit GotM mine plan neighborhood to determine whether Sparkers are ignition triggers, mine payloads or another charge type.",
+    "If later evidence supports a distinct munition item, add a separate item registry record with context-specific label.",
+    "If ordinary sparker props are needed, create a separate non-munition item/tool record instead of reusing munition Sparker."
+  ]
+}

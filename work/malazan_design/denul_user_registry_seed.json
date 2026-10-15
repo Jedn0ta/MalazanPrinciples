@@ -1,0 +1,226 @@
+{
+  "schemaId": "malazan_denul_user_registry_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Book-spine-aware registry of Denul, High Denul and related healer roles, linked to healing capability bands without turning healing into a generic class.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/healing_capability_model_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/injury_state_model_seed.json",
+      "work/malazan_design/warren_magic_system_full.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_mallet_squad_healer_denul_gotm",
+      "claim_denul_healing_limited_resource",
+      "claim_denul_army_healer_hospital_scarcity_bh",
+      "claim_high_denul_capability_and_limits_dhg_bh_moi",
+      "claim_karnadas_destriant_high_denul_moi",
+      "claim_caladan_brood_high_denul_healer_moi",
+      "claim_deadsmell_denul_hood_healer_bh",
+      "claim_loric_denul_limited_wound_care_bh"
+    ],
+    "healingCapabilityModelRef": "healing_capability_model_seed.json",
+    "quotePolicy": "Paraphrase evidence only; keep page/search anchors short."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "denul_is_user_specific",
+      "bookLore": "Denul and High Denul appear through specific characters, priestly offices, army healers and specialist circumstances.",
+      "gameAdaptation": "Every healer profile must name its capability bands, limits and book gate."
+    },
+    {
+      "ruleId": "high_denul_is_not_scaling_heal",
+      "bookLore": "High Denul is powerful but rare, exhausting, character-specific and context-limited.",
+      "gameAdaptation": "Do not promote High Denul to automatic level scaling or party-wide full restoration."
+    },
+    {
+      "ruleId": "mixed_healers_need_mixed_profiles",
+      "bookLore": "Some healers combine Denul with other ominous, priestly, witch, warlock or necromantic associations.",
+      "gameAdaptation": "Mixed profiles must show the risk and source ambiguity rather than sharing clean Denul visuals."
+    }
+  ],
+  "healerProfiles": [
+    {
+      "healerId": "mallet",
+      "displayName": "Mallet",
+      "safeVisibleFromBook": "gotm",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_mallet_squad_healer_denul_gotm",
+        "claim_denul_healing_limited_resource"
+      ],
+      "bookLore": {
+        "canonSummary": "In GotM, Mallet is Whiskeyjack's squad healer using Denul. He distinguishes closing wounds from resolving trauma and explains why unfamiliar intervention limits safe treatment.",
+        "capabilityBands": ["denul_field_healing"],
+        "limits": [
+          "not_a_priest_vendor",
+          "unknown_intervention_complicates_treatment",
+          "physical_recovery_does_not_guarantee_psychological_recovery"
+        ],
+        "unknowns": ["This GotM-visible profile is not a lifetime capability ceiling. Later changes belong in separately gated character states, not this base summary."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["DenulTouch"],
+        "role": "Bridgeburner squad healer",
+        "blockedMechanics": ["generic_cleric", "full_heal_button", "whiskeyjack_leg_erasure"],
+        "uiPolicy": "Show as squad-specific Denul healer with strain and story wound warnings."
+      }
+    },
+    {
+      "healerId": "karnadas",
+      "displayName": "Karnadas",
+      "safeVisibleFromBook": "moi",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_karnadas_destriant_high_denul_moi",
+        "claim_high_denul_capability_and_limits_dhg_bh_moi"
+      ],
+      "bookLore": {
+        "canonSummary": "Karnadas is the Grey Swords Destriant with High Denul access and visible healer strain.",
+        "capabilityBands": ["denul_field_healing", "high_denul_intervention"],
+        "limits": [
+          "destriant_context",
+          "exhaustion",
+          "not_generic_priest"
+        ],
+        "unknowns": ["Full Destriant/Fener/High Denul interaction needs a priesthood audit."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["DenulTouch", "HighDenulIntervention"],
+        "role": "Grey Swords Destriant healer",
+        "blockedMechanics": ["generic_temple_healer", "unlimited_high_denul", "free_party_heal"],
+        "uiPolicy": "Gate to MOI/Grey Swords context and show exhaustion as a cost."
+      }
+    },
+    {
+      "healerId": "caladan_brood",
+      "displayName": "Caladan Brood",
+      "safeVisibleFromBook": "moi",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_caladan_brood_high_denul_healer_moi",
+        "claim_high_denul_capability_and_limits_dhg_bh_moi"
+      ],
+      "bookLore": {
+        "canonSummary": "Caladan Brood is shown as an accomplished High Denul healer in specific MOI contexts while remaining scenario-scale.",
+        "capabilityBands": ["high_denul_intervention"],
+        "limits": [
+          "scenario_scale",
+          "not_recruitable_baseline",
+          "not_general_party_healer_template"
+        ],
+        "unknowns": ["Brood's full power profile belongs to Ascendant/scenario-tier audits."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["HighDenulIntervention"],
+        "role": "scenario-tier High Denul intervention",
+        "blockedMechanics": ["recruitable_healer_baseline", "combat_cooldown_heal", "ordinary_party_support"],
+        "uiPolicy": "Use as scenario intervention or lore capability, not normal party action."
+      }
+    },
+    {
+      "healerId": "deadsmell",
+      "displayName": "Deadsmell",
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_deadsmell_denul_hood_healer_bh",
+        "claim_denul_army_healer_hospital_scarcity_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Deadsmell is a Bonehunters healer whose work is associated with Denul and Hood/necromantic undertones.",
+        "capabilityBands": ["denul_field_healing"],
+        "limits": [
+          "mixed_source_audit_required",
+          "unsettling_hood_association",
+          "not_clean_denul_visual"
+        ],
+        "unknowns": ["Exact Hood's Warren versus Denul interaction needs a focused Deadsmell audit."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["DenulTouch"],
+        "role": "Bonehunters mixed healer",
+        "blockedMechanics": ["clean_denul_reskin", "generic_necromancer_heal", "unlimited_squad_heal"],
+        "uiPolicy": "Use distinct Denul/Hood residue warning and BH book gate."
+      }
+    },
+    {
+      "healerId": "loric",
+      "displayName": "L'oric",
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_loric_denul_limited_wound_care_bh",
+        "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "L'oric can call upon Denul and perform wound cleaning/sealing, while explicitly lacking High Denul in the scene.",
+        "capabilityBands": ["field_surgery", "denul_field_healing"],
+        "limits": [
+          "no_high_denul_in_scene",
+          "blood_loss_limit",
+          "infection_prevention_not_full_restore"
+        ],
+        "unknowns": ["L'oric's full magical range should be audited outside this wound-care scene."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["field_stitch", "DenulTouch"],
+        "role": "limited Denul wound-care specialist",
+        "blockedMechanics": ["high_denul_access", "full_restore", "death_prevention_without_timer"],
+        "uiPolicy": "Show as wound care and Denul access without High Denul badge."
+      }
+    },
+    {
+      "healerId": "army_denul_pool",
+      "displayName": "Army Denul Healers / Witches / Warlocks",
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_denul_army_healer_hospital_scarcity_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "BH supports army hospitals, Denul healers, witches and warlocks as a strained healing system.",
+        "capabilityBands": ["mundane_stabilization", "denul_field_healing", "salve_elixir_preparation"],
+        "limits": [
+          "scarcity",
+          "exhaustion",
+          "triage",
+          "not_always_available"
+        ],
+        "unknowns": ["Need separate records for named army healers, witches, warlocks and plague/Poliel contexts."]
+      },
+      "gameAdaptation": {
+        "allowedHealingActionIds": ["bandage", "DenulTouch"],
+        "role": "campaign hospital and triage resource",
+        "blockedMechanics": ["infinite_hospital", "free_after_mission_reset", "all_wounds_cleanly_removed"],
+        "uiPolicy": "Represent as capacity pool with exhaustion and triage priority."
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "profile_must_reference_capability_band",
+      "bookLore": "A healer's role is grounded in explicit capability or scene context.",
+      "gameAdaptation": "Do not expose a healing action unless the profile lists a matching capability band and action id."
+    },
+    {
+      "ruleId": "mixed_source_profiles_need_warning",
+      "bookLore": "Some healer profiles are ambiguous or blended with Hood, priesthood or non-Denul practices.",
+      "gameAdaptation": "UI must show source uncertainty or risk instead of clean Denul branding."
+    },
+    {
+      "ruleId": "book_gate_by_user_not_spell",
+      "bookLore": "A healing capability can appear through different users in different eras.",
+      "gameAdaptation": "Unlock healer profiles by book/user context, not by a global spell list."
+    }
+  ],
+  "auditBacklog": [
+    "Add Mulch, Lutes, Nulliss, Soliel-linked healers and temple practitioners after focused searches.",
+    "Scene-audit Mallet across GotM, MOI, BH and TTH.",
+    "Separate Shedenul/Soliel divine healing, Poliel disease opposition and Denul practice.",
+    "Add exact visual/VFX locks for each healer profile."
+  ]
+}

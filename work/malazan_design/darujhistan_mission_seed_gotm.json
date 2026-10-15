@@ -1,0 +1,1125 @@
+{
+  "missionId": "darujhistan_alley_test_01",
+  "status": "seed",
+  "title": "Shadowed Service Lane",
+  "purpose": "First structured playable gotm-darujhistan tactical mission seed for movement, stealth, patrol cones, elevation, object interaction, Fiddler bomb logic and victory/failure states.",
+  "sourceRelationship": "prototype-test",
+  "missionEra": "gotm-darujhistan",
+  "safeVisibleFromBook": "gotm",
+  "readerSpoilerDefault": "read-through-gotm",
+  "sourceConfidence": "doc-crosschecked",
+  "canonOutcomePolicy": "cannot_change_book_outcomes",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "quest_and_mission_adaptation_bible.md",
+      "level_design_darujhistan_bible.md",
+      "darujhistan_level_palette_seed.json",
+      "npc_archetypes_darujhistan_seed.json",
+      "name_registry_seed.json",
+      "character_state_registry_seed.json",
+      "enemy_ai_behavior_bible.md",
+      "warren_residue_model_seed.json",
+      "codex_entries_seed.json",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "This is game-facing mission data derived from canon-first bibles. It is not direct book text.",
+    "missionEra": "gotm-darujhistan",
+    "readerSpoilerDefault": "read-through-gotm",
+    "spoilerModeDefault": "strict"
+  },
+  "codexEntryIds": [
+    "codex_darujhistan_gotm",
+    "codex_bridgeburners_gotm",
+    "codex_assassins_guild_gotm",
+    "codex_phoenix_inn_gotm",
+    "codex_quick_ben_test_ben_gotm",
+    "codex_fiddler_sapper_gotm",
+    "codex_moranth_munitions_gotm",
+    "codex_imperial_warren_game_model"
+  ],
+  "bookLore": {
+    "bookContext": [
+      "GotM-era Darujhistan is a layered city where Bridgeburner covert work, noble space, local watchers, the Assassins' Guild and hidden mage power can overlap.",
+      "The mission is not currently claimed as a direct book scene; it is a prototype-test inside a canon-compatible pressure window.",
+      "Ordinary Darujhistan NPCs should see fragments of events, not the full hidden owner map."
+    ],
+    "canonLimits": [
+      "Do not present this mission as a literal scene from the book unless later scene audit proves it.",
+      "Do not change named book outcomes or expose later Bridgeburner fate.",
+      "Do not use later Fiddler aliases, late Darujhistan states or late Quick Ben revelations.",
+      "Do not make the T'orrud Cabal, the Assassins' Guild or hidden local contacts fully visible to ordinary witnesses."
+    ],
+    "unknowns": [
+      "Exact day/order inside the Darujhistan mission window needs deeper timeline audit.",
+      "City guard procedure, servant routes, market economics and public religion remain needs-audit.",
+      "Final hidden owner and Eel-network terminology require scene and spoiler-gate audit."
+    ],
+    "evidenceClaimIds": [
+      "claim_mission_text_darujhistan_gotm_no_late_aliases",
+      "claim_phoenix_inn_social_node_gotm",
+      "claim_assassins_guild_power_base_gotm",
+      "claim_torrud_cabal_hidden_mage_power_gotm",
+      "claim_turban_orr_council_noble_actor_gotm"
+    ],
+    "timelineEventIds": [
+      "event_gotm_darujhistan_mission_window"
+    ],
+    "fanAuditStatus": "doc-crosschecked"
+  },
+  "gameAdaptation": {
+    "questShapes": [
+      "recon",
+      "message_recovery",
+      "extract",
+      "stealth",
+      "witness_control",
+      "sabotage",
+      "assassination_pressure",
+      "warren_attention"
+    ],
+    "publicFace": "covert service-lane reconnaissance and message recovery",
+    "hiddenOwners": [
+      {
+        "ownerId": "malazan_infiltration",
+        "visibleFromBook": "gotm",
+        "storyBeatGate": "bridgeburner_darujhistan_covert_work_available",
+        "fallbackLabel": "the squad"
+      },
+      {
+        "ownerId": "eel_network",
+        "visibleFromBook": "later-audit-required",
+        "storyBeatGate": "quiet_contact_revealed",
+        "fallbackLabel": "quiet contact"
+      },
+      {
+        "ownerId": "assassins_guild",
+        "visibleFromBook": "gotm",
+        "storyBeatGate": "assassin_war_pressure_introduced",
+        "fallbackLabel": "city killers"
+      },
+      {
+        "ownerId": "torrud_cabal",
+        "visibleFromBook": "gotm",
+        "storyBeatGate": "hidden_power_attention_triggered",
+        "fallbackLabel": "hidden city power"
+      }
+    ],
+    "npcArchetypeIds": [
+      "daru_city_guard",
+      "daru_estate_servant",
+      "guild_roof_watcher",
+      "cabal_observer",
+      "daru_inn_regular"
+    ],
+    "socialHeatTracks": [
+      "public",
+      "estate",
+      "guild",
+      "hiddenPower",
+      "imperialExposure"
+    ],
+    "rewardTypes": [
+      "safe_route",
+      "quiet_contact",
+      "guild_warning",
+      "codex_hint",
+      "lowered_social_heat",
+      "skill_xp"
+    ],
+    "consequenceTypes": [
+      "route_closed",
+      "witness_memory",
+      "counter_contract",
+      "hidden_power_attention",
+      "public_alarm",
+      "future_dialogue_changed"
+    ]
+  },
+  "spoilerSafety": {
+    "safeVisibleFromBook": "gotm",
+    "storyBeatGate": "bridgeburner_darujhistan_covert_work_available",
+    "forbiddenPlayerFacingLabels": [
+      "Cutter",
+      "Strings",
+      "post-Coral",
+      "ghost Bridgeburners",
+      "post-tth Darujhistan",
+      "full Claw cell identity unless revealed"
+    ],
+    "fallbackLabels": {
+      "assassins_guild": "city killers",
+      "torrud_cabal": "hidden city power",
+      "eel_network": "quiet contact",
+      "malazan_claw_cell": "imperial assassin"
+    }
+  },
+  "map": {
+    "paletteRef": "darujhistan_level_palette_seed.json",
+    "shape": "irregularCityHex",
+    "sizeHint": {
+      "widthHexes": 22,
+      "depthHexes": 16
+    },
+    "cameraFraming": {
+      "leftHudReserved": true,
+      "battlefieldShiftedRight": true,
+      "avoidTooltipUnderLeftHud": true
+    },
+    "coordinateSystem": {
+      "type": "axialHex",
+      "origin": "southwestServiceLane",
+      "qAxis": "screenRight",
+      "rAxis": "screenUpRight"
+    },
+    "zones": [
+      {
+        "zoneId": "party_start_service_lane",
+        "displayName": "Service Lane",
+        "materialId": "dark_alley_stone",
+        "height": 0,
+        "lightState": "shadow",
+        "approxBounds": {
+          "qMin": 0,
+          "qMax": 4,
+          "rMin": 0,
+          "rMax": 4
+        },
+        "publicOwner": "city_public",
+        "hiddenOwner": "malazan_infiltration",
+        "purpose": "Initial stealth deployment and tutorial selection/pathing."
+      },
+      {
+        "zoneId": "market_lane",
+        "displayName": "Market Lane",
+        "materialId": "market_ground",
+        "height": 0,
+        "lightState": "lit",
+        "approxBounds": {
+          "qMin": 5,
+          "qMax": 13,
+          "rMin": 2,
+          "rMax": 7
+        },
+        "publicOwner": "city_public",
+        "hiddenOwner": null,
+        "purpose": "Visible patrol area with civilian/noise pressure."
+      },
+      {
+        "zoneId": "roof_route_west",
+        "displayName": "Roof Route",
+        "materialId": "roof_tile",
+        "height": 2,
+        "lightState": "dim",
+        "approxBounds": {
+          "qMin": 3,
+          "qMax": 9,
+          "rMin": 7,
+          "rMax": 10
+        },
+        "publicOwner": "noble_house",
+        "hiddenOwner": "assassins_guild",
+        "purpose": "High route, assassin-like terrain behavior and line-of-sight teaching."
+      },
+      {
+        "zoneId": "noble_courtyard",
+        "displayName": "Rear Courtyard",
+        "materialId": "noble_paving",
+        "height": 0,
+        "lightState": "dim",
+        "approxBounds": {
+          "qMin": 10,
+          "qMax": 17,
+          "rMin": 6,
+          "rMax": 12
+        },
+        "publicOwner": "noble_house",
+        "hiddenOwner": "eel_network",
+        "purpose": "Objective space and noncombat interaction."
+      },
+      {
+        "zoneId": "old_shrine_corner",
+        "displayName": "Old Shrine Corner",
+        "materialId": "old_temple_stone",
+        "height": 0,
+        "lightState": "shadow",
+        "approxBounds": {
+          "qMin": 14,
+          "qMax": 19,
+          "rMin": 1,
+          "rMax": 5
+        },
+        "publicOwner": "city_public",
+        "hiddenOwner": "torrud_cabal",
+        "purpose": "Atmospheric hidden-power hint; no full lore reveal."
+      },
+      {
+        "zoneId": "north_exit_roof_stair",
+        "displayName": "North Exit",
+        "materialId": "warm_city_stone",
+        "height": 1,
+        "lightState": "dim",
+        "approxBounds": {
+          "qMin": 17,
+          "qMax": 21,
+          "rMin": 11,
+          "rMax": 15
+        },
+        "publicOwner": "city_public",
+        "hiddenOwner": null,
+        "purpose": "Extraction route unlocked or made safer after objective."
+      }
+    ],
+    "requiredFeatureChecklist": {
+      "shadowPockets": [
+        "party_start_service_lane",
+        "old_shrine_corner",
+        "roof_route_west"
+      ],
+      "heightLevelsPresent": [
+        0,
+        1,
+        2
+      ],
+      "highRoutes": [
+        "roof_route_west"
+      ],
+      "blockedByHeightPaths": [
+        "building_mass_center_north"
+      ],
+      "destructibleObjects": [
+        "barrel_m03"
+      ],
+      "noncombatInteractables": [
+        "message_drop_courtyard",
+        "locked_door_estate"
+      ],
+      "enemyPatrolConesMin": 2,
+      "escapePathsAfterAction": [
+        "north_exit_roof_stair"
+      ]
+    }
+  },
+  "party": {
+    "allowedPartyMembers": [
+      "whiskeyjack",
+      "kalam_mekhar",
+      "fiddler",
+      "quick_ben"
+    ],
+    "prototypeVariantOverrides": {
+      "quick_ben": "test_ben"
+    },
+    "startPositions": [
+      {
+        "characterId": "whiskeyjack",
+        "nameRecordId": "whiskeyjack_display_gotm",
+        "displayNameSource": "name_registry",
+        "q": 1,
+        "r": 1,
+        "facing": "east",
+        "initialStance": "crouched"
+      },
+      {
+        "characterId": "kalam_mekhar",
+        "nameRecordId": "kalam_display_gotm",
+        "displayNameSource": "name_registry",
+        "q": 2,
+        "r": 1,
+        "facing": "east",
+        "initialStance": "sneak"
+      },
+      {
+        "characterId": "fiddler",
+        "nameRecordId": "fiddler_display_gotm",
+        "displayNameSource": "name_registry",
+        "q": 1,
+        "r": 2,
+        "facing": "east",
+        "initialStance": "ready"
+      },
+      {
+        "characterId": "quick_ben",
+        "nameRecordId": "test_ben_prototype_display",
+        "displayNameSource": "name_registry",
+        "displayNameOverride": "Test Ben",
+        "q": 2,
+        "r": 2,
+        "facing": "east",
+        "initialStance": "ready"
+      }
+    ],
+    "loadoutLocks": {
+      "fiddler": {
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "normalAttack": "close_or_short_weapon",
+        "specials": [
+          "plant_charge",
+          "moranth_throw"
+        ],
+        "throwRangeMin": 4,
+        "throwRangeMax": 7,
+        "directDamage": 50,
+        "splashDamage": 25,
+        "splashRadius": 1,
+        "disabledTilesWithinRadius": 3,
+        "doubleMoveAfterPlant": true
+      },
+      "quick_ben": {
+        "codexEntryIds": [
+          "codex_quick_ben_test_ben_gotm",
+          "codex_imperial_warren_game_model"
+        ],
+        "prototypeOnly": true,
+        "warren": "imperial_warren",
+        "spellSourceModel": "warren_residue_model_seed.json",
+        "spells": [
+          "test_ben_ash_step",
+          "test_ben_dust_veil",
+          "test_ben_dead_road"
+        ],
+        "warrenDrawRiskNearMunitions": true
+      }
+    }
+  },
+  "objectives": {
+    "primary": [
+      {
+        "objectiveId": "observe_patrol_route",
+        "displayText": "Observe the guarded lane without raising a full alarm.",
+        "type": "recon",
+        "targetZone": "market_lane",
+        "completion": {
+          "requiresTurnsInSight": 1,
+          "requiresPartyMemberHiddenOrInCover": true
+        }
+      },
+      {
+        "objectiveId": "recover_quiet_message",
+        "displayText": "Recover the quiet contact mark in the rear courtyard.",
+        "type": "interact",
+        "targetObject": "message_drop_courtyard",
+        "completion": {
+          "interaction": "collect"
+        }
+      },
+      {
+        "objectiveId": "extract",
+        "displayText": "Leave by the north exit or return to the service lane.",
+        "type": "extract",
+        "validExtractionZones": [
+          "north_exit_roof_stair",
+          "party_start_service_lane"
+        ]
+      }
+    ],
+    "optional": [
+      {
+        "objectiveId": "plant_charge_without_witness",
+        "displayText": "Optional: plant a charge on the marked barrel route without a civilian witness.",
+        "type": "sapperSetup",
+        "requiresCharacter": "fiddler",
+        "targetObject": "barrel_m03",
+        "safeForCanon": true
+      },
+      {
+        "objectiveId": "map_roof_route",
+        "displayText": "Optional: map the roof route.",
+        "type": "mapRoute",
+        "targetZone": "roof_route_west"
+      }
+    ],
+    "victory": [
+      {
+        "victoryId": "quiet_success",
+        "conditions": [
+          "observe_patrol_route.complete",
+          "recover_quiet_message.complete",
+          "extract.complete",
+          "alarmLevel < 3",
+          "socialHeat.public < 2",
+          "socialHeat.guild < 2",
+          "socialHeat.imperialExposure < 2"
+        ],
+        "result": "best"
+      },
+      {
+        "victoryId": "dirty_success",
+        "conditions": [
+          "observe_patrol_route.complete",
+          "recover_quiet_message.complete",
+          "extract.complete",
+          "alarmLevel < 5",
+          "socialHeat.imperialExposure < 4"
+        ],
+        "result": "successWithSocialCost"
+      },
+      {
+        "victoryId": "violent_success",
+        "conditions": [
+          "allHostilesDefeated",
+          "recover_quiet_message.complete",
+          "atLeastOnePartyMemberConscious"
+        ],
+        "result": "successWithNoise"
+      }
+    ],
+    "failure": [
+      {
+        "failureId": "party_down",
+        "conditions": [
+          "allPartyMembersIncapacitated"
+        ]
+      },
+      {
+        "failureId": "alarm_routed_city",
+        "conditions": [
+          "alarmLevel >= 5",
+          "extract.notComplete"
+        ]
+      },
+      {
+        "failureId": "message_destroyed",
+        "conditions": [
+          "message_drop_courtyard.destroyed"
+        ]
+      }
+    ]
+  },
+  "alarmSystem": {
+    "alarmLevelRange": [
+      0,
+      5
+    ],
+    "startAlarmLevel": 0,
+    "alarmEvents": [
+      {
+        "event": "enemySeesPartyInLitTile",
+        "delta": 1
+      },
+      {
+        "event": "civilianWitnessesWeaponUse",
+        "delta": 1
+      },
+      {
+        "event": "munitionExplosion",
+        "delta": 2
+      },
+      {
+        "event": "bodyFound",
+        "delta": 1
+      },
+      {
+        "event": "mageSpellVisibleInPublicZone",
+        "delta": 1
+      }
+    ],
+    "alarmResponses": [
+      {
+        "threshold": 1,
+        "response": "nearby patrol becomes suspicious"
+      },
+      {
+        "threshold": 3,
+        "response": "reserve hired blades enter from market lane"
+      },
+      {
+        "threshold": 5,
+        "response": "mission failure unless extraction already complete"
+      }
+    ]
+  },
+  "socialHeatSystem": {
+    "tracks": {
+      "public": {
+        "start": 0,
+        "failureThreshold": 5,
+        "description": "Public rumor, crowd panic and guard attention."
+      },
+      "estate": {
+        "start": 0,
+        "failureThreshold": null,
+        "description": "Private-house suspicion, servant reports and noble access pressure."
+      },
+      "guild": {
+        "start": 0,
+        "failureThreshold": null,
+        "description": "Assassins' Guild attention and counter-contract risk."
+      },
+      "hiddenPower": {
+        "start": 0,
+        "failureThreshold": null,
+        "description": "Cabal-style attention from visible warren use or ancient pressure."
+      },
+      "imperialExposure": {
+        "start": 0,
+        "failureThreshold": 5,
+        "description": "Risk that covert Bridgeburner work becomes publicly or politically exposed."
+      }
+    },
+    "events": [
+      {
+        "event": "civilianWitnessesWeaponUse",
+        "trackDeltas": {
+          "public": 1,
+          "imperialExposure": 1
+        }
+      },
+      {
+        "event": "servantSeesTrespass",
+        "trackDeltas": {
+          "estate": 1
+        }
+      },
+      {
+        "event": "guildWatcherSeesContractInterference",
+        "trackDeltas": {
+          "guild": 2
+        }
+      },
+      {
+        "event": "mageSpellVisibleInPublicZone",
+        "trackDeltas": {
+          "public": 1,
+          "hiddenPower": 1
+        }
+      },
+      {
+        "event": "oldShrineDisturbedByWarren",
+        "trackDeltas": {
+          "hiddenPower": 2
+        }
+      },
+      {
+        "event": "munitionExplosion",
+        "trackDeltas": {
+          "public": 2,
+          "guild": 1,
+          "imperialExposure": 1
+        }
+      }
+    ],
+    "resolutionBands": [
+      {
+        "bandId": "quiet",
+        "condition": "public < 2 and guild < 2 and imperialExposure < 2",
+        "effect": "best rewards and lowest future heat"
+      },
+      {
+        "bandId": "dirty",
+        "condition": "public < 5 and imperialExposure < 4",
+        "effect": "mission succeeds with route or dialogue consequences"
+      },
+      {
+        "bandId": "exposed",
+        "condition": "public >= 5 or imperialExposure >= 5",
+        "effect": "failure unless extraction has already completed"
+      }
+    ]
+  },
+  "magicHeatPolicy": {
+    "sourceModel": "warren_residue_model_seed.json",
+    "watchedResidueIds": [
+      "imperial_grey_trace",
+      "sealed_edge_trace",
+      "otataral_suppression"
+    ],
+    "requiredSocialHeatTracks": [
+      "public",
+      "guild",
+      "hiddenPower",
+      "imperialExposure"
+    ],
+    "events": [
+      {
+        "event": "imperialWarrenVisibleCast",
+        "residueIds": [
+          "imperial_grey_trace"
+        ],
+        "trackDeltas": {
+          "hiddenPower": 1,
+          "imperialExposure": 1
+        }
+      },
+      {
+        "event": "imperialSealOrDeadRoadDetected",
+        "residueIds": [
+          "imperial_grey_trace",
+          "sealed_edge_trace"
+        ],
+        "trackDeltas": {
+          "hiddenPower": 1,
+          "imperialExposure": 1
+        }
+      },
+      {
+        "event": "warrenDrawNearMunitions",
+        "residueIds": [
+          "imperial_grey_trace",
+          "otataral_suppression"
+        ],
+        "trackDeltas": {
+          "public": 1,
+          "hiddenPower": 2,
+          "imperialExposure": 1
+        }
+      },
+      {
+        "event": "assassinScoutReadsFalseCover",
+        "residueIds": [
+          "imperial_grey_trace"
+        ],
+        "trackDeltas": {
+          "guild": 1
+        }
+      }
+    ],
+    "forbiddenKnowledge": [
+      "Do not show the exact Warren name to mundane witnesses.",
+      "Do not reveal Quick Ben's hidden access from residue.",
+      "Do not reveal the hidden mission owner from magic heat."
+    ]
+  },
+  "enemies": [
+    {
+      "groupId": "market_patrol",
+      "displayName": "City Guard",
+      "nameRecordId": "role_label_city_guard_gotm",
+      "displayNameSource": "name_registry",
+      "aiProfileId": "malazan_regular_soldier",
+      "npcArchetypeId": "daru_city_guard",
+      "sourceStatus": "game-facing",
+      "count": 2,
+      "units": [
+        {
+          "unitId": "patrol_guard_01",
+          "q": 7,
+          "r": 4,
+          "facing": "west",
+          "awarenessState": "unaware",
+          "patrolRouteId": "market_loop"
+        },
+        {
+          "unitId": "patrol_guard_02",
+          "q": 10,
+          "r": 5,
+          "facing": "east",
+          "awarenessState": "unaware",
+          "patrolRouteId": "market_loop"
+        }
+      ]
+    },
+    {
+      "groupId": "hired_knives",
+      "displayName": "Hired Knives",
+      "nameRecordId": "role_label_hired_knives_gotm",
+      "displayNameSource": "name_registry",
+      "aiProfileId": "darujhistan_street_tough",
+      "sourceStatus": "game-facing",
+      "count": 2,
+      "units": [
+        {
+          "unitId": "tough_01",
+          "q": 12,
+          "r": 6,
+          "facing": "southwest",
+          "awarenessState": "unaware",
+          "guardPoint": "courtyard_gate"
+        },
+        {
+          "unitId": "tough_02",
+          "q": 13,
+          "r": 7,
+          "facing": "west",
+          "awarenessState": "unaware",
+          "guardPoint": "courtyard_gate"
+        }
+      ]
+    },
+    {
+      "groupId": "roof_watcher",
+      "displayName": "Roof Watcher",
+      "nameRecordId": "role_label_roof_watcher_gotm",
+      "displayNameSource": "name_registry",
+      "aiProfileId": "darujhistan_guild_assassin",
+      "npcArchetypeId": "guild_roof_watcher",
+      "sourceStatus": "game-facing",
+      "count": 1,
+      "storyBeatGate": "assassin_war_pressure_introduced",
+      "units": [
+        {
+          "unitId": "roof_watcher_01",
+          "q": 8,
+          "r": 9,
+          "height": 2,
+          "facing": "southeast",
+          "awarenessState": "suspicious",
+          "guardPoint": "roof_route_west"
+        }
+      ],
+      "spoilerSafeDisplay": {
+        "undiscovered": "Roof Watcher",
+        "undiscoveredNameRecordId": "role_label_roof_watcher_gotm",
+        "discovered": "City Assassin",
+        "discoveredNameRecordId": "role_label_city_assassin_gotm"
+      }
+    }
+  ],
+  "patrols": [
+    {
+      "patrolRouteId": "market_loop",
+      "routeType": "loop",
+      "points": [
+        {
+          "q": 7,
+          "r": 4
+        },
+        {
+          "q": 10,
+          "r": 5
+        },
+        {
+          "q": 12,
+          "r": 4
+        },
+        {
+          "q": 9,
+          "r": 3
+        }
+      ],
+      "coneOfSight": {
+        "range": 5,
+        "arcDegrees": 90,
+        "blockedByHeightDelta": 2,
+        "reducedByShadow": true
+      }
+    },
+    {
+      "patrolRouteId": "roof_watch",
+      "routeType": "guardSweep",
+      "points": [
+        {
+          "q": 8,
+          "r": 9
+        },
+        {
+          "q": 6,
+          "r": 9
+        }
+      ],
+      "coneOfSight": {
+        "range": 7,
+        "arcDegrees": 100,
+        "heightAdvantage": true,
+        "blindSpotBelowRoofEdge": true
+      }
+    }
+  ],
+  "objects": [
+    {
+      "objectInstanceId": "barrel_m03",
+      "objectId": "barrel",
+      "q": 11,
+      "r": 4,
+      "height": 0,
+      "orientation": "south",
+      "state": "intact",
+      "tags": [
+        "optionalChargeTarget",
+        "breakable"
+      ]
+    },
+    {
+      "objectInstanceId": "chest_courtyard_01",
+      "objectId": "chest",
+      "q": 15,
+      "r": 8,
+      "height": 0,
+      "orientation": "southwest",
+      "state": "locked",
+      "tags": [
+        "openable",
+        "optional"
+      ]
+    },
+    {
+      "objectInstanceId": "message_drop_courtyard",
+      "objectId": "message_drop",
+      "q": 14,
+      "r": 9,
+      "height": 0,
+      "orientation": "none",
+      "state": "hidden",
+      "tags": [
+        "primaryObjective",
+        "eelNetwork",
+        "spoilerSafeHidden"
+      ]
+    },
+    {
+      "objectInstanceId": "ladder_roof_01",
+      "objectId": "ladder",
+      "q": 5,
+      "r": 7,
+      "height": 0,
+      "orientation": "north",
+      "connectsHeights": [
+        0,
+        2
+      ],
+      "tags": [
+        "roofAccess"
+      ]
+    },
+    {
+      "objectInstanceId": "locked_door_estate",
+      "objectId": "locked_door",
+      "q": 13,
+      "r": 10,
+      "height": 0,
+      "orientation": "north",
+      "state": "locked",
+      "tags": [
+        "noncombatInteractable",
+        "listen"
+      ]
+    },
+    {
+      "objectInstanceId": "old_shrine_stone_01",
+      "objectId": "old_shrine_stone",
+      "q": 17,
+      "r": 3,
+      "height": 0,
+      "orientation": "none",
+      "state": "dormant",
+      "tags": [
+        "lore",
+        "warrenPressureLow",
+        "noFullReveal"
+      ]
+    },
+    {
+      "objectInstanceId": "lamp_market_01",
+      "objectId": "torch_lamp",
+      "q": 8,
+      "r": 4,
+      "height": 0,
+      "orientation": "none",
+      "state": "lit",
+      "tags": [
+        "lightSource"
+      ]
+    },
+    {
+      "objectInstanceId": "low_wall_courtyard_01",
+      "objectId": "low_wall",
+      "q": 12,
+      "r": 8,
+      "height": 0,
+      "orientation": "northeast",
+      "tags": [
+        "coverMedium",
+        "estate"
+      ]
+    },
+    {
+      "objectInstanceId": "well_market_01",
+      "objectId": "well",
+      "q": 6,
+      "r": 5,
+      "height": 0,
+      "orientation": "none",
+      "tags": [
+        "noiseDrop",
+        "interactable"
+      ]
+    }
+  ],
+  "tileHighlights": {
+    "movement": {
+      "validTileColor": "subtle_cool_green",
+      "pathLine": "thin_pale_line",
+      "showRemainingSteps": true
+    },
+    "attack": {
+      "validTileColor": "subtle_warm_red",
+      "doNotDarkenWholeGrid": true
+    },
+    "fiddlerThrow": {
+      "validTileColor": "subtle_amber",
+      "minimumRangeDisabledColor": "transparent_warning_cross",
+      "showSplashRadius": true,
+      "disabledWithinRadius": 3
+    },
+    "spell": {
+      "validTileColor": "subtle_dust_blue",
+      "doNotDarkenWholeGrid": true,
+      "showWarrenDrawRisk": true
+    },
+    "hover": {
+      "tile": "single_tile_subtle_highlight",
+      "characterOrObject": "white_silhouette_outline"
+    }
+  },
+  "civilianAndWitnessLayer": {
+    "prototypeStatus": "reserved_not_full_simulation",
+    "lanes": [
+      {
+        "laneId": "market_civilian_lane",
+        "zone": "market_lane",
+        "npcArchetypeIds": [
+          "daru_inn_regular",
+          "daru_market_vendor"
+        ],
+        "nameRecordIds": [
+          "role_label_inn_regular_gotm",
+          "role_label_market_vendor_gotm"
+        ],
+        "risk": "medium",
+        "effect": "civilianWitnessesWeaponUse can increase alarm and public social heat",
+        "socialHeatImpacts": {
+          "civilianWitnessesWeaponUse": {
+            "public": 1,
+            "imperialExposure": 1
+          },
+          "munitionExplosion": {
+            "public": 2,
+            "imperialExposure": 1
+          }
+        }
+      },
+      {
+        "laneId": "courtyard_servant_lane",
+        "zone": "noble_courtyard",
+        "npcArchetypeIds": [
+          "daru_estate_servant",
+          "daru_noble_agent"
+        ],
+        "nameRecordIds": [
+          "role_label_estate_servant_gotm",
+          "role_label_noble_agent_gotm"
+        ],
+        "risk": "low",
+        "effect": "servant route/social access hook with delayed estate heat",
+        "socialHeatImpacts": {
+          "servantSeesTrespass": {
+            "estate": 1
+          },
+          "servantProtectedOrReassured": {
+            "estate": -1
+          }
+        }
+      },
+      {
+        "laneId": "roof_watcher_lane",
+        "zone": "roof_route_west",
+        "npcArchetypeIds": [
+          "guild_roof_watcher"
+        ],
+        "nameRecordIds": [
+          "role_label_roof_watcher_gotm"
+        ],
+        "risk": "medium",
+        "effect": "contract interference can raise guild heat without public alarm",
+        "socialHeatImpacts": {
+          "guildWatcherSeesContractInterference": {
+            "guild": 2
+          }
+        }
+      },
+      {
+        "laneId": "old_shrine_hidden_power_lane",
+        "zone": "old_shrine_corner",
+        "npcArchetypeIds": [
+          "cabal_observer",
+          "daru_priest_contact"
+        ],
+        "nameRecordIds": [
+          "role_label_cabal_observer_gotm",
+          "role_label_priest_contact_gotm"
+        ],
+        "risk": "low",
+        "effect": "visible warren use or shrine disturbance can raise hidden power heat",
+        "socialHeatImpacts": {
+          "oldShrineDisturbedByWarren": {
+            "hiddenPower": 2
+          },
+          "mageSpellVisibleInPublicZone": {
+            "hiddenPower": 1,
+            "public": 1
+          }
+        }
+      }
+    ]
+  },
+  "resolutionOutputs": {
+    "combatOutcome": [
+      "all_party_conscious",
+      "party_wounded",
+      "all_hostiles_defeated",
+      "hostiles_evaded",
+      "party_down"
+    ],
+    "socialOutcome": [
+      "quiet_success",
+      "dirty_success",
+      "violent_success",
+      "public_alarm",
+      "guild_counter_contract",
+      "hidden_power_attention",
+      "imperial_exposure"
+    ],
+    "rewardRules": [
+      {
+        "result": "quiet_success",
+        "rewards": [
+          "safe_route",
+          "quiet_contact",
+          "skill_xp"
+        ],
+        "consequences": [
+          "low_witness_memory"
+        ]
+      },
+      {
+        "result": "dirty_success",
+        "rewards": [
+          "quiet_contact",
+          "skill_xp"
+        ],
+        "consequences": [
+          "witness_memory",
+          "future_dialogue_changed"
+        ]
+      },
+      {
+        "result": "violent_success",
+        "rewards": [
+          "skill_xp"
+        ],
+        "consequences": [
+          "public_alarm",
+          "route_closed",
+          "counter_contract"
+        ]
+      }
+    ]
+  },
+  "implementationNotes": [
+    "This seed intentionally avoids full coordinate coverage for every tile; the level editor should generate or author the full tile list from zones and requirements.",
+    "All object ids must exist in darujhistan_level_palette_seed.json.",
+    "AI profile ids resolve against enemy_ai_profiles_seed.json; profile-specific magic detection is validated separately.",
+    "The mission is designed to allow stealth, combat, object interaction and extraction without making Darujhistan a conquest map.",
+    "This is a prototype-test mission, not a direct claim that the exact lane/objective appears in the book."
+  ],
+  "validationExpectations": [
+    "missing_mission_era must pass",
+    "late_book_label_in_gotm must pass",
+    "floating_object should pass after actual tile placement",
+    "unreachable_objective must pass once full tile graph exists",
+    "shadowless_stealth_map must pass",
+    "hidden_owner_player_visible must pass"
+  ]
+}

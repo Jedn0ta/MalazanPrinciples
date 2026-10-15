@@ -1,0 +1,807 @@
+{
+  "schemaId": "malazan_mission_text_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "missionId": "darujhistan_alley_test_01",
+  "missionTitle": "Shadowed Service Lane",
+  "purpose": "First spoiler-safe text pack for the Darujhistan tactical prototype: mission narration, objectives, barks, hover text, tooltips, victory and failure text.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "darujhistan_mission_seed_gotm.json",
+      "dialogue_register_seed.json",
+      "narrative_voice_quality_bible.md",
+      "dialogue_style_guide_bible.md",
+      "spoiler_schema_seed.json",
+      "term_glossary_seed.json",
+      "codex_entries_seed.json"
+    ],
+    "missionEra": "gotm-darujhistan",
+    "readerSpoilerDefault": "read-through-gotm",
+    "spoilerModeDefault": "strict",
+    "quotePolicy": "Original game text only. Do not copy book dialogue.",
+    "canonBoundary": "This file is game-facing text derived from canon-first bibles. It does not introduce new canon facts."
+  },
+  "codexEntryIds": [
+    "codex_darujhistan_gotm",
+    "codex_bridgeburners_gotm",
+    "codex_fiddler_sapper_gotm",
+    "codex_moranth_munitions_gotm",
+    "codex_quick_ben_test_ben_gotm",
+    "codex_imperial_warren_game_model"
+  ],
+  "globalTextRules": {
+    "visibleFromBook": "gotm",
+    "storyBeatGate": "bridgeburner_darujhistan_covert_work_available",
+    "fanAuditStatus": "doc-crosschecked",
+    "implementationReadiness": "provisional",
+    "requiredFieldsPerLine": [
+      "lineId",
+      "textOwnership",
+      "dialogueProfileId",
+      "missionEra",
+      "visibleFromBook",
+      "text",
+      "usage",
+      "fanAuditStatus"
+    ],
+    "forbiddenTermsInGotmStrict": [
+      "Strings",
+      "Cutter",
+      "post-Coral",
+      "ghost Bridgeburners",
+      "full Claw cell",
+      "post-Toll Darujhistan"
+    ],
+    "styleDoNot": [
+      "Do not explain the city like a codex lecture.",
+      "Do not let soldiers speak like modern action heroes.",
+      "Do not call Warrens mana.",
+      "Do not make Moranth munitions sound like spells.",
+      "Do not reveal later aliases or fates."
+    ]
+  },
+  "lineSets": {
+    "missionNarration": [
+      {
+        "lineId": "dar_gotm_intro_001",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "mission_start",
+        "text": "The service lane keeps its lamps low. Above it, roofs lean close enough for a watcher to cross without touching the street.",
+        "fanAuditStatus": "doc-crosschecked",
+        "checks": [
+          "pressure-first",
+          "no future lore",
+          "Darujhistan urban texture"
+        ]
+      },
+      {
+        "lineId": "dar_gotm_intro_002",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "mission_start",
+        "text": "A quiet mark waits beyond the market lane. The city has not yet decided whether the squad is worth noticing.",
+        "fanAuditStatus": "doc-crosschecked",
+        "checks": [
+          "objective implied",
+          "hidden city power not named",
+          "no omniscient reveal"
+        ]
+      },
+      {
+        "lineId": "dar_gotm_alarm_low_001",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "alarm_level_1",
+        "text": "Voices shorten along the lane. Someone has heard enough to start counting shadows.",
+        "fanAuditStatus": "doc-crosschecked",
+        "checks": [
+          "alarm text",
+          "no faction reveal"
+        ]
+      },
+      {
+        "lineId": "dar_gotm_alarm_high_001",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "alarm_level_3",
+        "text": "Doors close before anyone touches them. Darujhistan knows how to pretend it has seen nothing.",
+        "fanAuditStatus": "doc-crosschecked",
+        "checks": [
+          "city personality",
+          "no hidden owner reveal"
+        ]
+      }
+    ],
+    "objectiveText": [
+      {
+        "lineId": "obj_observe_patrol_route_title",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "observe_patrol_route",
+        "usage": "objective_title",
+        "text": "Watch the patrol",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_observe_patrol_route_desc",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "observe_patrol_route",
+        "usage": "objective_description",
+        "text": "Keep one squad member hidden or in cover while the patrol route is observed.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_recover_quiet_message_title",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "recover_quiet_message",
+        "usage": "objective_title",
+        "text": "Recover the quiet mark",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_recover_quiet_message_desc",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "recover_quiet_message",
+        "usage": "objective_description",
+        "text": "Collect the hidden mark in the rear courtyard without destroying it.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_extract_title",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "extract",
+        "usage": "objective_title",
+        "text": "Extract",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_extract_desc",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "extract",
+        "usage": "objective_description",
+        "text": "Leave by the north exit or return to the service lane.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_plant_charge_without_witness_desc",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "plant_charge_without_witness",
+        "usage": "optional_objective_description",
+        "text": "Optional: plant a charge on the marked barrel route without a witness seeing the work.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "obj_map_roof_route_desc",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "objectiveId": "map_roof_route",
+        "usage": "optional_objective_description",
+        "text": "Optional: map the roof route for a cleaner extraction.",
+        "fanAuditStatus": "doc-crosschecked"
+      }
+    ],
+    "partyBarks": [
+      {
+        "lineId": "wj_select_001",
+        "speakerId": "whiskeyjack",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "whiskeyjack_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "select",
+        "text": "Keep it quiet.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "wj_patrol_spotted_001",
+        "speakerId": "whiskeyjack",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "whiskeyjack_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "patrol_spotted",
+        "text": "Two in the lane. Wait for the turn.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "wj_alarm_001",
+        "speakerId": "whiskeyjack",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "whiskeyjack_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "alarm_increase",
+        "text": "That was loud. Move before the city answers.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "kalam_select_001",
+        "speakerId": "kalam_mekhar",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "kalam_mekhar_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "select",
+        "text": "Point me.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "kalam_shadow_001",
+        "speakerId": "kalam_mekhar",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "kalam_mekhar_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "enter_shadow",
+        "text": "This corner will hold me.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "kalam_target_001",
+        "speakerId": "kalam_mekhar",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "kalam_mekhar_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "enemy_flanked",
+        "text": "He left his back to the roofline.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "fiddler_select_001",
+        "speakerId": "fiddler",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "fiddler_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "select",
+        "text": "Aye. Hands clear of the satchel.",
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "fiddler_throw_range_001",
+        "speakerId": "fiddler",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "fiddler_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "moranth_throw_aim",
+        "text": "Too close and we all learn the same lesson.",
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked",
+        "mechanicRefs": [
+          "disabledTilesWithinRadius"
+        ]
+      },
+      {
+        "lineId": "fiddler_bomb_planted_001",
+        "speakerId": "fiddler",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "fiddler_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "plant_charge",
+        "text": "Charge is set. Best part comes after we are elsewhere.",
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked",
+        "mechanicRefs": [
+          "doubleMoveAfterPlant"
+        ]
+      },
+      {
+        "lineId": "quick_ben_select_001",
+        "speakerId": "quick_ben",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "test_ben_imperial_warren",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "select_prototype",
+        "text": "I can open a way. Briefly.",
+        "codexEntryIds": [
+          "codex_quick_ben_test_ben_gotm",
+          "codex_imperial_warren_game_model"
+        ],
+        "fanAuditStatus": "doc-crosschecked",
+        "prototypeOnly": true
+      },
+      {
+        "lineId": "quick_ben_warren_risk_001",
+        "speakerId": "quick_ben",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "test_ben_imperial_warren",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "warren_draw_near_munitions",
+        "text": "Not beside the munitions. Unless you want the street to remember us.",
+        "codexEntryIds": [
+          "codex_quick_ben_test_ben_gotm",
+          "codex_imperial_warren_game_model",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked",
+        "prototypeOnly": true
+      },
+      {
+        "lineId": "quick_ben_dead_road_001",
+        "speakerId": "quick_ben",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "test_ben_imperial_warren",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "dead_road_cast",
+        "spellId": "test_ben_dead_road",
+        "text": "Take the road I leave. Do not ask where it runs.",
+        "codexEntryIds": [
+          "codex_quick_ben_test_ben_gotm",
+          "codex_imperial_warren_game_model"
+        ],
+        "fanAuditStatus": "doc-crosschecked",
+        "prototypeOnly": true
+      }
+    ],
+    "enemyAndCityBarks": [
+      {
+        "lineId": "guard_suspicious_001",
+        "speakerId": "patrol_guard",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "daru_guard_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "enemy_suspicious",
+        "text": "Movement. Hold there.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "street_tough_warn_001",
+        "speakerId": "hired_knife",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "daru_thief_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "enemy_warn",
+        "text": "Wrong lane, soldier.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "roof_watcher_spotted_001",
+        "speakerId": "roof_watcher",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "guild_assassin_daru_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "enemy_spotted",
+        "text": "Seen.",
+        "fanAuditStatus": "doc-crosschecked"
+      }
+    ],
+    "darujhistanSocialSamples": [
+      {
+        "lineId": "coll_estate_warning_001",
+        "speakerId": "coll",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "coll_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "social_scene_estate_warning",
+        "text": "A house can forget its master. A wrong, left standing, learns to call itself law.",
+        "fanAuditStatus": "scene-audited",
+        "sourceEvidence": {
+          "claimId": "claim_coll_fallen_noble_council_restoration_gotm",
+          "bookId": "gotm",
+          "page": 603,
+          "sceneContext": "Coll return and Council integrity pressure"
+        },
+        "sceneAudit": {
+          "auditId": "scene_audit_coll_estate_warning_gotm_001",
+          "auditStatus": "scene-audited",
+          "checkedAgainst": [
+            {
+              "bookId": "gotm",
+              "page": 421,
+              "context": "Rallick frames the betrayal of Lord Coll as a wrong that cannot simply be balanced by killing.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 603,
+              "context": "Baruk's circle wants Coll returned to the Council, making the issue civic and political.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 683,
+              "context": "Lady Sinital's estate is reframed as Coll's estate after the fete.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            }
+          ],
+          "canonFit": "The line keeps Coll's fallen-noble grievance, house/estate frame and political wrong without stating later Council outcomes.",
+          "gameTextBoundary": "Original game text; does not quote book dialogue and does not add a specific servant claim."
+        },
+        "checks": [
+          "fallen noble dignity",
+          "no later Council role",
+          "no copied book dialogue"
+        ]
+      },
+      {
+        "lineId": "murillio_invitation_risk_001",
+        "speakerId": "murillio",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "murillio_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "social_scene_invitation_risk",
+        "text": "Smile at the door, count the knives inside, and do not let either show.",
+        "fanAuditStatus": "scene-audited",
+        "sourceEvidence": {
+          "claimId": "claim_murillio_social_duelist_coll_network_gotm",
+          "bookId": "gotm",
+          "page": 241,
+          "sceneContext": "Murillio as social actor with duelist readiness"
+        },
+        "sceneAudit": {
+          "auditId": "scene_audit_murillio_invitation_risk_gotm_001",
+          "auditStatus": "scene-audited",
+          "checkedAgainst": [
+            {
+              "bookId": "gotm",
+              "page": 214,
+              "context": "Murillio is visually and socially set apart inside the Phoenix Inn circle.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 228,
+              "context": "Murillio works through invitation and noble access pressure as part of Rallick's plan.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 241,
+              "context": "Murillio reacts with rapier and main-gauche readiness, confirming duelist capability.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            }
+          ],
+          "canonFit": "The line keeps the smile/social-access layer and the concealed-knife danger of Murillio's GotM role.",
+          "gameTextBoundary": "Original game text; does not quote book dialogue and does not reveal later fate."
+        },
+        "checks": [
+          "social duelist",
+          "court-adjacent risk",
+          "no later fate"
+        ]
+      },
+      {
+        "lineId": "vorcan_contract_condition_001",
+        "speakerId": "vorcan",
+        "textOwnership": "speakerDialogue",
+        "dialogueProfileId": "vorcan_gotm",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "storyBeatGate": "gotm_vorcan_high_mage_revealed",
+        "usage": "social_scene_contract_condition",
+        "text": "Name the contract. Leave the city to judge the cost after.",
+        "fallbackText": "The Guild Master says nothing until the terms are clear.",
+        "fanAuditStatus": "scene-audited",
+        "sourceEvidence": {
+          "claimId": "claim_vorcan_guild_master_high_mage_assassin_gotm",
+          "bookId": "gotm",
+          "page": 635,
+          "sceneContext": "Vorcan as High Mage assassination threat"
+        },
+        "sceneAudit": {
+          "auditId": "scene_audit_vorcan_contract_condition_gotm_001",
+          "auditStatus": "scene-audited",
+          "checkedAgainst": [
+            {
+              "bookId": "gotm",
+              "page": 632,
+              "context": "Vorcan is addressed as Guild Master in the Malazan contract scene.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 633,
+              "context": "Vorcan accepts the assassination contract herself after naming the High Mage requirement.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            },
+            {
+              "bookId": "gotm",
+              "page": 635,
+              "context": "Rallick warns that Vorcan is a High Mage threat to the Cabal.",
+              "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+            }
+          ],
+          "canonFit": "The line keeps Vorcan's contract authority and cost logic while the High Mage context stays story-beat gated.",
+          "gameTextBoundary": "Original game text; does not quote book dialogue and does not expose spell mechanics."
+        },
+        "checks": [
+          "Guild Master authority",
+          "story-beat gated power context",
+          "no spell exposition"
+        ]
+      }
+    ],
+    "hoverText": [
+      {
+        "lineId": "hover_shadow_tile",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "tile_hover_shadow",
+        "text": "Shadow: harder to spot unless adjacent.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "hover_lit_tile",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "tile_hover_lit",
+        "text": "Lit: patrols see farther here.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "hover_height_2",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "tile_hover_height",
+        "text": "High ground: longer sight, harder climb.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "hover_message_drop",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "object_hover",
+        "objectInstanceId": "message_drop_courtyard",
+        "text": "Quiet mark: collect.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "hover_barrel_charge_target",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "object_hover",
+        "objectInstanceId": "barrel_m03",
+        "text": "Marked barrel: breakable, charge target.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "hover_old_shrine_stone",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "object_hover_lore",
+        "objectInstanceId": "old_shrine_stone_01",
+        "text": "Old stone, older than the lane. The mark on it is not Daru.",
+        "fanAuditStatus": "doc-crosschecked",
+        "checks": [
+          "no ancient identity reveal",
+          "Daru script distinction preserved"
+        ]
+      }
+    ],
+    "tooltips": [
+      {
+        "lineId": "tip_movement_remaining",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "none",
+        "usage": "movement_tooltip",
+        "text": "Move until step points are spent.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "tip_melee_range",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "none",
+        "usage": "attack_tooltip",
+        "text": "Melee requires an adjacent enemy.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "tip_fiddler_throw",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "special_tooltip",
+        "skillId": "moranth_throw",
+        "text": "Throw: range 4-7. Target tile takes full damage; adjacent tiles take half.",
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "tip_fiddler_plant_charge",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "special_tooltip",
+        "skillId": "plant_charge",
+        "text": "Plant charge: explodes at round end. Fiddler may move twice after planting.",
+        "codexEntryIds": [
+          "codex_fiddler_sapper_gotm",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "tip_warren_draw_risk",
+        "textOwnership": "system",
+        "dialogueProfileId": "system_tactical_plain",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "spell_tooltip",
+        "skillId": "warren_draw",
+        "text": "Warren Draw risk: casting near armed munitions may cause trouble.",
+        "codexEntryIds": [
+          "codex_imperial_warren_game_model",
+          "codex_moranth_munitions_gotm"
+        ],
+        "fanAuditStatus": "doc-crosschecked"
+      }
+    ],
+    "resolutionText": [
+      {
+        "lineId": "victory_quiet_success",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "victory_quiet_success",
+        "text": "The lane settles behind the squad. By morning, the city will have several stories and no proof.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "victory_violent_success",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "victory_success_with_noise",
+        "text": "The mark is recovered, but the street remembers boots, steel and blast smoke.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "failure_party_down",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "failure_party_down",
+        "text": "Darujhistan closes over the fight. What remains is dragged into quieter hands.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "failure_alarm_routed_city",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "failure_alarm_routed_city",
+        "text": "Too many windows have opened. The squad can still run, but the work is burned.",
+        "fanAuditStatus": "doc-crosschecked"
+      },
+      {
+        "lineId": "failure_message_destroyed",
+        "textOwnership": "missionNarrator",
+        "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+        "missionEra": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "usage": "failure_message_destroyed",
+        "text": "The mark is gone. Whatever hand left it will not offer another.",
+        "fanAuditStatus": "doc-crosschecked"
+      }
+    ]
+  },
+  "fanRedteam": {
+    "status": "first_pass_passed_with_risks",
+    "checksPassed": [
+      "No later aliases in GotM strict text.",
+      "No copied book dialogue.",
+      "No Warren-as-mana wording.",
+      "No munition-as-spell wording.",
+      "Whiskeyjack remains practical and restrained.",
+      "Kalam is distinct from Daru assassins.",
+      "Fiddler uses blast-risk language, not slapstick.",
+      "Test Ben is marked as prototype where applicable.",
+      "Hidden Darujhistan powers are implied, not explained."
+    ],
+    "remainingRisks": [
+      "Only the three Darujhistan social sample lines have sceneAudit blocks; other mission lines still need exact Gardens chapter audits.",
+      "Daru street register still needs deeper corpus audit.",
+      "Old shrine text needs later place/religion audit before final use.",
+      "Enemy guard profile is generic and should get a Darujhistan guard profile later."
+    ]
+  },
+  "validatorRules": [
+    {
+      "ruleId": "line_profile_must_exist",
+      "severity": "error"
+    },
+    {
+      "ruleId": "line_text_ownership_allowed_by_profile",
+      "severity": "error"
+    },
+    {
+      "ruleId": "line_objective_ref_must_exist",
+      "severity": "error"
+    },
+    {
+      "ruleId": "line_object_ref_must_exist",
+      "severity": "error"
+    },
+    {
+      "ruleId": "strict_gotm_forbidden_term",
+      "severity": "error"
+    },
+    {
+      "ruleId": "line_missing_fan_audit_status",
+      "severity": "error"
+    }
+  ],
+  "nextProductionSteps": [
+    "Add Darujhistan guard dialogue profile instead of using system_tactical_plain for patrol speech.",
+    "Add a small mission text validator script once more text packs exist.",
+    "Scene-audit the strongest lines against the relevant Gardens of the Moon contexts.",
+    "Localize a Czech version only after English canon terminology is locked."
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "status": "search-candidates-not-canon",
+  "queries": [
+    "d'riss",
+    "driss",
+    "telas"
+  ],
+  "normalization": "NFKC, apostrophes, soft hyphens, whitespace, case; includes cross-page matches",
+  "limitations": "Literal aliases only. Unnamed references, other spellings and OCR errors may be missed. Contexts are normalized excerpts, at most three per hit page; read source pages before accepting a claim.",
+  "books": [
+    {
+      "bookId": "gotm",
+      "pagesScanned": 687,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+    },
+    {
+      "bookId": "dhg",
+      "pagesScanned": 881,
+      "matchedPages": 2,
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+    },
+    {
+      "bookId": "moi",
+      "pagesScanned": 1164,
+      "matchedPages": 5,
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+    },
+    {
+      "bookId": "hoc",
+      "pagesScanned": 989,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/hoc_pages.jsonl"
+    },
+    {
+      "bookId": "mt",
+      "pagesScanned": 1280,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/mt_pages.jsonl"
+    },
+    {
+      "bookId": "bh",
+      "pagesScanned": 1535,
+      "matchedPages": 5,
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+    },
+    {
+      "bookId": "rg",
+      "pagesScanned": 1732,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl"
+    },
+    {
+      "bookId": "tth",
+      "pagesScanned": 1502,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl"
+    },
+    {
+      "bookId": "dod",
+      "pagesScanned": 1597,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/dod_pages.jsonl"
+    },
+    {
+      "bookId": "tcg",
+      "pagesScanned": 1306,
+      "matchedPages": 7,
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl"
+    }
+  ],
+  "hits": [
+    {
+      "page": 635,
+      "endPage": 635,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "er.' the assassin reached out a hand to crokus's shoulder. the boy flinched, his eyes wary. 'and if baruk has gone home, find mammot. i saw him here not long ago. he wears the mask of a tusked beast.' 'uncle mammot? but he's\u2014' 'he's a high priest of d'riss, crokus, and a member of the t'orrud cabal. now, hurry. there's no time to waste.' 'you mean you're going to stay here, rallick? just sit there on that...that stump?' the assassin's grip tightened. 'vorcan spoke true, lad. whatever this thing is, it"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0635.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0635.txt"
+    },
+    {
+      "page": 401,
+      "endPage": 401,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        ", still the drum would beat and the backs would bend. and we'd be long dead by then, nothing but mouldering dust. to escape, they must find a means of shifting warrens. kulp cursed his own limitations. had he been a practitioner of sere, or denul or d'riss or indeed virtually any of the other warrens accessible to humans, he would find what they needed. but not meanas. no seas, no rivers, not even a hood-damned puddle. from within his warren, kulp was seeking to effect a passage through to the mortal "
+      ],
+      "bookId": "dhg",
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0401.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0401.txt"
+    },
+    {
+      "page": 603,
+      "endPage": 603,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "do,' he said, glancing back down. 'all this wood's turned to stone.' 'petrified,' crokus said. 'my uncle described the process to me once. the wood soaks up minerals. but that's supposed to take tens of thousands of years.' 'well, a high mage of the d'riss warren could manage the same in the blink of an eye, lad.' mappo pulled free a fragment of pottery. not much thicker than an eggshell, the shard was sky blue in colour and very hard. it revealed the torso of a figure painted on the surface, black wi"
+      ],
+      "bookId": "dhg",
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0603.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0603.txt"
+    },
+    {
+      "page": 337,
+      "endPage": 337,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "owed day, the pursuit taking them through the battered ravines, gorges and arroyos of the hills. more bodies were discovered, desiccated figures that kalam identified one after another: renisha, a sorceror of high meanas; keluger, a septime priest ofd'riss, the worm of autumn; narkal, the warrior-mage, sworn to fener and aspirant to the god's mortal sword; ullan, the soletaken priestess of soliel. deprivation took its toll on the hunters. horses died, were butchered and eaten. the surviving beasts thi"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+    },
+    {
+      "page": 734,
+      "endPage": 734,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 2,
+      "contexts": [
+        ". i need the practice. more, i need to know just how efficacious you are. and so far, so good. the poison is held at bay, unable to close on me. i'm pleased. he strode to the nearest wall, set both hands against the cool stone. talamandas chuckled. 'd'riss. the path of stone. clever bastard.' quick ben pushed the warren open, slid into the wall. there was nothing easy in this. stone could be traversed easily enough - its resistance no more than water - but mortar was less yielding, tugging at his pass",
+        "t. but living flesh positively glowed. 'stone knows blood, but cannot hold it. stone yearns for life, yet can only mimic it.' the words were ancient ones, a mason and sculptor who'd lived centuries ago in unta. appropriate enough when on the path of d'riss. when in the flesh of the sleeping goddess. slipping round a corner, quick ben caught his first sight of the main chamber. a figure reclined on some kind of divan near the fireplace. he seemed to be reading a book. another man stoked the fire's fain"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0734.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0734.txt"
+    },
+    {
+      "page": 752,
+      "endPage": 752,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "use in a hut full of cats. in case you've forgotten, those are my kin\u2014' 'be quiet,' quick ben commanded under his breath. 'consider this another test of our partnership - and the warrens.' 'we're going straight through?' 'we are.' 'which warren? not d'riss again, please - these cobbles\u2014' 'no no, we'd end up soaked in old blood. we won't go under, talamandas. we'll go over. sere, the path of the sky.' 'thought you'd exhausted yourself back at the estate.' 'i have. mostly. we could sweat a bit on this o"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0752.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0752.txt"
+    },
+    {
+      "page": 1069,
+      "endPage": 1069,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " is what was launched against moon's spawn. this is what my lord struggled against. alone, in the face of such power\u2014 the ground trembled beneath her boots as the wave crashed into the top of the wall to the west of the gate. blinding - this is high telas, the warren of fire - child of tellann\u2014 chaotic magic exploded from the conflagration like shrapnel. the raging fire then dispersed. the top third of the city wall, from near the gate and westward for at least forty paces, was simply gone. and with "
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1069.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1069.txt"
+    },
+    {
+      "page": 1161,
+      "endPage": 1161,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "r darujhistan: last free city on genabackis lamatath plain: plains to south of darujhistan jhagra til: t'lan imass name for now-extinct inland sea u?e worlb of sorcer? o]e warrens (tt?e patfjs - tuose warreus accessible to denul: the path of healing d'riss: the path of stone hood's path: the path of death meanas: the path of shadow and illusion ruse: the path of the sea rasham: the path of darkness sere: the path of the sky r=nnes: the path of the land : the path of light :a[d galain: the tiste and\u00fc w"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1161.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1161.txt"
+    },
+    {
+      "page": 19,
+      "endPage": 19,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "to cross the plain barefooted is to leave a trail of blood. in this scene are found unmitigated truths. on the trail out of savagery... some vessels must needs break. and for the sojourner, a toll in blood must be paid. by the power of the warren of telas, i invoke the ritual of release.' within the barrow, dejim nebrahl became aware of his body. battered flesh, straining bone, sharp gravel, sifting sands, the immense weight lying upon him. agony. 'as we fashioned this dilemma,' the third priest said"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0019.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0019.txt"
+    },
+    {
+      "page": 20,
+      "endPage": 20,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        ", alas, be a short-lived grief, and so unequal to the measure of the unfortunate victim. this, of course, is not the only grief demanded of us. of the other, i trust we have all made our peace, else we would not be here. in the name of the warren of d'riss, i invoke the ritual of release.' dejim nebrahl's seven souls became distinct from one another. d'ivers, yet far more so, not seven who are one \u2013 although that could be said to be true \u2013 but seven separate in identity, independent yet together. 'we "
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0020.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0020.txt"
+    },
+    {
+      "page": 495,
+      "endPage": 495,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "at?' 'that the fourteenth army can no longer be counted on as a fighting force on seven cities.' is that true? 'that remains to be seen,' he said. 'in any case, the rebellion is crushed\u2014' 'leoman escaped.' 'what?' 'he has escaped. into the warren of d'riss, under the protection of the queen of dreams \u2013 only she knows, i suppose, what use he will be to her. i admit, that part worries me \u2013 gods are by nature unfathomable, most of the time, and she is more so than most. i find this detail... troubling.' "
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0495.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0495.txt"
+    },
+    {
+      "page": 875,
+      "endPage": 875,
+      "matchedQueries": [
+        "d'riss"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ead.' samar dev stepped closer to examine the body's sunken chest. after a time she backed away, made uneasy by something she could not define. 'the bones beneath the flesh continued growing,' she said, 'but not as bone. wood. the sorcery belongs to d'riss, i suspect. boatfinder, how old would you judge this tree?' 'frozen time, perhaps thirty generations. since it fell, seven days, no more. and, it is pushed over.' 'i smell something,' karsa orlong said, passing the reins to boatfinder. samar dev wat"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0875.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0875.txt"
+    },
+    {
+      "page": 1293,
+      "endPage": 1293,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ewhat one-sided, and for the reason for that you will have to look to the silanda.' a sage nod. 'of course, the ship woven in sorceries, where time itself is denied.' 'do you know the manner of those sorceries, destriant?' 'kurald emurlahn, tellann, telas and a residue of toblakai, although in this latter case the nature of the power is... uncertain. of course,' he added, 'there is nothing unusual in that. among the ancient toblakai \u2013 according to our own histories \u2013 there could arise individuals, wa"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1293.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1293.txt"
+    },
+    {
+      "page": 1395,
+      "endPage": 1395,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " fiddle who played so sadly in malaz city? the one with the deck games in his head? yes sir, he's there. gesler and stormy, they're the falari ones, but with skins of gold and muscles and all that, the ones who were reforged in the fires of tellann. telas, kurald liosan, the fires, the ones dragons fly through to gain immunities and other proofs against magic and worse. yes, they're there, too.' see how they stared at him in wonder! oh, just like the dream! and he knew, all too well, how all this was"
+      ],
+      "bookId": "rg",
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1395.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1395.txt"
+    },
+    {
+      "page": 347,
+      "endPage": 347,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 2,
+      "contexts": [
+        "r throats? will that compel you? how dare you defy me! answer me! nothing but the moaning wind. must i abandon them? must i find you myself? tell me, is your power sufficient to rebuff a dragon? i will come to you, first sword, in the raging fire of telas\u2014 'if you harm them, olar ethil, a thousand worlds of telas fire shall not keep you safe from me.' she laughed. 'ah, now you speak.' 'do i?' the bonecaster hissed in fury. 'you? begone, you one- eyed corpse! go back to your pathetic army of worthless",
+        "er me! nothing but the moaning wind. must i abandon them? must i find you myself? tell me, is your power sufficient to rebuff a dragon? i will come to you, first sword, in the raging fire of telas\u2014 'if you harm them, olar ethil, a thousand worlds of telas fire shall not keep you safe from me.' she laughed. 'ah, now you speak.' 'do i?' the bonecaster hissed in fury. 'you? begone, you one- eyed corpse! go back to your pathetic army of worthless soldiers!' 'reach so with your powers, olar ethil, and the"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0347.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0347.txt"
+    },
+    {
+      "page": 393,
+      "endPage": 393,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " as possible? i don't think tavore would\u2014' 'no no, that wasn't her reason, brys. it's gesler and stormy.' 'you are right in saying that i don't understand.' 'those two men have walked in the hold of fire, in what the sages of the first empire called telas. tavore wants sinn with them because no one else can stand against that child, no one else could hope to survive her power, for when sinn awakens that power, as kalyth said, there will be fire.' 'the adjunct warned of betrayal\u2014' 'brys, gesler and st"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0393.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0393.txt"
+    },
+    {
+      "page": 1004,
+      "endPage": 1004,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "like it. i don't like it. i'm not running away. sinn can do what she likes. i can't really stop her, and i don't want her to prove it, to spite her own words. i don't want to hear her laughing. i don't want to look into her eyes and see the fires of telas. they had been seen, and now the warrior-beasts under them were shifting their approach, angling towards a small party that had ridden out to one side. prince beddict. aranict. queen abrastal and spax, and three people he'd not seen before \u2013 two wom"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1004.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1004.txt"
+    },
+    {
+      "page": 1104,
+      "endPage": 1104,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "so let's just forget it \u2013 we both killed fener, all right?' five more strides and there could be no more words \u2013 every breath scalded, and the leathers they now wore as their only clothing had begun to blacken. now it's going to get bad. but this is telas. i can feel it \u2013 we've been through this before. he looked for sinn, but could not see her anywhere. walked out of the flames at y'ghatan. walked into them here. it's her world in there, it always was. but we knew that, didn't we? i swear i can hear"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1104.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1104.txt"
+    },
+    {
+      "page": 1106,
+      "endPage": 1106,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " she had no idea she was being pursued. her steps were measured, relentless but slow, almost casual. they had all climbed above the flames, which had at last begun dying below them. the girl would hold it back now \u2013 saving it for the forkrul assail. telas to wage war against the assail's warren. old old shit, all of this. can't they all just go away? back into their forgotten graves. it's not right, us having to fight in wars we didn't even start \u2013 wars that have been going on for so long they don't "
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1106.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1106.txt"
+    },
+    {
+      "page": 1108,
+      "endPage": 1108,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " deep in his chest followed the thought. he resumed his climb. ahead was a broad fissure cutting diagonally across his path. he would have to jump it. dangerous and undignified. his moment of humour fell away. he could sense the nearby unleashing of telas \u2013 could see how the air around the spire was grey with smoke, and the stench of burnt flesh swept over him on an errant gust of wind from inland. this is not by the hand of an imass. this is something ... new. foul with madness. this could defeat us"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1108.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1108.txt"
+    },
+    {
+      "page": 1110,
+      "endPage": 1110,
+      "matchedQueries": [
+        "telas"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " you wanted the fire inside me \u2013 you said you would kiss it \u2013 but you lied! you hurt me! you hurt me! 'you wanted the fire in me? you shall have it!' the flames exploded out from her, stormed up the steps and engulfed stormy. he howled. this was not telas \u2013 this burned. this reached for him, took hold of him, bursting and cracking open his skin, tearing into his flesh, burrowing to clutch at his very bones. his screams vanished though his mouth remained open, his head thrown back in the stunning agon"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1110.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1110.txt"
+    }
+  ],
+  "matchedPages": 21,
+  "shownPages": 21,
+  "omittedPages": 0,
+  "elapsedSeconds": 1.833
+}

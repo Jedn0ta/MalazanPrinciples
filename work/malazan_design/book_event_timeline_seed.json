@@ -1,0 +1,554 @@
+{
+  "schemaId": "malazan_book_event_timeline_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Book-order event and reveal timeline with sceneGateId values for spoiler-safe character states, mission text, codex entries, aliases and game-system unlocks.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "history_timeline_canon_bible.md",
+      "canon_evidence_index_seed.json",
+      "spoiler_era_policy_bible.md",
+      "spoiler_schema_seed.json",
+      "character_state_registry_seed.json"
+    ],
+    "rule": "bookLore fields summarize book/canon state; gameAdaptation fields translate that state into systems below the canon boundary.",
+    "quotePolicy": "Paraphrased summaries only. No long book quotes.",
+    "defaultConfidence": "needs-audit",
+    "defaultSpoilerMode": "strict"
+  },
+  "requiredEventFields": [
+    "eventId",
+    "sceneGateId",
+    "bookId",
+    "eraTag",
+    "orderHint",
+    "bookLore",
+    "gameAdaptation",
+    "spoiler",
+    "linkedClaimIds",
+    "audit"
+  ],
+  "eventTypes": [
+    "historicalAnchor",
+    "campaignState",
+    "firstReveal",
+    "aliasUnlock",
+    "characterStateChange",
+    "factionStateChange",
+    "placeStateChange",
+    "missionWindow",
+    "magic",
+    "systemUnlock",
+    "spoilerLock"
+  ],
+  "timeline": [
+    {
+      "eventId": "event_empire_kellanved_last_year",
+      "sceneGateId": "empire_kellanved_last_year_known",
+      "bookId": "gotm",
+      "eraTag": "empire-rise",
+      "orderHint": 100,
+      "eventType": "historicalAnchor",
+      "bookLore": {
+        "summary": "The books establish a prior imperial era under Kellanved before the main Gardens-era action under Laseen.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not make Kellanved the active emperor in GotM-era missions.",
+          "Do not make Bridgeburner loyalty to Laseen simple or clean."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Imperial history and old-loyalty pressure, not an active first-prototype ruler.",
+        "unlocks": [
+          "old_empire_loyalty_tag",
+          "laseen_era_command_tension"
+        ],
+        "locked": [
+          "full_kellanved_dancer_later_context"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Old imperial history."
+      },
+      "linkedClaimIds": [
+        "claim_kellanved_laseen_imperial_transition_gotm"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "GotM-era UI can separate Kellanved-era history from active Laseen-era command.",
+          "Later Shadowthrone/Cotillion identity implications remain hidden behind later/scene gates."
+        ]
+      }
+    },
+    {
+      "eventId": "event_pre_gotm_bridgeburner_old_campaigns",
+      "sceneGateId": "bridgeburner_old_campaign_memory_available",
+      "bookId": "gotm",
+      "eraTag": "pre-gotm-bridgeburner",
+      "orderHint": 200,
+      "eventType": "campaignState",
+      "bookLore": {
+        "summary": "Before Pale and Darujhistan, the Bridgeburners carry old campaign history, attrition, Raraku/Seven Cities context and Genabackan scars.",
+        "canonStatus": "supported",
+        "confidence": "doc-crosschecked",
+        "doNotContradict": [
+          "Do not make the Bridgeburners newly important only at Pale.",
+          "Do not reveal late ghost or ascendant implications as early fact."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Veteran barks, command traits, fatigue, distrust and squad history.",
+        "unlocks": [
+          "old_campaigners_read",
+          "bridgeburner_veteran_register",
+          "sapper_gallows_humor"
+        ],
+        "locked": [
+          "ghost_bridgeburners",
+          "ascendant_company",
+          "full_tanno_song_context"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Veteran history."
+      },
+      "linkedClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "audit": {
+        "status": "doc-crosschecked",
+        "notes": [
+          "Needs exact Bridgeburner naming/Raraku evidence claims."
+        ]
+      }
+    },
+    {
+      "eventId": "event_gotm_pale_fall",
+      "sceneGateId": "fall_of_pale_known",
+      "bookId": "gotm",
+      "eraTag": "gotm-pale",
+      "orderHint": 300,
+      "eventType": "campaignState",
+      "bookLore": {
+        "summary": "The fall of Pale is a catastrophic imperial victory context that depletes Onearm's Host and the Bridgeburners, shaping the Darujhistan operation.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not present Pale as a clean triumph.",
+          "Do not show Whiskeyjack's squad as full-strength after Pale.",
+          "Do not make Tattersail emotionally untouched by Pale."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Backstory/tactical trauma for the first campaign window.",
+        "unlocks": [
+          "post_pale_depleted_bridgeburner_state",
+          "whiskeyjack_command_burden",
+          "quick_ben_secrecy",
+          "sorry_suspicion"
+        ],
+        "locked": [
+          "coral_bridgeburner_fall",
+          "bonehunters_late_state"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Recent imperial disaster."
+      },
+      "linkedClaimIds": [
+        "claim_pale_fall_onearms_host_mage_losses_gotm",
+        "claim_bridgeburner_pale_tunnel_collapse_losses_gotm",
+        "claim_hairlock_pale_wound_bridgeburner_soulshift_gotm",
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+        "claim_bridgeburner_pale_survivor_rumours_and_disbanding_gotm",
+        "claim_tattersail_pale_cadre_deck_thyr_gotm",
+        "claim_tayschrenn_high_mage_pale_ambiguous_politics_gotm_bh",
+        "claim_dujek_onearm_high_fist_old_guard_rebel_command_gotm"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Linked claims now cover Pale's costly victory frame, Bridgeburner tunnel collapse, Hairlock's survival arrangement, named/apparent mage casualties, survivor rumours, disbanding pressure and mage/command frame.",
+          "Pale special character-state labels and a 12-beat book-order/event-chronology scene sequence now exist and validate cleanly.",
+          "Still below scene-audited lock until chapter boundaries and later-book recontextualization gates are checked in a focused pass."
+        ]
+      }
+    },
+    {
+      "eventId": "event_gotm_darujhistan_mission_window",
+      "sceneGateId": "bridgeburner_darujhistan_covert_work_available",
+      "bookId": "gotm",
+      "eraTag": "gotm-darujhistan",
+      "orderHint": 400,
+      "eventType": "missionWindow",
+      "bookLore": {
+        "summary": "After Pale, Darujhistan becomes a convergence point for Malazan covert aims, local powers, assassins, nobles, mages, gods and ancient threats.",
+        "canonStatus": "supported",
+        "confidence": "doc-crosschecked",
+        "doNotContradict": [
+          "Do not treat Darujhistan as already conquered.",
+          "Do not make the city only a combat board.",
+          "Do not reveal later Darujhistan or Bridgeburner states in early mission UI."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Primary prototype campaign window.",
+        "unlocks": [
+          "darujhistan_alley_test_01",
+          "book_spine_default_read_through_gotm",
+          "urban_shadow_stealth",
+          "local_hidden_power_fallbacks"
+        ],
+        "locked": [
+          "post_tth_darujhistan",
+          "cutter_identity",
+          "strings_nameplate",
+          "post_coral_whiskeyjack_state"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Darujhistan covert work."
+      },
+      "linkedClaimIds": [
+        "claim_darujhistan_city_council_mage_context_later",
+        "claim_mission_text_darujhistan_gotm_no_late_aliases"
+      ],
+      "audit": {
+        "status": "doc-crosschecked",
+        "notes": [
+          "Needs day-by-day GotM Darujhistan sequence audit."
+        ]
+      }
+    },
+    {
+      "eventId": "event_gotm_daru_script_recognized",
+      "sceneGateId": "daru_script_known_to_local",
+      "bookId": "gotm",
+      "eraTag": "gotm-darujhistan",
+      "orderHint": 410,
+      "eventType": "firstReveal",
+      "bookLore": {
+        "summary": "A local character can recognize cursive Daru script and distinguish it from unfamiliar writing.",
+        "canonStatus": "explicit",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not make every unknown inscription Daru.",
+          "Do not invent a complete Daru language from this."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Props, signs, coins, hover text and local literacy gates.",
+        "unlocks": [
+          "daru_script_prop_tag",
+          "unknown_script_distinction",
+          "crokus_local_literacy_context"
+        ],
+        "locked": [
+          "full_daru_conlang"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Local script."
+      },
+      "linkedClaimIds": [
+        "claim_daru_script_exists_gotm"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Good early claim for upgrading Darujhistan prop rules."
+        ]
+      }
+    },
+    {
+      "eventId": "event_gotm_kruppe_early_voice_available",
+      "sceneGateId": "kruppe_early_voice_known",
+      "bookId": "gotm",
+      "eraTag": "gotm-darujhistan",
+      "orderHint": 420,
+      "eventType": "firstReveal",
+      "bookLore": {
+        "summary": "Kruppe's early presentation supports a verbose, comic, hungry, dream-linked and strategically evasive voice, not a weak joke archetype.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not make Kruppe merely comic filler.",
+          "Do not let every clever Daru speaker sound like Kruppe."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Dialogue profile and social/fate mechanics.",
+        "unlocks": [
+          "kruppe_gotm_dialogue_profile",
+          "dream_appointment_seed",
+          "incorrigible_aplomb_seed"
+        ],
+        "locked": [
+          "full_eel_network_exposition",
+          "late_k_rul_context"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Verbose Daru schemer."
+      },
+      "linkedClaimIds": [
+        "claim_kruppe_not_simple_fool_gotm_bh",
+        "claim_kruppe_eel_context_later_spoiler"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Kruppe profile can be used, but social systems need deeper scene audit."
+        ]
+      }
+    },
+    {
+      "eventId": "event_gotm_moranth_munitions_basic_safe",
+      "sceneGateId": "moranth_munitions_basic_use_known",
+      "bookId": "gotm",
+      "eraTag": "gotm-darujhistan",
+      "orderHint": 430,
+      "eventType": "systemUnlock",
+      "bookLore": {
+        "summary": "Moranth munitions can be treated as dangerous physical ordnance in the game, but subtype details and exact first-book presentation still need direct audit.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not treat munitions as spells.",
+          "Do not make them harmless throwables.",
+          "Do not invent subtype certainty before audit."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Fiddler throw, plant charge, destructible terrain and alarm noise.",
+        "unlocks": [
+          "moranth_throw",
+          "plant_charge",
+          "blast_radius_rules",
+          "munition_alarm_delta"
+        ],
+        "locked": [
+          "full_munition_subtype_registry",
+          "moranth_original_vocabulary"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "gotm",
+        "fallback": "Dangerous munition."
+      },
+      "linkedClaimIds": [
+        "claim_moranth_munitions_are_material_weapons_not_spells"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Current evidence is later-book heavy; add GotM/DHG direct refs before lock."
+        ]
+      }
+    },
+    {
+      "eventId": "event_dhg_seven_cities_campaign_window",
+      "sceneGateId": "dhg_seven_cities_campaign_available",
+      "bookId": "dhg",
+      "eraTag": "dhg-seven-cities",
+      "orderHint": 800,
+      "eventType": "missionWindow",
+      "bookLore": {
+        "summary": "Seven Cities becomes a separate major campaign space with Whirlwind, Chain of Dogs, Kalam/Fiddler/Apsalar/Crokus travel contexts and large political/religious consequences.",
+        "canonStatus": "supported",
+        "confidence": "doc-crosschecked",
+        "doNotContradict": [
+          "Do not fold Chain of Dogs aftermath into GotM Darujhistan.",
+          "Do not use later Apsalar/Cutter states in early Sorry/Crokus material."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Later campaign, not first prototype.",
+        "unlocks": [
+          "seven_cities_campaign_layer",
+          "kalam_dhg_state",
+          "apsalar_dhg_state",
+          "crokus_travel_state"
+        ],
+        "locked": [
+          "raraku_post_transformation_until_bh",
+          "bonehunters_identity_until_later"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dhg",
+        "fallback": "Seven Cities later campaign hidden."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window",
+        "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg",
+        "claim_sorry_possession_apsalar_name_gate_gotm_dhg",
+        "claim_crokus_coin_bearer_young_daru_thief_gotm_hoc",
+        "claim_imperial_warren_grey_ash_dead_travel_dhg"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Seven Cities/Whirlwind/Chain of Dogs campaign window now has corpus-sampled support.",
+          "Chain of Dogs now has a first DHG route-state sequence seed with validated page anchors.",
+          "Chain of Dogs now has a first DHG battle-order seed with validated page anchors.",
+          "Needs phase-level battle, character-state and later legacy/propaganda audits before implementation lock."
+        ]
+      }
+    },
+    {
+      "eventId": "event_moi_coral_bridgeburner_fall",
+      "sceneGateId": "coral_bridgeburner_fall_known",
+      "bookId": "moi",
+      "eraTag": "moi-coral",
+      "orderHint": 900,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Coral/Black Coral changes the Bridgeburner state and locks later death, survivor and ghost/mythic contexts behind post-GotM gates.",
+        "canonStatus": "supported",
+        "confidence": "doc-crosschecked",
+        "doNotContradict": [
+          "Do not use Coral outcomes in GotM missions.",
+          "Do not treat every Bridgeburner as dead at Coral.",
+          "Do not ignore Whiskeyjack leg/death implications once this gate is open."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Major later character-state transition.",
+        "unlocks": [
+          "post_coral_bridgeburner_state",
+          "whiskeyjack_later_fate_visibility",
+          "hedge_later_state_gate",
+          "ghost_bridgeburner_question"
+        ],
+        "locked": [
+          "gotm_whiskeyjack_post_coral_art",
+          "gotm_ghost_bridgeburner_ui"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "moi",
+        "fallback": "Later Bridgeburner fate hidden."
+      },
+      "linkedClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "audit": {
+        "status": "doc-crosschecked",
+        "notes": [
+          "Needs exact Coral casualty and survivor table."
+        ]
+      }
+    },
+    {
+      "eventId": "event_bh_strings_nameplate_available",
+      "sceneGateId": "fiddler_strings_alias_available",
+      "bookId": "bh",
+      "eraTag": "bh-post-raraku",
+      "orderHint": 1000,
+      "eventType": "aliasUnlock",
+      "bookLore": {
+        "summary": "The Strings name belongs to a later Fiddler/Bonehunters-era state and should not replace Fiddler in first-book UI.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not use Strings as GotM display name.",
+          "Do not erase Fiddler as the old Bridgeburner identity."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Later character-state display and dialogue profile variation.",
+        "unlocks": [
+          "strings_display_alias",
+          "bonehunters_fiddler_state",
+          "later_deck_burden_hooks"
+        ],
+        "locked": [
+          "strings_in_gotm_darujhistan_ui"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "bh",
+        "fallback": "Fiddler"
+      },
+      "linkedClaimIds": [
+        "claim_fiddler_strings_alias_is_later_bh"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Confirm first use and emotional distinction before final character-state lock."
+        ]
+      }
+    },
+    {
+      "eventId": "event_bh_quick_ben_high_mage_context_available",
+      "sceneGateId": "quick_ben_late_high_mage_context_available",
+      "bookId": "bh",
+      "eraTag": "bh-post-raraku",
+      "orderHint": 1010,
+      "eventType": "magic",
+      "bookLore": {
+        "summary": "Later Quick Ben material supports high-mage-scale caution and hidden complexity; it does not justify simplifying canon Quick Ben into one-warren Test Ben.",
+        "canonStatus": "supported",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not lock canon Quick Ben to one warren.",
+          "Do not expose late hidden layers in early tooltips.",
+          "Do not make Test Ben a canon statement."
+        ]
+      },
+      "gameAdaptation": {
+        "use": "Late magic unlocks and hidden-layer progression.",
+        "unlocks": [
+          "quick_ben_late_magic_audit_hooks",
+          "high_mage_contextual_warning"
+        ],
+        "locked": [
+          "full_warren_access_list_until_audited",
+          "gotm_full_quick_ben_reveal"
+        ]
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "bh",
+        "fallback": "Secretive Bridgeburner mage."
+      },
+      "linkedClaimIds": [
+        "claim_quick_ben_high_mage_late_context_not_test_ben_limit"
+      ],
+      "audit": {
+        "status": "corpus-sampled",
+        "notes": [
+          "Tie to character_magic_audit_quick_ben.md before adding exact spells."
+        ]
+      }
+    }
+  ],
+  "timelineUseRules": {
+    "canon": [
+      "Do not use a timeline event as proof of a book fact unless its audit.status is corpus-sampled or stronger.",
+      "Do not upgrade doc-crosschecked entries to scene-audited without direct scene evidence.",
+      "Do not merge missionEra and readerSpoilerSetting."
+    ],
+    "gameAdaptation": [
+      "Missions must declare an eraTag and required sceneGateIds.",
+      "Character display names must resolve through timeline gates plus readerSpoilerSetting.",
+      "Skill unlocks tied to later sceneGateIds must not appear in earlier mission loadouts.",
+      "Codex entries can expose later commentary only when both book spine and scene gate permit it."
+    ]
+  },
+  "nextProductionSteps": [
+    "Add direct evidence claims for Pale, Lorn/Sorry/Crokus gates and Whiskeyjack visual/leg state.",
+    "Create a timeline validator that checks event linkedClaimIds exist in canon_evidence_index_seed.json.",
+    "Use sceneGateIds in mission_text_seed_darujhistan_gotm.json and character_state_registry_seed.json.",
+    "Build everyday_life_law_class_religion_bible.md next for Darujhistan NPC texture."
+  ]
+}

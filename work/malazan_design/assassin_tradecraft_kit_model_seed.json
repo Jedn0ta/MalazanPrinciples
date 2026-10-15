@@ -1,0 +1,309 @@
+{
+  "schemaId": "malazan_assassin_tradecraft_kit_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Separate book-lore assassin tradecraft from playable stealth and assassination mechanics without flattening Claw, Darujhistan Guild, Kalam, Rallick or Cotillion into one rogue class.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/warfare_armies_tactics_canon_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_assassins_guild_power_base_gotm",
+      "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg",
+      "claim_rallick_nom_city_assassin_estate_vendetta_gotm",
+      "claim_claw_poisoned_dagger_imperial_assassin_kit_gotm",
+      "claim_kalam_long_knife_assassin_kit_dhg_bh",
+      "claim_rallick_otataral_dust_assassin_state_gotm"
+    ],
+    "quotePolicy": "Paraphrase evidence only; keep page/search anchors short."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "do_not_merge_assassin_traditions",
+      "bookLore": "Claw, Talon, Darujhistan Guild assassins, Kalam as Bridgeburner assassin, Rallick as local political assassin and Cotillion/Rope belong to different contexts.",
+      "gameAdaptation": "Use different AI profiles, skill unlocks, reputation reactions and spoiler gates rather than one universal assassin class."
+    },
+    {
+      "ruleId": "poison_is_contextual",
+      "bookLore": "GotM explicitly supports Claw poisoned daggers, but this does not make poison a universal assassin property.",
+      "gameAdaptation": "Poison icons and effects require faction/loadout evidence; Kalam defaults to physical close work unless the book-era loadout says otherwise."
+    },
+    {
+      "ruleId": "otataral_is_exceptional",
+      "bookLore": "Rallick's otataral dust and Kalam's later otataral weapon interactions are special story or era states.",
+      "gameAdaptation": "Anti-magic effects must be rare, book-gated and costly; never a normal cooldown or shop consumable."
+    },
+    {
+      "ruleId": "contracts_have_politics",
+      "bookLore": "Darujhistan assassination is embedded in estate politics, Guild channels, hidden powers and revenge.",
+      "gameAdaptation": "Contracts need witnesses, patrons, fallout and social state changes; avoid a consequence-free bounty board."
+    }
+  ],
+  "tradecraftFamilies": [
+    {
+      "familyId": "imperial_claw_tradecraft",
+      "bookLore": {
+        "canonSummary": "Imperial Claw are Laseen-linked assassins and covert operators; GotM explicitly associates them with poisoned daggers.",
+        "doNotContradict": [
+          "Do not treat Claw as ordinary city thieves.",
+          "Do not give every Bridgeburner Claw poison by default.",
+          "Do not expose later Claw cell details before their book gates."
+        ],
+        "evidenceClaimIds": [
+          "claim_claw_poisoned_dagger_imperial_assassin_kit_gotm",
+          "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg"
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "poisoned_blade_enemy_profile",
+          "imperial_contact_risk",
+          "covert_mission_pressure"
+        ],
+        "uiPolicy": "Show as faction-coded threat and loadout tag, not as generic rogue class.",
+        "riskModel": [
+          "friendly_fire_political_suspicion",
+          "imperial_order_conflict",
+          "counter_intelligence"
+        ]
+      }
+    },
+    {
+      "familyId": "darujhistan_guild_tradecraft",
+      "bookLore": {
+        "canonSummary": "Darujhistan's Assassins' Guild is a city power base tied to contracts, estate politics and covert negotiations.",
+        "doNotContradict": [
+          "Do not make the Guild a Malazan agency.",
+          "Do not make every Guild killing impersonal.",
+          "Do not reveal Vorcan-level hierarchy before a scene supports it."
+        ],
+        "evidenceClaimIds": [
+          "claim_assassins_guild_power_base_gotm",
+          "claim_rallick_nom_city_assassin_estate_vendetta_gotm"
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "urban_contract_network",
+          "rooftop_or_shadow_route",
+          "political_reputation_pressure"
+        ],
+        "uiPolicy": "Use city-network clues, patron pressure and witness consequences instead of a clean bounty board.",
+        "riskModel": [
+          "guild_retaliation",
+          "estate_power_shift",
+          "wrong_patron_exposure"
+        ]
+      }
+    },
+    {
+      "familyId": "bridgeburner_kalam_tradecraft",
+      "bookLore": {
+        "canonSummary": "Kalam is a large, dangerous Bridgeburner assassin with Claw history and long-knife close-work identity.",
+        "doNotContradict": [
+          "Do not shrink Kalam into a fragile thief archetype.",
+          "Do not give him automatic invisibility.",
+          "Do not expose later otataral long-knife effects in early-book loadouts."
+        ],
+        "evidenceClaimIds": [
+          "claim_kalam_bridgeburner_assassin_claw_history_gotm_dhg",
+          "claim_kalam_long_knife_assassin_kit_dhg_bh"
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "close_work_assassination",
+          "bodyguard_breakthrough",
+          "knife_parry_and_grapple"
+        ],
+        "uiPolicy": "Show Kalam as a high-threat close combat assassin with loyalty and exposure constraints.",
+        "riskModel": [
+          "noise_if_forced",
+          "wound_accumulation",
+          "political_identity_exposure"
+        ]
+      }
+    },
+    {
+      "familyId": "rallick_otataral_state",
+      "bookLore": {
+        "canonSummary": "Rallick can be in a GotM-specific otataral dust state that interferes with magic in a crisis scene.",
+        "doNotContradict": [
+          "Do not make otataral dust a common inventory item.",
+          "Do not use it as a harmless buff.",
+          "Do not generalize Rallick's state to all assassins."
+        ],
+        "evidenceClaimIds": [
+          "claim_rallick_nom_city_assassin_estate_vendetta_gotm",
+          "claim_rallick_otataral_dust_assassin_state_gotm"
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "scripted_anti_magic_interference",
+          "dangerous_scene_state",
+          "mage_counterplay_exception"
+        ],
+        "uiPolicy": "Use as a story-state icon with warning text, not a normal equipment slot.",
+        "riskModel": [
+          "self_exposure",
+          "limited_duration_unknown",
+          "story_consequence"
+        ]
+      }
+    }
+  ],
+  "kitObjects": [
+    {
+      "objectId": "claw_poisoned_dagger_loadout",
+      "itemId": "lockpick_assassin_tools",
+      "familyId": "imperial_claw_tradecraft",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_claw_poisoned_dagger_imperial_assassin_kit_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Claw threat in GotM includes poisoned daggers as a faction-coded assassin danger.",
+        "visualBasis": "Compact dark assassin kit, small blades, no decorative fantasy poison glow.",
+        "unknowns": [
+          "Exact standardized Claw kit layout is not locked by this pass.",
+          "Garrote and disguise details need separate scene audit before icon lock."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "enemy or faction loadout",
+        "allowedMechanics": [
+          "poisoned_cut",
+          "delayed_wound_pressure",
+          "counter_intelligence_warning"
+        ],
+        "blockedMechanics": [
+          "generic_rogue_class",
+          "universal_poison_blade",
+          "universal_invisibility"
+        ],
+        "defaultVisibility": "visible in GotM Claw contexts only"
+      }
+    },
+    {
+      "objectId": "darujhistan_guild_tool_bundle",
+      "itemId": "lockpick_assassin_tools",
+      "familyId": "darujhistan_guild_tradecraft",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_assassins_guild_power_base_gotm",
+        "claim_rallick_nom_city_assassin_estate_vendetta_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "The Guild is a political city power; tools should imply stealth routes and contracts rather than a standardized imperial kit.",
+        "visualBasis": "Plain urban tools, concealed knives, dark cloth and route markers rather than uniform badges.",
+        "unknowns": [
+          "Exact lockpick or needle forms remain visual abstractions.",
+          "Guild hierarchy and Vorcan/Ocelot roles still need dedicated scene table."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "urban infiltration and contract interface",
+        "allowedMechanics": [
+          "silent_entry",
+          "contract_clue",
+          "witness_cleanup_risk"
+        ],
+        "blockedMechanics": [
+          "generic_rogue_class",
+          "consequence_free_bounty_board",
+          "imperial_claw_reskin"
+        ],
+        "defaultVisibility": "visible in Darujhistan Guild contexts only"
+      }
+    },
+    {
+      "objectId": "kalam_long_knife_close_work",
+      "itemId": "kalam_long_knife_pair",
+      "familyId": "bridgeburner_kalam_tradecraft",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_kalam_long_knife_assassin_kit_dhg_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Kalam's long-knives define close, brutal assassin work and later require careful otataral-era separation.",
+        "visualBasis": "Long, practical blades carried close to the body, not ornate daggers or tiny thief knives.",
+        "unknowns": [
+          "Exact blade shape and scabbard details remain scene-audit work.",
+          "Otataral version must remain hidden until its correct later loadout."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "Kalam close-combat assassin signature",
+        "allowedMechanics": [
+          "adjacent_kill_pressure",
+          "parry_and_grapple",
+          "close_work_followthrough"
+        ],
+        "blockedMechanics": [
+          "generic_rogue_class",
+          "universal_invisibility",
+          "early_otataral_anti_magic"
+        ],
+        "defaultVisibility": "hidden before DHG unless Kalam loadout audit chooses a GotM abstraction"
+      }
+    },
+    {
+      "objectId": "rallick_otataral_dust_skin_state",
+      "itemId": "otataral",
+      "familyId": "rallick_otataral_state",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_rallick_otataral_dust_assassin_state_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Rallick's otataral dust is a rubbed-into-skin story state that interferes with a magical crisis.",
+        "visualBasis": "Subtle dusty skin or muted aura around Rallick, not a glowing anti-magic shield.",
+        "unknowns": [
+          "Exact quantity, preparation method and broader side effects need a material-system audit.",
+          "Later otataral dust uses belong to later-book gates."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "scripted anti-magic exception",
+        "allowedMechanics": [
+          "nearby_magic_interference",
+          "story_state_warning",
+          "mage_contact_hazard"
+        ],
+        "blockedMechanics": [
+          "shop_consumable",
+          "generic_rogue_class",
+          "harmless_anti_magic_buff"
+        ],
+        "defaultVisibility": "visible only in GotM Rallick/Vorcan crisis contexts"
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "ui_separate_book_and_game",
+      "bookLore": "Evidence panels must name the source context and book gate.",
+      "gameAdaptation": "Skill icons may summarize mechanics, but tooltips must say when a mechanic is adapted rather than directly stated."
+    },
+    {
+      "ruleId": "ai_profiles_by_context",
+      "bookLore": "Claw, Guild and Kalam do not behave identically in the books.",
+      "gameAdaptation": "Enemy AI should separate imperial cell ambushes, city contract stalkers and Kalam-style close pressure."
+    },
+    {
+      "ruleId": "visual_silhouette",
+      "bookLore": "Assassin equipment is practical and context-specific.",
+      "gameAdaptation": "Use simple blade, pouch, dust and route icons; avoid capes, glowing daggers or ninja/manga shorthand."
+    }
+  ],
+  "auditBacklog": [
+    "Audit Claw/Talon differences across DG, BH and later books before final imperial covert-service progression.",
+    "Build a Darujhistan Guild hierarchy scene table covering Vorcan, Ocelot, Rallick and contract channels.",
+    "Split otataral dust, ore, weapons, island exposure and living consequences in the material system.",
+    "Create final icon/visual rules for Kalam's ordinary long-knives versus later otataral long-knife state."
+  ]
+}

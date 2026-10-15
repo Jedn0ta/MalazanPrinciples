@@ -1,0 +1,189 @@
+{
+  "batchId": "batch-04-flora-material-plants",
+  "status": "pending-parent-review",
+  "scope": "Canon-only flora, crops, roots, leaves, berries, fungi, and plant products with material, medicinal, food, or cultural significance. Excludes jegura/Jegurra and previously submitted batch-01 primary entries unless used as new context.",
+  "findingCount": 8,
+  "findings": [
+    {
+      "id": "flora-material-001",
+      "topic": "rustleaf tea and smoking",
+      "claim": "Rustleaf is consumed both as tea and smoke in Letherii urban culture; the tea is described as violently stimulating and also useful as an insect killer, while smoking is framed as the more common use.",
+      "bookId": "mt",
+      "pdfPage": 334,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0334.txt",
+      "paraphrase": "A Letherii exchange treats rustleaf tea as a beverage strong enough to revive the dead in jest, then specifies that it doubles the heart rate, causes vomiting, and can be splashed into cracks as an insect killer. The same passage says most people smoke rustleaf instead of drinking it.",
+      "visualMaterialEcologyDetails": [
+        "Prepared as tea in a grain-cake shop setting.",
+        "Associated with smoke use as a common social or recreational form.",
+        "Strong enough chemically to be imagined as pest control when poured on floors and cracks."
+      ],
+      "observerOrSpeaker": "Tehol and companion in Letheras-area dialogue",
+      "evidenceType": "dialogue; culinary and drug-use detail; pest-control detail",
+      "uncertainty": "The passage does not describe the living plant's appearance, only processed rustleaf and its effects.",
+      "unresolvedQuestions": [
+        "What part of the plant is harvested and dried for smoking or tea?",
+        "Are rustleaf plantations monoculture estates or mixed agricultural holdings?"
+      ],
+      "safeFromBook": "mt"
+    },
+    {
+      "id": "flora-material-002",
+      "topic": "fat root",
+      "claim": "Fat root is a plant material with culturally recognized shrinking or diminutive properties, handled cautiously and used in Letherii comic-domestic and animal-shop contexts.",
+      "bookId": "rg",
+      "pdfPage": 159,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0159.txt",
+      "paraphrase": "Tehol passes fat root along to Beastmonger Shill; the narration explains that it is commonly associated with malicious wives shrinking husbands' testicles, while Shill modifies its properties for her own animal-related purposes.",
+      "visualMaterialEcologyDetails": [
+        "A discrete root object that can be transported and traded as a shop material.",
+        "Its named effect is material and bodily rather than merely symbolic.",
+        "A later linked remark advises gloves, implying contact may matter."
+      ],
+      "observerOrSpeaker": "Tehol, Laudable Grool, and Beastmonger Shill sequence",
+      "evidenceType": "narration; dialogue; folk pharmacology or magical botany",
+      "uncertainty": "The source gives social use and effect, but not habitat, cultivation, or visual morphology.",
+      "unresolvedQuestions": [
+        "Is fat root alchemical, magical, toxic, or biologically active in an ordinary pharmacological sense?",
+        "Does glove use prevent contact absorption, contamination, or social embarrassment?"
+      ],
+      "safeFromBook": "rg"
+    },
+    {
+      "id": "flora-material-003",
+      "topic": "black grain",
+      "claim": "Black grain is a wetland reed-bed food resource harvested by the Anibar from shallow lakes using boats and beating sticks.",
+      "bookId": "bh",
+      "pdfPage": 873,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0873.txt",
+      "paraphrase": "Samar Dev observes Anibar resource use and thinks of black grain as elongated, mud-coloured grains growing in shallow reed beds. Harvesters beat it free from stalks into long narrow-boats amid webs, spiders, tiger-flies, reeds, and lake margins.",
+      "visualMaterialEcologyDetails": [
+        "Elongated and mud-coloured grains.",
+        "Grows in reed beds in shallows rather than dry fields.",
+        "Harvested from boats by beating stalks with sticks."
+      ],
+      "observerOrSpeaker": "Samar Dev observing Boatfinder and Anibar lands",
+      "evidenceType": "close ecological observation; subsistence practice",
+      "uncertainty": "The text calls it grain and associates it with reeds, but does not identify whether it is a true cereal, wild rice analogue, or another marsh seed.",
+      "unresolvedQuestions": [
+        "Is black grain domesticated, semi-managed, or entirely wild-gathered?",
+        "How is it dried, stored, cooked, or traded after harvest?"
+      ],
+      "safeFromBook": "bh"
+    },
+    {
+      "id": "flora-material-004",
+      "topic": "gaenth-berry ink",
+      "claim": "Gaenth-berry is used as a component in writing or drawing ink, mixed with charcoal and marrow and applied with a softened-wood brush onto prepared hide.",
+      "bookId": "rg",
+      "pdfPage": 1388,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1388.txt",
+      "paraphrase": "Toc packs away a hide scroll together with a softened-wood brush and a resealed bowl containing charcoal, marrow, and gaenth-berry ink, establishing gaenth-berry as part of a durable field writing kit.",
+      "visualMaterialEcologyDetails": [
+        "Berry-derived pigment is blended with charcoal and marrow.",
+        "Stored in a resealed bowl, suggesting a wet or paste-like preparation.",
+        "Used with softened wood as a brush on thinned hide."
+      ],
+      "observerOrSpeaker": "Narration following Toc Anaster",
+      "evidenceType": "material culture; field documentation tool",
+      "uncertainty": "The passage confirms gaenth-berry in ink, but not the berry's color, plant form, growing region, or processing ratio.",
+      "unresolvedQuestions": [
+        "Does gaenth-berry provide pigment, binder, preservative, or all three?",
+        "Is gaenth-berry ink an Awl practice, Toc's improvised practice, or a wider regional technology?"
+      ],
+      "safeFromBook": "rg"
+    },
+    {
+      "id": "flora-material-005",
+      "topic": "durhang pollen",
+      "claim": "Durhang can appear as a moist pollen compacted into a button and crumbled into a pipe bowl, making it a processed plant product used as a drug.",
+      "bookId": "dhg",
+      "pdfPage": 183,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0183.txt",
+      "paraphrase": "Beneth pushes Felisin a small leather pouch; she removes a durhang button and crumbles its moist pollen into her pipe bowl, showing both packaging and preparation for smoking.",
+      "visualMaterialEcologyDetails": [
+        "Carried in a small leather pouch.",
+        "Formed into a button before use.",
+        "Moist pollen is crumbled into a pipe bowl."
+      ],
+      "observerOrSpeaker": "Narration centered on Felisin and Beneth",
+      "evidenceType": "drug preparation; tactile material detail",
+      "uncertainty": "The text names pollen but not the source plant's appearance or the production process that makes it into buttons.",
+      "unresolvedQuestions": [
+        "What plant produces durhang pollen?",
+        "Is buttoning a storage method, dosage unit, or trade form?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "flora-material-006",
+      "topic": "d'bayang poppy",
+      "claim": "D'bayang poppy is a recognizable addictive plant product in Seven Cities/Y'Ghatan context, with addiction visible through bodily symptoms such as sunken appearance, murky eyes, trembling hands, and stained mouth.",
+      "bookId": "bh",
+      "pdfPage": 261,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt",
+      "paraphrase": "Corabb recognizes Falah'd Vedor as addicted to d'bayang poppy by his sallow and sunken face, murky eyes, trembling veined hands, and stained mouth.",
+      "visualMaterialEcologyDetails": [
+        "Named specifically as a poppy rather than only a generic drug.",
+        "Associated with visible addiction markers in face, eyes, hands, and mouth.",
+        "Appears in an elite Y'Ghatan political setting, not only a street-market context."
+      ],
+      "observerOrSpeaker": "Corabb observing Falah'd Vedor",
+      "evidenceType": "character observation; addiction marker; named plant drug",
+      "uncertainty": "The passage identifies the plant product and symptoms, but not whether Vedor smokes, chews, drinks, or otherwise consumes it.",
+      "unresolvedQuestions": [
+        "Which processed forms of d'bayang poppy are used in Seven Cities compared with Letherii contexts?",
+        "Is stained mouth caused by the poppy itself or by a delivery medium?"
+      ],
+      "safeFromBook": "bh"
+    },
+    {
+      "id": "flora-material-007",
+      "topic": "blueleaf, cullan moss, and bitter vine as emergency fodder",
+      "claim": "Blueleaf, cullan moss, and bitter vine are forest plants used as poor horse fodder during Teblor travel through dense redwood and cedar forest.",
+      "bookId": "hoc",
+      "pdfPage": 91,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0091.txt",
+      "paraphrase": "While Karsa's group moves through an uncleared redwood and cedar valley with little game under a thick canopy, supplies dwindle and the horses grow lean on blueleaf, cullan moss, and bitter vine; the dogs resort to rotten wood, berries, and beetles.",
+      "visualMaterialEcologyDetails": [
+        "Plants occur in deep, damp, gloomy forest beneath redwood and cedar canopy.",
+        "Serve as inadequate fallback forage for horses.",
+        "Paired with scarcity of game and dwindling supplies, indicating low forage quality."
+      ],
+      "observerOrSpeaker": "Narration following Karsa's Teblor party",
+      "evidenceType": "travel ecology; animal fodder; scarcity detail",
+      "uncertainty": "The text lists plant names and use, but gives no direct visual description for blueleaf, cullan moss, or bitter vine beyond the habitat.",
+      "unresolvedQuestions": [
+        "Which of the three is most nutritionally useful or harmful to horses?",
+        "Are these local common names or broader Teblor botanical terms?"
+      ],
+      "safeFromBook": "hoc"
+    },
+    {
+      "id": "flora-material-008",
+      "topic": "K'Chain fungi and lightless plants",
+      "claim": "K'Chain-associated urban or industrial spaces include vats where fungi and alien plants grow without apparent need for light, linking plant/fungal cultivation to enclosed food or manufacturing systems.",
+      "bookId": "dod",
+      "pdfPage": 497,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0497.txt",
+      "paraphrase": "Taxilian's group finds vast chambers crowded with vats containing fungi and alien plants that seem to need no light, near nests of orthen, dormitories, assembly halls, manufacturing areas, armouries, food warehouses, ice-rooms, cloth, leather, hides, and shelves of gourds.",
+      "visualMaterialEcologyDetails": [
+        "Cultivation occurs in vats within vast enclosed chambers.",
+        "Plants are described as alien and apparently light-independent.",
+        "The chambers sit among food stores and urban-industrial infrastructure."
+      ],
+      "observerOrSpeaker": "Narration through Taxilian's group",
+      "evidenceType": "subterranean/urban ecology; cultivation infrastructure",
+      "uncertainty": "The passage does not say whether these vats are active agriculture, abandoned residue, food production, waste processing, or bio-industrial culture.",
+      "unresolvedQuestions": [
+        "Are the lightless plants edible, medicinal, industrial, or decorative?",
+        "Are the fungi and plants K'Chain-grown, naturally colonizing, or maintained by another occupant?"
+      ],
+      "safeFromBook": "dod"
+    }
+  ],
+  "notes": [
+    "All entries are paraphrased from local corpus pages; no web sources were used.",
+    "The batch intentionally avoids jegura/Jegurra and the previous primary batch-01 flora/fauna entries.",
+    "Each finding uses one primary source page so safeFromBook remains unambiguous."
+  ]
+}

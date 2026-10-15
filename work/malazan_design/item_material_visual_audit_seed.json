@@ -1,0 +1,1595 @@
+{
+  "schemaId": "malazan_item_material_visual_audit_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "First canon-first visual audit seed for items, equipment, substances and materials. Each record separates bookVisualBasis from gameVisualDesign so visual art does not invent canon facts.",
+  "sourcePolicy": {
+    "sourceStatus": "doc-crosschecked",
+    "canonAuthority": [
+      "work/malazan_design/item_canon_bible.md",
+      "work/malazan_design/item_visual_bible.md",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/substance_status_effect_model_seed.json",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/moranth_munition_icon_spec_seed.json",
+      "work/malazan_design/assassin_tradecraft_kit_model_seed.json",
+      "work/malazan_design/dragnipur_soul_chain_model_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "quotePolicy": "Use paraphrase, claim ids and source refs. Do not store long direct book passages."
+  },
+  "coverageSummary": {
+    "itemRegistryCount": 57,
+    "visualAuditRecordCount": 57,
+    "missingVisualAuditItemIds": [],
+    "coverageNote": "All item_registry_seed items now have seed visual audit records. Final locks still require deeper scene audits for selected named and late-story objects."
+  },
+  "globalRules": {
+    "bookLore": [
+      "Visual audit records must state what the books actually support and what remains unknown.",
+      "A substance, material or object is not a stat bonus until the gameAdaptation section translates it.",
+      "Moranth munitions are physical/alchemical ordnance, not spells.",
+      "Otataral must be split by form: dust, ore, weapon, scabbarded/contained item, landscape exposure and living consequence.",
+      "Divination objects must not reveal future spoilers through their art or tooltip text."
+    ],
+    "gameAdaptation": [
+      "Icon, world sprite, inventory view and animation state are production decisions below the canon separator.",
+      "Use readable silhouettes, grounded materials and restrained palette.",
+      "No object gets permanent glow unless active state demands it.",
+      "Every future item icon should inherit its material, handling and forbidden-look rules from a visual audit record."
+    ],
+    "forbiddenFlattening": [
+      "generic glowing magic item",
+      "clean buff potion",
+      "modern tarot or poker deck",
+      "Moranth munition as magic spell",
+      "otataral as simple silence aura",
+      "Dragnipur as loot sword",
+      "blood-oil as heroic berserk potion"
+    ]
+  },
+  "auditRecords": [
+    {
+      "visualAuditId": "visual_deck_of_dragons",
+      "itemId": "deck_of_dragons",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "cards; exact stock, size and art style not fixed",
+        "shapeAndScale": "portable hand deck, laid out or handled for readings",
+        "surfaceAndColor": "illustrated symbolic card faces; exact border and back design unknown",
+        "handling": "shuffled, drawn, laid in patterns and read",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_deck_of_dragons_active_cosmic_system",
+            "sourceRef": "deck_tiles_prophecy_dreams_bible.md"
+          },
+          {
+            "claimId": "claim_tattersail_pale_cadre_deck_thyr_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact card size", "exact card backs", "complete iconography"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "two or three worn rectangular cards slightly fanned",
+        "worldSprite": "small wrapped deck or reading spread on cloth",
+        "animationStates": ["closed_stack", "drawn_card", "laid_spread", "omen_flicker"],
+        "palette": ["bone parchment", "charcoal ink", "old red", "muted gold"],
+        "forbiddenLook": ["modern poker suits", "bright tarot cliche", "spoiler-specific card art before gate"]
+      }
+    },
+    {
+      "visualAuditId": "visual_tiles_of_the_holds_cedance",
+      "itemId": "tiles_of_the_holds_cedance",
+      "safeVisibleFromBook": "mt",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "stone or architectural tile",
+        "shapeAndScale": "floor/chamber tiles rather than a hand deck",
+        "surfaceAndColor": "carved or marked slabs; exact Hold iconography needs audit",
+        "handling": "read as an older divination structure or floor pattern",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_tiles_holds_cedance_distinct_from_deck",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact tile art", "individual Hold signs", "portable vs architectural variants by scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "three heavy stone squares viewed isometrically",
+        "worldSprite": "ritual floor cluster with carved symbols",
+        "animationStates": ["dormant_carving", "single_tile_wake", "floor_pattern_wake"],
+        "palette": ["old grey stone", "sand beige", "dim blue white only when active"],
+        "forbiddenLook": ["paper cards", "neon board", "Deck of Dragons reskin"]
+      }
+    },
+    {
+      "visualAuditId": "visual_troughs_board",
+      "itemId": "troughs_board",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "worn board or plank",
+        "shapeAndScale": "elongated soldier game board",
+        "surfaceAndColor": "battered, scratched and handled; exact rules/markings not fixed",
+        "handling": "played in camp or soldier downtime with improvised pieces",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_troughs_soldier_game_bh",
+            "sourceRef": "item_registry_seed.json"
+          }
+        ],
+        "unknowns": ["exact board markings", "complete rules"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "long narrow board with shallow cups",
+        "worldSprite": "flat camp object on crate, ground cloth or table",
+        "animationStates": ["idle_board", "piece_moved", "camp_inspect"],
+        "palette": ["dark wood", "dust", "knife scratches", "old soot"],
+        "forbiddenLook": ["clean chessboard", "noble parlor game", "bright toy colors"]
+      }
+    },
+    {
+      "visualAuditId": "visual_troughs_piece_set",
+      "itemId": "troughs_piece_set",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "pebbles, stone discs, clay buttons and straws",
+        "shapeAndScale": "small mixed pieces, uneven and improvised",
+        "surfaceAndColor": "mixed dull natural surfaces",
+        "handling": "moved as game counters and repurposed as small markers",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_troughs_soldier_game_bh",
+            "sourceRef": "item_registry_seed.json"
+          }
+        ],
+        "unknowns": ["exact counts", "exact colors"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small mixed pile: pebble, disc, clay button and straw",
+        "worldSprite": "loose scattered counters near a board",
+        "animationStates": ["idle_pile", "one_piece_shifted"],
+        "palette": ["grey stone", "tan clay", "pale straw", "dust"],
+        "forbiddenLook": ["identical tokens", "polished gems", "color-coded modern pieces"]
+      }
+    },
+    {
+      "visualAuditId": "visual_quick_ben_tracker_pebble",
+      "itemId": "quick_ben_tracker_pebble",
+      "safeVisibleFromBook": "moi",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "small waterworn pebble",
+        "shapeAndScale": "ordinary small stone or token",
+        "surfaceAndColor": "plain stone; exact color and marking not fixed",
+        "handling": "carried or passed as a subtle tracker/call object",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_quick_ben_tracker_pebbles_moi",
+            "sourceRef": "character_magic_audit_quick_ben.md"
+          }
+        ],
+        "unknowns": ["exact color", "whether visible mark exists"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "tiny river pebble with barely visible scratch",
+        "worldSprite": "small dropped stone, easy to miss",
+        "animationStates": ["mundane_idle", "subtle_pulse_when_inspected_by_mage", "signal_used"],
+        "palette": ["dark grey", "green grey pulse", "muted stone highlight"],
+        "forbiddenLook": ["glowing crystal", "large gem", "obvious magic amulet"]
+      }
+    },
+    {
+      "visualAuditId": "visual_bone_tube_whistle",
+      "itemId": "bone_tube_whistle",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "bone",
+        "shapeAndScale": "short hollow tube or whistle",
+        "surfaceAndColor": "yellowed bone, dark hollow ends, possible dirt or old staining by context",
+        "handling": "carried, sounded, used as ritual/signal/field object depending scene",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod",
+            "sourceRef": "item_registry_seed.json"
+          }
+        ],
+        "unknowns": ["exact size per scene", "which contexts imply whistle vs tube"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "short pale cylinder with dark holes",
+        "worldSprite": "small bone object on thong or in pouch",
+        "animationStates": ["idle", "raised_to_mouth", "ritual_trigger"],
+        "palette": ["yellowed bone", "dark hollow", "leather cord"],
+        "forbiddenLook": ["shiny flute", "decorative panpipe", "clean musical instrument"]
+      }
+    },
+    {
+      "visualAuditId": "visual_soul_catcher_antler",
+      "itemId": "soul_catcher_antler",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "hollowed antler",
+        "shapeAndScale": "curved antler segment or small ritual vessel",
+        "surfaceAndColor": "dry antler, notched or cord-bound; exact ornamentation needs audit",
+        "handling": "ritual object associated with soul-catching or containment",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_tlan_imass_ritual_object_bundle_dod",
+            "sourceRef": "ritual_ward_object_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact notches", "exact binding material"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "curved antler with dark hollow mouth",
+        "worldSprite": "ritual component on dry cloth or carried thong",
+        "animationStates": ["idle_dry", "hollow_darkens", "containment_active"],
+        "palette": ["dry ivory", "old brown cord", "dark hollow"],
+        "forbiddenLook": ["glass soul jar", "bright necromancer bottle", "ornate reliquary"]
+      }
+    },
+    {
+      "visualAuditId": "visual_durhang",
+      "itemId": "durhang",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "drug substance; smoke, fume, oil or dark matter by context",
+        "shapeAndScale": "small consumable/storage quantity, often tied to smoke-heavy social spaces",
+        "surfaceAndColor": "dirty, dark, muted; exact physical form varies by scene",
+        "handling": "smoked, inhaled or consumed in vulnerable social/drug-den contexts",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_durhang_mind_altering_drug_dhg_bh",
+            "sourceRef": "substance_status_effect_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact form in every scene", "container types"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small dark packet or resin lump with dirty smoke curl",
+        "worldSprite": "low bowl, pouch or pipe context only when scene demands",
+        "animationStates": ["sealed", "smouldering_fume", "impaired_status"],
+        "palette": ["dirty brown", "black grey smoke", "sickly muted ochre"],
+        "forbiddenLook": ["green magic vapor", "clean courage potion", "pleasant incense buff"]
+      }
+    },
+    {
+      "visualAuditId": "visual_blood_oil",
+      "itemId": "blood_oil",
+      "safeVisibleFromBook": "hoc",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "dark oil/salve tied to Teblor bloodwood weapons and armour",
+        "shapeAndScale": "applied smear, coating or small kept supply",
+        "surfaceAndColor": "dark red-brown oil, bodily and material rather than magical glow",
+        "handling": "rubbed into weapons/armour and tasted in dangerous battle-madness context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_blood_oil_teblor_weapon_and_battle_madness_hoc",
+            "sourceRef": "substance_status_effect_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact storage vessel", "full bloodwood/oil metaphysical relation"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dark oil smear on wood or blade edge",
+        "worldSprite": "small clay pot or stained rag near bloodwood gear only when gated",
+        "animationStates": ["closed_container", "smeared_weapon", "loss_of_control_warning"],
+        "palette": ["dark red brown", "blackened wood", "dull hide"],
+        "forbiddenLook": ["heroic berserk potion", "bright red buff vial", "Bridgeburner consumable"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_sharper",
+      "itemId": "sharper",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth alchemical/physical munition; exact casing needs subtype audit",
+        "shapeAndScale": "small dangerous thrown or placed ordnance",
+        "surfaceAndColor": "dark practical casing; payload not magical light",
+        "handling": "expert sapper handling; thrown, placed or delivered by device depending scene",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact casing shape", "exact color code"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "compact dark grenade shape with shard cue",
+        "worldSprite": "tiny placed munition, hard to see without sapper sense",
+        "animationStates": ["armed", "thrown_arc", "shard_burst"],
+        "palette": ["black casing", "dull metal", "brief orange spark"],
+        "forbiddenLook": ["spell orb", "cartoon bomb", "safe infinite ammo icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_cusser",
+      "itemId": "cusser",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth heavy munition; physical/alchemical and exceptionally dangerous",
+        "shapeAndScale": "larger or more dangerous than ordinary small munition; exact casing needs audit",
+        "surfaceAndColor": "dark casing, handled with fear/respect",
+        "handling": "rare, high-risk sapper ordnance",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact casing", "exact subtype visual distinction"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "heavier dark charge with warning notch",
+        "worldSprite": "placed charge; never casual belt trinket",
+        "animationStates": ["carried_carefully", "planted", "large_blast_warning", "detonated"],
+        "palette": ["black brown casing", "dull metal", "violent short flash"],
+        "forbiddenLook": ["fireball spell", "common grenade", "clean sci-fi mine"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_smoker",
+      "itemId": "smoker",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth munition subtype; physical smoke device, exact casing needs audit",
+        "shapeAndScale": "small thrown or placed munition",
+        "surfaceAndColor": "dark casing; smoke is the visible result",
+        "handling": "sapper concealment or battlefield disruption tool",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact smoke color by scene", "exact casing"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small dark capsule venting grey smoke",
+        "worldSprite": "tiny placed capsule before activation",
+        "animationStates": ["armed", "smoke_spread", "smoke_thin"],
+        "palette": ["black casing", "ash grey", "dust brown"],
+        "forbiddenLook": ["Meanas mist spell", "bright gas cloud", "cartoon smoke bomb"]
+      }
+    },
+    {
+      "visualAuditId": "visual_otataral_material",
+      "itemId": "otataral",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "otataral ore/dust/material form; exact form varies by scene",
+        "shapeAndScale": "material, dust, ore or contact state rather than a single item type",
+        "surfaceAndColor": "anti-magic material; exact color/texture must be audited per form",
+        "handling": "dangerous around mages, weapons and magical structures",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_otataral_kills_magic_but_has_limits_gotm_bh",
+            "sourceRef": "warren_cost_residue_detection_bible.md"
+          },
+          {
+            "claimId": "claim_otataral_entropy_dissolves_wards_and_interacts_with_elder_forces_bh",
+            "sourceRef": "warren_residue_model_seed.json"
+          }
+        ],
+        "unknowns": ["visual split by dust/ore/blade/landscape", "containment appearance"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dull dust/ore chip with suppressed glow absence",
+        "worldSprite": "rare hazard marker, not loot pile",
+        "animationStates": ["dormant", "warren_flicker_dies", "ward_frays"],
+        "palette": ["dull rust", "dead ochre", "blackened edge"],
+        "forbiddenLook": ["blue anti-magic aura", "universal silence icon", "common crafting ore"]
+      }
+    },
+    {
+      "visualAuditId": "visual_otataral_sword",
+      "itemId": "otataral_sword",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "sword with otataral material significance",
+        "shapeAndScale": "weapon carried by specific story figures, not common gear",
+        "surfaceAndColor": "sword form; exact blade color and fittings need scene audit",
+        "handling": "dangerous anti-magic contact weapon, often politically and personally loaded",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_adjunct_lorn_laseen_voice_otataral_mage_killer_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          },
+          {
+            "claimId": "claim_otataral_kills_magic_but_has_limits_gotm_bh",
+            "sourceRef": "warren_cost_residue_detection_bible.md"
+          }
+        ],
+        "unknowns": ["exact hilt", "exact scabbard/containment visuals"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "plain severe sword with dead ochre blade cue",
+        "worldSprite": "specific unique weapon, never generic loot",
+        "animationStates": ["sheathed_contained", "drawn_suppression", "magic_contact_fray"],
+        "palette": ["dead ochre", "dark leather", "muted steel"],
+        "forbiddenLook": ["holy glowing sword", "common anti-mage weapon", "universal dispel wand"]
+      }
+    },
+    {
+      "visualAuditId": "visual_bloodwood",
+      "itemId": "bloodwood",
+      "safeVisibleFromBook": "hoc",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "bloodwood connected to Teblor weapons/material culture",
+        "shapeAndScale": "weapon or armour material, not a generic crafting plank",
+        "surfaceAndColor": "wood with blood-oil/material resonance; exact grain and color need audit",
+        "handling": "maintained with blood-oil in Teblor context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_blood_oil_teblor_weapon_and_battle_madness_hoc",
+            "sourceRef": "substance_status_effect_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact color", "full cultural handling by item type"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dark heavy wood shard or weapon haft with oil smear",
+        "worldSprite": "Teblor-scale weapon/armour material only when gated",
+        "animationStates": ["dry", "oiled", "battle_madness_warning"],
+        "palette": ["dark red brown", "black wood", "dull oil shine"],
+        "forbiddenLook": ["generic enchanted wood", "green druid material", "Bridgeburner crafting resource"]
+      }
+    },
+    {
+      "visualAuditId": "visual_dragnipur",
+      "itemId": "dragnipur",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "ancient sword with soul-chain/warren consequence; exact physical detail needs focused audit",
+        "shapeAndScale": "large sword associated with Anomander Rake and impossible inner consequence",
+        "surfaceAndColor": "black/severe visual direction supported by Rake context, but exact sword finish needs audit",
+        "handling": "borne by Rake; not loot, not ordinary weapon category",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_anomander_rake_son_darkness_dragnipur_moon_spawn_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          },
+          {
+            "claimId": "claim_dragnipur_soul_chain_warren_gotm_dod",
+            "sourceRef": "dragnipur_soul_chain_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact hilt", "exact blade finish", "era-specific state after late gates"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "severe black sword silhouette with chain-shadow cue",
+        "worldSprite": "scenario artifact attached to Rake, not inventory pickup",
+        "animationStates": ["sheathed_presence", "drawn_wrong_shadow", "soul_chain_hint_late_gate"],
+        "palette": ["black", "cold grey", "deep shadow", "dull chain highlight"],
+        "forbiddenLook": ["loot sword", "purple fantasy blade", "generic soul trap item"]
+      }
+    },
+    {
+      "visualAuditId": "visual_oponn_coin",
+      "itemId": "oponn_coin",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "coin touched by Oponn/luck context",
+        "shapeAndScale": "small coin, hand-carried",
+        "surfaceAndColor": "coin surface; exact metal, face and marking need audit",
+        "handling": "carried, flipped, lost, found or passed as fate object",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_paran_oponn_death_interruption_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact metal", "exact obverse/reverse design"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "single worn coin with two-faced luck cue",
+        "worldSprite": "tiny coin glint only when inspected",
+        "animationStates": ["idle_coin", "flip", "luck_turn"],
+        "palette": ["dull gold", "dark tarnish", "brief pale glint"],
+        "forbiddenLook": ["casino chip", "bright collectible coin", "explicit future-spoiler symbol"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_cracker",
+      "itemId": "cracker",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth physical/alchemical breach munition; exact casing needs subtype audit",
+        "shapeAndScale": "small placed or delivered charge, directed toward stone or obstruction",
+        "surfaceAndColor": "dark practical casing; no magical aura",
+        "handling": "used by trained sappers for breach, object destruction or masonry pressure",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact casing shape", "exact delivery form by scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dark wedge or squat charge with cracked-stone cue",
+        "worldSprite": "placed charge at wall, floor edge or object base",
+        "animationStates": ["carried", "planted", "crack_flash", "stone_chip_burst"],
+        "palette": ["black casing", "stone grey", "brief orange spark"],
+        "forbiddenLook": ["small firecracker joke", "anti-personnel sharper clone", "spell glyph"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_burner",
+      "itemId": "burner",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth incendiary munition; exact burner/flamer split needs audit",
+        "shapeAndScale": "small dangerous fire payload, handled as ordnance",
+        "surfaceAndColor": "dark casing; visible fire only on activation",
+        "handling": "used to create fire, burning area danger or heat pressure",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact visual distinction from flamer", "exact casing"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dark munition with low ember seam",
+        "worldSprite": "small placed or thrown capsule before ignition",
+        "animationStates": ["armed", "ignition_spit", "lingering_burn_tile"],
+        "palette": ["black clay", "dull red ember", "smoke grey"],
+        "forbiddenLook": ["Telas spell icon", "campfire object", "safe torch"]
+      }
+    },
+    {
+      "visualAuditId": "visual_moranth_flamer",
+      "itemId": "flamer",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Moranth incendiary munition named in Darujhistan mine planning and later field contexts",
+        "shapeAndScale": "small ordnance or payload; exact form remains audit-needed",
+        "surfaceAndColor": "sealed dark container or dust/payload form depending scene",
+        "handling": "used by sappers as distinct incendiary munition, not silently merged with burner",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_moranth_munitions_are_material_weapons_not_spells",
+            "sourceRef": "moranth_munition_subtype_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact difference from burner", "sealed dust vs casing visual by scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "sealed packet or capsule with sharp flame tongue cue",
+        "worldSprite": "small payload attached, planted or thrown by sapper",
+        "animationStates": ["sealed", "burst_flame", "short_incendiary_splash"],
+        "palette": ["black seal", "hot orange", "dull red", "ash grey"],
+        "forbiddenLook": ["burner clone", "weak torch effect", "wizard fireball"]
+      }
+    },
+    {
+      "visualAuditId": "visual_redbolt",
+      "itemId": "redbolt",
+      "safeVisibleFromBook": "tcg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "late special ammunition or bolt-like munition; non-magical unless later audit proves otherwise",
+        "shapeAndScale": "bolt/ammunition form associated with late stations or hidden stock",
+        "surfaceAndColor": "red slash or marking association is supported; exact construction needs audit",
+        "handling": "rare, late, nonstandard and hidden before its book gate",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_redbolt_late_special_ammunition_tcg",
+            "sourceRef": "redbolt_late_ammunition_seed.json"
+          }
+        ],
+        "unknowns": ["exact launcher relation", "exact station object design", "exact marking placement"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "heavy bolt with red slash mark",
+        "worldSprite": "late-game crate or station ammunition, not early inventory item",
+        "animationStates": ["hidden_crate", "station_loaded", "bolt_fired"],
+        "palette": ["dark metal", "dull wood", "red slash", "dust"],
+        "forbiddenLook": ["energy projectile", "early Moranth grenade", "laser bolt"]
+      }
+    },
+    {
+      "visualAuditId": "visual_finnest",
+      "itemId": "finnest",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "stored-power object tied to Jaghut/Azath context; exact physical form needs scene audit",
+        "shapeAndScale": "unique mission object rather than ordinary portable charm",
+        "surfaceAndColor": "dangerous contained-power presence; exact look must stay conservative",
+        "handling": "carried or contested as convergence-driving scenario object",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm",
+            "sourceRef": "azath_house_system_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact object form", "exact surface", "Azath containment visual"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small severe object with containment-shadow cue",
+        "worldSprite": "mission artifact under heavy interaction lock",
+        "animationStates": ["contained", "convergence_pull", "azath_claim"],
+        "palette": ["cold grey", "bone pale", "dark root shadow"],
+        "forbiddenLook": ["loot crystal", "portable battery", "generic quest gem"]
+      }
+    },
+    {
+      "visualAuditId": "visual_whetstone_oilcloth_kit",
+      "itemId": "whetstone_oilcloth_kit",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "stone, oilcloth, cord/leather wrap and mundane maintenance supplies",
+        "shapeAndScale": "small camp or travel kit for weapon/crossbow care",
+        "surfaceAndColor": "plain practical gear, oiled and worn",
+        "handling": "used to sharpen, clean, wrap or protect weapons and gear",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_weapon_maintenance_whetstone_oilcloth_dhg_moi",
+            "sourceRef": "mundane_utility_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["kit contents by character", "exact wrap style"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small whetstone beside folded dark cloth",
+        "worldSprite": "camp maintenance bundle",
+        "animationStates": ["wrapped", "stone_drawn", "blade_care"],
+        "palette": ["dark oilcloth", "grey stone", "brown leather"],
+        "forbiddenLook": ["magic repair kit", "instant durability potion", "shiny modern toolbox"]
+      }
+    },
+    {
+      "visualAuditId": "visual_pouch_satchel_hidden_compartment",
+      "itemId": "pouch_satchel_hidden_compartment",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "leather, cloth, military supply fabric or specialist satchel material",
+        "shapeAndScale": "carried pouch or satchel; hidden compartment possible by context",
+        "surfaceAndColor": "plain, battered, practical and role-specific",
+        "handling": "used to carry tools, surgical objects, munitions or contraband depending owner",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_satchel_container_military_sapper_surgical_gotm_bh",
+            "sourceRef": "mundane_utility_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact subtype per owner", "hidden compartment layout"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "plain satchel with flap and small side seam",
+        "worldSprite": "carried bag or interactable cache",
+        "animationStates": ["closed", "opened", "hidden_compartment_revealed"],
+        "palette": ["dark leather", "dust cloth", "old brass buckle"],
+        "forbiddenLook": ["bag of holding", "universal infinite inventory", "ornate noble purse by default"]
+      }
+    },
+    {
+      "visualAuditId": "visual_rope_hooks_climbing_gear",
+      "itemId": "rope_hooks_climbing_gear",
+      "safeVisibleFromBook": "moi",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "rope, iron hook or grapnel, bindings",
+        "shapeAndScale": "coiled carried traversal gear",
+        "surfaceAndColor": "rough fibre and dull iron",
+        "handling": "anchored, thrown, tied and recovered with effort",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rope_hooks_military_climbing_moi_bh",
+            "sourceRef": "mundane_utility_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact hook forms by culture", "first-book use contexts"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "coiled rope with small iron hook",
+        "worldSprite": "route tool placed at ledge, wall or gap",
+        "animationStates": ["coiled", "thrown_hook", "anchored_route", "recovered"],
+        "palette": ["hemp tan", "dull iron", "dust"],
+        "forbiddenLook": ["teleport rope", "modern grappling gun", "weightless climb icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_lantern_hooded_lamp_fire_kit",
+      "itemId": "lantern_hooded_lamp_fire_kit",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "lantern, hooded lamp or fire kit; metal, glass/oil/fuel by context",
+        "shapeAndScale": "small carried light source",
+        "surfaceAndColor": "low amber light, hood/shutter control, fire risk",
+        "handling": "opened, hooded, carried, used for light or ignition",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_lantern_hooded_light_risk_bh",
+            "sourceRef": "mundane_utility_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["earlier-book lantern norms", "exact fuel/container forms"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small hooded lantern with shutter line",
+        "worldSprite": "low light object with directional reveal",
+        "animationStates": ["hooded", "opened", "light_cone", "snuffed"],
+        "palette": ["dark metal", "low amber", "smoke grey"],
+        "forbiddenLook": ["modern flashlight", "perfect stealth lamp", "bright UI glow"]
+      }
+    },
+    {
+      "visualAuditId": "visual_seal_token_badge_unit_mark",
+      "itemId": "seal_token_badge_unit_mark",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "seal, token, badge, sigil, cargo mark or unit/rank mark depending faction",
+        "shapeAndScale": "small carried, worn, stamped or attached authority marker",
+        "surfaceAndColor": "varies by faction and era; exact visual must be gated",
+        "handling": "shown, worn, stamped, inspected or challenged socially",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_imperial_sigil_public_authority_gotm",
+            "sourceRef": "identity_marker_model_seed.json"
+          },
+          {
+            "claimId": "claim_city_watch_insignia_darujhistan_gotm",
+            "sourceRef": "identity_marker_model_seed.json"
+          },
+          {
+            "claimId": "claim_military_rank_unit_sigils_dhg_bh",
+            "sourceRef": "identity_marker_model_seed.json"
+          },
+          {
+            "claimId": "claim_cargo_seal_authority_sigils_dhg_bh",
+            "sourceRef": "identity_marker_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact insignia per faction", "Bonehunters badge later gate"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small stamped seal or cloth badge with faction-specific variant",
+        "worldSprite": "paper seal, stitched badge or stamped crate mark by context",
+        "animationStates": ["hidden", "shown", "recognized", "challenged"],
+        "palette": ["wax red", "dull metal", "cloth black", "imperial ochre by variant"],
+        "forbiddenLook": ["universal disguise key", "automatic authority pass", "early Bonehunters badge leak"]
+      }
+    },
+    {
+      "visualAuditId": "visual_lockpick_assassin_tools",
+      "itemId": "lockpick_assassin_tools",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "small metal tools, needles, knives or assassin tradecraft objects by faction",
+        "shapeAndScale": "concealed hand tools",
+        "surfaceAndColor": "plain and dark, not uniform or ceremonial by default",
+        "handling": "picked, probed, poisoned, concealed or used to prepare silent entry",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_assassins_guild_power_base_gotm",
+            "sourceRef": "assassin_tradecraft_kit_model_seed.json"
+          },
+          {
+            "claimId": "claim_claw_poisoned_dagger_imperial_assassin_kit_gotm",
+            "sourceRef": "assassin_tradecraft_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact tool kit by Guild vs Claw", "poison container appearance"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "two thin picks and needle/knife sliver",
+        "worldSprite": "small dark roll or hidden pouch",
+        "animationStates": ["rolled", "tool_drawn", "lock_work", "needle_prepped"],
+        "palette": ["dark leather", "dull steel", "poison green only if explicitly active"],
+        "forbiddenLook": ["universal rogue kit", "bright thief icon", "automatic invisibility tool"]
+      }
+    },
+    {
+      "visualAuditId": "visual_kalam_long_knife_pair",
+      "itemId": "kalam_long_knife_pair",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "pair of long-knives associated with Kalam's close assassin work",
+        "shapeAndScale": "large knives, personal close-combat weapons",
+        "surfaceAndColor": "practical blades and grips; otataral-era state must be separately gated",
+        "handling": "drawn for close brutal work, parry, assassination and survival",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_kalam_long_knife_assassin_kit_dhg_bh",
+            "sourceRef": "assassin_tradecraft_kit_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact blade profile", "exact later otataral long-knife visual"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "crossed broad long-knives, heavier than dagger icon",
+        "worldSprite": "paired belt or hand blades for Kalam-specific use",
+        "animationStates": ["sheathed_pair", "drawn_pair", "close_cut", "parry"],
+        "palette": ["dark grip", "muted steel", "worn leather"],
+        "forbiddenLook": ["tiny rogue daggers", "katana/anime blades", "early otataral glow"]
+      }
+    },
+    {
+      "visualAuditId": "visual_field_surgery_kit",
+      "itemId": "field_surgery_kit",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "leather satchel, metal instruments, wrapped tools and medical supplies",
+        "shapeAndScale": "portable specialist kit",
+        "surfaceAndColor": "practical, worn, possibly stained; not magical by default",
+        "handling": "opened for examination, cutting, cleaning, sealing or stabilizing",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_surgical_satchel_instruments_bh",
+            "sourceRef": "mundane_utility_kit_model_seed.json"
+          },
+          {
+            "claimId": "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact instrument inventory", "army healer kit variation"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small satchel with forceps/scalpel shape",
+        "worldSprite": "opened tool roll near patient or camp",
+        "animationStates": ["closed", "opened", "clean_seal", "stabilize"],
+        "palette": ["dark leather", "muted steel", "linen off-white", "old red stain"],
+        "forbiddenLook": ["generic medkit full heal", "Denul replacement", "modern red cross box"]
+      }
+    },
+    {
+      "visualAuditId": "visual_alchemical_devices",
+      "itemId": "alchemical_devices",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "mage/alchemical devices near books, Deck or prepared magical work",
+        "shapeAndScale": "small table or kit objects; exact forms remain unaudited",
+        "surfaceAndColor": "glass, metal, powder or small containers possible but not fixed",
+        "handling": "prepared, mixed, arranged or consulted in mage spaces",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_alchemical_devices_tattersail_mage_kit_gotm",
+            "sourceRef": "ritual_ward_object_model_seed.json"
+          }
+        ],
+        "unknowns": ["exact device list", "which devices are alchemical vs ritual"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small vial, dish and powder spoon cluster",
+        "worldSprite": "mage table prop cluster",
+        "animationStates": ["idle_table", "powder_mixed", "ward_prepped"],
+        "palette": ["dark glass", "brass", "powder bone", "muted ink"],
+        "forbiddenLook": ["universal crafting bench", "modern lab kit", "generic spell engine"]
+      }
+    },
+    {
+      "visualAuditId": "visual_ward_stone_inscribed_object",
+      "itemId": "ward_stone_inscribed_object",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "inscribed stone, seal, tablet or prepared object only where warded scenes support it",
+        "shapeAndScale": "small placed ward object or environmental inscription",
+        "surfaceAndColor": "carved, marked or sealed; exact script/symbol depends on culture and scene",
+        "handling": "placed, read, triggered, bypassed or used to delay entry",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_baruk_high_alchemist_hidden_city_power_gotm",
+            "sourceRef": "ritual_ward_object_model_seed.json"
+          },
+          {
+            "claimId": "claim_tattersail_pale_cadre_deck_thyr_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact ward glyphs", "scene-specific ward material"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small inscribed stone slab with inactive mark",
+        "worldSprite": "placed stone/tablet or wall mark",
+        "animationStates": ["dormant", "trace_wakes", "ward_blocks", "ward_breaks"],
+        "palette": ["old stone", "charcoal mark", "dim warren-color only when active"],
+        "forbiddenLook": ["universal lockpick puzzle", "bright rune circle everywhere", "modern magic keypad"]
+      }
+    },
+    {
+      "visualAuditId": "visual_tile_casting_set",
+      "itemId": "tile_casting_set",
+      "safeVisibleFromBook": "mt",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "portable tile or Hold-reading pieces; exact material varies by scene and needs audit",
+        "shapeAndScale": "smaller hand-usable tile set, distinct from architectural Cedance floor",
+        "surfaceAndColor": "chipped marked pieces; exact glyphs unknown",
+        "handling": "cast, read, arranged or carried by reader",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_tiles_holds_cedance_distinct_from_deck",
+            "sourceRef": "deck_tiles_prophecy_dreams_bible.md"
+          },
+          {
+            "claimId": "claim_non_deck_divination_media_gotm_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact material", "exact tile count", "Hold glyph set by scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small stack of thick chipped tiles in cloth",
+        "worldSprite": "portable divination kit on cloth or table",
+        "animationStates": ["pouched", "cast_tiles", "reading_pattern"],
+        "palette": ["old stone", "worn wood", "dust cloth", "charcoal mark"],
+        "forbiddenLook": ["Deck card reskin", "mahjong-like glossy set", "neon rune tiles"]
+      }
+    },
+    {
+      "visualAuditId": "visual_holed_pebble",
+      "itemId": "holed_pebble",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "holed pebble tied into a T'lan Imass object bundle",
+        "shapeAndScale": "small natural stone with hole, carried on webbing or cord",
+        "surfaceAndColor": "plain stone; exact color unknown",
+        "handling": "tied, carried or used as ritual/ward object",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_tlan_imass_ritual_object_bundle_dod",
+            "sourceRef": "ritual_ward_object_model_seed.json"
+          },
+          {
+            "claimId": "claim_trinkets_jewelry_charms_trade_objects_gotm_moi_dod_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact stone color", "exact cord/webbing attachment"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "irregular pebble with natural hole and cord",
+        "worldSprite": "tiny tied object on ritual bundle",
+        "animationStates": ["idle_tied", "ward_checked", "ritual_used"],
+        "palette": ["pale grey", "bone dust", "old cord"],
+        "forbiddenLook": ["polished amulet", "bright jewel pendant", "perfect ring shape"]
+      }
+    },
+    {
+      "visualAuditId": "visual_curse_trap_whistle",
+      "itemId": "curse_trap_whistle",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "bone tube-like object possibly read as whistle or curse-trap",
+        "shapeAndScale": "small hollow object tied into ritual bundle",
+        "surfaceAndColor": "yellowed bone, dark hollow ends; exact trap form unknown",
+        "handling": "carried as dangerous ritual object, not a clean musical tool",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_tlan_imass_ritual_object_bundle_dod",
+            "sourceRef": "ritual_ward_object_model_seed.json"
+          },
+          {
+            "claimId": "claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod",
+            "sourceRef": "item_registry_seed.json"
+          }
+        ],
+        "unknowns": ["whether a given instance is whistle or trap", "activation method"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "short bone tube with one dark slit and warning notch",
+        "worldSprite": "small bone object tied to webbing or hidden in bundle",
+        "animationStates": ["dormant", "breath_or_trigger", "curse_snap"],
+        "palette": ["old bone", "dark hollow", "dry cord", "soot mark"],
+        "forbiddenLook": ["panpipe", "clean flute", "obvious magic wand"]
+      }
+    },
+    {
+      "visualAuditId": "visual_uncut_gem_nugget",
+      "itemId": "uncut_gem_nugget",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "uncut gem nugget in a ritual/trade object bundle",
+        "shapeAndScale": "small rough nugget, not polished jewelry",
+        "surfaceAndColor": "natural rough gem surface; exact color unknown",
+        "handling": "tied, traded, carried or used as ritual component",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_trinkets_jewelry_charms_trade_objects_gotm_moi_dod_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact gem type", "exact color"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "rough angular gem chip with dull edge",
+        "worldSprite": "small rough nugget in bundle or pouch",
+        "animationStates": ["idle", "socketed", "ritual_focus"],
+        "palette": ["dusty green", "dull amber", "stone grey"],
+        "forbiddenLook": ["faceted jewel", "loot sparkle", "generic magic crystal"]
+      }
+    },
+    {
+      "visualAuditId": "visual_trinket_charm_trophy",
+      "itemId": "trinket_charm_trophy",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "small personal objects: charms, trinkets, trophies, buckles, clasps or culturally specific pieces",
+        "shapeAndScale": "small worn or carried objects, often many together",
+        "surfaceAndColor": "varies by culture and owner; bone, wood, metal, leather or stone possible",
+        "handling": "attached to body, belt, webbing or kept as social/ritual/personal marker",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_trinkets_jewelry_charms_trade_objects_gotm_moi_dod_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["meaning by owner", "exact object list per character"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small mixed cluster of charm, tooth/bone and metal clasp",
+        "worldSprite": "hanging cluster on belt, pack or body",
+        "animationStates": ["idle_hanging", "inspect", "rattle_small"],
+        "palette": ["bone", "dark leather", "dull brass", "weathered wood"],
+        "forbiddenLook": ["generic +luck charm", "all magical glow", "uniform collectible token"]
+      }
+    },
+    {
+      "visualAuditId": "visual_ring_bracelet_torc",
+      "itemId": "ring_bracelet_torc",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "rings, bracelets, torcs or armlets in social, military, trade or personal contexts",
+        "shapeAndScale": "worn jewelry or rank/social marker",
+        "surfaceAndColor": "metal, shell, ivory, flower, cloth or other material by culture",
+        "handling": "worn, removed, traded, recognized or looted by context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_trinkets_jewelry_charms_trade_objects_gotm_moi_dod_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact material by culture", "which items are magical or social only"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "three simple worn shapes: ring, bracelet, torc arc",
+        "worldSprite": "small jewelry set or worn arm marker",
+        "animationStates": ["worn", "removed", "recognized"],
+        "palette": ["dull gold", "silver grey", "ivory", "old leather"],
+        "forbiddenLook": ["universal stat ring", "modern jewelry sparkle", "same icon for every culture"]
+      }
+    },
+    {
+      "visualAuditId": "visual_knucklebones",
+      "itemId": "knucklebones",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "small bone pieces",
+        "shapeAndScale": "hand-tossed divination pieces",
+        "surfaceAndColor": "yellowed or pale bone; markings not fixed",
+        "handling": "tossed or cast as divination channel",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_non_deck_divination_media_gotm_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact count", "exact markings"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small scattered bone pieces",
+        "worldSprite": "cast bones on cloth, dirt or table",
+        "animationStates": ["pouch", "cast", "settled_pattern"],
+        "palette": ["yellowed bone", "dust brown", "charcoal shadow"],
+        "forbiddenLook": ["dice set", "Deck card reskin", "clean polished gaming pieces"]
+      }
+    },
+    {
+      "visualAuditId": "visual_burnt_bone_scapula",
+      "itemId": "burnt_bone_scapula",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "scapula or burnt bone used for heat-fracture reading",
+        "shapeAndScale": "flat shoulder blade or bone plate",
+        "surfaceAndColor": "red-edged, milky, blue/beige/calcined white or cracked by heat depending scene",
+        "handling": "heated on coals and read through cracks or fractures",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_non_deck_divination_media_gotm_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["animal source by scene", "exact color stage by heat"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "flat cracked shoulder blade with ember edge",
+        "worldSprite": "bone plate on brazier/coals",
+        "animationStates": ["fresh_bone", "heated_edges", "cracked_reading", "crumbled"],
+        "palette": ["milky bone", "calcined white", "blue grey", "low ember red"],
+        "forbiddenLook": ["scroll parchment", "clean oracle tablet", "glowing rune slab"]
+      }
+    },
+    {
+      "visualAuditId": "visual_silt_pattern",
+      "itemId": "silt_pattern",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "silt, dust or water-laid pattern",
+        "shapeAndScale": "environmental pattern rather than carried tool",
+        "surfaceAndColor": "fine sediment lines, swirls or settling marks",
+        "handling": "read as improvised or environmental divination channel",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_non_deck_divination_media_gotm_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact ritual method", "reader culture"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "shallow tray or ground patch with wavy silt lines",
+        "worldSprite": "temporary pattern on mud, tray or river edge",
+        "animationStates": ["settling", "pattern_forms", "disturbed"],
+        "palette": ["sand grey", "mud brown", "pale water line"],
+        "forbiddenLook": ["magic circle", "map marker", "Deck spread"]
+      }
+    },
+    {
+      "visualAuditId": "visual_random_knots",
+      "itemId": "random_knots",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-explicit",
+      "bookVisualBasis": {
+        "material": "knotted cord, rope or accidental knot pattern",
+        "shapeAndScale": "small cord/rope bundle or observed knotting",
+        "surfaceAndColor": "frayed fibre; exact material not fixed",
+        "handling": "read as divination or omen pattern",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_non_deck_divination_media_gotm_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["ritual vs accidental context", "cord material"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "short frayed cord with irregular knots",
+        "worldSprite": "cord/tie object on table, pack or ground",
+        "animationStates": ["loose", "knot_read", "untied_or_cut"],
+        "palette": ["frayed tan", "old brown", "dust"],
+        "forbiddenLook": ["rune necklace", "puzzle minigame rope", "clean macrame charm"]
+      }
+    },
+    {
+      "visualAuditId": "visual_rustleaf",
+      "itemId": "rustleaf",
+      "safeVisibleFromBook": "mt",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "leaf/stick substance used as smoke and harsh tea in later social contexts",
+        "shapeAndScale": "pipe leaf, sticks or tea substance; exact plant form not locked",
+        "surfaceAndColor": "dry leaf/stick, smoke and tea; exact plant color not fixed",
+        "handling": "smoked, shared, carried or brewed depending on scene",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rustleaf_smoke_tea_social_substance_mt_bh_tth_dod_tcg",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact plant appearance", "exact leaf color", "complete physiological model"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small pipe bowl, rough stick or dry-leaf pouch depending on context",
+        "worldSprite": "pipe, pouch, tea cup or counted sticks only after the relevant book gate",
+        "animationStates": ["packed", "lit_spark", "smoke_draw", "harsh_tea"],
+        "palette": ["rust brown", "dry green brown", "grey smoke"],
+        "forbiddenLook": ["healing herb", "clean buff smoke", "bright magical vapor"]
+      }
+    },
+    {
+      "visualAuditId": "visual_carelbarra_honey",
+      "itemId": "carelbarra_honey",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "stored honey in sealed ancient Y'Ghatan urns",
+        "shapeAndScale": "thick honey contained in jars or urns rather than portable modern potion vials",
+        "surfaceAndColor": "cool thick honey, wax seal and iron-capped ancient container context; exact hue not locked",
+        "handling": "found in buried sealed urns, eaten and applied to burns or wounds in a desperate survival context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_carelbarra_honey_yghatan_healing_vision_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact urn decoration", "exact honey color", "whether every container shares the same seal design"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small cracked ancient jar with visible wax seal and thick honey smear",
+        "worldSprite": "single sealed urn, opened jar or cloth-smeared wound salve prop in Y'Ghatan scenes",
+        "animationStates": ["sealed_urn", "opened_honey", "wound_salve", "vision_sleep_fade"],
+        "palette": ["old clay", "dark wax", "muted amber", "iron grey"],
+        "forbiddenLook": ["generic golden potion", "shop healing flask", "sparkling divine elixir", "ordinary honeycomb"]
+      }
+    },
+    {
+      "visualAuditId": "visual_fat_root",
+      "itemId": "fat_root",
+      "safeVisibleFromBook": "rg",
+      "visualCertainty": "inferred",
+      "bookVisualBasis": {
+        "material": "root object traded in Letheras private/oddity contexts",
+        "shapeAndScale": "handheld root or root-piece; exact size and botanical shape not locked",
+        "surfaceAndColor": "organic root surface; exact colour, bark and cut marks unknown",
+        "handling": "traded, carried and discussed with caution; gloves are advised in the scene context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_fat_root_body_altering_letherii_trade_rg",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact root colour", "exact cut shape", "whether it is fresh, dried or prepared"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small knotted root with one wrapped end and rough forked tip",
+        "worldSprite": "wrapped root oddity on shop counter or trade pouch, not crop field produce",
+        "animationStates": ["wrapped", "handled_with_glove", "trade_reveal", "tooltip_hidden"],
+        "palette": ["dry tan", "dark root brown", "cloth grey", "muted ochre"],
+        "forbiddenLook": ["cute mandrake", "glowing alchemy root", "food carrot", "combat grenade", "explicit gag icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_rice_wine",
+      "itemId": "rice_wine",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "regional alcoholic drink served from clay or glass bottles",
+        "shapeAndScale": "portable bottle, goblet or wineskin context depending on scene",
+        "surfaceAndColor": "sealed dusty clay bottle and dusty amber-hued glass bottle are supported; exact liquid color varies by bottle/context",
+        "handling": "ordered in taverns, paid for by bottle, warmed in formal setting, swigged or derided by soldiers",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rice_wine_kanese_itko_kan_social_drink_bh_dod",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact cup shapes", "brewing process", "whether every Kanese bottle uses amber glass"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "narrow dusty bottle with small stopper and plain drinking cup",
+        "worldSprite": "sealed clay bottle, amber glass bottle or tavern goblet depending on scene gate",
+        "animationStates": ["sealed_bottle", "poured_goblet", "warmed_bottle", "soldier_swig"],
+        "palette": ["dusty clay", "amber glass", "dark stopper", "tin grey"],
+        "forbiddenLook": ["generic red wine icon", "magic potion", "health flask", "universal tavern ale", "bright cocktail"]
+      }
+    },
+    {
+      "visualAuditId": "visual_dried_preserved_fruit",
+      "itemId": "dried_preserved_fruit",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "dried fruit as travel ration and preserved fruit stored in fired clay jugs",
+        "shapeAndScale": "small ration portions, packets or storage jugs depending on scene; exact fruit species not locked",
+        "surfaceAndColor": "dry wrinkled pieces or preserved contents in clay jug; exact colours vary and are not specified",
+        "handling": "eaten from travel packs, supplied with other survival goods, or stored in old rooms with water, wine, beer, dried fish and beef",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_dried_preserved_fruit_travel_storage_dhg_hoc_mt_rg_tth",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact fruit species", "exact packet material", "regional preservation methods"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small cloth packet with a few dark dried fruit pieces beside it",
+        "worldSprite": "travel ration packet, saddlebag bundle or fired clay storage jug depending on mission context",
+        "animationStates": ["packed_ration", "shared_camp_food", "storage_jug", "scavenged_supply"],
+        "palette": ["dried plum brown", "muted apricot", "cloth tan", "fired clay"],
+        "forbiddenLook": ["fresh fruit basket as universal icon", "healing fruit", "bright potion food", "modern trail mix bag", "specific fruit species without audit"]
+      }
+    },
+    {
+      "visualAuditId": "visual_pine_nut_paste",
+      "itemId": "pine_nut_paste",
+      "safeVisibleFromBook": "mt",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "pine nut paste eaten as part of a small field meal with dried salmon and thin bread",
+        "shapeAndScale": "paste spread or wrapped in thin bread; exact container or preparation method not locked",
+        "surfaceAndColor": "paste appearance not directly described; use muted nut-paste colour cautiously",
+        "handling": "eaten during a brief halt after hard movement, with water and other field food",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_pine_nut_paste_edur_field_ration_mt",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact paste colour", "whether paste is carried wrapped, potted or prepared at camp", "pine species/source region"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "folded thin bread with a visible dull paste smear and small dried fish strip",
+        "worldSprite": "simple wrapped field ration or small camp meal bundle",
+        "animationStates": ["wrapped_ration", "opened_bread", "camp_meal"],
+        "palette": ["flatbread tan", "muted nut brown", "dried salmon red-brown", "cloth grey"],
+        "forbiddenLook": ["modern jar of spread", "sweet dessert paste", "glowing stamina food", "generic nut icon", "luxury banquet dish"]
+      }
+    },
+    {
+      "visualAuditId": "visual_gaenth_berry_ink",
+      "itemId": "gaenth_berry_ink",
+      "safeVisibleFromBook": "rg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "charcoal, marrow and gaenth-berry ink in a resealed bowl, used with softened wood brush and hide scroll",
+        "shapeAndScale": "small bowl or kit object portable enough for a satchel; exact bowl size not locked",
+        "surfaceAndColor": "dark mixed ink; exact colour not fixed because charcoal and marrow are named alongside berry",
+        "handling": "hide is rolled into a scroll, brush and resealed bowl are packed into a satchel before movement",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_gaenth_berry_ink_awl_toc_writing_material_rg",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact bowl material", "exact ink colour", "berry appearance", "whether ink is used for map marks, writing or both in this scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small sealed bowl with dark ink stain, simple wood brush and rolled hide strip",
+        "worldSprite": "campaign writing kit on boulder, in satchel or beside rolled hide",
+        "animationStates": ["resealed_bowl", "brush_mark", "rolled_hide", "packed_satchel"],
+        "palette": ["charcoal black", "marrow off-white", "dark berry purple-brown", "hide tan", "wood brown"],
+        "forbiddenLook": ["bright magical ink", "pure berry juice", "modern ink bottle", "glowing rune paint", "food berry icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_eight_spices",
+      "itemId": "eight_spices",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "ritual spice mixture used with water and Weeping Jegurra cactus preparation",
+        "shapeAndScale": "small ritual mixture or preparation component; exact container and spice forms not locked",
+        "surfaceAndColor": "spice colours not described; use muted earth-toned powders cautiously",
+        "handling": "used in enforced saturation of cactus beads before ritual consumption; contamination by Antelope spider changes outcome",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_eight_spices_trell_jegurra_vision_concoction_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact number/appearance of spice components", "container material", "ordinary scent", "Trell preparation tools"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small wrapped packet and shallow bowl of muted spice mixture beside cactus bead marks",
+        "worldSprite": "ritual preparation bowl, water vessel and Jegurra cactus context rather than standalone potion",
+        "animationStates": ["dry_spice", "water_mixed", "cactus_saturation", "contaminated_failed_brew"],
+        "palette": ["earth ochre", "dust red", "dry brown", "cactus green", "dark contamination mark"],
+        "forbiddenLook": ["generic curry spice jar", "safe vision potion", "bright magic powder", "shop alchemy reagent", "universal shaman icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_itralbe",
+      "itemId": "itralbe",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "smoke/intoxicant substance named alongside durhang and rustleaf",
+        "shapeAndScale": "tavern/drug-smoke context; exact carried form unknown",
+        "surfaceAndColor": "smoke/fume; exact substance color not fixed",
+        "handling": "present in smoky interior social space; direct handling needs audit",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rustleaf_itralbe_smoke_substances_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact physical form", "pipe vs incense vs other use", "effects"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "small dark pouch with thin low smoke",
+        "worldSprite": "tavern haze or small pouch only when BH-gated",
+        "animationStates": ["sealed", "smoke_present", "social_cover"],
+        "palette": ["dark umber", "dirty smoke grey", "low ochre"],
+        "forbiddenLook": ["Durhang clone without label", "clean potion", "pleasant perfume cloud"]
+      }
+    },
+    {
+      "visualAuditId": "visual_rhulad_sword",
+      "itemId": "rhulad_sword",
+      "safeVisibleFromBook": "bh",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "cursed sword tied to Rhulad and the Crippled God; exact physical detail needs late audit",
+        "shapeAndScale": "personal/imperial cursed weapon, not ordinary blade",
+        "surfaceAndColor": "exact blade and coin/corpse context visual not locked in this pass",
+        "handling": "late-story cursed weapon associated with pain, return and horror",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rhulad_cursed_sword_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact hilt", "exact coin interaction", "full MT/RG visual state"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "dark sword with broken coin/cursed edge cue",
+        "worldSprite": "late boss/story artifact, never loot pickup",
+        "animationStates": ["dormant", "pain_wake", "resurrection_loop_hint"],
+        "palette": ["blackened metal", "dull gold coin fleck", "sickly grey"],
+        "forbiddenLook": ["hero sword", "normal Edur weapon", "early-game cursed loot"]
+      }
+    },
+    {
+      "visualAuditId": "visual_rhulad_coin_fragment",
+      "itemId": "rhulad_coin_fragment",
+      "safeVisibleFromBook": "mt",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "gold coins or coin fragments bound into Rhulad's body-horror curse imagery",
+        "shapeAndScale": "small coin or broken coin-scale; meaningful as body/corpse residue, not as spendable money",
+        "surfaceAndColor": "dull or blood-dirtied gold, possibly bent, broken or flesh-marked; exact individual fragment shape not fixed",
+        "handling": "scene and corpse/curse marker tied to death, resurrection and imperial spectacle",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_rhulad_gold_coin_body_horror_mt_rg",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact coin stamp", "which fragments are recoverable", "full late-state body placement"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "bent gold coin fragment with one dark torn edge",
+        "worldSprite": "small cursed residue on corpse, altar or arena aftermath, never normal currency sparkle",
+        "animationStates": ["dormant_fragment", "curse_glint", "body_memory_flash"],
+        "palette": ["dead gold", "brown red flesh stain", "blackened edge"],
+        "forbiddenLook": ["coin pickup", "treasure currency", "upgrade gem", "clean royal medallion"]
+      }
+    },
+    {
+      "visualAuditId": "visual_chance",
+      "itemId": "chance",
+      "safeVisibleFromBook": "gotm",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Paran's named sword with Oponn/luck/convergence implications",
+        "shapeAndScale": "personal sword; exact hilt, blade geometry and ornament not fixed in this seed",
+        "surfaceAndColor": "ordinary enough to read as a soldier's blade until fate/luck effects intrude",
+        "handling": "drawn and used as a sword; significance comes through consequence, heat, omen and convergence",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_chance_oponn_sword_gotm",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact hilt", "exact blade length", "whether it bears any visible Oponn mark"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "plain soldier sword with a small asymmetrical notch or coin-like pommel cue",
+        "worldSprite": "restrained named weapon; luck shown by animation timing and improbable deflection, not constant glow",
+        "animationStates": ["sheathed", "drawn_plain", "fate_heat", "improbable_turn"],
+        "palette": ["muted steel", "worn leather", "small dull brass accent"],
+        "forbiddenLook": ["clover symbol", "bright gold luck aura", "casino coin sword", "holy paladin weapon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_vengeance_grief",
+      "itemId": "vengeance_grief",
+      "safeVisibleFromBook": "hoc",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "named sword whose identity/name-state matters across bearer and scene",
+        "shapeAndScale": "long blade; exact inactive silhouette and all name-state differences need deeper timeline audit",
+        "surfaceAndColor": "Grief can be rendered in active white-hot/singing state; Vengeance should read colder and more severe until full audit",
+        "handling": "story-weighted weapon linked to removal, transfer and fated bearer context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_vengeance_grief_named_sword_hoc",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["full naming chronology", "exact owner-state visuals", "whether to show one variant or multiple variants per spoiler gate"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "one restrained long blade with name-state variants, not two unrelated loot swords",
+        "worldSprite": "late named sword placed only in correct story context",
+        "animationStates": ["vengeance_cold", "grief_white_hot", "keening_draw", "bearer_transfer"],
+        "palette": ["cold steel", "white-hot edge", "dark hilt", "low blue grey"],
+        "forbiddenLook": ["dual swords", "generic fire sword", "random legendary loot", "early spoiler icon"]
+      }
+    },
+    {
+      "visualAuditId": "visual_book_tome_ritual_manual",
+      "itemId": "book_tome_ritual_manual",
+      "safeVisibleFromBook": "dhg",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "books, tomes, manuals, holy texts and knowledge objects vary by culture and scene",
+        "shapeAndScale": "from field notebook or packet to heavy ancient tome; one audited religious tome uses hide/lambskin/heavy ancient-book cues",
+        "surfaceAndColor": "leather, hide, lambskin page, cord, seal, dirt or ritual wear depending on source context",
+        "handling": "read, carried, dropped, guarded, destroyed, consulted or hidden as dangerous information",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_books_tomes_ritual_manuals_dhg_bh",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["which culture produced each specific book", "full visual for every named tome", "script and binding details by scene"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "variant set: worn leather book, tied scroll bundle, wax-sealed packet, battered field notebook or hide-bound ritual tome",
+        "worldSprite": "context-specific readable prop on desk, pack, shrine, corpse or command table",
+        "animationStates": ["closed", "open_pages", "sealed", "ritual_read", "destroyed_or_dropped"],
+        "palette": ["old leather", "yellowed page", "dark cord", "dust grey", "dried red-brown stain"],
+        "forbiddenLook": ["generic wizard spellbook with gem", "modern notebook", "clean glowing codex", "universal book icon for all cultures"]
+      }
+    },
+    {
+      "visualAuditId": "visual_hust_weapon",
+      "itemId": "hust_weapon",
+      "safeVisibleFromBook": "dod",
+      "visualCertainty": "source-supported",
+      "bookVisualBasis": {
+        "material": "Hust-forged ancient weapon, late Tiste/Forge-linked",
+        "shapeAndScale": "sword or blade; one audited context includes wire basket hilt and healed/broken state",
+        "surfaceAndColor": "exceptional forged weapon; exact form varies by item and scene",
+        "handling": "late, rare, dangerous weapon associated with House of Hust and Eleint-slaying context",
+        "sourceAnchors": [
+          {
+            "claimId": "claim_hust_weapons_late_dragon_forge_dod_tcg",
+            "sourceRef": "canon_evidence_index_seed.json"
+          }
+        ],
+        "unknowns": ["exact individual weapon list", "full audible/curse behavior by item"]
+      },
+      "gameVisualDesign": {
+        "iconSilhouette": "severe ancient blade with basket-hilt or forge-mark variant",
+        "worldSprite": "late artifact weapon tied to owner/scene",
+        "animationStates": ["broken", "healed", "drawn_whisper", "blade_shear"],
+        "palette": ["cold steel", "dark forge black", "old blood red accent"],
+        "forbiddenLook": ["common loot sword", "early Tiste cosmetic", "generic cursed blade"]
+      }
+    }
+  ],
+  "openAudits": [
+    "Promote seed visual records into final locks only after scene-level audits for high-risk named and late-story objects.",
+    "Split otataral into dust, ore, sword, long-knife, scabbard/containment, island exposure and living consequence.",
+    "Add final visual distinctions for all Moranth munition subtypes and delivery forms.",
+    "Audit Quick Ben acorns/signals separately from tracker pebbles.",
+    "Add equipment loadout visuals for named characters only after the character phase resumes.",
+    "Add fauna/flora material sources where items depend on animal, plant, bone, hide, bloodwood or resin."
+  ]
+}

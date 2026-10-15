@@ -1,0 +1,649 @@
+{
+  "schemaId": "malazan_substance_status_effect_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first status-effect bridge for dangerous substances. Separates book substance facts from RPG rules so drugs, oils and intoxicants do not become clean buff potions.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_corpus/dhg_pages.jsonl",
+      "work/malazan_corpus/hoc_pages.jsonl",
+      "work/malazan_corpus/bh_pages.jsonl",
+      "work/malazan_corpus/rg_pages.jsonl",
+      "work/malazan_design/item_canon_bible.md",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/injury_state_model_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_durhang_mind_altering_drug_dhg_bh",
+      "claim_blood_oil_teblor_weapon_and_battle_madness_hoc",
+      "claim_rustleaf_smoke_tea_social_substance_mt_bh_tth_dod_tcg",
+      "claim_carelbarra_honey_yghatan_healing_vision_bh",
+      "claim_fat_root_body_altering_letherii_trade_rg",
+      "claim_eight_spices_trell_jegurra_vision_concoction_bh"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Store paraphrase, page ids and search queries only. Do not store long book excerpts."
+  },
+  "bookLoreRules": [
+    "Dangerous substances are not generic fantasy potions.",
+    "Durhang is associated with smoke, stupor, dependency, impaired awareness and social spaces heavy with fumes.",
+    "Blood-oil is tied to Teblor bloodwood weapons/armour, maintenance, body/weapon memory and battle madness risk.",
+    "Rustleaf is associated with smoke, pipe/stick use, tea, social scenes and bodily side effects; it is not a clean medicinal buff.",
+    "Carelbarra honey is a BH/Y'Ghatan scenario substance with healing, sleep/vision and blood-loss limits; it is not ordinary honey or a shop potion.",
+    "Fat root is an RG/Lether/Tehol-context root object with body-altering and mature joke implications; it is not a normal food root, poison or generic alchemy ingredient.",
+    "The Eight Spices are tied to BH Trell/Weeping Jegurra shamanistic preparation and must preserve vision/voice claims, preparation risk and contamination danger.",
+    "Blood-oil has sexual violence and loss-of-control implications in canon context; never gamify that as attractive power fantasy.",
+    "Substance use can change perception, pain, control, social vulnerability and bodily state, not only damage numbers."
+  ],
+  "statusFamilies": [
+    {
+      "statusFamilyId": "mind_clouding_intoxicant",
+      "bookLore": {
+        "canonSummary": "Drug or smoke exposure can cloud awareness, dull pain, distort judgment and place the character in vulnerable or dependent states.",
+        "doNotContradict": [
+          "Do not make intoxication a pure stealth or courage buff.",
+          "Do not remove impairment, dependency or social danger."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryTracks": [
+          "clarity",
+          "reaction",
+          "pain",
+          "will",
+          "dependency"
+        ],
+        "positiveSideEffects": [
+          "pain_dulling",
+          "fear_dulling",
+          "social_cover_in_drug_den"
+        ],
+        "requiredCosts": [
+          "clarity_penalty",
+          "reaction_penalty",
+          "dialogue_vulnerability",
+          "withdrawal_or_craving_risk"
+        ],
+        "uiRule": "Show split status: short-term dulling vs control/perception cost."
+      }
+    },
+    {
+      "statusFamilyId": "battle_madness_oil",
+      "bookLore": {
+        "canonSummary": "Teblor blood-oil is a weapon/armour substance and can be tasted to bring on battle madness; it belongs to Teblor material culture, not ordinary soldier kit.",
+        "doNotContradict": [
+          "Do not give Blood-Oil to Bridgeburner prototype loadouts.",
+          "Do not make battle madness controllable without cost.",
+          "Do not detach Blood-Oil from bloodwood/Teblor context without audit."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryTracks": [
+          "fury",
+          "control",
+          "pain",
+          "weapon_integrity",
+          "social_alarm"
+        ],
+        "positiveSideEffects": [
+          "melee_pressure",
+          "pain_suppression",
+          "bloodwood_maintenance"
+        ],
+        "requiredCosts": [
+          "loss_of_control_risk",
+          "friendly_fire_risk",
+          "dialogue_lockout_or_alarm",
+          "post_state_exhaustion"
+        ],
+        "uiRule": "Show Blood-Oil as a dangerous Teblor state/maintenance material, never as a clean berserk potion."
+      }
+    },
+    {
+      "statusFamilyId": "dangerous_restorative_vision",
+      "bookLore": {
+        "canonSummary": "Rare restorative substances can preserve life or salve wounds while also causing altered perception, sleep, vision, numbness or incomplete recovery.",
+        "doNotContradict": [
+          "Do not make extraordinary restorative substances into ordinary healing potions.",
+          "Do not erase blood loss, exhaustion, unconsciousness or vision/sleep consequences.",
+          "Do not make scenario substances freely purchasable without source audit."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryTracks": [
+          "wound_state",
+          "pain",
+          "blood_loss",
+          "clarity",
+          "vision_sleep"
+        ],
+        "positiveSideEffects": [
+          "burn_salving",
+          "wound_stabilization",
+          "pain_numbing"
+        ],
+        "requiredCosts": [
+          "altered_state_or_sleep",
+          "clarity_loss",
+          "blood_loss_not_replaced",
+          "scenario_gate_required"
+        ],
+        "uiRule": "Show restorative effect and unresolved wound costs side by side."
+      }
+    },
+    {
+      "statusFamilyId": "mature_body_altering_oddity",
+      "bookLore": {
+        "canonSummary": "Certain odd substances or root objects are socially and bodily specific, often tied to embarrassment, bodily alteration, coercive misuse or private commerce rather than open combat.",
+        "doNotContradict": [
+          "Do not make mature body-altering substances into comic combat grenades.",
+          "Do not make them normal food, harmless alchemy loot or universal poisons.",
+          "Do not expose explicit tooltip details before the correct book and content gate."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryTracks": [
+          "body_state",
+          "social_leverage",
+          "mature_content_visibility",
+          "handling_risk"
+        ],
+        "positiveSideEffects": [
+          "quest_leverage",
+          "black_market_identification",
+          "alchemy_clue"
+        ],
+        "requiredCosts": [
+          "mature_tooltip_gate",
+          "handling_warning",
+          "social_consequence",
+          "combat_use_blocked_until_audit"
+        ],
+        "uiRule": "Default to discreet RG-gated wording; show explicit body-effect detail only in mature codex/tooltips."
+      }
+    },
+    {
+      "statusFamilyId": "ritual_vision_concoction",
+      "bookLore": {
+        "canonSummary": "Some culture-specific ritual mixtures are associated with visions, voices or divine/earth-god contact, but preparation and contamination can make them lethal or incapacitating.",
+        "doNotContradict": [
+          "Do not make ritual vision mixtures safe repeatable buffs.",
+          "Do not detach them from their culture, preparation method or ritual ecology.",
+          "Do not turn a failed contaminated preparation into the ordinary effect."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryTracks": [
+          "vision_state",
+          "clarity",
+          "ritual_risk",
+          "contamination",
+          "coma_or_incapacitation"
+        ],
+        "positiveSideEffects": [
+          "ritual_vision_access",
+          "earth_god_voice_clue",
+          "culture_specific_quest_gate"
+        ],
+        "requiredCosts": [
+          "preparation_check_required",
+          "contamination_risk",
+          "incapacitation_or_coma_on_failure",
+          "culture_gate_required"
+        ],
+        "uiRule": "Show ritual purpose, preparation state and contamination risk separately; never present as a safe vision potion."
+      }
+    }
+  ],
+  "substances": [
+    {
+      "substanceId": "durhang",
+      "itemId": "durhang",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_durhang_mind_altering_drug_dhg_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Durhang appears as smoke/fume/oil-linked drug use across DHG/BH contexts, associated with clouded awareness, stupor, dependency and social vulnerability.",
+        "sceneAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 100,
+            "searchQuery": "durhang smoke deeper darker shaft",
+            "support": "dangerous drug warning and Felisin dependency context"
+          },
+          {
+            "bookId": "dhg",
+            "page": 130,
+            "searchQuery": "Durhang Queen's heart girl ten years older",
+            "support": "visible degradation and aging/worn effect"
+          },
+          {
+            "bookId": "bh",
+            "page": 536,
+            "searchQuery": "durhang oil black pearls walk think",
+            "support": "oil/intoxication effect severe enough to impair walking/thinking"
+          }
+        ],
+        "doNotContradict": [
+          "Do not make Durhang a reliable courage potion.",
+          "Do not treat addiction or coercive use as harmless ambience.",
+          "Do not use bright magical vapor visuals."
+        ],
+        "visualNotes": [
+          "pouch, dark lump/resin or smoky/hookah context",
+          "fume haze should be muted and dirty, not glowing green magic"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "mind_clouding_intoxicant",
+        "allowedUses": [
+          "social_cover_in_drug_den",
+          "pain_dulling_short_term",
+          "npc_vulnerability_or_control_scene"
+        ],
+        "blockedUses": [
+          "clean_buff",
+          "healing_potion",
+          "magic_focus",
+          "heroic_courage_consumable"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "short_scene_or_combat_window",
+          "benefitLabels": [
+            "pain -1",
+            "fear -1"
+          ],
+          "costLabels": [
+            "clarity -2",
+            "reaction -1",
+            "will save disadvantage",
+            "dependency flag risk"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "substanceId": "rustleaf",
+      "itemId": "rustleaf",
+      "safeVisibleFromBook": "mt",
+      "evidenceClaimIds": [
+        "claim_rustleaf_smoke_tea_social_substance_mt_bh_tth_dod_tcg"
+      ],
+      "bookLore": {
+        "canonSummary": "Rustleaf appears from MT onward as a smoked or drunk substance with social, trade and bodily side-effect contexts: tea is harshly stimulating and emetic, while smoke/pipe/stick use recurs in later scenes.",
+        "sceneAnchors": [
+          {
+            "bookId": "mt",
+            "page": 334,
+            "searchQuery": "rustleaf tea doubles your heart rate heave everything in your stomach most people smoke rustleaf",
+            "support": "tea use, side effects and smoke-use distinction"
+          },
+          {
+            "bookId": "mt",
+            "page": 507,
+            "searchQuery": "queen of the rustleaf plantations at Dissent",
+            "support": "plantation/trade production context"
+          },
+          {
+            "bookId": "bh",
+            "page": 112,
+            "searchQuery": "pushed more rustleaf into her pipe and drew hard",
+            "support": "pipe handling and smoke use"
+          },
+          {
+            "bookId": "tcg",
+            "page": 262,
+            "searchQuery": "counted out three sticks of rustleaf",
+            "support": "stick form and social sharing"
+          }
+        ],
+        "doNotContradict": [
+          "Do not make Rustleaf a clean nausea cure or courage buff.",
+          "Do not ignore harsh bodily effects when using tea form.",
+          "Do not treat it as bright magical smoke.",
+          "Do not apply the same effect strength to tea, pipe smoke and stick sharing without audit."
+        ],
+        "visualNotes": [
+          "pipe/stick/smoke use has stronger direct support than loose-leaf plant visuals",
+          "plantation context exists but exact plant appearance remains open",
+          "smoke should be ordinary/dusky, not magical"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "mind_clouding_intoxicant",
+        "allowedUses": [
+          "social_cover_in_smoke_scene",
+          "short_bodily_relief_with_cost",
+          "trade_or_camp_scene_prop"
+        ],
+        "blockedUses": [
+          "clean_buff",
+          "healing_potion",
+          "heroic_courage_consumable",
+          "generic_tobacco_reskin"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "scene_window",
+          "benefitLabels": [
+            "social blending in smoke scene",
+            "nausea/pain distraction in limited context"
+          ],
+          "costLabels": [
+            "clarity -1",
+            "body strain risk",
+            "tea form: emetic/stimulation risk",
+            "habit/social dependency flag risk"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "substanceId": "carelbarra_honey",
+      "itemId": "carelbarra_honey",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_carelbarra_honey_yghatan_healing_vision_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Carelbarra honey appears in BH beneath Y'Ghatan in sealed ancient urns. It is applied to burns and wounds, causes altered sleep/vision states and seems to heal at extraordinary strength while not replacing blood loss.",
+        "sceneAnchors": [
+          {
+            "bookId": "bh",
+            "page": 519,
+            "searchQuery": "urns here hundreds of them Filled with honey salve your burns",
+            "support": "sealed urns, fresh honey and burn-salve context"
+          },
+          {
+            "bookId": "bh",
+            "page": 521,
+            "searchQuery": "some kind of poppy in that honey head swimming",
+            "support": "altered state, numbness and loss of consciousness"
+          },
+          {
+            "bookId": "bh",
+            "page": 523,
+            "searchQuery": "this honey it's Carelbarra The God Bringer",
+            "support": "Carelbarra naming and wound/burn application"
+          },
+          {
+            "bookId": "bh",
+            "page": 586,
+            "searchQuery": "honey smeared into his wounds healing to match High Denul unable to replace the blood",
+            "support": "extraordinary healing effect and explicit blood-loss limit"
+          }
+        ],
+        "doNotContradict": [
+          "Do not make Carelbarra Honey visible before the BH/Y'Ghatan gate.",
+          "Do not treat it as ordinary honey.",
+          "Do not let it replace blood loss or remove exhaustion for free.",
+          "Do not sell it as a repeatable healing potion."
+        ],
+        "visualNotes": [
+          "sealed ancient urns with iron caps and wax",
+          "cool thick honey with cloying smell",
+          "wound/burn salve application rather than potion-bottle gulp",
+          "Y'Ghatan buried-city context is part of the visual identity"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "dangerous_restorative_vision",
+        "allowedUses": [
+          "scenario_wound_stabilization",
+          "burn_salving",
+          "Yghatan_survival_sequence",
+          "vision_sleep_consequence"
+        ],
+        "blockedUses": [
+          "clean_buff",
+          "shop_healing_potion",
+          "portable_party_consumable",
+          "blood_loss_reset"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "scenario_state",
+          "benefitLabels": [
+            "burn pain suppressed",
+            "wound state stabilized",
+            "death threshold delayed"
+          ],
+          "costLabels": [
+            "vision/sleep state",
+            "clarity -2",
+            "blood loss remains",
+            "post-state weakness"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "substanceId": "blood_oil",
+      "itemId": "blood_oil",
+      "safeVisibleFromBook": "hoc",
+      "evidenceClaimIds": [
+        "claim_blood_oil_teblor_weapon_and_battle_madness_hoc"
+      ],
+      "bookLore": {
+        "canonSummary": "Blood-oil is a Teblor substance rubbed into weapons and armour and tasted to bring on battle madness; it is bound to bloodwood/weapon maintenance and loss-of-control danger.",
+        "sceneAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 31,
+            "searchQuery": "blood-oil clung to its memory",
+            "support": "weapon repair/memory association"
+          },
+          {
+            "bookId": "hoc",
+            "page": 226,
+            "searchQuery": "blood-oil battle madness swords armour",
+            "support": "rubbed into swords/armour and tasted for battle madness"
+          },
+          {
+            "bookId": "hoc",
+            "page": 674,
+            "searchQuery": "Bloodwood and blood-oil insufficient explanation",
+            "support": "bloodwood/blood-oil cultural/material resonance remains not fully explained"
+          }
+        ],
+        "doNotContradict": [
+          "Do not make Blood-Oil available before HOC reader gate.",
+          "Do not treat it as ordinary weapon polish.",
+          "Do not detach battle madness from control and harm risk.",
+          "Do not present sexual violence implications as a positive mechanic."
+        ],
+        "visualNotes": [
+          "dark red-brown oil or salve",
+          "weapon/armour smear rather than glowing potion bottle",
+          "bloodwood association should remain material and bodily"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "battle_madness_oil",
+        "allowedUses": [
+          "bloodwood_maintenance",
+          "teblor_melee_frenzy_state",
+          "enemy_or_story_hazard_state"
+        ],
+        "blockedUses": [
+          "generic_berserk_potion",
+          "bridgeburner_consumable",
+          "shop_buff",
+          "clean_damage_multiplier"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "encounter_or_story_state",
+          "benefitLabels": [
+            "melee pressure +2",
+            "pain ignored while active",
+            "bloodwood integrity restored"
+          ],
+          "costLabels": [
+            "control check each round",
+            "forced target risk",
+            "friendly fire risk",
+            "post-state exhaustion"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "substanceId": "fat_root",
+      "itemId": "fat_root",
+      "safeVisibleFromBook": "rg",
+      "evidenceClaimIds": [
+        "claim_fat_root_body_altering_letherii_trade_rg"
+      ],
+      "bookLore": {
+        "canonSummary": "Fat root appears in RG in Tehol's Letheras trade/errand scenes as a root object with body-altering/diminutive implications, treated as a private social joke and odd commodity.",
+        "sceneAnchors": [
+          {
+            "bookId": "rg",
+            "page": 156,
+            "searchQuery": "Where's the fat root this time",
+            "support": "Tehol seeks fat root in a Letheras errand context"
+          },
+          {
+            "bookId": "rg",
+            "page": 157,
+            "searchQuery": "Here's your fat root Tehol Beddict do you know what fat root is used for",
+            "support": "Munuga trades the object and challenges Tehol about its use"
+          },
+          {
+            "bookId": "rg",
+            "page": 159,
+            "searchQuery": "fat root most commonly used by malicious wives diminutive properties",
+            "support": "bodily shrinkage and modified diminutive property context"
+          },
+          {
+            "bookId": "rg",
+            "page": 162,
+            "searchQuery": "fat root is a woman's joke use gloves",
+            "support": "mature joke framing and handling caution"
+          }
+        ],
+        "doNotContradict": [
+          "Do not expose Fat Root before the RG reader gate.",
+          "Do not make it a food crop or ordinary cooking ingredient.",
+          "Do not make it a universal combat debuff or joke weapon.",
+          "Do not ignore mature-content UI handling."
+        ],
+        "visualNotes": [
+          "handheld strange root object has support; exact plant, size and colour are not locked",
+          "handling caution matters more than botanical certainty",
+          "avoid cute mandrake or glowing potion visuals"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "mature_body_altering_oddity",
+        "allowedUses": [
+          "quest_trade_object",
+          "black_market_alchemy_clue",
+          "mature_tooltip_gated_dialogue"
+        ],
+        "blockedUses": [
+          "clean_buff",
+          "food_item",
+          "generic_poison",
+          "combat_grenade",
+          "alchemy_crafting_common"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "quest_or_dialogue_state",
+          "benefitLabels": [
+            "identifies Letheras black-market oddity",
+            "unlocks Tehol-style trade clue"
+          ],
+          "costLabels": [
+            "mature content gate",
+            "handling warning",
+            "social embarrassment risk",
+            "combat use blocked"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "substanceId": "eight_spices",
+      "itemId": "eight_spices",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_eight_spices_trell_jegurra_vision_concoction_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "The Eight Spices appear in BH as a shamanistic concoction used with Weeping Jegurra cactus preparation, said to hold the voice and visions of earth-gods. A fouled brew contaminated by an Antelope spider sends elders into fatal coma.",
+        "sceneAnchors": [
+          {
+            "bookId": "bh",
+            "page": 887,
+            "searchQuery": "Weeping Jegurra cactus water and The Eight Spices shamanistic concoction voice and visions of earth-gods Antelope spider deep coma",
+            "support": "ritual vision claim, preparation method, contamination and coma consequence"
+          }
+        ],
+        "doNotContradict": [
+          "Do not expose The Eight Spices before the BH reader gate.",
+          "Do not make it a universal shamanic reagent.",
+          "Do not treat visions as guaranteed or safe.",
+          "Do not blame ordinary Eight Spices alone for the fatal coma; the source specifies a fouled contaminated brew."
+        ],
+        "visualNotes": [
+          "spice mixture should be shown with water/Jegurra preparation context rather than a generic potion",
+          "contamination can be represented as preparation-state hazard, not normal item appearance",
+          "earth-god vision association should stay subtle and ritual, not bright magic"
+        ]
+      },
+      "gameAdaptation": {
+        "statusFamilyId": "ritual_vision_concoction",
+        "allowedUses": [
+          "culture_specific_ritual_scene",
+          "vision_quest_gate",
+          "preparation_hazard",
+          "Trell_context_lore_clue"
+        ],
+        "blockedUses": [
+          "clean_buff",
+          "generic_vision_potion",
+          "shop_consumable",
+          "universal_shaman_reagent",
+          "guaranteed_prophecy_tool"
+        ],
+        "prototypeStatus": {
+          "durationLabel": "ritual_scene_state",
+          "benefitLabels": [
+            "earth-god vision clue",
+            "ritual access flag"
+          ],
+          "costLabels": [
+            "preparation check required",
+            "contamination risk",
+            "clarity/control loss",
+            "coma/incapacitation on severe failure"
+          ]
+        }
+      },
+      "auditStatus": "corpus-sampled"
+    }
+  ],
+  "integrationRules": [
+    "Substance effects must render as status states, not instant permanent upgrades.",
+    "Any positive effect must be paired with a visible cost or risk.",
+    "Spoiler gates from item registry must win over gameplay convenience.",
+    "Named character use must respect book-era state and culture; do not equip substances across cultures casually.",
+    "UI copy must avoid glamorizing addiction, coercion, sexual violence or loss of control."
+  ],
+  "auditBacklog": [
+    "Add itralbe as a separate substance only after its non-rustleaf evidence is strong enough.",
+    "Create substance visual icon rules after exact container/color audit.",
+    "Connect dependency/control flags to injury_state_model_seed.json or a later mental-state model.",
+    "Scene-audit rustleaf plant appearance before producing flora art.",
+    "Scene-audit Carelbarra honey visuals and Y'Ghatan container art before final item icon production.",
+    "Scene-audit Fat Root visual form and mature-content UI policy before any final quest icon or tooltip production.",
+    "Scene-audit The Eight Spices, Weeping Jegurra cactus and Antelope spider relation before final ritual VFX or item icon production.",
+    "Create HOC-specific Teblor equipment/material pass for bloodwood, blood-oil, hide and trophy objects."
+  ]
+}

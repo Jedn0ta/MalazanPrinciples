@@ -1,0 +1,1078 @@
+{
+  "paletteId": "darujhistan_level_palette_seed",
+  "status": "seed",
+  "purpose": "Structured editor palette for first gotm-darujhistan tactical maps.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "level_design_darujhistan_bible.md",
+      "places_geography_canon_bible.md",
+      "organizations_military_units_canon_bible.md",
+      "visual_do_not_break_bible.md",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "This is game-facing editor data derived from canon-first notes. It must not be treated as direct book quotation.",
+    "missionEraDefault": "gotm-darujhistan",
+    "readerSpoilerDefault": "read-through-gotm"
+  },
+  "globalVisualRules": {
+    "styleFamily": "minimal_proportional_pixelart",
+    "gridVisibility": "nearInvisibleUntilTacticalMode",
+    "tileTexturePolicy": "Use broad texture variation and edge wear, not random dots or noisy speckles.",
+    "hoverPolicy": "Hover highlights a single tile or object silhouette; never darken the whole grid.",
+    "outlinePolicy": "No permanent object outlines. Use white silhouette outline only on hover or selection.",
+    "groundingPolicy": "Characters, enemies and objects sit slightly below tile center for optical grounding.",
+    "shadowPolicy": "No large fake floor shadows. Use no shadow or tiny contact pixels only.",
+    "forbidden": [
+      "floating objects",
+      "large fake shadows",
+      "random tile dots",
+      "heavy visible grid",
+      "rectangular hover boxes",
+      "permanent object outline",
+      "grassland default terrain",
+      "generic dungeon palette",
+      "late-book labels in gotm missions"
+    ]
+  },
+  "heightRules": {
+    "heightLevels": [
+      {
+        "height": 0,
+        "label": "street_ground",
+        "description": "Street, courtyard or cellar floor."
+      },
+      {
+        "height": 1,
+        "label": "low_step",
+        "description": "Curb, low terrace, step, low platform."
+      },
+      {
+        "height": 2,
+        "label": "balcony_or_roof_edge",
+        "description": "Balcony, wall ledge, reachable roof edge."
+      },
+      {
+        "height": 3,
+        "label": "roof_or_building_mass",
+        "description": "Normally blocked unless route object or special movement exists."
+      },
+      {
+        "height": 4,
+        "label": "scenario_unreachable",
+        "description": "Tower, backdrop or scenario-scale height."
+      }
+    ],
+    "heightDeltaCost": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": "blockedForNormalMovement"
+    },
+    "specialAccess": [
+      "stairs",
+      "ladder",
+      "rope",
+      "roofRoute",
+      "warrenStep",
+      "scenarioOnly"
+    ],
+    "visibilityEffects": {
+      "higherTileExtendsSight": true,
+      "higherTileIncreasesExposure": true,
+      "roofEdgeCreatesBlindSpotBelow": true,
+      "heightDeltaThreeBlocksNormalMovement": true
+    }
+  },
+  "materials": [
+    {
+      "materialId": "warm_city_stone",
+      "displayName": "Warm City Stone",
+      "canonStatus": "inferred",
+      "sourceUse": "main streets/courtyards",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "stealthModifier": 0,
+      "noiseModifier": 0,
+      "visual": {
+        "palette": [
+          "muted ochre",
+          "weathered grey",
+          "dust brown"
+        ],
+        "texture": "broad worn stone texture with almost invisible seams",
+        "avoid": [
+          "random dots",
+          "strong checker pattern",
+          "grass"
+        ]
+      },
+      "editorTags": [
+        "street",
+        "courtyard",
+        "default"
+      ]
+    },
+    {
+      "materialId": "dark_alley_stone",
+      "displayName": "Dark Alley Stone",
+      "canonStatus": "inferred",
+      "sourceUse": "shadow lanes",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "stealthModifier": 2,
+      "sightModifier": -1,
+      "noiseModifier": 0,
+      "visual": {
+        "palette": [
+          "cool dark grey",
+          "old soot",
+          "blue-green shadow"
+        ],
+        "texture": "flat worn stone with darker light state, not a black rectangle",
+        "avoid": [
+          "solid black tile",
+          "purple fantasy glow"
+        ]
+      },
+      "editorTags": [
+        "alley",
+        "shadow",
+        "stealth"
+      ]
+    },
+    {
+      "materialId": "roof_tile",
+      "displayName": "Roof Tile",
+      "canonStatus": "inferred",
+      "sourceUse": "roof movement",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 2,
+      "stealthModifier": 0,
+      "exposureModifier": 2,
+      "visual": {
+        "palette": [
+          "muted red brown",
+          "dark ceramic",
+          "dust tan"
+        ],
+        "texture": "simple roof-shape pattern readable from gameplay zoom",
+        "avoid": [
+          "high-detail roof noise",
+          "shiny tiles"
+        ]
+      },
+      "editorTags": [
+        "roof",
+        "highRoute",
+        "assassinRoute"
+      ]
+    },
+    {
+      "materialId": "old_temple_stone",
+      "displayName": "Old Temple Stone",
+      "canonStatus": "supported",
+      "sourceUse": "ancient shrine/cellar",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "warrenPressure": "low",
+      "stealthModifier": 1,
+      "visual": {
+        "palette": [
+          "cold grey",
+          "old green-black",
+          "pale worn edge"
+        ],
+        "texture": "older slabs with subtle cracks, no obvious magic glow unless story-gated",
+        "avoid": [
+          "generic dungeon",
+          "glowing runes everywhere"
+        ]
+      },
+      "editorTags": [
+        "oldTemple",
+        "cellar",
+        "warrenPressure"
+      ]
+    },
+    {
+      "materialId": "noble_paving",
+      "displayName": "Noble Paving",
+      "canonStatus": "inferred",
+      "sourceUse": "estate/courtyard",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "stealthModifier": -1,
+      "visual": {
+        "palette": [
+          "clean warm stone",
+          "faded cream grey",
+          "restrained ochre"
+        ],
+        "texture": "fitted stone with restrained ornamental edge",
+        "avoid": [
+          "palace marble fantasy",
+          "overly ornate pattern"
+        ]
+      },
+      "editorTags": [
+        "noble",
+        "estate",
+        "courtyard"
+      ]
+    },
+    {
+      "materialId": "market_ground",
+      "displayName": "Market Ground",
+      "canonStatus": "inferred",
+      "sourceUse": "civic street/market",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "noiseModifier": 1,
+      "civilianDensityHint": "medium",
+      "visual": {
+        "palette": [
+          "worn stone",
+          "dust tan",
+          "weathered wood accents"
+        ],
+        "texture": "stone with traffic wear and placed props, not random speckles",
+        "avoid": [
+          "trash everywhere",
+          "random tile spots"
+        ]
+      },
+      "editorTags": [
+        "market",
+        "civilian",
+        "noise"
+      ]
+    },
+    {
+      "materialId": "cellar_floor",
+      "displayName": "Cellar Floor",
+      "canonStatus": "inferred",
+      "sourceUse": "interior lower space",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "visibilityModifier": -1,
+      "stealthModifier": 1,
+      "visual": {
+        "palette": [
+          "damp grey",
+          "dark brown",
+          "cold stone"
+        ],
+        "texture": "flat old slabs with damp dark edges",
+        "avoid": [
+          "cave texture unless location demands it"
+        ]
+      },
+      "editorTags": [
+        "interior",
+        "cellar",
+        "shadow"
+      ]
+    },
+    {
+      "materialId": "garden_path",
+      "displayName": "Garden Path",
+      "canonStatus": "inferred",
+      "sourceUse": "noble garden paths and enclosed courtyards",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 1,
+      "heightDefault": 0,
+      "stealthModifier": 0,
+      "visual": {
+        "palette": [
+          "worn path stone",
+          "muted leaf green",
+          "dry soil"
+        ],
+        "texture": "controlled garden surface, not wilderness grass",
+        "avoid": [
+          "open grassy battlefield"
+        ]
+      },
+      "editorTags": [
+        "noble",
+        "garden",
+        "estate"
+      ]
+    },
+    {
+      "materialId": "drainage_channel",
+      "displayName": "Drainage Channel",
+      "canonStatus": "inferred",
+      "sourceUse": "alley drainage or service route",
+      "missionEra": "gotm-darujhistan",
+      "walkCost": 2,
+      "heightDefault": -1,
+      "stealthModifier": 1,
+      "noiseModifier": 1,
+      "visual": {
+        "palette": [
+          "dark wet stone",
+          "green black",
+          "old grey"
+        ],
+        "texture": "narrow wet trough or recessed path",
+        "avoid": [
+          "bright sewer fantasy slime"
+        ]
+      },
+      "editorTags": [
+        "alley",
+        "serviceRoute",
+        "difficult"
+      ]
+    }
+  ],
+  "lightStates": [
+    {
+      "lightState": "lit",
+      "displayName": "Lit",
+      "stealthModifier": -2,
+      "sightModifier": 2,
+      "civilianWitnessChance": "high",
+      "visualOverlay": "very subtle warm lift",
+      "validFor": [
+        "street",
+        "market",
+        "estate",
+        "interior"
+      ]
+    },
+    {
+      "lightState": "dim",
+      "displayName": "Dim",
+      "stealthModifier": 0,
+      "sightModifier": 0,
+      "civilianWitnessChance": "medium",
+      "visualOverlay": "neutral low contrast",
+      "validFor": [
+        "all"
+      ]
+    },
+    {
+      "lightState": "shadow",
+      "displayName": "Shadow",
+      "stealthModifier": 2,
+      "sightModifier": -1,
+      "civilianWitnessChance": "low",
+      "visualOverlay": "cool restrained shadow, no black block",
+      "validFor": [
+        "alley",
+        "roof",
+        "cellar",
+        "oldTemple"
+      ]
+    },
+    {
+      "lightState": "smoke",
+      "displayName": "Smoke",
+      "stealthModifier": 1,
+      "sightModifier": -3,
+      "noiseSuspicion": 2,
+      "civilianWitnessChance": "chaotic",
+      "visualOverlay": "soft pixel smoke mask that does not obscure tile ownership completely",
+      "validFor": [
+        "temporaryEffect"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "objectId": "barrel",
+      "displayName": "Barrel",
+      "canonStatus": "inferred",
+      "category": "breakable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "low",
+      "blocksMovement": true,
+      "blocksLineOfSight": false,
+      "destructible": true,
+      "openable": false,
+      "collectible": false,
+      "interactions": [
+        "break",
+        "push_if_empty",
+        "inspect"
+      ],
+      "visualRule": "grounded on optical center, no permanent outline; use earlier preferred barrel shape and scale slightly larger than too-small tests",
+      "hoverTooltip": "Barrel",
+      "editorTags": [
+        "streetProp",
+        "breakable",
+        "coverLow"
+      ]
+    },
+    {
+      "objectId": "chest",
+      "displayName": "Chest",
+      "canonStatus": "inferred",
+      "category": "openable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "low",
+      "blocksMovement": true,
+      "blocksLineOfSight": false,
+      "destructible": false,
+      "openable": true,
+      "collectible": false,
+      "interactions": [
+        "open",
+        "lockpick",
+        "inspect"
+      ],
+      "visualRule": "single complete chest, not fused with barrel; all sides visible; lock centered on front face; no internal hover outline",
+      "hoverTooltip": "Chest",
+      "editorTags": [
+        "loot",
+        "openable",
+        "lockable"
+      ]
+    },
+    {
+      "objectId": "stone_block",
+      "displayName": "Stone Block",
+      "canonStatus": "inferred",
+      "category": "unbreakable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "medium",
+      "blocksMovement": true,
+      "blocksLineOfSight": "partial",
+      "destructible": false,
+      "interactions": [
+        "inspect"
+      ],
+      "visualRule": "angular rock or masonry, not oval blob",
+      "hoverTooltip": "Stone Block",
+      "editorTags": [
+        "coverMedium",
+        "unbreakable"
+      ]
+    },
+    {
+      "objectId": "tree",
+      "displayName": "Tree",
+      "canonStatus": "inferred",
+      "category": "unbreakable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "medium",
+      "blocksMovement": true,
+      "blocksLineOfSight": "partial",
+      "destructible": false,
+      "interactions": [
+        "hideBehind",
+        "inspect"
+      ],
+      "visualRule": "standing tree with visible root and trunk; not an oval, not a fallen log unless using another object id",
+      "hoverTooltip": "Tree",
+      "editorTags": [
+        "garden",
+        "coverMedium",
+        "unbreakable"
+      ]
+    },
+    {
+      "objectId": "low_wall",
+      "displayName": "Low Wall",
+      "canonStatus": "inferred",
+      "category": "unbreakable",
+      "footprint": {
+        "type": "edge",
+        "tiles": 2
+      },
+      "cover": "medium",
+      "blocksMovement": "conditional",
+      "blocksLineOfSight": "partial",
+      "destructible": false,
+      "interactions": [
+        "vault_if_height_allows",
+        "takeCover"
+      ],
+      "visualRule": "edge obstacle, not a full block unless height data says so",
+      "hoverTooltip": "Low Wall",
+      "editorTags": [
+        "edgeObstacle",
+        "coverMedium",
+        "estate"
+      ]
+    },
+    {
+      "objectId": "ladder",
+      "displayName": "Ladder",
+      "canonStatus": "inferred",
+      "category": "traversal",
+      "footprint": {
+        "type": "edge",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "climb"
+      ],
+      "requiresHeightDelta": [
+        1,
+        2,
+        3
+      ],
+      "visualRule": "attached to a visible height change; never floating in empty space",
+      "hoverTooltip": "Ladder",
+      "editorTags": [
+        "traversal",
+        "heightAccess",
+        "roofRoute"
+      ]
+    },
+    {
+      "objectId": "stairs",
+      "displayName": "Stairs",
+      "canonStatus": "inferred",
+      "category": "traversal",
+      "footprint": {
+        "type": "edgeOrTile",
+        "tiles": 2
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "moveBetweenHeights"
+      ],
+      "requiresHeightDelta": [
+        1,
+        2
+      ],
+      "visualRule": "clear connection between levels; side geometry must align with raised tiles",
+      "hoverTooltip": "Stairs",
+      "editorTags": [
+        "traversal",
+        "heightAccess",
+        "estate",
+        "interior"
+      ]
+    },
+    {
+      "objectId": "well",
+      "displayName": "Well",
+      "canonStatus": "inferred",
+      "category": "interactable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "low",
+      "blocksMovement": true,
+      "blocksLineOfSight": false,
+      "destructible": false,
+      "interactions": [
+        "inspect",
+        "hideItem",
+        "noiseDrop"
+      ],
+      "visualRule": "simple stone ring with clean silhouette; no permanent outline",
+      "hoverTooltip": "Well",
+      "editorTags": [
+        "civic",
+        "interactable",
+        "noise"
+      ]
+    },
+    {
+      "objectId": "banner",
+      "displayName": "Banner",
+      "canonStatus": "inferred",
+      "category": "readable",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "inspect"
+      ],
+      "visualRule": "small civic or noble marker; symbols must be era-safe and not reveal hidden factions early",
+      "hoverTooltip": "Banner",
+      "editorTags": [
+        "readable",
+        "noble",
+        "civic"
+      ],
+      "spoilerRules": {
+        "playerFacingFactionSymbolsRequireDiscovery": true
+      }
+    },
+    {
+      "objectId": "message_drop",
+      "displayName": "Message Drop",
+      "canonStatus": "supported",
+      "category": "quest",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "collect",
+        "leaveMessage",
+        "inspect"
+      ],
+      "visualRule": "subtle hidden mark or loose object; readable only when selected or discovered",
+      "hoverTooltip": "Loose Mark",
+      "editorTags": [
+        "quest",
+        "eelNetwork",
+        "hidden"
+      ],
+      "spoilerRules": {
+        "undiscoveredDisplayName": "Loose Mark",
+        "discoveredDisplayName": "Message Drop"
+      }
+    },
+    {
+      "objectId": "old_shrine_stone",
+      "displayName": "Old Shrine Stone",
+      "canonStatus": "supported",
+      "category": "lore",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "low",
+      "blocksMovement": true,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "inspect",
+        "senseWarren"
+      ],
+      "warrenPressure": "low",
+      "visualRule": "ancient but not glowing unless story-gated",
+      "hoverTooltip": "Old Stone",
+      "editorTags": [
+        "oldTemple",
+        "lore",
+        "warrenPressure"
+      ],
+      "spoilerRules": {
+        "preciseReligiousMeaningRequiresStoryBeat": true
+      }
+    },
+    {
+      "objectId": "market_awning",
+      "displayName": "Market Awning",
+      "canonStatus": "inferred",
+      "category": "cover",
+      "footprint": {
+        "type": "multiTile",
+        "tiles": 2
+      },
+      "cover": "visual",
+      "blocksMovement": false,
+      "blocksLineOfSight": "partial",
+      "interactions": [
+        "duckUnder",
+        "cutRope",
+        "inspect"
+      ],
+      "visualRule": "thin cover with readable height; should not hide unit silhouettes completely",
+      "hoverTooltip": "Awning",
+      "editorTags": [
+        "market",
+        "cover",
+        "civilian"
+      ]
+    },
+    {
+      "objectId": "locked_door",
+      "displayName": "Locked Door",
+      "canonStatus": "inferred",
+      "category": "gate",
+      "footprint": {
+        "type": "edge",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": true,
+      "blocksLineOfSight": true,
+      "interactions": [
+        "lockpick",
+        "break",
+        "key",
+        "listen"
+      ],
+      "visualRule": "clear door edge in wall/building side; no huge UI outline",
+      "hoverTooltip": "Locked Door",
+      "editorTags": [
+        "gate",
+        "lockable",
+        "interior"
+      ]
+    },
+    {
+      "objectId": "torch_lamp",
+      "displayName": "Lamp",
+      "canonStatus": "inferred",
+      "category": "lightSource",
+      "footprint": {
+        "type": "tileOrEdge",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "interactions": [
+        "extinguish",
+        "inspect"
+      ],
+      "emitsLightState": "lit",
+      "visualRule": "small restrained warm pixel light; no large glow bloom",
+      "hoverTooltip": "Lamp",
+      "editorTags": [
+        "light",
+        "stealth",
+        "civic"
+      ]
+    },
+    {
+      "objectId": "small_bones",
+      "displayName": "Small Bones",
+      "canonStatus": "inferred",
+      "category": "collectible",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "collectible": true,
+      "interactions": [
+        "collect",
+        "inspect"
+      ],
+      "visualRule": "small readable prop only when story or editor needs it; no clutter spam",
+      "hoverTooltip": "Small Bones",
+      "editorTags": [
+        "collectible",
+        "minorProp"
+      ]
+    },
+    {
+      "objectId": "mushrooms",
+      "displayName": "Mushrooms",
+      "canonStatus": "inferred",
+      "category": "collectible",
+      "footprint": {
+        "type": "tile",
+        "tiles": 1
+      },
+      "cover": "none",
+      "blocksMovement": false,
+      "blocksLineOfSight": false,
+      "collectible": true,
+      "interactions": [
+        "collect",
+        "inspect"
+      ],
+      "visualRule": "stylized but not blob/oval; only use in damp cellar/garden contexts, not everywhere",
+      "hoverTooltip": "Mushrooms",
+      "editorTags": [
+        "collectible",
+        "cellar",
+        "garden"
+      ]
+    }
+  ],
+  "factionOwnership": [
+    {
+      "ownerId": "city_public",
+      "displayName": "City",
+      "publicKnowledge": "known",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "street",
+        "market",
+        "gate",
+        "guardPost"
+      ],
+      "playerFacingLabelPolicy": "May be shown directly."
+    },
+    {
+      "ownerId": "noble_house",
+      "displayName": "Noble House",
+      "publicKnowledge": "known",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "estate",
+        "garden",
+        "courtyard",
+        "lockedDoor"
+      ],
+      "playerFacingLabelPolicy": "Use generic noble label until specific house audit."
+    },
+    {
+      "ownerId": "assassins_guild",
+      "displayName": "Assassins' Guild",
+      "publicKnowledge": "rumor",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "roofRoute",
+        "shadowAlley",
+        "hiddenNest"
+      ],
+      "playerFacingLabelPolicy": "Use mundane labels until discovered by mission state."
+    },
+    {
+      "ownerId": "torrud_cabal",
+      "displayName": "T'orrud Cabal",
+      "publicKnowledge": "hidden",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "wardedCellar",
+        "privateInterior",
+        "oldTemple"
+      ],
+      "playerFacingLabelPolicy": "Hide as old ward, private cellar or locked study until discovered."
+    },
+    {
+      "ownerId": "eel_network",
+      "displayName": "Eel Network",
+      "publicKnowledge": "hidden",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "messageDrop",
+        "innBackroom",
+        "servantRoute"
+      ],
+      "playerFacingLabelPolicy": "Never reveal identity casually; use safe labels like loose mark or quiet contact."
+    },
+    {
+      "ownerId": "malazan_infiltration",
+      "displayName": "Malazan Infiltration",
+      "publicKnowledge": "secret",
+      "safeVisibleFromBook": "gotm",
+      "typicalSpaces": [
+        "sapperLane",
+        "extractionPoint",
+        "hiddenCharge"
+      ],
+      "playerFacingLabelPolicy": "Visible to player only when party perspective justifies it."
+    }
+  ],
+  "editorModes": [
+    {
+      "modeId": "terrain",
+      "displayName": "Terrain",
+      "edits": [
+        "materialId",
+        "height",
+        "walkCostOverride"
+      ]
+    },
+    {
+      "modeId": "light",
+      "displayName": "Light",
+      "edits": [
+        "lightState",
+        "temporarySmokeReady",
+        "lampLinks"
+      ]
+    },
+    {
+      "modeId": "objects",
+      "displayName": "Objects",
+      "edits": [
+        "objectPlacement",
+        "orientation",
+        "interactionOverrides"
+      ]
+    },
+    {
+      "modeId": "factions",
+      "displayName": "Factions",
+      "edits": [
+        "publicOwner",
+        "hiddenOwner",
+        "threatOwner",
+        "discoveryState"
+      ]
+    },
+    {
+      "modeId": "patrols",
+      "displayName": "Patrols",
+      "edits": [
+        "patrolRoute",
+        "guardPoint",
+        "coneOfSight",
+        "alertZone"
+      ]
+    },
+    {
+      "modeId": "alarms",
+      "displayName": "Alarms",
+      "edits": [
+        "witnessRoute",
+        "runnerRoute",
+        "bellPoint",
+        "magicalAlarm"
+      ]
+    },
+    {
+      "modeId": "objectives",
+      "displayName": "Objectives",
+      "edits": [
+        "missionTarget",
+        "extractionPoint",
+        "optionalObjective",
+        "failureTrigger"
+      ]
+    },
+    {
+      "modeId": "spoilers",
+      "displayName": "Spoilers",
+      "edits": [
+        "missionEra",
+        "safeVisibleFromBook",
+        "storyBeatGate",
+        "playerFacingLabel"
+      ]
+    }
+  ],
+  "validationRules": [
+    {
+      "ruleId": "missing_mission_era",
+      "severity": "error",
+      "message": "Darujhistan level must declare missionEra."
+    },
+    {
+      "ruleId": "late_book_label_in_gotm",
+      "severity": "error",
+      "message": "Player-facing label uses later-book term in gotm mission."
+    },
+    {
+      "ruleId": "floating_object",
+      "severity": "warning",
+      "message": "Object optical footpoint is not aligned to tile."
+    },
+    {
+      "ruleId": "unreachable_objective",
+      "severity": "error",
+      "message": "Objective cannot be reached by any legal path."
+    },
+    {
+      "ruleId": "ai_without_patrol_or_guard",
+      "severity": "warning",
+      "message": "Enemy has no patrol, guard point or scripted reason to stand here."
+    },
+    {
+      "ruleId": "shadowless_stealth_map",
+      "severity": "warning",
+      "message": "Stealth mission has too few shadow/concealment tiles."
+    },
+    {
+      "ruleId": "heavy_grid_visual",
+      "severity": "warning",
+      "message": "Grid visibility exceeds visual bible limits."
+    },
+    {
+      "ruleId": "permanent_object_outline",
+      "severity": "warning",
+      "message": "Object has permanent outline; outlines belong to hover/selection only."
+    },
+    {
+      "ruleId": "height_edge_geometry_missing",
+      "severity": "error",
+      "message": "Raised tile lacks correct side or lower-edge geometry."
+    },
+    {
+      "ruleId": "hidden_owner_player_visible",
+      "severity": "error",
+      "message": "Hidden owner appears in player-facing label before discovery."
+    }
+  ],
+  "prototypeMapRequirements": {
+    "mapId": "darujhistan_alley_test_01",
+    "missionEra": "gotm-darujhistan",
+    "sizeHint": {
+      "widthHexes": {
+        "min": 18,
+        "max": 26
+      },
+      "depthHexes": {
+        "min": 14,
+        "max": 20
+      },
+      "outline": "irregularCityShape"
+    },
+    "requiredFeatures": {
+      "shadowPocketsMin": 3,
+      "heightLevelsMin": 2,
+      "highRoutesMin": 1,
+      "blockedByHeightPathsMin": 1,
+      "destructibleObjectsMin": 1,
+      "noncombatInteractablesMin": 1,
+      "enemyPatrolConesMin": 2,
+      "escapePathsAfterActionMin": 1
+    },
+    "defaultAllowedMaterials": [
+      "warm_city_stone",
+      "dark_alley_stone",
+      "roof_tile",
+      "old_temple_stone",
+      "noble_paving",
+      "market_ground",
+      "cellar_floor",
+      "garden_path",
+      "drainage_channel"
+    ],
+    "defaultAllowedObjects": [
+      "barrel",
+      "chest",
+      "stone_block",
+      "tree",
+      "low_wall",
+      "ladder",
+      "stairs",
+      "well",
+      "banner",
+      "message_drop",
+      "old_shrine_stone",
+      "market_awning",
+      "locked_door",
+      "torch_lamp",
+      "small_bones",
+      "mushrooms"
+    ]
+  },
+  "nextProductionSteps": [
+    "Create darujhistan_mission_seed_gotm.json using this palette.",
+    "Create enemy_ai_profiles_seed.json and bind patrol/cone rules to map objects.",
+    "Add a palette validator that checks missionEra, spoiler labels, object grounding and reachable objectives.",
+    "Use this palette when rebuilding the playable isometric prototype map."
+  ]
+}

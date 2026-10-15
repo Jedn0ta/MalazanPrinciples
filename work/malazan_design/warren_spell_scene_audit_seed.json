@@ -1,0 +1,609 @@
+{
+  "schemaId": "malazan_warren_spell_scene_audit_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Visual and sensory scene-audit layer for warren spell/residue production. Each record separates book visual/sensory basis from game VFX design so magic can be animated without becoming generic fantasy effects.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/magic_warrens_users_canon_bible.md",
+      "work/malazan_design/warren_cost_residue_detection_bible.md",
+      "work/malazan_design/warren_residue_model_seed.json",
+      "work/malazan_design/warren_spell_catalog_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+      "evidenceClaimIds": [
+        "claim_driss_masonry_traversal_senses_moi",
+        "claim_telas_tayschrenn_golden_wave_coral_moi",
+        "claim_mockra_calot_defence_gotm",
+        "claim_meanas_kulp_transit_dhg",
+        "claim_meanas_bottle_directional_cover_bh",
+        "claim_mockra_meanas_throne_deception_bh",
+        "claim_mockra_sensory_and_force_rg",
+      "claim_imperial_warren_grey_ash_dead_travel_dhg",
+      "claim_imperial_gate_visual_variants_gotm_dhg",
+      "claim_imperial_gate_otataral_interference_hoc",
+      "claim_warren_spell_scene_audit_thyr_ruse_tennes_sere_hood",
+      "claim_denul_healing_limited_resource",
+      "claim_denul_visible_glow_hoc",
+      "claim_otataral_kills_magic_but_has_limits_gotm_bh"
+    ],
+    "quotePolicy": "Use paraphrase and short search anchors only; do not store long direct book passages.",
+    "catalogRef": "warren_spell_catalog_seed.json",
+    "residueModelRef": "warren_residue_model_seed.json"
+  },
+  "visualPrinciples": {
+    "bookLore": [
+      "A visible spell effect may be absent, subtle, sensory, mental, atmospheric or physical.",
+      "Do not force every warren into colored beams or circles.",
+      "If the books describe smell, pressure, wrongness, cold, ash, darkness, heat or pain, the game VFX should preserve that texture.",
+      "If a spell is only game-derived, mark the visual as adaptation and keep it restrained until scene-audited."
+    ],
+    "gameAdaptation": [
+      "Every spell/VFX record must list what comes from the books and what is invented for readability.",
+      "Pixel effects should be small, readable and tactical: tile edge, silhouette, pressure line, flicker, residue fleck or brief overlay.",
+      "Animation should clarify gameplay without turning warrens into generic elemental schools.",
+      "UI icons and VFX may use color, but color must follow texture and function, not replace canon."
+    ]
+  },
+  "visualFamilies": [
+    {
+      "visualFamilyId": "imperial_grey_trace_vfx",
+      "residueId": "imperial_grey_trace",
+      "warrenOrPower": "Imperial Warren",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dhg",
+      "bookVisualBasis": {
+        "summary": "In the checked DHG journey, travellers arrive beside knee-deep ash containing charred bones and stand on a raised grey basalt disc. Sky and land merge in colourless haze. Disturbed ash rises like smoke at arrival; later their ash trail hangs motionless. The realm has sourceless perpetual dusk, without ordinary day/night or shadows. Ash is tasted, smelled and felt; hunger, thirst and exhaustion persist.",
+        "sourceBoundary": "Environmental observations in DHG pp438,483-484 are distinct from gate visuals: the lingering entry has red edges fading to dull magenta (p441), while a later exit is black and opens with a tearing sound (p532). A basalt disc is not the standard shape of every entrance. Interior shadowless dusk does not remove normal-world shadows. Particles, timing, geometry and invented attacks below are adaptation except where a specific scene supplies them.",
+        "evidenceAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 438,
+            "anchorQuery": "Imperial Warren grey basalt ash charred bones",
+            "supports": "Ash, bones, grey basalt arrival disc, merged horizon and dust rising like smoke.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0438.txt"
+          },
+          {
+            "bookId": "dhg",
+            "page": 483,
+            "anchorQuery": "thick ash hung motionless",
+            "supports": "Suspended trail, unreliable distance and persistent sensory discomfort during Kalam's journey.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0483.txt"
+          },
+          {
+            "bookId": "dhg",
+            "page": 484,
+            "anchorQuery": "Imperial Warren realm neither day nor night",
+            "supports": "Sourceless dusk, no shadows, bodily needs used to track time.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0484.txt"
+          },
+          {
+            "bookId": "dhg",
+            "page": 441,
+            "anchorQuery": "dull magenta",
+            "supports": "Red-lined edges fading to dull magenta on Quick Ben's unusual prepared opening; not a universal gate colour.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0441.txt"
+          },
+          {
+            "bookId": "dhg",
+            "page": 532,
+            "anchorQuery": "impenetrable black stain",
+            "supports": "A different opening appears black and spreads with a tearing sound.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0532.txt"
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["ash grey", "dead beige", "dull black", "muted red to magenta for the DHG prepared-entry variant"],
+        "shapeLanguage": ["thin road-edge shimmer", "falling ash pixels", "flat horizon smear"],
+        "animationMotion": "Prototype movement may use a short smear. Environmental ash can rise when disturbed or remain suspended. Recreating the DHG entry uses fading red/magenta edges; the DHG exit opens as a black tear. Do not impose continuous downward ash motion on every scene.",
+        "intensityRule": "Mark affected edges only. Gate appearance is chosen from the particular scene, not forced to grey by family membership. Pixel durations and outlines remain readability choices.",
+        "forbiddenLook": ["clean blue teleport", "sparkly portal", "heroic holy light"]
+      },
+      "linkedSpellArchetypeIds": [
+        "imperial_warren_sense",
+        "imperial_ash_step",
+        "imperial_dead_road",
+        "imperial_dust_veil",
+        "imperial_road_survey",
+        "imperial_dust_lance",
+        "imperial_breach_audit"
+      ]
+    },
+    {
+      "visualFamilyId": "sealed_edge_trace_vfx",
+      "residueId": "sealed_edge_trace",
+      "warrenOrPower": "Imperial Warren",
+      "canonVisualStatus": "game-adaptation",
+      "safeVisibleFromBook": "dhg",
+      "bookVisualBasis": {
+        "summary": "DHG pp439-444 show an unusual prepared opening gradually closing; they do not show Test Ben sealing a tile edge or a universal grey closure effect.",
+        "evidenceAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 444,
+            "anchorQuery": "slowly closing the wound",
+            "supports": "Gradual closure of this opening, not a demonstrated defensive seal spell or mandatory closure colour.",
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0444.txt"
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["pale grey", "charcoal", "dry bone"],
+        "shapeLanguage": ["one-pixel closed seam", "ash line", "small blocked-route notch"],
+        "animationMotion": "edge pinches shut in two or three pixel steps",
+        "intensityRule": "Keep the seal narrow and readable; do not fill the whole tile.",
+        "forbiddenLook": ["magic padlock icon", "glowing rune circle", "transparent force field dome"]
+      },
+      "linkedSpellArchetypeIds": ["imperial_seal"]
+    },
+    {
+      "visualFamilyId": "denul_warmth_vfx",
+      "residueId": "denul_warmth",
+      "warrenOrPower": "Denul / High Denul",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+          "summary": "GotM shows Mallet examining wounds, using a blade, touching the chest and closing his eyes. His discussion distinguishes bodily recovery from unresolved shock. No mandatory colour or universal aura is specified in these scenes.",
+          "sourceBoundary": "This GotM-visible summary excludes later named users and outcomes. Later glow evidence is separately gated below; warmth, colour palette and pulse timing in gameVisualDesign are authored choices.",
+          "evidenceAnchors": [
+            {
+              "bookId": "gotm",
+              "page": 152,
+              "anchorQuery": "Mallet Denul skills",
+              "supports": "Mallet accelerates healing already begun by another intervention, rather than resurrecting Paran.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0152.txt"
+            },
+            {
+              "bookId": "gotm",
+              "page": 153,
+              "anchorQuery": "Which scar am I to trace",
+              "supports": "Mallet warns that severed connections and unknown trauma make further treatment hazardous.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0153.txt"
+            },
+            {
+              "bookId": "gotm",
+              "page": 538,
+              "anchorQuery": "spoon-shaped blade",
+              "supports": "Practical wound examination, blade, hand on chest and closed eyes; no prescribed aura colour.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0538.txt"
+            }
+          ]
+        },
+        "laterBookVisualVariants": [
+          {
+            "safeVisibleFromBook": "hoc",
+            "evidenceClaimId": "claim_denul_visible_glow_hoc",
+            "bookVisualBasis": "HoC p956 explicitly surrounds Osric with Denul glow as he attends L'oric; no colour or rune pattern is stated.",
+            "gameAdaptation": "A restrained glow is possible, not compulsory. Do not expose this named scene before its book gate."
+          }
+        ],
+      "gameVisualDesign": {
+        "palette": ["muted flesh warm", "dull gold", "low red-brown"],
+        "shapeLanguage": ["small pulse at wound", "stitched pixel closure", "breath tick"],
+        "animationMotion": "two restrained pulses inward toward the wound",
+          "intensityRule": "Pulse size and warmth indicate gameplay intensity only. The books do not prescribe a warm halo for all High Denul; retain visible wound outcomes and avoid instant full-recovery cues.",
+        "forbiddenLook": ["white cleric beam", "angelic aura", "instant green potion sparkle"]
+      },
+      "linkedSpellArchetypeIds": [
+        "denul_stabilize",
+        "denul_clean_seal",
+        "denul_pain_quiet",
+        "denul_healer_transfer",
+        "high_denul_restore_function",
+        "high_denul_scar_work",
+        "high_denul_life_hold"
+      ]
+    },
+    {
+      "visualFamilyId": "mockra_unease_vfx",
+      "residueId": "mockra_unease",
+      "warrenOrPower": "Mockra",
+      "canonVisualStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+          "summary": "GotM shows Calot reinforcing Tattersail's parries and speaking protective workings, without assigning a signature Mockra colour or projectile.",
+          "sourceBoundary": "Nearby blue fire, gold flames and the attack engulfing Calot are not Mockra colour evidence. Later effects retain their book gates; violet UI marks are adaptation.",
+        "evidenceAnchors": [
+          {
+              "bookId": "gotm",
+              "page": 75,
+              "anchorQuery": "bolster her faltering parries",
+              "supports": "Defensive assistance and spoken workings; no assigned Mockra hue.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0075.txt"
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["desaturated violet", "sick grey", "near-black"],
+        "shapeLanguage": ["one-frame head flicker", "tiny wrong-way arrow", "UI shimmer over target"],
+        "animationMotion": "brief desync jitter on the target, then nothing",
+          "intensityRule": "Prefer behavioural cues for subtle influence; later audited assaults can show stagger or injury. Violet is UI notation, not canon light; do not make every working a permanent head glitch.",
+        "forbiddenLook": ["purple lightning", "psychic laser", "visible mind cage"]
+      },
+        "linkedSpellArchetypeIds": [
+          "mockra_guard_support",
+          "mockra_sensory_veil",
+          "mockra_mind_shock",
+          "mockra_false_certainty",
+        "mockra_panic_thread",
+        "mockra_reaction_break",
+        "mockra_fugue_mark"
+      ]
+    },
+    {
+      "visualFamilyId": "meanas_false_texture_vfx",
+      "residueId": "meanas_false_texture",
+      "warrenOrPower": "Meanas",
+      "canonVisualStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "dhg",
+      "bookVisualBasis": {
+          "summary": "Kulp perceives thick air and ground-glass shadows inside Meanas. His exceptional ship passage involves a widening tear and a wavering closure that succeeds with external power.",
+          "sourceBoundary": "Realm texture is not universal spell texture. DHG407 blue fire belongs to externally powered Kulp. BH424's red mental wall is internal; later public mist and directional cover remain BH-gated.",
+        "evidenceAnchors": [
+          {
+            "bookId": "dhg",
+              "page": 402,
+              "anchorQuery": "ground glass",
+              "supports": "Realm texture and small-group versus ship-scale travel.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0402.txt"
+          },
+          {
+              "bookId": "dhg",
+              "page": 406,
+              "anchorQuery": "Reality pushed back",
+              "supports": "Illusory repair fails until external power acts through Kulp; not ordinary novice reality editing.",
+              "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0406.txt"
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["smoke grey", "soft black", "muted blue-grey"],
+        "shapeLanguage": ["misaligned edge", "false shadow patch", "missing-detail tile"],
+        "animationMotion": "edge slides one pixel out of alignment and settles wrongly",
+          "intensityRule": "Subtle for decoys. Audited mist cover is observer- and direction-sensitive, not a physical smoke cloud that equally blinds everyone. Edge jitter is authored readability, not mandatory detectability.",
+        "forbiddenLook": ["solid clone army", "bright purple illusion", "teleport cloud"]
+      },
+      "linkedSpellArchetypeIds": [
+        "meanas_false_edge",
+        "meanas_decoy_tile",
+        "meanas_mist_cover",
+        "meanas_hidden_step"
+      ]
+    },
+    {
+      "visualFamilyId": "rashan_dark_absence_vfx",
+      "residueId": "rashan_dark_absence",
+      "warrenOrPower": "Rashan",
+      "canonVisualStatus": "doc-crosschecked",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+        "summary": "Rashan is darkness/shadow absence with cultic and historical complications; not just recolored Meanas.",
+        "evidenceAnchors": [
+          {
+            "bookId": "bh",
+            "page": 1465,
+            "anchorQuery": "light-stealing paths of Rashan",
+            "supports": "Rashan as light-stealing darkness route."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["near-black", "green-black", "cold grey edge"],
+        "shapeLanguage": ["light hole", "hard dark lane", "eaten tile edge"],
+        "animationMotion": "light collapses inward rather than smoke expanding outward",
+        "intensityRule": "Keep Rashan sharper and more absolute than Meanas.",
+        "forbiddenLook": ["purple smoke duplicate", "soft illusion blur", "generic night filter"]
+      },
+      "linkedSpellArchetypeIds": [
+        "rashan_light_theft",
+        "rashan_dark_lane",
+        "rashan_sight_cut",
+        "rashan_shadow_pressure"
+      ]
+    },
+    {
+      "visualFamilyId": "driss_stone_pressure_vfx",
+      "residueId": "driss_stone_pressure",
+      "warrenOrPower": "D'riss",
+      "canonVisualStatus": "scene-audited",
+      "safeVisibleFromBook": "moi",
+      "bookVisualBasis": {
+        "summary": "Quick Ben traverses masonry through D'riss. Stone, mortar and thin walls impose different constraints; rooms are grey/grainy and living flesh glows to his sight from inside the working. Speech is muted through stone and gritty dust remains on his clothes at emergence. This does not establish raised slabs, cracks or the frozen game palette below as book visuals.",
+        "evidenceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 635,
+            "anchorQuery": "High Priest of D'riss",
+            "supports": "Rallick identifies Mammot's priestly affiliation; not a visual casting demonstration."
+          },
+          {
+            "bookId": "moi",
+            "page": 734,
+            "anchorQuery": "Path of Stone",
+            "supports": "Actual masonry traversal and interior perception, with mortar and wall-thickness constraints."
+          },
+          {
+            "bookId": "moi",
+            "page": 735,
+            "anchorQuery": "gritty dust",
+            "supports": "Muted speech through the wall and physical grit on emergence."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["stone brown", "dust grey", "deep crack black"],
+        "shapeLanguage": ["crack line", "raised slab", "dust puff"],
+        "animationMotion": "tile rises or splits in blocky pixel steps",
+        "intensityRule": "Use actual terrain contact; avoid floating rock effects.",
+        "forbiddenLook": ["crystal magic", "earthbender swirl", "stone from empty air"]
+      },
+      "linkedSpellArchetypeIds": [
+        "driss_wall_pass",
+        "driss_raise_slab",
+        "driss_stone_lock",
+        "driss_crush_line"
+      ]
+    },
+    {
+      "visualFamilyId": "telas_heat_scar_vfx",
+      "residueId": "telas_heat_scar",
+      "warrenOrPower": "Telas",
+      "canonVisualStatus": "scene-audited",
+      "safeVisibleFromBook": "moi",
+      "bookVisualBasis": {
+        "summary": "At Coral Tayschrenn's golden wave burns the ground, rises toward the wall and strikes with blinding force; Korlat identifies High Telas. The collision and aftermath are scene-specific, not a universal colour or novice power level. The existing game palette and motion below remain frozen adaptation, not this audited scene's exact appearance.",
+        "evidenceAnchors": [
+          {
+            "bookId": "moi",
+            "page": 1068,
+            "anchorQuery": "golden wave",
+            "supports": "Wave colour, rising and rolling movement, ground burning and Tayschrenn's intervention."
+          },
+          {
+            "bookId": "moi",
+            "page": 1069,
+            "anchorQuery": "High Telas",
+            "supports": "Korlat's explicit attribution and the wall's destruction; a later counterattack leaves the caster on his knees."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["dull ember", "smoke brown", "hot orange"],
+        "shapeLanguage": ["burnt tile edge", "heat shimmer", "small ember flecks"],
+        "animationMotion": "brief lick of fire, then residue as scorched tile",
+        "intensityRule": "Fire must create alarm/collateral risk; do not make it a clean damage color.",
+        "forbiddenLook": ["cartoon fireball", "safe orange beam", "Moranth munition blast clone"]
+      },
+      "linkedSpellArchetypeIds": [
+        "telas_heat_scar",
+        "telas_fire_line",
+        "telas_ember_burst",
+        "telas_burn_ward"
+      ]
+    },
+    {
+      "visualFamilyId": "thyr_light_flux_vfx",
+      "residueId": "thyr_light_flux",
+      "warrenOrPower": "Thyr",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+        "summary": "Tattersail's Thyr is active, blazing and ward-capable; High Thyr wards create power flux. Thyrllan remains a separate elder/light context.",
+        "evidenceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 74,
+            "anchorQuery": "Thyr Warren flow into her",
+            "supports": "Thyr as active shaped power."
+          },
+          {
+            "bookId": "gotm",
+            "page": 304,
+            "anchorQuery": "High Thyr",
+            "supports": "High Thyr ward/flux context."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["pale gold", "white-yellow", "dry light grey"],
+        "shapeLanguage": ["hard light edge", "ward-line flux", "brief glare wedge"],
+        "animationMotion": "straight-edged flare, then clipped light settling on target edge",
+        "intensityRule": "Use geometric hard-light flashes; never make it soft holy glow by default.",
+        "forbiddenLook": ["angelic halo", "sun priest aura", "Thyrllan elder fire unless gated"]
+      },
+      "linkedSpellArchetypeIds": [
+        "thyr_reveal_trace",
+        "thyr_glare_break",
+        "thyr_light_mark"
+      ]
+    },
+    {
+      "visualFamilyId": "sere_sky_pressure_vfx",
+      "residueId": "sere_sky_pressure",
+      "warrenOrPower": "Sere",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "moi",
+      "bookVisualBasis": {
+        "summary": "Sere is Path of the Sky and can involve route-over movement and violent pressure.",
+        "evidenceAnchors": [
+          {
+            "bookId": "moi",
+            "page": 752,
+            "anchorQuery": "Sere, the Path of the Sky",
+            "supports": "Sere as sky route."
+          },
+          {
+            "bookId": "moi",
+            "page": 944,
+            "anchorQuery": "bursts the victim from the inside out",
+            "supports": "Sere pressure can be violent."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["thin blue grey", "pale air white", "storm slate"],
+        "shapeLanguage": ["air shear line", "vertical pressure ticks", "brief lift shadow"],
+        "animationMotion": "upward snap followed by lateral shear",
+        "intensityRule": "Movement reads as pressure and route, not graceful flight.",
+        "forbiddenLook": ["winged flight", "sparkly levitation", "clean wind swirl"]
+      },
+      "linkedSpellArchetypeIds": [
+        "sere_high_route",
+        "sere_wind_shear",
+        "sere_fall_break"
+      ]
+    },
+    {
+      "visualFamilyId": "ruse_pressure_water_vfx",
+      "residueId": "ruse_pressure_water",
+      "warrenOrPower": "Ruse",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "hoc",
+      "bookVisualBasis": {
+        "summary": "Ruse can be shaped as a snare/stun and High Ruse can manifest deep-ocean pressure water traps.",
+        "evidenceAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 143,
+            "anchorQuery": "shaping of Ruse",
+            "supports": "Ruse shaping used to snare/stun."
+          },
+          {
+            "bookId": "bh",
+            "page": 1449,
+            "anchorQuery": "High Ruse",
+            "supports": "High Ruse as ocean-pressure trap."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["deep blue green", "black teal", "white pressure edge"],
+        "shapeLanguage": ["compressed water pocket", "pressure ring", "wet tile edge"],
+        "animationMotion": "water compresses inward before snapping or pulling",
+        "intensityRule": "Ordinary Ruse is small and terrain-aware; High Ruse is scenario-grade and lethal.",
+        "forbiddenLook": ["gentle healing water", "clean blue splash", "generic ice spell"]
+      },
+      "linkedSpellArchetypeIds": [
+        "ruse_slick_hex",
+        "ruse_undertow_pull",
+        "ruse_mist_wet"
+      ]
+    },
+    {
+      "visualFamilyId": "tennes_land_pressure_vfx",
+      "residueId": "tennes_land_pressure",
+      "warrenOrPower": "Tennes / Burn",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+        "summary": "Tennes is tied to cycles/seasons, the land, earth and Burn; Brood-scale Burn power is exceptional.",
+        "evidenceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 656,
+            "anchorQuery": "Her Warren was Tennes",
+            "supports": "Derudan's Tennes and cycles/seasons context."
+          },
+          {
+            "bookId": "moi",
+            "page": 108,
+            "anchorQuery": "his warren is Tennes",
+            "supports": "Brood/Tennes/Burn land context."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["dry earth", "root brown", "deep green-brown"],
+        "shapeLanguage": ["ground pulse", "root-like crack", "land breath ripple"],
+        "animationMotion": "slow inward ground pulse, then one hard tremor",
+        "intensityRule": "Ordinary Tennes is localized; Burn pressure is scenario-scale only.",
+        "forbiddenLook": ["generic druid vines everywhere", "Brood hammer shockwave for normal users", "bright nature heal"]
+      },
+      "linkedSpellArchetypeIds": [
+        "tennes_root_hold",
+        "tennes_ground_listen",
+        "tennes_burn_pressure"
+      ]
+    },
+    {
+      "visualFamilyId": "hood_death_chill_vfx",
+      "residueId": "hood_death_chill",
+      "warrenOrPower": "Hood's Warren",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dhg",
+      "bookVisualBasis": {
+        "summary": "Hood's Warren is death-near, cold, damp, resistant and unpleasant; it should not become generic necromancer spectacle.",
+        "evidenceAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 740,
+            "anchorQuery": "Hood's Warren has drawn closer",
+            "supports": "Death-near atmosphere."
+          },
+          {
+            "bookId": "moi",
+            "page": 354,
+            "anchorQuery": "Hood's warren was resisting",
+            "supports": "Hood's Warren resistance and cold/clay-damp texture."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["cold grey", "corpse blue", "clay brown-black"],
+        "shapeLanguage": ["breath chill", "thin death rim", "damp ground darkening"],
+        "animationMotion": "cold exhale from the ground, then a brief stillness",
+        "intensityRule": "Use negative motion and silence more than particles.",
+        "forbiddenLook": ["green necromancer skulls", "summoned skeleton army", "clean resurrection aura"]
+      },
+      "linkedSpellArchetypeIds": [
+        "hood_chill",
+        "hood_silence_dead",
+        "hood_death_passage"
+      ]
+    },
+    {
+      "visualFamilyId": "otataral_suppression_vfx",
+      "residueId": "otataral_suppression",
+      "warrenOrPower": "Otataral",
+      "canonVisualStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "bookVisualBasis": {
+        "summary": "Otataral suppresses, kills or distorts magic, but exact behavior depends on form, exposure and context.",
+        "evidenceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 688,
+            "anchorQuery": "otataral sword",
+            "supports": "Otataral weapon pressure in GotM context."
+          },
+          {
+            "bookId": "bh",
+            "page": 746,
+            "anchorQuery": "otataral entropy",
+            "supports": "Later entropy/suppression framing."
+          }
+        ]
+      },
+      "gameVisualDesign": {
+        "palette": ["rust red", "dead orange", "dull black"],
+        "shapeLanguage": ["spell thinning", "broken edge", "particle collapse inward"],
+        "animationMotion": "incoming magic collapses into a dead pixel gap",
+        "intensityRule": "Show suppression as absence and failure, not a new elemental blast.",
+        "forbiddenLook": ["red fire damage", "anti-magic laser", "universal silence dome"]
+      },
+      "linkedSpellArchetypeIds": []
+    }
+  ],
+  "futureItemRule": {
+    "bookLore": "The same visual split must be applied later to items, substances, materials, equipment, artifacts and environmental objects.",
+    "gameAdaptation": "Each item visual record should include bookVisualBasis, gameVisualDesign, material palette, silhouette, scale, animation states, forbidden looks and source anchors."
+  },
+  "openAudits": [
+    "Add scene-specific VFX records for every individual Quick Ben later-game contingency after character work resumes.",
+    "Add item/material visual audit seed using this file as the template.",
+    "Replace game-adaptation-only spell visuals as soon as stronger scene anchors exist.",
+    "Add icon-level rules for each spell archetype after the VFX families are approved."
+  ]
+}

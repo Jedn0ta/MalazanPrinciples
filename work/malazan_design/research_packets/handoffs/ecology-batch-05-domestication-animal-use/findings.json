@@ -1,0 +1,189 @@
+{
+  "batchId": "batch-05-domestication-animal-use",
+  "status": "pending-parent-review",
+  "scope": "Canon-only evidence for domestication, riding and pack animals, hunting or utility fauna, military/pilgrim/travel use, herding, and animal handling. Avoids repeating batch-03 general fauna unless the source adds a clear human-use or cultural-use aspect.",
+  "findingCount": 8,
+  "findings": [
+    {
+      "id": "domestication-use-001",
+      "topic": "Sialk Odhan trader camp animals",
+      "claim": "Trader camps moving from the Sialk Odhan use a mixed transport assemblage of horses, camels, carts, and dogs, indicating practical desert-edge caravan logistics rather than a single mount culture.",
+      "bookId": "dhg",
+      "pdfPage": 44,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0044.txt",
+      "paraphrase": "Duiker approaches a newly arrived trader camp from the Sialk Odhan and sees hide tents mixed with horses, camels, and carts. Dogs are present enough that the rain helps mask his approach from them, while the tent interior shows the camp as a busy market and social space.",
+      "visualBehaviorUseDetails": [
+        "Hide tents, carts, horses, and camels form a compact trader encampment.",
+        "Dogs function as camp-alert animals whose hearing can be defeated by heavy rain.",
+        "The camp combines transport, food vending, gambling, and smoke-filled social space."
+      ],
+      "observerOrSpeaker": "Duiker",
+      "evidenceType": "travel logistics; trader camp observation; animal security role",
+      "uncertainty": "The passage does not specify whether the camels pull carts, carry loads, or serve as riding animals.",
+      "unresolvedQuestions": [
+        "Are the camels primarily pack animals, riding animals, or draught animals in Sialk Odhan trade?",
+        "Are the camp dogs trained guard dogs or ordinary camp scavengers with alert behavior?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "domestication-use-002",
+      "topic": "pilgrim travel train with spare horses and mules",
+      "claim": "Seven Cities pilgrimage/travel disguise can involve a carefully equipped animal train: riding mounts for each traveler, spare horses, and mules with checked girth straps.",
+      "bookId": "dhg",
+      "pdfPage": 115,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0115.txt",
+      "paraphrase": "Fiddler, Crokus, and Apsalar choose a pilgrim disguise for risky travel from Ehrlitan. Fiddler rides an Oral-bred horse, Crokus and Apsalar have well-bred mounts bought from good stables, and the train includes three spare horses plus four mules. On the next page Fiddler is still checking mule girth straps before departure.",
+      "visualBehaviorUseDetails": [
+        "Riding horses are selected by origin and stable quality.",
+        "Mules are part of the travel train and require girth-strap handling before departure.",
+        "Spare horses are included for endurance, replacement, or baggage resilience."
+      ],
+      "observerOrSpeaker": "Fiddler's planning and departure sequence",
+      "evidenceType": "pilgrim/city-to-city travel logistics; animal tack and provisioning",
+      "uncertainty": "The source does not list the mules' exact loads or whether the spare horses are pack animals, remounts, or both.",
+      "unresolvedQuestions": [
+        "How much equipment or food does each mule carry on this route?",
+        "Are Oral-bred horses a distinct regional breed with known temperament?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "domestication-use-003",
+      "topic": "Rhivi riders on bhederin",
+      "claim": "Rhivi warriors can ride or crouch directly on the shaggy backs of bhederin, treating the huge herd animals as stable platforms in a way the animals tolerate calmly.",
+      "bookId": "gotm",
+      "pdfPage": 494,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0494.txt",
+      "paraphrase": "When Paran is surrounded by a Rhivi herd, warriors rise from the backs of the surrounding bhederin with lances in hand. The narration notes that the huge shaggy animals ignore the riders as if they were tick-birds.",
+      "visualBehaviorUseDetails": [
+        "Bhederin are huge, shaggy herd animals.",
+        "Rhivi warriors crouch on their backs with lances.",
+        "The animals show habituation or tolerance, ignoring the riders."
+      ],
+      "observerOrSpeaker": "Paran observing Rhivi and bhederin",
+      "evidenceType": "mounted/herding practice; human-animal habituation; battlefield intimidation",
+      "uncertainty": "The passage does not show saddles, bridles, or steering, so this may be opportunistic riding within a managed herd rather than formal domesticated cavalry.",
+      "unresolvedQuestions": [
+        "Do the Rhivi train bhederin for riding or simply move across accustomed herd animals?",
+        "Are bhederin used for transport outside herd contexts?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "domestication-use-004",
+      "topic": "bhederin herd as army supply",
+      "claim": "A Rhivi-driven bhederin herd can function as mobile provisioning for an army on campaign, large enough to be interpreted as food for Caladan Brood's march.",
+      "bookId": "gotm",
+      "pdfPage": 498,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0498.txt",
+      "paraphrase": "After the bhederin herd passes, Paran reflects that the Rhivi were driving it north and that it was large enough to feed an army on the march, connecting the herd to Brood's movement toward Pale.",
+      "visualBehaviorUseDetails": [
+        "The herd takes about an hour for its tail end to pass Paran.",
+        "Thousands of hooves create overwhelming sound and dust.",
+        "The herd is read as military provisioning rather than merely local pasture movement."
+      ],
+      "observerOrSpeaker": "Paran's deduction after encountering Rhivi",
+      "evidenceType": "campaign logistics; herd movement; food supply inference",
+      "uncertainty": "Paran is inferring the herd's purpose; the source does not show Brood directly ordering or receiving the animals.",
+      "unresolvedQuestions": [
+        "Were bhederin slaughtered progressively during the march or maintained as a living reserve?",
+        "How many handlers are required to move a herd of this scale?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "domestication-use-005",
+      "topic": "Wickan livestock acquisition and cattle dogs",
+      "claim": "The Wickan chain-of-dogs logistics include mass acquisition and movement of cattle, horses, oxen, mules, and goats, managed by drovers and purpose-bred cattle dogs from the Wickan Plains.",
+      "bookId": "dhg",
+      "pdfPage": 372,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0372.txt",
+      "paraphrase": "A corporal tells Duiker that Coltaine's forces bought up almost anything on four legs, including cattle, horses, oxen, mules, and goats. Near the herd, Duiker hears shouting drovers, cattle dogs barking, cattle lowing, and the continuous thunder of hooves; the cattle dogs are described as muscular, half-wild animals bred on the Wickan Plains.",
+      "visualBehaviorUseDetails": [
+        "Mixed livestock includes cattle, horses, oxen, mules, and goats.",
+        "Drovers shout amid herd noise and dust.",
+        "Cattle dogs are muscular, half-wild, and bred for Wickan Plains work."
+      ],
+      "observerOrSpeaker": "Duiker, List, and a corporal near the refugee herd",
+      "evidenceType": "military refugee logistics; herding; working dogs; livestock procurement",
+      "uncertainty": "The text says the animals were bought up, but not how prices, ownership, or requisition were handled.",
+      "unresolvedQuestions": [
+        "How many Wickan cattle dogs are needed to control a herd of this scale?",
+        "Were the purchased horses and mules used mainly as food reserve, transport, or remounts?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "domestication-use-006",
+      "topic": "Wickan herd path clearing",
+      "claim": "Wickan child-warlock Nether can control or influence a huge cattle mass enough to open a clear path, showing specialized cultural management of herd behavior beyond ordinary droving.",
+      "bookId": "dhg",
+      "pdfPage": 373,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0373.txt",
+      "paraphrase": "Nether rides ahead, gives a piercing cry, and the animals move aside to create an avenue through the herd. Duiker and List follow the path and feel intense muscular shivering through the earth while the cattle push away and moan in fear.",
+      "visualBehaviorUseDetails": [
+        "A mounted child directs herd movement with a piercing cry.",
+        "Animals move to either side, creating a temporary corridor.",
+        "The herd's mass is felt physically through the ground."
+      ],
+      "observerOrSpeaker": "Duiker and List following Nether",
+      "evidenceType": "herd control; Wickan cultural practice; animal behavior under supernatural or ritual influence",
+      "uncertainty": "Nether's action is intertwined with land/spirit magic, so it should not be treated as ordinary animal training alone.",
+      "unresolvedQuestions": [
+        "How much of the path-clearing is animal training, warlock power, or land-spirit influence?",
+        "Can non-warlock Wickan drovers produce similar herd responses?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "domestication-use-007",
+      "topic": "ox-drawn prisoner wagon",
+      "claim": "Letherii/Edur escort practice includes ox-drawn wagons for transporting high-status prisoners who are not expected to walk or ride under their own control.",
+      "bookId": "mt",
+      "pdfPage": 1042,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1042.txt",
+      "paraphrase": "Trull's company escorts the queen and her son down from High Fort; they are carried in an ox-drawn wagon, with wounds treated by a Letherii slave and domestic slaves assigned for cooking and chores.",
+      "visualBehaviorUseDetails": [
+        "Oxen provide draught power for a wagon rather than riding speed.",
+        "The wagon carries prisoners of rank and preserves a controlled hierarchy.",
+        "The arrangement includes medical care and servant support alongside transport."
+      ],
+      "observerOrSpeaker": "Narration around Trull Sengar's company",
+      "evidenceType": "draught animal use; prisoner escort logistics; elite transport",
+      "uncertainty": "The source does not describe the wagon construction, team size, or travel speed.",
+      "unresolvedQuestions": [
+        "Are ox-drawn wagons standard for prisoners, civilians, or only high-status captives?",
+        "How many oxen are yoked to this wagon?"
+      ],
+      "safeFromBook": "mt"
+    },
+    {
+      "id": "domestication-use-008",
+      "topic": "armour-burdened cavalry warhorses",
+      "claim": "Cataphract cavalry depend on armour-burdened warhorses whose tactical value changes with terrain and momentum; heavy cavalry charges are powerful but vulnerable when forced upslope or countercharged.",
+      "bookId": "bh",
+      "pdfPage": 890,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0890.txt",
+      "paraphrase": "Mappo watches a general send cataphracts upslope toward a ridge, but Trynigarr's Trell are positioned to reach the ridge first and charge down into the horse-soldiers. The narration notes the cataphracts' armour-burdened warhorses and frames momentum as decisive.",
+      "visualBehaviorUseDetails": [
+        "Cataphracts ride heavy warhorses burdened by armour.",
+        "Ridge slope and ascent reduce cavalry effectiveness.",
+        "Trell tactics exploit momentum by charging into cavalry before the horsemen can deliver their own charge."
+      ],
+      "observerOrSpeaker": "Mappo observing the battle",
+      "evidenceType": "military animal use; cavalry tactics; terrain interaction",
+      "uncertainty": "The passage does not detail horse breed, armour type, or training regimen.",
+      "unresolvedQuestions": [
+        "How much protection do the warhorses themselves wear compared with their riders?",
+        "Are these cataphracts a regional cavalry tradition or a specific army's doctrine?"
+      ],
+      "safeFromBook": "bh"
+    }
+  ],
+  "notes": [
+    "All findings are paraphrased from local corpus pages; no web sources were used.",
+    "Batch-03 general fauna entries were not repeated unless the evidence here adds a distinct human-use, herding, transport, or military aspect.",
+    "The strongest evidence clusters are Seven Cities travel/herding logistics and Rhivi bhederin use."
+  ]
+}

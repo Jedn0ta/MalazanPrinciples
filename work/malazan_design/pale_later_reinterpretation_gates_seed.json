@@ -1,0 +1,355 @@
+{
+  "contentId": "malazan_pale_later_reinterpretation_gates_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Spoiler-gated later-book reinterpretation layer for the Pale event, keeping GotM first-read facts separate from later explanations about Silverfox, Tattersail, Nightchill and Tayschrenn/Old Guard politics.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "pale_scene_sequence_seed.json",
+      "canon_evidence_index_seed.json",
+      "spoiler_schema_seed.json",
+      "work/malazan_corpus/*_pages.jsonl"
+    ],
+    "rule": "This file does not rewrite GotM scene facts. It only defines later reveal gates that may add explanatory layers after the selected read-through book permits them.",
+    "copyrightNote": "Evidence anchors use short searchable snippets only; summaries are paraphrased."
+  },
+  "layeringRules": [
+    "GotM UI may use only the baseline Pale scene gates from pale_scene_sequence_seed.json.",
+    "A later reinterpretation gate may add explanation only when readThroughBook is at least safeVisibleFromBook.",
+    "Game adaptation fields are implementation rules derived from book lore; they are not additional canon claims.",
+    "If a later gate is hidden, use priorFallback rather than an empty label or misleading certainty."
+  ],
+  "gates": [
+    {
+      "reinterpretationGateId": "moi_silverfox_tattersail_rebirth_revealed",
+      "safeVisibleFromBook": "moi",
+      "gateType": "identity",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_tattersail_bellurdan_conflagration",
+          "gotm_pale_tattersail_rebirth_implied"
+        ],
+        "storyBeatGates": [
+          "gotm_tattersail_bellurdan_conflagration_revealed",
+          "gotm_tattersail_rebirth_implied_revealed"
+        ]
+      },
+      "priorFallback": "Tattersail's post-Pale state is altered and not safely explainable yet.",
+      "bookLore": {
+        "summary": "MoI permits the UI to identify Silverfox as Tattersail reborn, while still treating that identity as complicated rather than a simple restoration of the old mage.",
+        "canonStatus": "explicit-later-reveal",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not call Silverfox simply Tattersail in GotM-era UI.",
+          "Do not imply Tattersail returns as an ordinary adult mage after the conflagration.",
+          "Do not hide Silverfox's child/Rhivi context once this MoI gate is open."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 138,
+          "sceneContext": "Whiskeyjack brings Paran to meet Silverfox",
+          "evidenceSummary": "The later book directly identifies Silverfox to Paran as Tattersail reborn.",
+          "anchorQuery": "She is Tattersail reborn",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        },
+        {
+          "bookId": "moi",
+          "page": 141,
+          "sceneContext": "Whiskeyjack and Paran discuss whether Tattersail can come to the fore",
+          "evidenceSummary": "The scene treats Tattersail as residing within Silverfox and as a possible moral/personality influence.",
+          "anchorQuery": "Tattersail resides within Silverfox",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "Post-MoI codex entry can add Silverfox/Tattersail identity linkage.",
+          "Character sheet can show Tattersail as an internal identity layer rather than a recruitable GotM party state.",
+          "Paran/Whiskeyjack dialogue preview may refer to the discomfort of recognition only after the MoI gate."
+        ],
+        "forbiddenUses": [
+          "Do not unlock GotM Tattersail as a normal living unit after Pale based on this gate.",
+          "Do not show the Silverfox reveal in a GotM-strict Darujhistan tooltip."
+        ]
+      }
+    },
+    {
+      "reinterpretationGateId": "moi_silverfox_composite_souls_revealed",
+      "safeVisibleFromBook": "moi",
+      "gateType": "identity",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_assault_nightchill_akaronys_deaths",
+          "gotm_pale_tattersail_bellurdan_conflagration",
+          "gotm_pale_tattersail_rebirth_implied"
+        ],
+        "storyBeatGates": [
+          "gotm_pale_high_mage_deaths_revealed",
+          "gotm_tattersail_bellurdan_conflagration_revealed",
+          "gotm_tattersail_rebirth_implied_revealed"
+        ]
+      },
+      "priorFallback": "Later identities and the deeper cause of the altered state remain hidden.",
+      "bookLore": {
+        "summary": "MoI reveals Silverfox as a composite result involving Tattersail, Nightchill remnants, a Bonecaster, an Elder God and the Rhivi/Mhybe birth context.",
+        "canonStatus": "explicit-later-reveal",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not treat Nightchill's Pale death as the final complete truth once MoI is visible.",
+          "Do not reduce Silverfox to only Tattersail.",
+          "Do not turn the birth/rebirth event into a repeatable resurrection system."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 103,
+          "sceneContext": "Silverfox explains her nature in the command tent",
+          "evidenceSummary": "Silverfox explicitly frames herself through Tattersail and Nightchill soul material.",
+          "anchorQuery": "born of two souls",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        },
+        {
+          "bookId": "moi",
+          "page": 104,
+          "sceneContext": "Silverfox continues explaining the forces around her birth",
+          "evidenceSummary": "The explanation adds a Bonecaster, an Elder God and the purpose tied to the T'lan Imass Gathering.",
+          "anchorQuery": "A Bonecaster from the distant past",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "Post-MoI codex can show Silverfox as a special composite state with multiple internal pressures.",
+          "Skill trees may use this only as unique scenario lore, not as a player-build template.",
+          "Status UI can use separate internal-influence tags for Tattersail and Nightchill after the gate opens."
+        ],
+        "forbiddenUses": [
+          "Do not create a generic soul-composite class.",
+          "Do not expose the Bonecaster/Elder God context before MoI."
+        ]
+      }
+    },
+    {
+      "reinterpretationGateId": "moi_nightchill_hidden_depth_revealed",
+      "safeVisibleFromBook": "moi",
+      "gateType": "identity",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_assault_nightchill_akaronys_deaths",
+          "gotm_pale_bellurdan_mourning_nightchill"
+        ],
+        "storyBeatGates": [
+          "gotm_pale_high_mage_deaths_revealed",
+          "gotm_bellurdan_mourning_nightchill_revealed"
+        ]
+      },
+      "priorFallback": "Nightchill remains a named Pale casualty with deeper nature hidden.",
+      "bookLore": {
+        "summary": "MoI lets the game mark Nightchill as more than a simple dead High Mage: her remnants, memories and possible older recurrence become an active interpretive risk inside Silverfox.",
+        "canonStatus": "supported-later-implication",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not present Nightchill as merely a generic casualty after MoI is visible.",
+          "Do not overstate the recurring-Nightchill implication as fully solved at this seed stage.",
+          "Do not make Bellurdan's mourning false; it remains true inside the GotM frame."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 169,
+          "sceneContext": "Whiskeyjack, Quick Ben and Mallet discuss Silverfox influences",
+          "evidenceSummary": "Nightchill's persona and warren knowledge are treated as a dangerous possible influence inside Silverfox.",
+          "anchorQuery": "If Tattersail and Nightchill's personae",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        },
+        {
+          "bookId": "moi",
+          "page": 170,
+          "sceneContext": "Quick Ben privately considers Nightchill history",
+          "evidenceSummary": "Quick Ben entertains the possibility that there have been other Nightchills long before the Malazan Empire.",
+          "anchorQuery": "There have been other Nightchills",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "After MoI, codex can add a caution layer: Nightchill's deeper nature is not fully closed by the Pale casualty label.",
+          "AI/narrative tags may treat Nightchill influence as cold, remote, vengeful or dangerous only in post-MoI contexts."
+        ],
+        "forbiddenUses": [
+          "Do not use the recurring-history hint as a finished character biography without a later full audit.",
+          "Do not rename Nightchill's GotM state label before the player selects MoI or later."
+        ]
+      }
+    },
+    {
+      "reinterpretationGateId": "moi_silverfox_tlan_imass_gathering_revealed",
+      "safeVisibleFromBook": "moi",
+      "gateType": "powerReveal",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_tattersail_rebirth_implied"
+        ],
+        "storyBeatGates": [
+          "gotm_tattersail_rebirth_implied_revealed"
+        ]
+      },
+      "priorFallback": "The altered state has unknown implications.",
+      "bookLore": {
+        "summary": "MoI connects Silverfox's birth and identity to command over the T'lan Imass Gathering, making the Pale aftermath part of a much larger ancient-war and memory structure.",
+        "canonStatus": "explicit-later-reveal",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not suggest GotM characters already understand the T'lan Imass command meaning.",
+          "Do not use this to make Silverfox a normal tactical summon controller.",
+          "Do not flatten the T'lan Imass into ordinary faction troops."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 104,
+          "sceneContext": "Silverfox describes why her birth matters",
+          "evidenceSummary": "Silverfox says her birth proclaims the Gathering and frames her existence through command of the T'lan Imass.",
+          "anchorQuery": "I exist to command them",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        },
+        {
+          "bookId": "moi",
+          "page": 110,
+          "sceneContext": "Silverfox explains the last Gathering and Tellann context",
+          "evidenceSummary": "The later explanation ties the Gathering to ancient Imass history and the Ritual of Tellann.",
+          "anchorQuery": "The last Gathering",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "Post-MoI codex can add a T'lan Imass command/power layer to Silverfox.",
+          "Campaign systems may use this as a strategic-story flag, not a skirmish summon button."
+        ],
+        "forbiddenUses": [
+          "Do not let GotM missions mention the Gathering as Silverfox's role.",
+          "Do not make T'lan Imass units freely recruitable from this reveal."
+        ]
+      }
+    },
+    {
+      "reinterpretationGateId": "dhg_tayschrenn_dujek_shaved_knuckle_revealed",
+      "safeVisibleFromBook": "dhg",
+      "gateType": "futureConsequence",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_command_council_tayschrenn_rake_plan",
+          "gotm_pale_dujek_reports_old_guard_gone"
+        ],
+        "storyBeatGates": [
+          "gotm_pale_command_council_rake_plan_revealed",
+          "gotm_pale_old_guard_gone_reported"
+        ]
+      },
+      "priorFallback": "Tayschrenn's Pale role remains politically suspect and not finally explained.",
+      "bookLore": {
+        "summary": "DHG begins to reframe Tayschrenn's relationship to Dujek and Laseen's Genabackan strategy, including the soldier phrase shaved knuckle in the hole.",
+        "canonStatus": "explicit-later-reveal",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not remove GotM characters' suspicion of Tayschrenn from early UI.",
+          "Do not present DHG's political explanation as known to Tattersail during GotM Pale scenes.",
+          "Do not label Dujek's rebellion frame without the book-spine gate."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 853,
+          "sceneContext": "Laseen explains the Genabackan ruse and Tayschrenn's role to Kalam",
+          "evidenceSummary": "The later book distinguishes Tayschrenn's hidden support role for Dujek from the first-book suspicion frame.",
+          "anchorQuery": "Tayschrenn is Dujek's",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+        },
+        {
+          "bookId": "dhg",
+          "page": 853,
+          "sceneContext": "Same political explanation",
+          "evidenceSummary": "The soldier idiom provides a canon phrase for hidden reserve/support role without exposing it early.",
+          "anchorQuery": "shaved knuckle in the hole",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "After DHG, codex can add a hidden-support note to Tayschrenn/Dujek politics.",
+          "Use shaved knuckle in the hole as a protected canon term for hidden reserve mechanics or dialogue once the gate is open."
+        ],
+        "forbiddenUses": [
+          "Do not use the phrase in GotM-strict UI unless spoken by a character who canonically has that later knowledge.",
+          "Do not make Tayschrenn unambiguously innocent in GotM Pale mission text."
+        ]
+      }
+    },
+    {
+      "reinterpretationGateId": "bh_tayschrenn_protect_whiskeyjack_revealed",
+      "safeVisibleFromBook": "bh",
+      "gateType": "futureConsequence",
+      "reinterpretationOf": {
+        "sceneIds": [
+          "gotm_pale_command_council_tayschrenn_rake_plan",
+          "gotm_pale_dujek_reports_old_guard_gone"
+        ],
+        "storyBeatGates": [
+          "gotm_pale_command_council_rake_plan_revealed",
+          "gotm_pale_old_guard_gone_reported"
+        ]
+      },
+      "priorFallback": "Tayschrenn's past role remains contested behind later-book gates.",
+      "bookLore": {
+        "summary": "BH explicitly says Tayschrenn's role in past events was misunderstood and adds that he tried to protect Whiskeyjack, sharpening the late reinterpretation of Old Guard politics.",
+        "canonStatus": "explicit-later-reveal",
+        "confidence": "corpus-sampled",
+        "doNotContradict": [
+          "Do not import this BH explanation into GotM or DHG-only reader settings.",
+          "Do not erase Kalam's and others' hostility to Tayschrenn; the later scene still contains distrust.",
+          "Do not turn one late corrective into a complete solution for every Pale ambiguity."
+        ]
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 135,
+          "sceneContext": "Quick Ben warns Kalam before meeting Tayschrenn and Dujek",
+          "evidenceSummary": "Quick Ben states Tayschrenn's role in past events was misunderstood.",
+          "anchorQuery": "was misunderstood",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+        },
+        {
+          "bookId": "bh",
+          "page": 135,
+          "sceneContext": "Same meeting approach",
+          "evidenceSummary": "The same exchange says Tayschrenn tried to protect Whiskeyjack, while Kalam remains angry.",
+          "anchorQuery": "did try to protect Whiskeyjack",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+        }
+      ],
+      "gameAdaptation": {
+        "allowedUses": [
+          "After BH, codex can add a higher-confidence Tayschrenn reinterpretation layer.",
+          "Late campaign dialogue can let characters disagree about Tayschrenn without presenting GotM suspicion as the final truth."
+        ],
+        "forbiddenUses": [
+          "Do not unlock this as a GotM mission briefing correction.",
+          "Do not use this gate to make Pale consequences emotionally neat or absolved."
+        ]
+      }
+    }
+  ],
+  "nextProductionSteps": [
+    "Wire these reinterpretationGateIds into codex render policy after codex entries add later-commentary layers for Silverfox, Nightchill and Tayschrenn.",
+    "Decide whether the Pale sequence can promote individual beats from corpus-sampled toward scene-audited after later gates validate cleanly.",
+    "Add a render-matrix test that combines storyBeatGate state with reader readThroughBook state for Pale special-state surfaces."
+  ]
+}

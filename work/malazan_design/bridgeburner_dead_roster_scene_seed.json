@@ -1,0 +1,483 @@
+{
+  "schemaId": "malazan_bridgeburner_dead_roster_scene_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Scene-level BH Bridgeburner dead-roster and survivor-protection model so Paran/Hedge/Shank ghost contexts do not become a generic summon, global death flag or GotM spoiler leak.",
+  "sourcePolicy": {
+    "sourceStatus": "scene-audited",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/bridgeburner_dead_ghost_state_model_seed.json",
+      "work/malazan_design/bridgeburner_named_route_table_seed.json",
+      "work/malazan_design/character_canon_bible_bridgeburners.md",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/history_timeline_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+      "claim_bridgeburner_tanno_song_company_death_hoc",
+      "claim_bh_dead_bridgeburner_roster_paran_summons"
+    ],
+    "stateModelRef": "bridgeburner_dead_ghost_state_model_seed.json",
+    "routeTableRef": "bridgeburner_named_route_table_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only; do not store long direct book passages."
+  },
+  "sceneId": "bh_paran_dead_bridgeburner_summoning",
+  "bookId": "bh",
+  "safeVisibleFromBook": "bh",
+  "sceneScope": {
+    "bookLore": "BH contains a later Paran/dead-Bridgeburner context involving Raraku, ghost Bridgeburners, Hedge, Shank and a named dead roster, while also preserving a separate list of living survivors.",
+    "gameAdaptation": "Only BH-safe lore, codex, campaign or scripted scenario surfaces may use this scene. It must not alter GotM party state or create a repeatable ghost-summon mechanic."
+  },
+  "sceneBeats": [
+    {
+      "beatId": "bh_fiddler_dead_survivor_split",
+      "pageRefs": [127],
+      "excerptNeighborhoodAnchors": [
+        "Hedge and the others were dead",
+        "Mallet, Picker, Antsy, Blend, Spindle, Bluepearl",
+        "survivors, retired and living soft in Darujhistan"
+      ],
+      "bookLore": "Kalam's BH reflection separates Hedge and other dead or ghost Bridgeburners from named survivors in Darujhistan.",
+      "gameAdaptation": "Use this beat to protect survivor routes from any all-dead Bridgeburner flag."
+    },
+    {
+      "beatId": "bh_fiddler_hedge_ghost_warning",
+      "pageRefs": [541],
+      "excerptNeighborhoodAnchors": [
+        "where the Bridgeburners never die",
+        "You ain",
+        "You got to keep going"
+      ],
+      "bookLore": "Hedge appears to Fiddler as a ghostly figure and makes clear that Fiddler is not dead in that moment.",
+      "gameAdaptation": "Hedge ghost presence can warn or guide in late contexts, but Fiddler must not inherit a ghost-state portrait from this scene."
+    },
+    {
+      "beatId": "bh_paran_names_dead_bridgeburners",
+      "pageRefs": [603],
+      "excerptNeighborhoodAnchors": [
+        "began calling out names",
+        "Shank! Aimless! Runter! Detoran! Bucklund, Hedge, Mulch, Toes, Trotts",
+        "More Bridgeburners were forming"
+      ],
+      "bookLore": "Paran calls names of dead Bridgeburners and more of the dead rank forms around him; Bucklund spelling is preserved as scene text while route tables keep Buckland/Bucklund under audit.",
+      "gameAdaptation": "Use this as a BH-gated roster scene, not as proof every named Bridgeburner elsewhere has the same route."
+    },
+    {
+      "beatId": "bh_shank_dead_mage_tasking",
+      "pageRefs": [605, 606],
+      "excerptNeighborhoodAnchors": [
+        "dead Bridgeburner mage Shank",
+        "Something",
+        "I need you to find the Deragoth"
+      ],
+      "bookLore": "Shank functions in-scene as a dead Bridgeburner mage whom Paran tasks in relation to the Deragoth hunt.",
+      "gameAdaptation": "Shank may become a late scripted ghost-mage contact after registry work, but not a generic recruitable mage summon."
+    },
+    {
+      "beatId": "bh_hedge_death_realm_explains_state",
+      "pageRefs": [670, 713, 725],
+      "excerptNeighborhoodAnchors": [
+        "old friends, coming outa the dark",
+        "we're dead",
+        "Moranth munitions over gold",
+        "The ghost left the wreckage"
+      ],
+      "bookLore": "Hedge describes his post-death route, work ahead for Bridgeburners and continued sapper identity in the deathly realm.",
+      "gameAdaptation": "Late Hedge can retain sapper identity and munitions logic in scripted story spaces, but not as an ordinary undead enemy or free inventory source."
+    }
+  ],
+  "namedRoster": [
+    {
+      "rosterId": "hedge_dead_sapper_ghost_bh",
+      "displayName": "Hedge",
+      "registryCharacterId": "hedge",
+      "routeId": "route_hedge",
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bh_dead_bridgeburner_roster_paran_summons"
+      ],
+      "pageRefs": [127, 541, 603, 605, 670, 713, 725],
+      "bookLore": {
+        "rosterRole": "dead_sapper_ghost",
+        "canonSummary": "Hedge is a named dead Bridgeburner sapper whose ghostly late route intersects Fiddler, Paran and the deathly Raraku/Deragoth context.",
+        "uncertainties": [
+          "Exact full late-route chronology and all later appearances still need all-scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "BH-gated scripted ghost intervention",
+          "late story guide or sapper identity",
+          "codex explanation after reader spine reaches BH"
+        ],
+        "blockedUses": [
+          "gotm_ghost_portrait",
+          "repeatable_summon_hedge",
+          "generic_ghost_sapper",
+          "free_moranth_inventory"
+        ],
+        "uiPolicy": "Do not show ghost Hedge in GotM or as a normal combat unit."
+      }
+    },
+    {
+      "rosterId": "shank_dead_bridgeburner_mage_bh",
+      "displayName": "Shank",
+      "registryCharacterId": null,
+      "routeId": null,
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603, 605, 606],
+      "bookLore": {
+        "rosterRole": "dead_bridgeburner_mage",
+        "canonSummary": "Shank is named in the dead Bridgeburner roster and identified in-scene as a dead Bridgeburner mage.",
+        "uncertainties": [
+          "Needs registry entry, visual lock and all-series mage audit before production use."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "late scripted ghost-mage contact",
+          "BH codex entry after registry promotion"
+        ],
+        "blockedUses": [
+          "generic_mage_summon",
+          "gotm_party_slot",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Hide before BH; do not expose as a playable mage until registered and audited."
+      }
+    },
+    {
+      "rosterId": "runter_dead_bridgeburner_black_coral_bh",
+      "displayName": "Runter",
+      "registryCharacterId": null,
+      "routeId": null,
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "dead_bridgeburner_black_coral_context",
+        "canonSummary": "Runter is named by Paran among the dead and tied in the immediate scene context to Black Coral.",
+        "uncertainties": [
+          "Needs first-appearance, visual and full-route audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["BH dead-rank roster mention"],
+        "blockedUses": [
+          "generic_ghost_enemy",
+          "gotm_party_slot",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Use as roster evidence only until a registry entry exists."
+      }
+    },
+    {
+      "rosterId": "detoran_dead_roster_name_bh",
+      "displayName": "Detoran",
+      "registryCharacterId": "detoran",
+      "routeId": "route_detoran",
+      "routeStateRefs": ["unknown_needs_scene_audit"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bh_dead_bridgeburner_roster_paran_summons"
+      ],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "named_dead_roster_or_late_presence",
+        "canonSummary": "Detoran is named in Paran's dead-roster call, but the route table still requires MoI/BH scene reconciliation before final fate lock.",
+        "uncertainties": [
+          "Exact Coral/final route still needs audit against Detoran's MoI scenes."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "BH roster evidence",
+          "route-table audit trigger"
+        ],
+        "blockedUses": [
+          "detoran_auto_dead",
+          "detoran_ghost_without_gate",
+          "all_dead_at_coral"
+        ],
+        "uiPolicy": "Do not use this single roster call to rewrite earlier Detoran surfaces."
+      }
+    },
+    {
+      "rosterId": "buckland_bucklund_dead_roster_name_bh",
+      "displayName": "Buckland / Bucklund",
+      "registryCharacterId": null,
+      "routeId": "route_buckland",
+      "routeStateRefs": ["dead_or_fallen_late", "unknown_needs_scene_audit"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "needs-audit",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "spelling_audit_dead_roster_name",
+        "canonSummary": "The BH scene anchor shows Bucklund in the dead roster and sergeant context; older notes use Buckland, so the entry remains dual-spelled until final text audit.",
+        "uncertainties": [
+          "Resolve Buckland/Bucklund spelling across PDF/OCR, print text and route table before registry promotion."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["late dead-rank placeholder only"],
+        "blockedUses": [
+          "gotm_party_slot",
+          "generic_ghost_enemy",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Hide from production UI until spelling and identity are locked."
+      }
+    },
+    {
+      "rosterId": "trotts_dead_roster_name_bh",
+      "displayName": "Trotts",
+      "registryCharacterId": "trotts",
+      "routeId": "route_trotts",
+      "routeStateRefs": ["unknown_needs_scene_audit"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+        "claim_bh_dead_bridgeburner_roster_paran_summons"
+      ],
+      "pageRefs": [603, 1390, 1450],
+      "bookLore": {
+        "rosterRole": "remembered_dead_or_late_roster_name",
+        "canonSummary": "Trotts is named in the dead-roster scene and in later memory lists, but the route table still needs exact fate reconciliation.",
+        "uncertainties": [
+          "Exact death/fate scene still needs MoI/BH cross-audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": [
+          "BH roster evidence",
+          "late memory reference after gate"
+        ],
+        "blockedUses": [
+          "trotts_auto_dead",
+          "trotts_ghost_without_gate",
+          "generic_barghast_mob"
+        ],
+        "uiPolicy": "Do not turn Trotts into an early ghost or generic Barghast casualty."
+      }
+    },
+    {
+      "rosterId": "aimless_dead_roster_name_bh",
+      "displayName": "Aimless",
+      "registryCharacterId": null,
+      "routeId": null,
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "dead_roster_name",
+        "canonSummary": "Aimless is named by Paran among the dead Bridgeburners in the BH scene.",
+        "uncertainties": ["Needs first-appearance and route audit before production use."]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["BH roster mention"],
+        "blockedUses": [
+          "generic_ghost_enemy",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Roster anchor only until registry exists."
+      }
+    },
+    {
+      "rosterId": "mulch_dead_roster_name_bh",
+      "displayName": "Mulch",
+      "registryCharacterId": null,
+      "routeId": null,
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "dead_roster_name",
+        "canonSummary": "Mulch is named by Paran among the dead Bridgeburners in the BH scene.",
+        "uncertainties": [
+          "Needs reconciliation with other Mulch/Lutes healer or cutter contexts before any role assignment."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["BH roster mention"],
+        "blockedUses": [
+          "generic_healer_ghost",
+          "generic_ghost_enemy",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Do not infer healer mechanics from this roster name."
+      }
+    },
+    {
+      "rosterId": "toes_dead_roster_name_bh",
+      "displayName": "Toes",
+      "registryCharacterId": null,
+      "routeId": null,
+      "routeStateRefs": ["dead_or_fallen_late"],
+      "safeVisibleFromBook": "bh",
+      "sourceStatus": "scene-audited",
+      "evidenceClaimIds": ["claim_bh_dead_bridgeburner_roster_paran_summons"],
+      "pageRefs": [603],
+      "bookLore": {
+        "rosterRole": "dead_roster_name",
+        "canonSummary": "Toes is named by Paran among the dead Bridgeburners in the BH scene.",
+        "uncertainties": ["Needs first-appearance, route and visual audit before production use."]
+      },
+      "gameAdaptation": {
+        "allowedUses": ["BH roster mention"],
+        "blockedUses": [
+          "generic_ghost_enemy",
+          "repeatable_summon",
+          "unregistered_playable_unit"
+        ],
+        "uiPolicy": "Roster anchor only until registry exists."
+      }
+    }
+  ],
+  "survivorProtections": [
+    {
+      "survivorId": "mallet_survivor_bh_kruul_bar_context",
+      "displayName": "Mallet",
+      "registryCharacterId": "mallet",
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127, 379, 661],
+      "bookLore": "BH context names Mallet among survivors or Darujhistan/K'rul's Bar living context rather than in the dead roster.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "all_dead_at_coral",
+          "mallet_ghost_portrait"
+        ],
+        "uiPolicy": "Keep Mallet survivor handling separate from dead Bridgeburner scenes until a later exact route proves otherwise."
+      }
+    },
+    {
+      "survivorId": "picker_survivor_bh_kruul_bar_context",
+      "displayName": "Picker",
+      "registryCharacterId": "picker",
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127, 379],
+      "bookLore": "BH survivor context names Picker among surviving/retired Bridgeburners in Darujhistan.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "picker_ghost_by_default",
+          "all_dead_at_coral"
+        ],
+        "uiPolicy": "Picker's survivor route must override any global dead-roster shortcut."
+      }
+    },
+    {
+      "survivorId": "antsy_survivor_bh_kruul_bar_context",
+      "displayName": "Antsy",
+      "registryCharacterId": "antsy",
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127, 379],
+      "bookLore": "BH survivor context names Antsy among surviving/retired Bridgeburners in Darujhistan.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "antsy_ghost_by_default",
+          "all_dead_at_coral"
+        ],
+        "uiPolicy": "Antsy's survivor route must override any global dead-roster shortcut."
+      }
+    },
+    {
+      "survivorId": "blend_survivor_bh_kruul_bar_context",
+      "displayName": "Blend",
+      "registryCharacterId": "blend",
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127, 379],
+      "bookLore": "BH survivor context names Blend among surviving/retired Bridgeburners in Darujhistan.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "blend_ghost_by_default",
+          "all_dead_at_coral"
+        ],
+        "uiPolicy": "Blend's survivor route must override any global dead-roster shortcut."
+      }
+    },
+    {
+      "survivorId": "spindle_survivor_bh_context",
+      "displayName": "Spindle",
+      "registryCharacterId": null,
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127],
+      "bookLore": "BH survivor context names Spindle among Bridgeburner survivors.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "generic_ghost_enemy"
+        ],
+        "uiPolicy": "Protect from global death logic even before registry promotion."
+      }
+    },
+    {
+      "survivorId": "bluepearl_survivor_bh_context",
+      "displayName": "Bluepearl",
+      "registryCharacterId": null,
+      "safeVisibleFromBook": "bh",
+      "pageRefs": [127],
+      "bookLore": "BH survivor context names Bluepearl among Bridgeburner survivors.",
+      "gameAdaptation": {
+        "protectedFrom": [
+          "all_bridgeburners_dead_flag",
+          "generic_ghost_enemy"
+        ],
+        "uiPolicy": "Protect from global death logic even before registry promotion."
+      }
+    }
+  ],
+  "misuseBlocks": [
+    {
+      "blockId": "no_gotm_dead_roster_leak",
+      "bookLore": "The BH dead roster is later-story knowledge.",
+      "gameAdaptation": "GotM mission text, portraits, skill names, debug labels and codex fallbacks must not reveal dead Bridgeburner roster content."
+    },
+    {
+      "blockId": "no_global_dead_bridgeburner_flag",
+      "bookLore": "BH preserves survivor and dead contexts side by side.",
+      "gameAdaptation": "No system may mark every Bridgeburner dead from this roster scene."
+    },
+    {
+      "blockId": "no_repeatable_ghost_summon",
+      "bookLore": "Paran's scene is specific and constrained, not a common spell template.",
+      "gameAdaptation": "Do not turn the roster into a player spell, random encounter table or reusable summon pool."
+    },
+    {
+      "blockId": "no_generic_ghost_enemy_skin",
+      "bookLore": "Dead Bridgeburners retain named military and personal identity.",
+      "gameAdaptation": "If represented, they need named-story presentation, not anonymous undead mobs."
+    }
+  ],
+  "auditBacklog": [
+    "Resolve Buckland/Bucklund spelling from exact source text and printed edition before registry promotion.",
+    "Promote Shank, Toes, Aimless, Runter, Mulch, Spindle and Bluepearl only after first-appearance and route audits.",
+    "Reconcile Detoran and Trotts MoI route/fate with the BH roster scene before final route state locks.",
+    "Add render-matrix tests once runtime character surfaces consume this scene seed."
+  ]
+}

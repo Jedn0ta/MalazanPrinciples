@@ -1,0 +1,591 @@
+{
+  "status": "search-candidates-not-canon",
+  "queries": [
+    "tennes",
+    "tennerock",
+    "hood's warren",
+    "hood's path"
+  ],
+  "normalization": "NFKC, apostrophes, soft hyphens, whitespace, case; includes cross-page matches",
+  "limitations": "Literal aliases only. Unnamed references, other spellings and OCR errors may be missed. Contexts are normalized excerpts, at most three per hit page; read source pages before accepting a claim.",
+  "books": [
+    {
+      "bookId": "gotm",
+      "pagesScanned": 687,
+      "matchedPages": 5,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+    },
+    {
+      "bookId": "dhg",
+      "pagesScanned": 881,
+      "matchedPages": 2,
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+    },
+    {
+      "bookId": "moi",
+      "pagesScanned": 1164,
+      "matchedPages": 14,
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+    },
+    {
+      "bookId": "hoc",
+      "pagesScanned": 989,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/hoc_pages.jsonl"
+    },
+    {
+      "bookId": "mt",
+      "pagesScanned": 1280,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/mt_pages.jsonl"
+    },
+    {
+      "bookId": "bh",
+      "pagesScanned": 1535,
+      "matchedPages": 2,
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+    },
+    {
+      "bookId": "rg",
+      "pagesScanned": 1732,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl"
+    },
+    {
+      "bookId": "tth",
+      "pagesScanned": 1502,
+      "matchedPages": 3,
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl"
+    },
+    {
+      "bookId": "dod",
+      "pagesScanned": 1597,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/dod_pages.jsonl"
+    },
+    {
+      "bookId": "tcg",
+      "pagesScanned": 1306,
+      "matchedPages": 2,
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl"
+    }
+  ],
+  "hits": [
+    {
+      "page": 328,
+      "endPage": 328,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "round it, magic swirling in a frenzy as if from a bottomless well. on the wind was a smell that left lorn slightly nauseous. 'do you recognize the warren, thol?' 'warrens, adjunct. tellann, thyr, denul, uriss, tennes, thelomen toblakai, starvald demelain...' 'starvald denielain, what in hood's name is that?' 'elder.' 'i thought there were but three elder warrens, and that's not one of them.' 'three? no, there were many, ad"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0328.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0328.txt"
+    },
+    {
+      "page": 457,
+      "endPage": 457,
+      "matchedQueries": [
+        "hood's path"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "'impossible!' the puppet snarled. now paran caught what hairlock had already heard: the howling of hounds. in the hut quick ben had watched the ambush, dumbfounded. what was paran doing? where was tattersail? 'hood's path,' he'd whispered angrily,'talk about losing track!' in any case, it had all happened too fast for him to prevent the loss of the one-eyed man accompanying the captain. his eyes flew open and he snatched the sc"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0457.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0457.txt"
+    },
+    {
+      "page": 559,
+      "endPage": 559,
+      "matchedQueries": [
+        "tennerock"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "have been skilled at such creations. murillio wondered at the significance of the names each year bore. the close association of the five tusks with moon's tears held prophecy, according to the seers. the boar tennerock's tusks were named hate, love, laughter, war and tears. which tusk would prove dominant in the year? the new year's name provided the answer. murillio shrugged. he viewed such astrology with a sceptical eye. h"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0559.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0559.txt"
+    },
+    {
+      "page": 656,
+      "endPage": 656,
+      "matchedQueries": [
+        "tennes",
+        "tennerock"
+      ],
+      "occurrences": 2,
+      "contexts": [
+        " 'such mundane exertions,' she said, sighing. at first, baruk resented her intrusion. he preferred to mourn alone. but as he watched her, the supple grace of her movements, his thoughts changed. her warren was tennes, ancient and bound to the cycles of seasons; and among the handful of deities she could call upon was tennerock, the boar of five tusks. derudan's greatest power\u2014the one she shared, in any case\u2014was the tusk na",
+        "lone. but as he watched her, the supple grace of her movements, his thoughts changed. her warren was tennes, ancient and bound to the cycles of seasons; and among the handful of deities she could call upon was tennerock, the boar of five tusks. derudan's greatest power\u2014the one she shared, in any case\u2014was the tusk named love. he chastised himself. slow had the realization come that she was bringing him a gift. derudan replaced"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0656.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0656.txt"
+    },
+    {
+      "page": 671,
+      "endPage": 671,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "irs within it, and now sat, smoking steadily, her dark eyes following the alchemist as he paced. baruk found himself reluctant to enter the protective circle. while they would be safe there, surrounded by high tennes sorcery, they would not be able to counter-attack, should vorcan arrive. more, some things could penetrate the defences of magic. otataral, that strange rust-like ore from the tanno hills of seven cities, imme"
+      ],
+      "bookId": "gotm",
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0671.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0671.txt"
+    },
+    {
+      "page": 377,
+      "endPage": 377,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "r gratitude. like them, the boy was laughing. reloe's veteran infantry broke before the onslaught and fell back to collide with the horde that had now checked its own advance. 'how can this be?' duiker asked. 'hood's warren - this is necromantic, not\u2014 'maybe they're not true undead,' list suggested. 'maybe the island's spirit simply uses them\u2014 the historian shook his head. 'not entirely. hear that laughter - that song - do you he"
+      ],
+      "bookId": "dhg",
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0377.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0377.txt"
+    },
+    {
+      "page": 740,
+      "endPage": 740,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "velled far, friend, and now stand face to face with hood. he takes the weary as readily as the defiant. offers the same welcoming grin. 'something in the air tonight, historian. can you feel it?' 'yes.' 'maybe hood's warren has drawn closer.' 'it has that feel, doesn't it?' they arrived at the fist's command tent, entered. the usual faces were arrayed before them. nil and nether, the last remaining warlocks; sulmar and chenned, b"
+      ],
+      "bookId": "dhg",
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0740.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0740.txt"
+    },
+    {
+      "page": 108,
+      "endPage": 108,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " seemed that way. has he ever truly unleashed the tiste and\u00fc? has he ever let loose anomander rake? has he ever shown his own true power? brood's an ascendant\u2014one forgets that, in careless times. his warren is tennes - the power of the land itself, the earth that is home to the eternal sleeping goddess, burn. caladan brood has the power - there in his arms and in that formidable hammer on his back - to shatter mountains. a"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0108.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0108.txt"
+    },
+    {
+      "page": 125,
+      "endPage": 125,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "'why does the goddess sleep, witch? does anyone know? do you?' 'you are a learned scoundrel\u2014' 'all i've read has been speculation. no-one knows. scholars don't have the answer, but this world's oldest witch of tennes just might. tell me, why does burn sleep?' 'some answers must be danced around. give me another question, child of raraku.' sighing, quick ben lowered his head, studied the ground for a moment, then said, 'it'"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0125.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0125.txt"
+    },
+    {
+      "page": 216,
+      "endPage": 216,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "o the tabletop before facing the warlord. 'barring the one thing you must not do, can you do nothing else?' brood shook his head. 'old choices, friend - only the one possibility remains, as it always has. i am tennes - the goddess's own warren - and what assails her assails me as well. aye, i could shatter the one who has so infected her\u2014' 'the crippled god,' rake murmured, going perfectly still. 'he has spent an eternity "
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0216.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0216.txt"
+    },
+    {
+      "page": 217,
+      "endPage": 217,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " to occupy this rare opportunity to speak in private.' rake's broad mouth found a thin smile. 'true enough.' he glanced over to the tent's entrance. 'out there...' he faced brood again, 'given the infection of tennes, was your challenge a bluff?' the warlord bared his filed teeth. 'somewhat, but not entirely. the question is not my ability to unleash power, it is the nature of that power. wrought through with poison, rife "
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0217.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0217.txt"
+    },
+    {
+      "page": 320,
+      "endPage": 320,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "the herald's laugh was contemptuous. 'as i most vehemently told hood, you humans are a truly pathetic lot. a contract? scratchings on vellum? my lord's offer is not a thing to be negotiated.' 'and in accepting hood's warren,' brukhalian said quietly,'the face of our patron changes, yes? fener's... inaccessibility... has made him a liability. and so hood acts quickly, eager to strip the boar of summer's mortal servants, preferably"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0320.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0320.txt"
+    },
+    {
+      "page": 337,
+      "endPage": 337,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "erattack, his sword ablaze with the blessing of some unknown ascendant; etra, a mistress of the rashan warren; birith'erah, mage of the sere warren who could pull storms down from the sky; gellid, witch of the tennes warren... and now but one remained, ever ahead, elusive, his presence revealed only by the light footprints he left behind. the hunters were embraced in silence, now. raraku's silence. tempered, honed, anneale"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+    },
+    {
+      "page": 354,
+      "endPage": 354,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " a cooled, strangely lifeless wake. well, perhaps no surprise - i'm striding the edge of hood's own realm now, after all. none the less... unease pattered within him like sleet. he pushed his nervousness down. hood's warren was resisting the poison better than many others quick ben had attempted. the ground beneath him was clay, damp and clammy, the cold reaching through the wizard's moccasins. faint, colourless light bled down f"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0354.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0354.txt"
+    },
+    {
+      "page": 447,
+      "endPage": 447,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " barghast spirits are thick here, and getting thicker. they're resisting the infection. i'll be all right, corporal.' 'if you say so, only you're looking pretty rough to me.' and ain't that an understatement. 'hood's warren is never a fun place.' that's bad news, mage. what have we all got to look forward to, then?' quick ben said nothing. picker scowled. 'that bad, huh? well; that's just great. wait till antsy hears.' the wizard"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0447.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0447.txt"
+    },
+    {
+      "page": 732,
+      "endPage": 732,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " 'well?' the sirinth slithered sideways, stretched its neck. sorcery glowed from the collar and chain, the iron crowded with carved glyphs. til need to take a closer look,' quick ben told the demon. 'know that hood's warren remains with us\u2014' 'not well enough!' talamandas hissed. 'those undead guards have seen us!' 'we've a few moments yet,' quick ben replied. 'if you shut up, that is. sirinth, if you attack me when i come close, "
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0732.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0732.txt"
+    },
+    {
+      "page": 747,
+      "endPage": 747,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        ". perhaps, at some point in the future, i shall find need to retaliate upon whomever is responsible. my companion, korbal broach, has communicated to me his own growing concern - he works more directly through hood's warren, and thus has felt the greater brunt.' quick ben glanced over at the crow on the mantelpiece. 'indeed. well,' he added, returning his gaze to bauchelain, 'as to that, i can tell you precisely who is responsibl"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0747.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0747.txt"
+    },
+    {
+      "page": 1160,
+      "endPage": 1160,
+      "matchedQueries": [
+        "tennerock"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "t self-contained neighbourhoods and people in capustan daru quarter: old town at centre of capustan the thrall: old daru keep now home to the mask council fo\u00fcrteen ascenbants of capustan's mask council: fener,'tennerock trake,'treach d'rek hood burn togg beru mowri oponn soliel and poliel queen of dreams fanderay dessembrae shadowthrone peoples anb places the rhivi: pastoral nomadic society in central plains of genabackis the"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1160.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1160.txt"
+    },
+    {
+      "page": 1161,
+      "endPage": 1161,
+      "matchedQueries": [
+        "hood's path"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " to south of darujhistan jhagra til: t'lan imass name for now-extinct inland sea u?e worlb of sorcer? o]e warrens (tt?e patfjs - tuose warreus accessible to denul: the path of healing d'riss: the path of stone hood's path: the path of death meanas: the path of shadow and illusion ruse: the path of the sea rasham: the path of darkness sere: the path of the sky r=nnes: the path of the land : the path of light :a[d galain: the tis"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1161.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1161.txt"
+    },
+    {
+      "page": 1163,
+      "endPage": 1163,
+      "matchedQueries": [
+        "tennerock"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "cotillion,'the rope (the assassin of high house shadow) dessembrae, lord of tragedy d'rek, the worm of autumn (sometimes the queen of disease, see poliel) fanderay, she-wolf of winter fener, the boar (see also tennerock) gedderone, lady of spring and rebirth great ravens, ravens sustained by magic hood (king of high house death) jhess, queen of weaving kallor, the high king k'rul, elder god mael, elder god mowri, lady of begg"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1163.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1163.txt"
+    },
+    {
+      "page": 1164,
+      "endPage": 1164,
+      "matchedQueries": [
+        "tennerock"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        " osserc, lord of the sky poliel, mistress of pestilence queen of dreams (queen of high house life) shadowthrone,'ammanas (king of high house shadow) shedenul,'soliel, lady of health soliel, mistress of healing tennerock,'fener, the boar of five tusks the crippled god, king of chains the hounds (of high house shadow) togg (see fanderay), the wolf of winter trake,'treach, the tiger of summer and battle son of darkness,'moon's l"
+      ],
+      "bookId": "moi",
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1164.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1164.txt"
+    },
+    {
+      "page": 825,
+      "endPage": 825,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        ". the sergeant's eyes widened. 'who in hood's name is that supposed to be?' 'well, the hand of death, sort of, or so i wanted it to be. you know, where it's going. but it's not co-operating.' 'you drawing from hood's warren?' 'a little...' well, there's more to this lad than i'd first thought. 'never mind hood. he may hover, but won't stride forward until after the fact, and even then, he's an indiscriminate bastard. for that fig"
+      ],
+      "bookId": "hoc",
+      "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0825.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0825.txt"
+    },
+    {
+      "page": 1026,
+      "endPage": 1026,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "n a warren. besides, kurald emurlahn is shattered. in pieces. the tiste edur can access but one fragment and that's all.' 'all right. mockra and meanas and thyr. there are others?' 'plenty, lass. rashan, ruse, tennes, hood\u2014' 'hood. you use that word when you curse, don't you?' 'aye, it's the warren of death. it's the name of the god himself. but that's the other thing about warrens. they can be realms, entire worlds, ^tep "
+      ],
+      "bookId": "mt",
+      "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1026.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1026.txt"
+    },
+    {
+      "page": 22,
+      "endPage": 22,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ce. it is this and nothing more and nothing less. there shall come a time, perhaps not too far off, when death discovers its own visage, in a multitude of facets, and something new will be born. in the name of hood's warren, i invoke the ritual of release.' death. it had been stolen from him by the master of the dark hounds. it was, perhaps, something to be longed for. but not yet. the ninth priest began with a soft, lilting laug"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0022.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0022.txt"
+    },
+    {
+      "page": 811,
+      "endPage": 811,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ard skeletons. chasing down my scouts. he wondered to whom they belonged. reasonable to assume they were death-aspected, which possibly made them servants of hood. he knew of no mages among the squads who used hood's warren \u2013 then again those who did rarely advertised the fact. maybe that healer, deadsmell, but why would he want familiars now? he sure didn't have them down in the tunnels. besides, you'd need to be a powerful mage"
+      ],
+      "bookId": "bh",
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0811.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0811.txt"
+    },
+    {
+      "page": 12,
+      "endPage": 12,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "ock), a castellan humble measure, a mysterious presence in darujhistan's criminal underworld chillbais, a demon baruk, a member of the t'orrud cabal vorcan, mistress of the assassins' guild derudan, a witch of tennes seba krafar, master of the assassins' guild apsal'ara, lady of thieves, one of the slain within dragnipur kadaspala, one of the slain within dragnipur k'rul, an elder god draconus, one of the slain within drag"
+      ],
+      "bookId": "tth",
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0012.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0012.txt"
+    },
+    {
+      "page": 821,
+      "endPage": 821,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        ",' master quell muttered. 'fine, i'm not arguing with a dead man. gruntle, draw your weapons. we're going now.' 'my weapons?' 'just in case. and now, no more damned talking back!' quell fashioned a portal into hood's warren that was but a thin, elongated slice, like a parting of curtains, from which cool lifeless breath gusted out, sweeping the sand into the air. eyes stinging, gruntle glanced back just before following the mage "
+      ],
+      "bookId": "tth",
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0821.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0821.txt"
+    },
+    {
+      "page": 1483,
+      "endPage": 1483,
+      "matchedQueries": [
+        "tennes"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "dding their wretched cries. and already, from the hills beyond two-ox gate, clouds of dust rose into the morning sky. caladan brood did not need to hew each stone, or drive spade into stony soil. the warren of tennes had been awakened, and the flesh of bum was given new shape and new purpose. in this chosen place, a hill was being transformed. and by the time brood led the ox up to the barrow's passage entrance, and took t"
+      ],
+      "bookId": "tth",
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1483.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1483.txt"
+    },
+    {
+      "page": 163,
+      "endPage": 163,
+      "matchedQueries": [
+        "hood's warren"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "nhappy. 'i know.' 'next time you do some healing,' said widdershins, 'let me do some sniffing.' 'you'll heave again.' 'so what?' 'what are you thinking, widder?' balm asked. 'i'm thinking deadsmell's not using hood's warren any more. i'm thinking it must be omtose phellack.' 'it's occurred to me,' deadsmell said in a mumble. 'one way to test it for sure,' balm said. widdershins swore. 'aye. we don't know the details, but the rumo"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0163.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0163.txt"
+    },
+    {
+      "page": 229,
+      "endPage": 229,
+      "matchedQueries": [
+        "hood's path"
+      ],
+      "occurrences": 1,
+      "contexts": [
+        "your yearning for a peace you will never find. 'you are my child. you killed him before he left you. you crushed his brain to pulp. the rest was just for show. he was still inside you, a dead boy, and this was hood's path to your soul, and the lord of death's touch steals life. you killed the boy, but the boy killed you, too, sinn. what do you feel deep in you? give it any shape you want, any name, it doesn't matter. what matte"
+      ],
+      "bookId": "tcg",
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0229.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0229.txt"
+    }
+  ],
+  "matchedPages": 30,
+  "shownPages": 30,
+  "omittedPages": 0,
+  "elapsedSeconds": 1.637
+}

@@ -1,0 +1,186 @@
+{
+  "schemaId": "malazan_dragnipur_soul_chain_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused Dragnipur model separating first-read soul threat, sword-warren chain route, bearer/scenario pressure and late DOD shattering/freedom consequences.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/non_normal_death_entity_state_model_seed.json",
+      "work/malazan_design/death_afterlife_state_model_seed.json",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md",
+      "work/malazan_design/character_state_registry_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_dragnipur_soul_chain_warren_gotm_dod",
+      "claim_dragnipur_shattered_draconus_freed_dod",
+      "claim_anomander_rake_son_darkness_dragnipur_moon_spawn_gotm",
+      "claim_hood_realm_closed_dead_march_tth_dod"
+    ],
+    "nonNormalFamilyId": "dragnipur_soul_chain",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "dragnipur_is_not_ordinary_weapon",
+      "bookLore": "Dragnipur is a sword with a warren/soul-chain consequence, wheels, chains and swallowed souls.",
+      "gameAdaptation": "Treat Dragnipur as scenario-scale soul route pressure, not weapon DPS."
+    },
+    {
+      "ruleId": "dragnipur_is_not_hood_gate",
+      "bookLore": "Being taken by Dragnipur is distinct from ordinary Hood's Gate death.",
+      "gameAdaptation": "Route victims to Dragnipur-specific states rather than ordinary dead, loot or resurrection flows."
+    },
+    {
+      "ruleId": "bearer_context_matters",
+      "bookLore": "Dragnipur is inseparable from Anomander Rake's scenario-scale presence in GotM and later Rake/Hood/Draconus consequences.",
+      "gameAdaptation": "Do not give Dragnipur to ordinary units, shops or random loot tables."
+    },
+    {
+      "ruleId": "late_shattering_is_spoiler_locked",
+      "bookLore": "Dragnipur's shattering and Draconus walking free are late DOD spoiler facts.",
+      "gameAdaptation": "Hide shattered/freed state before DOD."
+    }
+  ],
+  "dragnipurLayers": [
+    {
+      "layerId": "gotm_visible_soul_threat",
+      "displayName": "GotM Visible Soul Threat",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_anomander_rake_son_darkness_dragnipur_moon_spawn_gotm",
+        "claim_dragnipur_soul_chain_warren_gotm_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "GotM establishes Dragnipur as Rake's ancient, terrifying sword whose presence and consequence exceed normal sword violence.",
+        "visibleFacts": ["Rake bears Dragnipur", "the sword inspires recoil/fear", "the sword's consequence is supernatural"],
+        "hiddenFacts": ["late shattering", "Draconus walks free", "full Rake/Hood sequence"],
+        "doNotContradict": ["Do not show DOD consequences in GotM UI.", "Do not make it a balanced player weapon."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["codex_first_read", "scenario_pressure", "Rake_threat_tooltip"],
+        "blockedSurface": ["loot_stats", "equip_button", "early_Draconus_hint"],
+        "uiPolicy": "Use restrained soul-threat language, not item stat language."
+      }
+    },
+    {
+      "layerId": "sword_warren_chain_route",
+      "displayName": "Sword-Warren Chain Route",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": ["claim_dragnipur_soul_chain_warren_gotm_dod"],
+      "bookLore": {
+        "canonSummary": "Inside Dragnipur is a sword-warren consequence involving chains and souls rather than ordinary death passage.",
+        "visibleFacts": ["warren within the sword", "being taken by the sword implies chained consequence"],
+        "hiddenFacts": ["full internal population/history", "late realm-scale outcome"],
+        "doNotContradict": ["Do not route through Hood's Gate.", "Do not label as generic soul trap."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["special_kill_route", "scenario_fail_state", "late_codex_layer"],
+        "blockedSurface": ["ordinary_death_marker", "revive_spell_target", "necromancer_control_target"],
+        "uiPolicy": "Use a unique Dragnipur route label when story gates permit."
+      }
+    },
+    {
+      "layerId": "late_shattered_sword_state",
+      "displayName": "Late Shattered Sword State",
+      "sourceStatus": "corpus-sampled",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_dragnipur_shattered_draconus_freed_dod",
+        "claim_hood_realm_closed_dead_march_tth_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "DOD supports the late state that Dragnipur is shattered, Rake is dead, and Draconus walks free.",
+        "visibleFacts": ["Dragnipur shattered", "Draconus no longer chained", "Rake/Hood/Dragnipur consequences are late-book linked"],
+        "hiddenFacts": ["exact TTH battle sequence remains scene-audit work", "full Draconus consequences beyond DOD sample"],
+        "doNotContradict": ["Do not reveal before DOD.", "Do not simplify as broken item durability."]
+      },
+      "gameAdaptation": {
+        "allowedSurface": ["late_codex_unlock", "late_story_state", "world_state_change"],
+        "blockedSurface": ["item_broke_tooltip", "early_Rake_sheet", "ordinary_weapon_durability"],
+        "uiPolicy": "Show only as late metaphysical consequence, not item breakage."
+      }
+    }
+  ],
+  "dragnipurRouteStates": [
+    {
+      "routeStateId": "not_taken_by_dragnipur",
+      "bookLore": "Ordinary combatants not touched by Dragnipur remain outside this special route.",
+      "gameAdaptation": {
+        "allowedTransitions": ["ordinary_death_routes", "injury_routes"],
+        "blockedTransitions": ["dragnipur_chain_without_Rake_or_story_gate"]
+      }
+    },
+    {
+      "routeStateId": "threatened_by_dragnipur",
+      "bookLore": "Facing Rake/Dragnipur creates supernatural threat before any kill occurs.",
+      "gameAdaptation": {
+        "allowedTransitions": ["morale_break", "scenario_abort", "special_boss_pressure"],
+        "blockedTransitions": ["standard_weapon_duel_balance"]
+      }
+    },
+    {
+      "routeStateId": "taken_into_sword_warren",
+      "bookLore": "A Dragnipur-taken soul follows the sword-warren/chain consequence rather than Hood's Gate.",
+      "gameAdaptation": {
+        "allowedTransitions": ["story_locked_soul_chain", "late_codex_unlock"],
+        "blockedTransitions": ["Denul_revive", "generic_resurrection", "loot_corpse_state"]
+      }
+    },
+    {
+      "routeStateId": "late_shattered_release_context",
+      "bookLore": "Late Dragnipur shattering changes the chain context and frees Draconus.",
+      "gameAdaptation": {
+        "allowedTransitions": ["dod_world_state_change", "late_story_unlock"],
+        "blockedTransitions": ["pre_dod_visible_state", "ordinary_item_break"]
+      }
+    }
+  ],
+  "bearerRules": [
+    {
+      "bearerRuleId": "rake_only_first_lock",
+      "bookLore": "GotM presentation ties Dragnipur to Anomander Rake's identity and threat.",
+      "gameAdaptation": "Only Rake-linked or story-specific surfaces may show active Dragnipur use in early data."
+    },
+    {
+      "bearerRuleId": "no_player_equipment",
+      "bookLore": "Dragnipur is not ordinary gear.",
+      "gameAdaptation": "Block inventory equip, damage tooltip, shop listing, crafting, upgrade and loot interactions."
+    },
+    {
+      "bearerRuleId": "late_sequence_requires_gate",
+      "bookLore": "Rake/Hood/Dragnipur/Draconus consequences are late-book facts.",
+      "gameAdaptation": "Require DOD/TTH gate before exposing shattered sword or Draconus freedom."
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_non_normal_family",
+      "requiresFamilyId": "dragnipur_soul_chain",
+      "bookLore": "Dragnipur belongs to the special non-normal death/entity state model.",
+      "gameAdaptation": "All Dragnipur death-route UI must use the Dragnipur family, not ordinary death."
+    },
+    {
+      "ruleId": "connect_to_death_afterlife",
+      "excludedDeathAxisId": "ordinary_hood_gate_death",
+      "bookLore": "Dragnipur is not Hood's Gate.",
+      "gameAdaptation": "Block ordinary death and resurrection handlers for Dragnipur-taken victims."
+    },
+    {
+      "ruleId": "connect_to_spoiler_spine",
+      "requiresVisibleFromBook": "dod",
+      "bookLore": "Shattered Dragnipur and Draconus walking free are late-book facts.",
+      "gameAdaptation": "Hide late layer until DOD read-through."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit the full TTH Dragnipur internal battle before final route mechanics.",
+    "Add Dragnipur-specific codex entry and render matrix only when late-book codex layers are productionized.",
+    "Add visual lock: no generic skull, ghost, chain-icon reskin or ordinary sword icon.",
+    "Audit Draconus state separately after DOD/TCG evidence pass.",
+    "Audit Rake's final sequence and Hood kill with exact TTH page anchors."
+  ]
+}

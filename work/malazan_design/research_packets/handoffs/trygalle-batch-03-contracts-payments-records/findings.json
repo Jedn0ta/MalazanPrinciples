@@ -1,0 +1,236 @@
+{
+  "topic": "Contracts, payments, debts, records, seals and social-commercial practices",
+  "status": "pending-parent-review",
+  "searchedBooks": [
+    "gotm",
+    "dhg",
+    "moi",
+    "hoc",
+    "mt",
+    "bh",
+    "rg",
+    "tth",
+    "dod",
+    "tcg"
+  ],
+  "method": {
+    "corpus": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\malazan_corpus",
+    "sourcePagesRoot": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages",
+    "searchTool": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\tools\\search_malazan_corpus.py",
+    "queries": [
+      "contract contracts payment payments debt debts account accounts ledger seal seals token tokens writ charter receipt guild merchant merchants coin coins purse mark stamped signed",
+      "sealed scroll writing tablet taxation imported goods local taxes trade agreements merchant estates",
+      "Indebted debt debtor creditor contract contracts petition guild in MT/RG/DoD",
+      "Assassins' Guild contract list defaulters debt payment haggled in GotM/TTH"
+    ],
+    "limitations": [
+      "This batch prioritizes concrete social practice or material/legal objects over abstract moral debt.",
+      "Trygalle logistics and Deck/Tiles material already handled in earlier batches are excluded unless new material-contract evidence appears.",
+      "Page numbers are extracted PDF page numbers, not printed page numbers."
+    ]
+  },
+  "findings": [
+    {
+      "id": "contracts-01-dhg-sealed-scroll-high-fist-command",
+      "claim": "DHG shows formal military/government command transmitted as a sealed scroll produced by Mallick Rel and set on the tabletop as the High Fist's command.",
+      "bookId": "dhg",
+      "pdfPage": 55,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0055.txt",
+      "paraphrase": "Rel presents orders for Coltaine to prepare the Seventh for an overland march to Aren by taking a sealed scroll from his robes and putting it before the council.",
+      "physicalSocialDetails": [
+        "The order is embodied in a sealed scroll.",
+        "The scroll is produced from robes and placed on a tabletop.",
+        "The social force of the object is contested: Coltaine and Bult dispute whether Rel can command them."
+      ],
+      "observerSpeaker": "Mallick Rel presents the scroll; Coltaine, Bult and Duiker witness and dispute its authority.",
+      "evidenceKind": "direct observation plus official speech",
+      "uncertainty": "The page does not describe the seal's material, mark, colour or whether anyone breaks it open in the scene.",
+      "unresolvedQuestions": [
+        "Is the seal Pormqual's personal seal, an imperial office seal, or another administrative mark?",
+        "Does a sealed scroll require messenger legitimacy, or can authority be rejected if the messenger lacks office?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "contracts-02-dhg-merchant-managed-tax-edicts",
+      "claim": "DHG frames Pormqual's Seven Cities occupation as administratively shaped by wealthy merchants who manipulate import duty and local production/export taxes, including exemptions tied to their own exports.",
+      "bookId": "dhg",
+      "pdfPage": 56,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0056.txt",
+      "paraphrase": "Duiker tells Coltaine that Pormqual does not govern directly; edicts are issued by Rel and wealthy nobleborn merchants behind the curtain, who cut duties on imports and raise local production/export taxes while exempting their own export interests.",
+      "physicalSocialDetails": [
+        "The practice is expressed through edicts rather than a visible object in this excerpt.",
+        "Imported goods, production and exports are named as taxed categories.",
+        "Merchant influence is embedded in imperial occupation governance."
+      ],
+      "observerSpeaker": "Duiker reports his assessment to Coltaine and Bult.",
+      "evidenceKind": "informed character report",
+      "uncertainty": "Duiker's account is informed but still a character report; the excerpt does not show an edict document or tax ledger.",
+      "unresolvedQuestions": [
+        "What do the edicts look like physically and who records them?",
+        "Which merchant houses or export categories receive exemptions?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "contracts-03-mt-indebted-crews-death-clears-debt",
+      "claim": "MT provides a concrete Letherii debt practice: ships can be crewed by Indebted under a provision that their debts are cleared if they die, sacrificing lives for children and grandchildren.",
+      "bookId": "mt",
+      "pdfPage": 183,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_5_midnight_tides\\p0183.txt",
+      "paraphrase": "Seren Pedac suspects the seal hunt is a political investment: ships crewed by the Indebted can absorb loss because death clears debts for descendants.",
+      "physicalSocialDetails": [
+        "The practice ties ship crews to debt obligations.",
+        "Debt clearance is triggered by death, not ordinary repayment in this passage.",
+        "The expected beneficiaries are children and grandchildren."
+      ],
+      "observerSpeaker": "Seren Pedac's analysis and suspicion.",
+      "evidenceKind": "character inference grounded in social knowledge",
+      "uncertainty": "Seren explicitly says she cannot be certain; the finding should remain candidate evidence for the practice, not a universal law.",
+      "unresolvedQuestions": [
+        "What document records the death-clears-debt provision?",
+        "Does it apply to all Indebted ship crews or only this scheme?",
+        "Who certifies death and debt clearance?"
+      ],
+      "safeFromBook": "mt"
+    },
+    {
+      "id": "contracts-04-mt-docks-fines-payment-tiles-drownings",
+      "claim": "MT describes a Letheras criminal fine system where convicted people carry sacks of docks across a canal, fines vary by offence, payment can expunge a record, and public betting uses payment tiles.",
+      "bookId": "mt",
+      "pdfPage": 184,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_5_midnight_tides\\p0184.txt",
+      "paraphrase": "A criminal can win freedom by swimming with a sack of docks; crimes have set dock amounts, women are assigned half-weights, payment expunges records, and bookmakers circulate payment tiles while collecting wagers.",
+      "physicalSocialDetails": [
+        "Docks are physical coin/weight objects carried in a sack.",
+        "Maximum fine named: five hundred docks for theft, kidnapping, failure to pay debt, property damage and murder.",
+        "Bookmakers hand out payment tiles and collect wagers.",
+        "Ropes are tied to criminals to retrieve coin after drowning."
+      ],
+      "observerSpeaker": "Narrative exposition around Brys Beddict approaching Gerun Eberict at the Drownings.",
+      "evidenceKind": "narrative exposition and direct scene observation",
+      "uncertainty": "The text does not describe the visual design of docks or payment tiles beyond their use and portability.",
+      "unresolvedQuestions": [
+        "What are payment tiles made of and do they function as receipts, betting markers or redeemable tokens?",
+        "Who maintains the criminal record that payment expunges?",
+        "How are half-weights for women implemented materially?"
+      ],
+      "safeFromBook": "mt"
+    },
+    {
+      "id": "contracts-05-rg-liberty-consign-factor-indebted-estates",
+      "claim": "RG identifies the Liberty Consign as a merchant-guild-like organization tied to Letur Anict, the Factor of Drene, with power over wealth acquisition, estates and hundreds of Indebted as slaves.",
+      "bookId": "rg",
+      "pdfPage": 60,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0060.txt",
+      "paraphrase": "Brohl Handar reflects that formal command is hollow while real power lies with Letur Anict, highly ranked in the Liberty Consign, which he understands as a guild of merchants; later dialogue notes kinship-claiming Hiroth in Drene holding estates and hundreds of Indebted as slaves.",
+      "physicalSocialDetails": [
+        "Liberty Consign is described as some kind of merchants' guild.",
+        "Letur Anict is Factor of Drene and highly ranked in it.",
+        "Claims of imperial kinship are used to commandeer fine estates and land.",
+        "Indebted are held as slaves in the hundreds."
+      ],
+      "observerSpeaker": "Brohl Handar's internal perspective and Atri-Preda's explanation.",
+      "evidenceKind": "character observation plus character explanation",
+      "uncertainty": "Brohl admits he does not know precisely what the Liberty Consign liberates; the guild label is his learned/partial understanding.",
+      "unresolvedQuestions": [
+        "What membership documents, seals or ledgers identify Liberty Consign rank?",
+        "How are Indebted transferred into estate labor legally?",
+        "What distinguishes Factor authority from Consign authority?"
+      ],
+      "safeFromBook": "rg",
+      "supportingSources": [
+        {
+          "bookId": "rg",
+          "pdfPage": 62,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0062.txt",
+          "evidenceSummary": "Atri-Preda says Hiroth in Drene claim kinship with the Emperor, commandeer estates and land, and have hundreds of Indebted as slaves."
+        }
+      ]
+    },
+    {
+      "id": "contracts-06-rg-tithe-seal-smuggling-no-acknowledgement",
+      "claim": "RG gives a concrete administrative-material marker in Drene trade: the Factor holds a tithe seal, yet shipments of low-grade weapons and armour cross the Bluerose Mountains without formal acknowledgement or taxation.",
+      "bookId": "rg",
+      "pdfPage": 287,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_7_reaper_s_gale\\p0287.txt",
+      "paraphrase": "Brohl discusses suspected smuggling: over four hundred broad-bed wagonloads of low-grade weapons and armour have crossed the mountains; the Factor has the tithe seal, but the goods receive no formal acknowledgement or taxation.",
+      "physicalSocialDetails": [
+        "A tithe seal is tied to the Factor's fiscal authority.",
+        "Over four hundred broad-bed wagonloads are named.",
+        "The goods are low-grade weapons and armour exchanged for land or ending land disputes.",
+        "Lack of formal acknowledgement/taxation is the suspicious administrative gap."
+      ],
+      "observerSpeaker": "Brohl Handar speaking to Atri-Preda.",
+      "evidenceKind": "character report and official suspicion",
+      "uncertainty": "The page does not physically describe the tithe seal or show it being used; Brohl's inference about other supplies remains an assumption.",
+      "unresolvedQuestions": [
+        "What does the tithe seal look like and where is it kept?",
+        "Who should formally acknowledge taxed shipments?",
+        "Are wagonloads recorded anywhere despite being untaxed?"
+      ],
+      "safeFromBook": "rg"
+    },
+    {
+      "id": "contracts-07-tth-defaulters-list-recompense-collection",
+      "claim": "TTH shows a Darujhistan debt-collection practice built around a list of defaulters: those demanding recompense assemble a list, pay collectors as names are removed, and collectors may take percentage cuts.",
+      "bookId": "tth",
+      "pdfPage": 57,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0057.txt",
+      "paraphrase": "Kruppe explains to Leff and Scorch that defaulters are put on a list by people seeking recompense; collectors are paid when names diminish, and Kruppe offers help for a percentage because Leff and Scorch owe him too.",
+      "physicalSocialDetails": [
+        "The list is treated as a concrete object/social instrument, though not physically described on the page.",
+        "Two councils each are owed to Kruppe as gambling/payment debt.",
+        "Deadline for payment is extended one week.",
+        "Kruppe proposes a thirty-three percent cut for helping with the list."
+      ],
+      "observerSpeaker": "Kruppe explains; Leff and Scorch respond as debt collectors under pressure.",
+      "evidenceKind": "character explanation and negotiation",
+      "uncertainty": "Kruppe's speech is ornate and self-serving; it confirms the social practice but may exaggerate its logic.",
+      "unresolvedQuestions": [
+        "Who writes and holds the list?",
+        "Are names crossed out, erased or otherwise marked when collected?",
+        "Is the thirty-three percent a joke, negotiation anchor or accepted norm?"
+      ],
+      "safeFromBook": "tth",
+      "supportingSources": [
+        {
+          "bookId": "tth",
+          "pdfPage": 58,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_08_toll_the_hounds\\p0058.txt",
+          "evidenceSummary": "Kruppe offers assistance with the list for a 'minuscule' thirty-three percent and claims he can find anyone in Darujhistan."
+        }
+      ]
+    },
+    {
+      "id": "contracts-08-dod-shurq-written-unofficial-contract",
+      "claim": "DoD gives a late Lether/Bolkando example of someone insisting that a politically unofficial mission still be paid well and put in writing as a contract from queen or princess.",
+      "bookId": "dod",
+      "pdfPage": 525,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_9_dust_of_dreams\\p0525.txt",
+      "paraphrase": "Shurq refuses to accept royal pleasure as compensation; she demands high payment, agreement on a contract, and written form from Janath or Felash, despite the job needing to remain unofficial.",
+      "physicalSocialDetails": [
+        "A written contract is demanded as protection for unofficial work.",
+        "Payment is explicitly required before cooperation.",
+        "Felash agrees to have the contract written up.",
+        "The scene contrasts royal command/pleasure with negotiated written obligation."
+      ],
+      "observerSpeaker": "Shurq Elalle demands terms; Janath objects; Princess Felash agrees.",
+      "evidenceKind": "spoken negotiation with promised written record",
+      "uncertainty": "The page does not show the completed written contract, its language, seals or signatures.",
+      "unresolvedQuestions": [
+        "Who drafts the contract and in what format?",
+        "Does an unofficial royal contract carry seal, signature or witness?",
+        "What payment amount is ultimately agreed?"
+      ],
+      "safeFromBook": "dod"
+    }
+  ],
+  "openQuestions": [
+    "GotM p0012 gives an early imperial survivor/family compensation clue: ten coin per dead husband/son per year, used by Rigga to buy candles. It was left out to keep batch breadth under eight findings.",
+    "GotM/TTH Assassins' Guild contracts have rich contract evidence but overlap with existing assassin tradecraft work; a dedicated Guild-contract scene table would be useful.",
+    "MT p0198-p0199 has guild warnings by delivered missives and company registration tension; not included because the page lacks the physical missive details.",
+    "MT p0206/p0218 establishes indefinite contract vs retainer language for Shurq; DoD p0525 was selected instead because it demands writing explicitly.",
+    "DoD p0307 mentions writs of passage for the Malazan march into the wastelands; not fully audited in this batch."
+  ]
+}

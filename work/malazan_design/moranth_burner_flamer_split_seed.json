@@ -1,0 +1,150 @@
+{
+  "schemaId": "malazan_moranth_burner_flamer_split_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused audit model for keeping Moranth Burner and Flamer distinct without inventing unsupported canon differences.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/moranth_munition_scene_table_seed.json",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/moranth_munitions_canon_bible.md",
+      "work/malazan_design/item_registry_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "rule": "This file records a conservative split hypothesis. It may guide prototype UX, but final canon locks require scene-audited review."
+  },
+  "bookLore": {
+    "sharedFamily": {
+      "canonSummary": "Burner and Flamer both belong to the incendiary Moranth munition family. Both must remain material ordnance, not Warren spells.",
+      "doNotContradict": [
+        "Do not merge the names in canon-facing text.",
+        "Do not treat either subtype as a Warren spell.",
+        "Do not ignore friendly fire, handling risk or environmental fire."
+      ],
+      "evidenceSceneIds": [
+        "gotm_page_360_darujhistan_mine_plan",
+        "dhg_page_119_flamer_incendiary_pack",
+        "dhg_page_526_sharpers_burners_flamers_mass_use",
+        "bh_page_431_sacks_sharpers_smokers_burners"
+      ]
+    },
+    "burner": {
+      "subtypeId": "burner",
+      "canonSummary": "Burner is best treated, for now, as the lingering/area-fire side of Moranth incendiaries: stocked in crates or sapper kits, thrown with other munitions and associated with spreading fire.",
+      "evidenceSceneIds": [
+        "dhg_page_393_post_cusser_stock_sharpers_burners",
+        "dhg_page_526_sharpers_burners_flamers_mass_use",
+        "bh_page_431_sacks_sharpers_smokers_burners",
+        "bh_page_435_burners_spreading_fire",
+        "bh_page_1359_modular_cradle"
+      ],
+      "supportedTraits": [
+        "counted field stock",
+        "sapper-kit payload",
+        "lingering or spreading fire candidate",
+        "modular payload candidate in later launcher context"
+      ],
+      "unknowns": [
+        "Exact object form.",
+        "Exact duration and spread behavior.",
+        "Whether all burner uses imply lingering area fire."
+      ]
+    },
+    "flamer": {
+      "subtypeId": "flamer",
+      "canonSummary": "Flamer is best treated, for now, as the burst/incendiary-wash side of Moranth incendiaries: named in GotM mines, carried by Fiddler, associated with whooshing flame and sealed flamer dust.",
+      "evidenceSceneIds": [
+        "gotm_page_360_darujhistan_mine_plan",
+        "dhg_page_119_flamer_incendiary_pack",
+        "dhg_page_455_flamer_whoosh",
+        "dhg_page_526_sharpers_burners_flamers_mass_use",
+        "dhg_page_762_supply_cache_counts",
+        "bh_page_192_sealed_flamer_dust"
+      ],
+      "supportedTraits": [
+        "GotM mine payload",
+        "field incendiary carried by Fiddler",
+        "distinctive whoosh/flame-burst identity",
+        "sealed dust/material handling clue"
+      ],
+      "unknowns": [
+        "Exact object form.",
+        "Whether flamer dust and flamer payload are always the same subtype expression.",
+        "Exact relationship to burner in manufacturing terms."
+      ]
+    }
+  },
+  "gameAdaptation": {
+    "splitPolicy": "Separate labels and tactical emphasis now; allow shared low-level fire code until the split is scene-audited.",
+    "burnerRule": {
+      "role": "incendiary_area_denial",
+      "effectEmphasis": [
+        "burning_tile",
+        "damage_over_time",
+        "flammable_object_ignite",
+        "fire_spread_check"
+      ],
+      "uiPreview": [
+        "initial hit tile",
+        "burning duration tiles",
+        "possible spread or fuel warning"
+      ],
+      "iconDirection": "Soot-dark clay or packet with ember/oil accent; avoid magical flame rune."
+    },
+    "flamerRule": {
+      "role": "incendiary_burst_or_wash",
+      "effectEmphasis": [
+        "immediate flame burst",
+        "short splash fire",
+        "high panic/noise",
+        "sealed powder handling risk"
+      ],
+      "uiPreview": [
+        "burst cone or target burst",
+        "short-lived flame wash",
+        "handling danger"
+      ],
+      "iconDirection": "Sealed dust/powder or clay payload with brighter flame mark; avoid bottle/molotov shape."
+    },
+    "sharedImplementation": {
+      "allowed": [
+        "Both can use the same base fire-damage resolver.",
+        "Both can share otataral_heat_risk flags.",
+        "Both can ignite flammable props when mission rules allow."
+      ],
+      "forbidden": [
+        "Do not show both as one item named fire bomb.",
+        "Do not give flamer the same long lingering tile identity as burner unless scene-audited.",
+        "Do not give burner the same sealed dust identity as flamer unless scene-audited."
+      ]
+    }
+  },
+  "requiredRegistryActions": [
+    {
+      "actionId": "keep_burner_item_dhg",
+      "targetFile": "item_registry_seed.json",
+      "status": "done",
+      "note": "Burner item gate remains DHG and represents area fire/deny tile/ignite object."
+    },
+    {
+      "actionId": "add_flamer_item_after_icon_and_tooltip_decision",
+      "targetFile": "item_registry_seed.json",
+      "status": "done",
+      "note": "Flamer now has a GotM-gated item record with mine payload, incendiary burst and quarrel payload uses."
+    },
+    {
+      "actionId": "update_visual_bible_fire_payload_icons",
+      "targetFile": "item_visual_bible.md",
+      "status": "done",
+      "note": "Visual bible now separates Burner lingering/area-fire icon direction from Flamer burst/sealed-dust direction."
+    }
+  ],
+  "auditBacklog": [
+    "Promote the key burner/flamer scene records to scene-audited with chapter/window context.",
+    "Search exact source pages for visual/object-form clues beyond paraphrased page anchors.",
+    "Promote Flamer item tooltip text from seed to scene-audited once mine-plan and field contexts are chapter-locked."
+  ]
+}

@@ -1,0 +1,60 @@
+# ULT-05 Tier-3 Compact Profiles — Batch 40
+
+Internal spoiler-bearing file. Status: closed; five compact route profiles source-audited.
+
+## Lubben
+- **first_read:** Lubben is Mock's Hold's old hunchback gatekeeper, a seemingly immovable fixture whose huge battered hands cradle a bronze tankard as Kalam passes through the gatehouse. [BH 1391-1411](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1391.txt)
+- **guardrail:** Office, body fragments, drinking habit and warning to Kalam are direct; rumoured age, loyalties and final fate require separate treatment.
+- **identity_and_belonging:** Lubben is the hunchbacked keeper of the Rampart Gate gatehouse at Mock's Hold, a long-established fixture who controls passage into the fortress. [BH 1279](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt), [BH 1391](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1391.txt)
+- **recognition:** He is old and hunched, with huge battered hands usually wrapped around a bronze tankard; claims that he predates the Emperor or even Mock are presented as rumours, not verified biography. [BH 1391-1411](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1391.txt)
+- **role_and_actions:** He screens recruits and visitors at Mock's Hold, receives Banaschar's messages without successfully passing them to Tayschrenn, and silently admits Kalam before warning him to mind the last step. [BH 1087-1088](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1087.txt), [BH 1411](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1411.txt)
+- **state_change_or_outcome:** Lubben is last directly seen alive at his gatehouse table as Kalam enters Mock's Hold. No death, dismissal or later condition is supplied. [BH 1411](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1411.txt)
+- **sources_and_gate:** Gatekeeping and message handling gate late BH; the direct portrait and final warning gate the BH close. Confidence: high for office and observed traits, low for legendary age and terminal fate.
+- **canonical_unknowns:** Given name, exact age, family, origin, formal rank, loyalties, reasons for retaining Banaschar's messages, service before the Empire and final fate are unknown.
+- **game_adaptation_separate:** Adaptation may use him as a threshold NPC whose silence and warning foreshadow danger. A secret allegiance, supernatural longevity or combat encounter is design-only.
+
+## Lutes
+- **first_read:** Lutes is Borduke's quiet, small squad healer, first seen moving to aid the shivering mage Balgrid during the Fourteenth's march. [HoC 474](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0474.txt)
+- **guardrail:** Size, manner, squad and healer role are direct; battle route, later squad placement and terminal state require review.
+- **identity_and_belonging:** Lutes is a small, quiet Malazan squad healer, first serving under Borduke and later folded with surviving soldiers into Hellian's squad. [HoC 474](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0474.txt), [BH 653-655](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0653.txt)
+- **recognition:** No fuller secure body portrait is supplied beyond his small stature and quiet manner; he is distinguished in scenes by healer's work, nervous vomiting and unexpectedly capable crossbow use.
+- **role_and_actions:** He tends Balgrid and Y'Ghatan survivors, joins squad games and banter, and continues fighting as well as healing, including a precise crossbow shot braced across Hellian's back. [BH 294-296](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0294.txt), [BH 813-816](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0813.txt), [RG 825](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0825.txt)
+- **state_change_or_outcome:** After surviving Y'Ghatan and the Letherii campaign, Lutes and Tavos Pond are cut to pieces holding an alley flank in a village; later squad testimony explicitly confirms both died there. [RG 1330](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1330.txt), [RG 1352](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt)
+- **sources_and_gate:** Squad identity gates HoC; healer service, Y'Ghatan survival and reassignment gate BH; combat competence and confirmed death gate RG. Confidence: high.
+- **canonical_unknowns:** Origin, age, family, training, enlistment, full medical skill, exact wounds at Y'Ghatan, killer identities and burial are unknown.
+- **game_adaptation_separate:** Adaptation may combine field healing with limited ranged combat and morale scenes. Saving him, changing the alley defence or granting advanced magical healing is design-only.
+
+## Madan'Tul Rada
+- **first_read:** Madan'Tul Rada is Faradan Sort's taciturn new lieutenant at Y'Ghatan, shown with a likely rotten molar, round shield and charred equipment while the squad is trapped by fire. [BH 463-464](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0463.txt)
+- **guardrail:** Rank, commander, silence, gear and appearance fragments are direct; promotion, later route and final state require review.
+- **identity_and_belonging:** Madan'Tul Rada is a Malazan officer introduced as Faradan Sort's new lieutenant at Y'Ghatan and later addressed among the Fourteenth Army's captains. Orthographic forms include Madan tul'Rada and the shortened Madan. [BH 463-464](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0463.txt), [BH 838](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0838.txt)
+- **recognition:** Madan is taciturn and sour-faced, repeatedly probing what appears to be a rotten molar; at Y'Ghatan the officer carries a round shield and charred equipment. [BH 463-464](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0463.txt)
+- **role_and_actions:** Madan commands beneath Faradan Sort during the fire, questions Sinn's impossible manipulation of flame, and later participates in the Fourteenth's command structure as a captain alongside Ruthan Gudd and Kindly. [BH 463-464](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0463.txt), [BH 838-984](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0838.txt)
+- **state_change_or_outcome:** The route advances from newly appointed lieutenant to captain-level command. Madan is last individually referenced alive and approaching Keneb during the Letherii campaign; no terminal event is supplied. [DoD 178](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0178.txt)
+- **sources_and_gate:** Lieutenant identity and observed traits gate BH's Y'Ghatan sequence; captain references gate later BH; the last living reference gates DoD. Confidence: high for identity, medium for exact promotion chronology, terminal fate unknown.
+- **canonical_unknowns:** Given origin, age, family, prior unit, exact promotion, reason for the tooth problem, service after the last reference and final fate are unknown.
+- **game_adaptation_separate:** Adaptation may make the rank transition visible through command responsibilities. A dental-comedy quest, fixed promotion ceremony or postwar career is design-only.
+
+## Madrun
+- **first_read:** Madrun is a shaggy-haired giant from the north, flamboyantly dressed and hired with Lazan Door as an estate guard for Lady Varada. [TtH 633](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0633.txt)
+- **guardrail:** Origin, scale, hair, clothing and employment are direct; feared reputation, combat role and survival require route review.
+- **identity_and_belonging:** Madrun is one of two northern giants hired with Lazan Door to guard Lady Varada's estate; later action identifies the pair as unmasked Seguleh. [TtH 633](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0633.txt), [TtH 1272](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1272.txt)
+- **recognition:** He is huge, shaggy-haired and flamboyantly dressed. In battle he is recognized beside Lazan Door by his paired curved swords; the partner's metal fangs and other individual traits must not be transferred to him. [TtH 633](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0633.txt), [TtH 1272](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1272.txt)
+- **role_and_actions:** He serves as estate guard, passes idle time playing knuckles, and with Lazan Door cuts through an assassins' mob during the assault on Varada's house. [TtH 1184-1259](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1184.txt), [TtH 1272](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1272.txt)
+- **state_change_or_outcome:** A magical strike sends bodies flying where Madrun and Lazan Door fight; Torvald later sees only motionless bodies heaped by the wall. The text does not isolate Madrun's body or explicitly pronounce him dead, so his terminal state remains unresolved. [TtH 1272](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1272.txt)
+- **sources_and_gate:** Employment and appearance gate middle TtH; domestic downtime and the estate battle gate late TtH. Confidence: high for identity and actions, deliberately low for survival.
+- **canonical_unknowns:** Personal history, Seguleh rank, age, family, exact northern origin, reason for leaving, individual feats within the paired fight and final fate are unknown.
+- **game_adaptation_separate:** Adaptation may distinguish the pair through stance and paired-blade mechanics. A confirmed death, survival rescue, numbered Seguleh rank or rivalry is design-only.
+
+## Malachar
+- **first_read:** Malachar is an older-brother figure among Jorrude's Tiste Liosan company, doctrinaire toward “lesser creatures” and quick to confront Onrack in Kurald Emurlahn. [HoC 432](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0432.txt)
+- **guardrail:** People, company role, speech and attitude are direct; physical portrait, later pursuit and terminal state remain open.
+- **identity_and_belonging:** Malachar is a Tiste Liosan warrior in Jorrude's company travelling Kurald Emurlahn; Jorrude addresses him as a brother within the group, not as securely documented biological kin. [HoC 432](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0432.txt)
+- **recognition:** No secure individual physical portrait is supplied. He is recognized through company membership, doctrinaire speech about “lesser creatures” and repeated participation in Jorrude's decisions.
+- **role_and_actions:** He confronts Onrack, supports Jorrude as the company senses Icarium's passage, and endorses the group's fatalistic readings of conjuration and innocent momentum while pursuing its mission. [HoC 432](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0432.txt), [HoC 653-654](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0653.txt), [HoC 894-971](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0894.txt)
+- **state_change_or_outcome:** Malachar remains alive with Jorrude's company through his last direct response late in HoC. No death, separation or later individual state is established. [HoC 971](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0971.txt)
+- **sources_and_gate:** Identity, attitude and confrontation gate middle HoC; continued company service and last living state gate later HoC. Confidence: high for membership and route, terminal fate unknown.
+- **canonical_unknowns:** Age, family, appearance, rank, home settlement, training, personal motive, exact relationship to Jorrude, route after HoC and final fate are unknown.
+- **game_adaptation_separate:** Adaptation may use him as a doctrinaire company voice and supporting combatant. A family tie, personal redemption, duel or terminal scene is design-only.
+
+All five profiles preserve direct scene evidence, rank and alias uncertainty, explicit terminal-state restraint, book gates, canonical unknowns and separate adaptation space.

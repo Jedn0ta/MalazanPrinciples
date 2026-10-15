@@ -1,0 +1,781 @@
+{
+  "schemaId": "malazan_warren_residue_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured game-facing model for warren casting cost, residue, detection and heat, derived from canon-first magic bibles.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/warren_cost_residue_detection_bible.md",
+      "work/malazan_design/magic_warrens_users_canon_bible.md",
+      "work/malazan_design/character_magic_audit_quick_ben.md",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_quick_ben_high_mage_late_context_not_test_ben_limit",
+      "claim_denul_healing_limited_resource",
+      "claim_torrud_cabal_hidden_mage_power_gotm",
+      "claim_moranth_munitions_are_material_weapons_not_spells",
+      "claim_imperial_warren_grey_ash_dead_travel_dhg",
+      "claim_imperial_warren_intruded_breach_kchain_speculation_bh",
+      "claim_otataral_kills_magic_but_has_limits_gotm_bh",
+      "claim_otataral_entropy_dissolves_wards_and_interacts_with_elder_forces_bh"
+    ],
+    "sourceStatus": "doc-crosschecked",
+    "quotePolicy": "Paraphrase only; do not store long quoted book text."
+  },
+  "bookLore": {
+    "canonBoundaries": [
+      "Warrens are not neutral mana pools.",
+      "A caster may sense or use a warren without fully mastering every form of it.",
+      "Quick Ben is exceptional and must not define normal mage capability.",
+      "Ordinary witnesses usually perceive effects and wrongness, not named warren taxonomy.",
+      "Imperial Warren use should remain strange, unpleasant, grey, risky and politically loaded.",
+      "Otataral suppression is explicit, but exact effects vary by form, exposure, barrier, target and magical context."
+    ],
+    "unsafeClaims": [
+      "Every spell leaves the same kind of visible aura.",
+      "Every mage can identify every warren trace.",
+      "All residue is permanent.",
+      "All anti-magic behaves identically.",
+      "Test Ben's prototype kit is canon Quick Ben's full kit."
+    ]
+  },
+  "gameAdaptation": {
+    "costTracks": [
+      {
+        "trackId": "strain",
+        "displayName": "Strain",
+        "meaning": "Cost paid by caster body, mind and control.",
+        "combatEffects": [
+          "reduced action value",
+          "miscast risk",
+          "movement penalty",
+          "healer or caster fatigue"
+        ]
+      },
+      {
+        "trackId": "attention",
+        "displayName": "Attention",
+        "meaning": "Who notices that magic happened.",
+        "combatEffects": [
+          "enemy mage targeting",
+          "witness alarm",
+          "hidden observer response",
+          "future patrol pressure"
+        ]
+      },
+      {
+        "trackId": "residue",
+        "displayName": "Residue",
+        "meaning": "Trace left by the working.",
+        "combatEffects": [
+          "detectable tile state",
+          "investigation clue",
+          "counter-magic target",
+          "social heat evidence"
+        ]
+      },
+      {
+        "trackId": "fray",
+        "displayName": "Fray",
+        "meaning": "Damage or distortion in local reality, terrain or warren fabric.",
+        "combatEffects": [
+          "unstable hex",
+          "line-of-sight distortion",
+          "pathfinding anomaly",
+          "future spell mutation"
+        ]
+      },
+      {
+        "trackId": "convergence",
+        "displayName": "Convergence",
+        "meaning": "Story-level pull toward larger powers and complications.",
+        "combatEffects": [
+          "omen",
+          "reinforcement",
+          "ascendant interest",
+          "mission consequence"
+        ]
+      },
+      {
+        "trackId": "debt",
+        "displayName": "Debt",
+        "meaning": "Obligation or claim created by using a power, bargain or old path.",
+        "combatEffects": [
+          "delayed story cost",
+          "restricted future choice",
+          "intervention marker"
+        ]
+      }
+    ],
+    "castingDepths": [
+      {
+        "depthId": "thread",
+        "playerMeaning": "Light contact, sensing or minor shaping.",
+        "defaultCost": {
+          "strain": 1,
+          "attention": 0,
+          "fray": 0,
+          "convergence": 0
+        },
+        "defaultResidueTier": "faint"
+      },
+      {
+        "depthId": "gate",
+        "playerMeaning": "Normal tactical spell opening.",
+        "defaultCost": {
+          "strain": 2,
+          "attention": 1,
+          "fray": 0,
+          "convergence": 0
+        },
+        "defaultResidueTier": "readable"
+      },
+      {
+        "depthId": "breach",
+        "playerMeaning": "Forced opening with strong effect and risk.",
+        "defaultCost": {
+          "strain": 4,
+          "attention": 3,
+          "fray": 2,
+          "convergence": 1
+        },
+        "defaultResidueTier": "obvious"
+      },
+      {
+        "depthId": "ritual",
+        "playerMeaning": "Prepared strategic working.",
+        "defaultCost": {
+          "strain": 3,
+          "attention": 3,
+          "fray": 1,
+          "convergence": 2
+        },
+        "defaultResidueTier": "lasting"
+      },
+      {
+        "depthId": "manifestation",
+        "playerMeaning": "Elder, ascendant or god-scale event.",
+        "defaultCost": {
+          "strain": 0,
+          "attention": 5,
+          "fray": 4,
+          "convergence": 5
+        },
+        "defaultResidueTier": "scenario"
+      }
+    ],
+    "residueFamilies": [
+      {
+        "residueId": "imperial_grey_trace",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Imperial Warren",
+        "safeVisibleFromBook": "dhg",
+        "visualStyle": [
+          "grey ash fleck",
+          "dead road shimmer",
+          "dull horizon tint"
+        ],
+        "ordinaryWitnessFallback": "Something moved wrong, leaving ash-cold air.",
+        "detectorTags": [
+          "mage",
+          "high_mage",
+          "claw_cadre",
+          "hidden_city_mage"
+        ],
+        "socialHeat": [
+          "hiddenPower",
+          "imperialExposure"
+        ],
+        "auditNotes": [
+          "Supported by DHG Imperial Warren scenes with grey ash, dead travel texture, unreliable distance and sourceless dusk; later BH intrusion/breach context remains spoiler-gated."
+        ]
+      },
+      {
+        "residueId": "sealed_edge_trace",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Imperial Warren",
+        "safeVisibleFromBook": "dhg",
+        "visualStyle": [
+          "thin grey edge",
+          "brief road-block shimmer",
+          "dead dust line"
+        ],
+        "ordinaryWitnessFallback": "The way feels closed or wrong.",
+        "detectorTags": [
+          "mage",
+          "high_mage",
+          "claw_cadre",
+          "hidden_city_mage"
+        ],
+        "socialHeat": [
+          "hiddenPower",
+          "imperialExposure"
+        ],
+        "auditNotes": [
+          "Game-facing trace for Imperial Seal; direct book visual still needs audit."
+        ]
+      },
+      {
+        "residueId": "denul_warmth",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Denul",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "subtle wound warmth",
+          "practical flesh closure",
+          "low non-holy glow if any"
+        ],
+        "ordinaryWitnessFallback": "The wound steadies.",
+        "detectorTags": [
+          "healer",
+          "mage",
+          "high_mage"
+        ],
+        "socialHeat": [],
+        "auditNotes": [
+          "GotM p538 supports wound-focused contact and examination; warmth and pulse style are adaptation, not a universal magical residue. HoC p956 supplies separately gated glow evidence through claim_denul_visible_glow_hoc, without specifying colour. Detection tags are gameplay proposals."
+        ]
+      },
+      {
+        "residueId": "mockra_unease",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Mockra",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "minimal visible effect",
+          "slight UI distortion",
+          "confusion marker"
+        ],
+        "ordinaryWitnessFallback": "Fear or certainty arrives without clear cause.",
+        "detectorTags": [
+          "disciplined_target",
+          "mage",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "GotM pp74-75 support Calot's defence without a colour lock. Later sensory concealment and direct assault are separately RG-gated. Fear/confusion fallback describes one effect family, not all Mockra. UI markers are adaptation; Pearl and remaining rituals still need audit."
+        ]
+      },
+      {
+        "residueId": "meanas_false_texture",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Meanas",
+        "safeVisibleFromBook": "dhg",
+        "visualStyle": [
+          "false edge",
+          "soft shadow",
+          "missing detail"
+        ],
+        "ordinaryWitnessFallback": "The eye misreads cover or movement.",
+        "detectorTags": [
+          "trained_scout",
+          "assassin_or_scout",
+          "mage",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "guild",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "DHG401-407 and BH419,424-425,429 distinguish transit, exceptional external power and observer-sensitive illusion. False edges are not physical collision; the mage's internal red wall is not public VFX. Remaining user-specific workings stay open."
+        ]
+      },
+      {
+        "residueId": "rashan_dark_absence",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Rashan",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "sight gap",
+          "dark edge",
+          "light swallowed"
+        ],
+        "ordinaryWitnessFallback": "A bad shadow appears where it should not.",
+        "detectorTags": [
+          "assassin_or_scout",
+          "mage",
+          "shadow_aligned_actor"
+        ],
+        "socialHeat": [
+          "guild",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Must not collapse into Meanas; Seven Cities Rashan cult context later."
+        ]
+      },
+      {
+        "residueId": "driss_stone_pressure",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "D'riss",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "cracked stone",
+          "heavy edge",
+          "raised dust"
+        ],
+        "ordinaryWitnessFallback": "Stone shifted or the wall changed.",
+        "detectorTags": [
+          "mage",
+          "stone_priest",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "public",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Mammot and Quick Ben stone scenes need direct audit."
+        ]
+      },
+      {
+        "residueId": "telas_heat_scar",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Telas",
+        "safeVisibleFromBook": "bh",
+        "visualStyle": [
+          "burnt tile",
+          "heat shimmer",
+          "ember edge"
+        ],
+        "ordinaryWitnessFallback": "Fire damage remains.",
+        "detectorTags": [
+          "mage",
+          "fire_aspected_actor"
+        ],
+        "socialHeat": [
+          "public",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Early-book safe visibility needs direct audit before GotM use."
+        ]
+      },
+      {
+        "residueId": "thyr_light_flux",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Thyr",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "hard light edge",
+          "ward flux",
+          "brief blazing pressure"
+        ],
+        "ordinaryWitnessFallback": "Light or warding pressure flares beyond ordinary lamplight.",
+        "detectorTags": [
+          "mage",
+          "high_mage",
+          "hidden_city_mage"
+        ],
+        "socialHeat": [
+          "public",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by GotM Tattersail Thyr scenes and High Thyr wards; Thyrllan/Elder light remains separate."
+        ]
+      },
+      {
+        "residueId": "ruse_pressure_water",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Ruse",
+        "safeVisibleFromBook": "hoc",
+        "visualStyle": [
+          "compressed water shimmer",
+          "wet pressure edge",
+          "deep-current distortion"
+        ],
+        "ordinaryWitnessFallback": "Water moves with impossible pressure.",
+        "detectorTags": [
+          "mage",
+          "sea_mage",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "public",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by HoC Ebron Ruse snare/stun context and BH High Ruse ocean-pressure traps."
+        ]
+      },
+      {
+        "residueId": "tennes_land_pressure",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Tennes / Burn",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "earth-breath pressure",
+          "seasonal pulse",
+          "land-warm tremor"
+        ],
+        "ordinaryWitnessFallback": "The ground or living land seems to answer.",
+        "detectorTags": [
+          "mage",
+          "earth_worker",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by Derudan, Baruk High Tennes protection and MoI Brood/Burn references; ordinary Tennes users must not inherit Brood-scale power."
+        ]
+      },
+      {
+        "residueId": "sere_sky_pressure",
+        "canonStatus": "doc-crosschecked",
+        "warrenOrPower": "Sere",
+        "safeVisibleFromBook": "moi",
+        "visualStyle": [
+          "thin sky pressure",
+          "high-air shear",
+          "brief lift distortion"
+        ],
+        "ordinaryWitnessFallback": "The air pulls or shears where it should be still.",
+        "detectorTags": [
+          "mage",
+          "sky_aspected_actor",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "public",
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by Quick Ben Sere / Path of Sky notes; exact visual requires later scene audit."
+        ]
+      },
+      {
+        "residueId": "hood_death_chill",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Hood's Warren",
+        "safeVisibleFromBook": "dhg",
+        "visualStyle": [
+          "cold lifeless breath",
+          "clay-damp chill",
+          "death-realm unease"
+        ],
+        "ordinaryWitnessFallback": "The air feels close to death.",
+        "detectorTags": [
+          "mage",
+          "death_aspected_actor",
+          "high_mage"
+        ],
+        "socialHeat": [
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by DHG death-nearness references and MoI Quick Ben Hood's Warren scenes; do not convert into generic necromancer pet control."
+        ]
+      },
+      {
+        "residueId": "otataral_suppression",
+        "canonStatus": "corpus-sampled",
+        "warrenOrPower": "Otataral",
+        "safeVisibleFromBook": "gotm",
+        "visualStyle": [
+          "magic thins",
+          "spell fails",
+          "caster pain or distortion"
+        ],
+        "ordinaryWitnessFallback": "The spell dies or turns wrong.",
+        "detectorTags": [
+          "mage",
+          "otataral_experienced_actor"
+        ],
+        "socialHeat": [
+          "hiddenPower"
+        ],
+        "auditNotes": [
+          "Supported by GotM anti-magic sword scenes and BH entropy/containment scenes; form-specific mechanics still require dedicated material audit."
+        ]
+      }
+    ],
+    "detectorTypes": [
+      {
+        "detectorId": "mundane_witness",
+        "canNotice": [
+          "visible_effect_only",
+          "felt_wrong"
+        ],
+        "cannotKnowByDefault": [
+          "specific_warren",
+          "caster_signature",
+          "hidden_owner"
+        ],
+        "defaultReaction": [
+          "alarm",
+          "rumor",
+          "flee",
+          "fetch_guard"
+        ]
+      },
+      {
+        "detectorId": "trained_soldier",
+        "canNotice": [
+          "visible_effect_only",
+          "caster_gesture",
+          "dangerous_tile"
+        ],
+        "cannotKnowByDefault": [
+          "specific_warren",
+          "masked_signature"
+        ],
+        "defaultReaction": [
+          "target_caster",
+          "call_support",
+          "avoid_tile"
+        ]
+      },
+      {
+        "detectorId": "assassin_or_scout",
+        "canNotice": [
+          "false_cover",
+          "movement_trace",
+          "sight_break",
+          "ambush_residue"
+        ],
+        "cannotKnowByDefault": [
+          "elder_context",
+          "ascendant_owner"
+        ],
+        "defaultReaction": [
+          "flank",
+          "withdraw",
+          "mark_target"
+        ]
+      },
+      {
+        "detectorId": "claw_cadre",
+        "canNotice": [
+          "imperial_or_covert_relevance",
+          "warren_entry",
+          "movement_trace",
+          "caster_gesture",
+          "residue_family"
+        ],
+        "cannotKnowByDefault": [
+          "Quick Ben hidden access",
+          "full ascendant truth",
+          "local hidden owner unless briefed"
+        ],
+        "defaultReaction": [
+          "report",
+          "intercept",
+          "mark_caster",
+          "withdraw_if_exposed"
+        ]
+      },
+      {
+        "detectorId": "mage",
+        "canNotice": [
+          "warren_trace",
+          "active_working",
+          "residue_family"
+        ],
+        "cannotKnowByDefault": [
+          "Quick Ben hidden access",
+          "full ascendant truth"
+        ],
+        "defaultReaction": [
+          "counter",
+          "warn",
+          "investigate"
+        ]
+      },
+      {
+        "detectorId": "high_mage",
+        "canNotice": [
+          "specific_warren",
+          "masking_suspected",
+          "breach_risk",
+          "caster_signature_possible"
+        ],
+        "cannotKnowByDefault": [
+          "all hidden debts",
+          "all soul or ascendant mysteries"
+        ],
+        "defaultReaction": [
+          "counter",
+          "punish",
+          "track"
+        ]
+      },
+      {
+        "detectorId": "hidden_city_mage",
+        "canNotice": [
+          "local_disturbance",
+          "repeated_breach",
+          "imperial_grey_trace"
+        ],
+        "cannotKnowByDefault": [
+          "player_objectives",
+          "future spoilers"
+        ],
+        "defaultReaction": [
+          "raise_hiddenPower_heat",
+          "send_observer",
+          "set_counterwatch"
+        ]
+      }
+    ],
+    "testBenImperialSpellCosts": [
+      {
+        "spellId": "test_ben_warren_sense",
+        "displayName": "Warren Sense",
+        "legacyIds": [
+          "WarrenSense"
+        ],
+        "depth": "thread",
+        "strain": 1,
+        "attention": 0,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 0,
+        "risk": "false positives near old magic"
+      },
+      {
+        "spellId": "test_ben_ash_step",
+        "displayName": "Ash Step",
+        "legacyIds": [
+          "GreyStep"
+        ],
+        "depth": "gate",
+        "strain": 2,
+        "attention": 1,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 0,
+        "risk": "exit drift if strain is high"
+      },
+      {
+        "spellId": "test_ben_dead_road",
+        "displayName": "Dead Road",
+        "legacyIds": [
+          "AshDoor"
+        ],
+        "depth": "gate",
+        "strain": 3,
+        "attention": 2,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 1,
+        "risk": "enemy can investigate door trace"
+      },
+      {
+        "spellId": "test_ben_dust_veil",
+        "displayName": "Dust Veil",
+        "legacyIds": [],
+        "depth": "thread",
+        "strain": 2,
+        "attention": 1,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 0,
+        "risk": "ash-grey concealment may still leave a mage-readable trace"
+      },
+      {
+        "spellId": "test_ben_imperial_seal",
+        "displayName": "Imperial Seal",
+        "legacyIds": [
+          "ImperialSeal"
+        ],
+        "depth": "gate",
+        "strain": 3,
+        "attention": 1,
+        "residueTags": [
+          "imperial_grey_trace",
+          "sealed_edge_trace"
+        ],
+        "fray": 1,
+        "risk": "blocking active magic increases fray"
+      },
+      {
+        "spellId": "test_ben_road_survey",
+        "displayName": "Road Survey",
+        "legacyIds": [],
+        "depth": "thread",
+        "strain": 2,
+        "attention": 1,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 0,
+        "risk": "reveals routes and traces, not the full truth of who owns them"
+      },
+      {
+        "spellId": "test_ben_dust_lance",
+        "displayName": "Dust Lance",
+        "legacyIds": [
+          "DustLance"
+        ],
+        "depth": "gate",
+        "strain": 3,
+        "attention": 2,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 1,
+        "risk": "less efficient than dedicated combat warrens"
+      },
+      {
+        "spellId": "test_ben_breach_audit",
+        "displayName": "Breach Audit",
+        "legacyIds": [
+          "BreachAudit"
+        ],
+        "depth": "thread",
+        "strain": 2,
+        "attention": 2,
+        "residueTags": [
+          "imperial_grey_trace"
+        ],
+        "fray": 0,
+        "risk": "may attract what is being audited"
+      }
+    ],
+    "missionHeatLinks": {
+      "public": [
+        "visible_effect_only",
+        "explosion",
+        "fire",
+        "impossible_public_movement"
+      ],
+      "estate": [
+        "magic_in_private_estate",
+        "servant_witness",
+        "noble_agent_report"
+      ],
+      "guild": [
+        "assassin_or_scout_detects_false_cover",
+        "contract_area_disturbed",
+        "stealth_route_compromised"
+      ],
+      "hiddenPower": [
+        "repeated_gate_casting",
+        "breach",
+        "imperial_grey_trace",
+        "unknown_elder_residue"
+      ],
+      "imperialExposure": [
+        "Imperial Warren trace",
+        "Malazan tactic plus magic signature",
+        "witness connects soldiers to impossible movement"
+      ]
+    }
+  },
+  "nextProductionSteps": [
+    "Create dedicated otataral audit by form: ore, dust, blade, scabbarded blade, landscape exposure and living consequence.",
+    "Add combo rules that consume spell ids, residue family ids and battlefield states."
+  ]
+}

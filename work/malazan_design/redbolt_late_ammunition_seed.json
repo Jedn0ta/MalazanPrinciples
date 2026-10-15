@@ -1,0 +1,144 @@
+{
+  "schemaId": "malazan_redbolt_late_ammunition_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused late-book Redbolt audit model. Keeps book lore, UI gates and game mechanics separated so Redbolts remain physical late ammunition rather than magic projectiles or early sapper kit.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_corpus/tcg_pages.jsonl",
+      "work/malazan_design/moranth_munition_scene_table_seed.json",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/moranth_munition_icon_spec_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/term_glossary_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells",
+      "claim_redbolt_late_special_ammunition_tcg"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Use paraphrase, page ids and search queries only. Do not store long book excerpts."
+  },
+  "bookLore": {
+    "canonSummary": "Redbolt appears very late as special bolt-like ordnance in a military munition context, controlled through command access, unfamiliar even to some sappers and deployed from stations/crates rather than treated as an ordinary personal weapon.",
+    "safeVisibleFromBook": "tcg",
+    "evidenceSceneIds": [
+      "tcg_page_975_redbolts_named",
+      "tcg_page_976_redbolts_hidden_warren_storage",
+      "tcg_page_976_redbolt_symbol",
+      "tcg_page_977_redbolt_sapper_unfamiliarity",
+      "tcg_page_984_redbolt_stations"
+    ],
+    "supportedTraits": [
+      "late_book_only",
+      "physical_ordnance",
+      "bolt_like_heavy_ammunition",
+      "command_controlled_stock",
+      "rare_or_unfamiliar_to_sappers",
+      "station_or_crate_deployment",
+      "red_symbol_or_mark"
+    ],
+    "doNotContradict": [
+      "Do not show Redbolt in GotM, DHG or early campaign UI except as hidden spoiler data.",
+      "Do not make Redbolt a Warren spell, laser, red fire arrow or generic magical projectile.",
+      "Do not give ordinary sappers automatic Redbolt familiarity.",
+      "Do not treat Redbolt as normal crossbow ammunition until launcher mechanics are scene-audited.",
+      "Do not infer exact damage, range, radius or armor rules from the name alone."
+    ],
+    "unknowns": [
+      "Exact launcher or firing mechanism needs full page-neighborhood audit.",
+      "Exact relationship to Moranth manufacture, Malazan command stock and station crew procedure remains open.",
+      "Whether game UI should classify Redbolt as munition subtype, siege ammunition or emplacement ammunition is still an adaptation decision."
+    ]
+  },
+  "gameAdaptation": {
+    "classificationPolicy": {
+      "itemId": "redbolt",
+      "termId": "redbolt",
+      "munitionSubtypeId": "redbolt",
+      "defaultInventoryExposure": "hidden_before_tcg",
+      "lateGameCategory": "emplacement_or_command_gated_special_ammunition",
+      "tooltipRule": "Before TCG, hide or show only spoiler-safe locked label. At TCG or later, describe as rare physical Redbolt ammunition, not a spell.",
+      "iconRule": "Use heavy bolt silhouette with dull red mark; never glowing beam."
+    },
+    "mechanicEnvelope": {
+      "allowedPrototypeRoles": [
+        "late_station_ammunition",
+        "anti_heavy_target_shot",
+        "command_gated_bombardment",
+        "emplacement_reload_resource"
+      ],
+      "blockedPrototypeRoles": [
+        "early_bridgeburner_throwable",
+        "quick_ben_spell",
+        "generic_fire_arrow",
+        "common_crossbow_ammo",
+        "random_loot"
+      ],
+      "safeNumbersPolicy": "No final damage, range, armor penetration or reload values until a scene-audited launcher pass exists. Prototype labels may use relative values only."
+    },
+    "prototypeRules": [
+      {
+        "ruleId": "redbolt_locked_tooltip_before_tcg",
+        "readThroughBookMax": "dod",
+        "uiLabel": "Locked late ordnance",
+        "behavior": "Do not display Redbolt mechanics, icon detail or item tooltip in ordinary UI.",
+        "bookLoreBoundary": "Spoiler gate protects late TCG ordnance."
+      },
+      {
+        "ruleId": "redbolt_station_use_after_tcg",
+        "readThroughBookMin": "tcg",
+        "uiLabel": "Redbolt Station",
+        "behavior": "Allow scenario station interaction with limited ammunition, crew/command gating and cease-fire control.",
+        "bookLoreBoundary": "Uses station/crate evidence; exact damage remains adaptation."
+      },
+      {
+        "ruleId": "redbolt_icon_after_tcg",
+        "readThroughBookMin": "tcg",
+        "uiLabel": "Redbolt",
+        "behavior": "Show heavy bolt icon with red mark and physical ammunition tooltip.",
+        "bookLoreBoundary": "Icon indicates symbol and bolt-like ammunition, not a glowing projectile."
+      }
+    ],
+    "futureImplementationHooks": [
+      "codex_redbolt_late_ammunition_entry",
+      "redbolt_station_object_type",
+      "redbolt_crate_object_type",
+      "late_campaign_command_unlock",
+      "redbolt_launcher_scene_audit"
+    ]
+  },
+  "requiredRegistryActions": [
+    {
+      "actionId": "keep_redbolt_tcg_gate",
+      "targetFile": "item_registry_seed.json",
+      "status": "done",
+      "note": "Redbolt item is gated to TCG."
+    },
+    {
+      "actionId": "keep_redbolt_non_magic_icon",
+      "targetFile": "moranth_munition_icon_spec_seed.json",
+      "status": "done",
+      "note": "Icon spec forbids laser/glowing projectile/fire arrow."
+    },
+    {
+      "actionId": "add_redbolt_scene_followups",
+      "targetFile": "moranth_munition_scene_table_seed.json",
+      "status": "done",
+      "note": "Additional TCG page-window anchors now cover storage, symbol, unfamiliarity and station deployment."
+    },
+    {
+      "actionId": "create_redbolt_codex_entry",
+      "targetFile": "codex_entries_seed.json",
+      "status": "open",
+      "note": "Current Moranth munitions codex references Redbolt family-wide. A focused late ammunition entry can be added after launcher audit."
+    }
+  ],
+  "auditBacklog": [
+    "Read the full TCG page neighborhood around pages 975-984 before locking launcher/damage/range.",
+    "Decide whether Redbolt belongs under munition subtype UI, siege station UI or both.",
+    "Add late station/crate object specs after level-object schema exists.",
+    "Add a focused codex entry only after its late mechanics stop being placeholder labels."
+  ]
+}

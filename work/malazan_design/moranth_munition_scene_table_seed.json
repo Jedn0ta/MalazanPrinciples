@@ -1,0 +1,962 @@
+{
+  "schemaId": "malazan_moranth_munition_scene_table_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "First page-window scene table for Moranth munition appearances, used to audit subtype gates, visual locks and tactical RPG rules without mixing book lore and adaptation.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_corpus/gotm_pages.jsonl",
+      "work/malazan_corpus/dhg_pages.jsonl",
+      "work/malazan_corpus/moi_pages.jsonl",
+      "work/malazan_corpus/hoc_pages.jsonl",
+      "work/malazan_corpus/bh_pages.jsonl",
+      "work/malazan_corpus/rg_pages.jsonl",
+      "work/malazan_corpus/tth_pages.jsonl",
+      "work/malazan_corpus/dod_pages.jsonl",
+      "work/malazan_corpus/tcg_pages.jsonl",
+      "work/malazan_design/moranth_munitions_canon_bible.md",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Store only paraphrase, page, search query and short audit notes. Do not store long book text."
+  },
+  "sceneTableRules": [
+    "Scene records are audit anchors, not final quoted excerpts.",
+    "A scene may support subtype existence, delivery form, handling risk, visual clue, scarcity or tactical use.",
+    "If a term appears in a non-munition context, mark it as ambiguity rather than subtype proof.",
+    "Gameplay fields are adaptation candidates only and must not override bookLore."
+  ],
+  "sceneRecords": [
+    {
+      "sceneId": "gotm_page_254_munitions_range_joke",
+      "bookId": "gotm",
+      "page": 254,
+      "searchQuery": "Cussers all the way down to Smokers",
+      "referencedSubtypeIds": [
+        "cusser",
+        "smoker"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Early Bridgeburner dialogue indicates a broad Moranth munition range from cussers to smokers, but without detailed subtype mechanics.",
+        "supports": [
+          "munition_family_breadth",
+          "sapper_familiarity"
+        ],
+        "limits": [
+          "Does not by itself lock smoker mechanics."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Allow GotM UI to mention broad dangerous Moranth munitions while hiding detailed smoker rules.",
+        "prototypeImpact": "Supports generic munition family codex text."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "gotm_page_360_darujhistan_mine_plan",
+      "bookId": "gotm",
+      "page": 360,
+      "searchQuery": "four Sparkers two Flamers and one Cusser",
+      "referencedSubtypeIds": [
+        "sparker",
+        "flamer",
+        "cusser"
+      ],
+      "referencedDeliveryForms": [
+        "mine_payload",
+        "plant"
+      ],
+      "bookLore": {
+        "canonSummary": "Fiddler names a seven-mine Darujhistan plan using Sparkers, Flamers and a Cusser with structural consequences.",
+        "supports": [
+          "gotm_mine_payloads",
+          "hidden_charge_sabotage",
+          "flamer_gotm_gate",
+          "cusser_gotm_gate",
+          "sparker_context_limited"
+        ],
+        "limits": [
+          "Does not prove Sparkers are ordinary inventory items."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Scripted Darujhistan mine setup with planted payloads and building/intersection consequences.",
+        "prototypeImpact": "Supports planted charge UX and scenario-only sparker use."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "gotm_page_594_sparker_lamp_ambiguity",
+      "bookId": "gotm",
+      "page": 594,
+      "searchQuery": "lighting the gas-lamps with long-poled sparkers",
+      "referencedSubtypeIds": [
+        "sparker"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "The word sparker also appears in a mundane gas-lamp context, proving the term is context-sensitive.",
+        "supports": [
+          "sparker_ambiguity"
+        ],
+        "limits": [
+          "Do not treat every sparker reference as Moranth munition evidence."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Keep sparker audit-locked and context-labeled.",
+        "prototypeImpact": "Avoid general sparker inventory tooltip."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tth_page_546_sparker_tube_lighting_tool",
+      "bookId": "tth",
+      "page": 546,
+      "searchQuery": "spring spark tube sparker flame",
+      "referencedSubtypeIds": [
+        "sparker"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "A sparker appears as a spring/tube lighting device, reinforcing that the word is not automatically a munition term.",
+        "supports": [
+          "sparker_non_munition_tool",
+          "sparker_ambiguity",
+          "lighting_device_context"
+        ],
+        "limits": [
+          "Does not support Moranth munition mechanics."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Use non-munition sparker only as prop/tool text unless mine-plan context is active.",
+        "prototypeImpact": "Prevents inventory exposure as explosive based on name alone."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_136_resin_sparker_lighting_tool",
+      "bookId": "tcg",
+      "page": 136,
+      "searchQuery": "small silver box containing the resin sparker",
+      "referencedSubtypeIds": [
+        "sparker"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "A later sparker appears as a resin/fire-starting item in a small box, again outside Moranth munition use.",
+        "supports": [
+          "sparker_non_munition_tool",
+          "resin_sparker",
+          "late_ordinary_fire_starting_context"
+        ],
+        "limits": [
+          "Does not support explosive subtype behavior."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Treat as mundane fire-starting prop if needed, not as sapper munition.",
+        "prototypeImpact": "Supports separate ordinary tool vocabulary from Moranth munition UI."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_430_sparker_lamp_work_tool",
+      "bookId": "tcg",
+      "page": 430,
+      "searchQuery": "sparker lit the lamp",
+      "referencedSubtypeIds": [
+        "sparker"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "A sparker is used to light a lamp for field writing work, a mundane tool context.",
+        "supports": [
+          "sparker_non_munition_tool",
+          "lamp_lighting_context"
+        ],
+        "limits": [
+          "Does not support mine payload or explosive behavior."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Keep this as utility prop flavor, not combat item logic.",
+        "prototypeImpact": "Confirms that player-facing Sparker must be context-labeled."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_119_flamer_incendiary_pack",
+      "bookId": "dhg",
+      "page": 119,
+      "searchQuery": "Moranth incendiaries in my pack Flamer",
+      "referencedSubtypeIds": [
+        "flamer"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Fiddler thinks of Moranth incendiaries and a Flamer as practical field equipment against supernatural/flesh threats.",
+        "supports": [
+          "flamer_incendiary_role",
+          "sapper_inventory"
+        ],
+        "limits": [
+          "Does not by itself separate Flamer from Burner in final rules."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Incendiary burst payload with friendly-fire and fire-spread risk.",
+        "prototypeImpact": "Supports flamer as separate term, possibly sharing burner code."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_269_quarrel_munition_count",
+      "bookId": "dhg",
+      "page": 269,
+      "searchQuery": "quarrel-mounted Moranth munitions",
+      "referencedSubtypeIds": [],
+      "referencedDeliveryForms": [
+        "munition_quarrel"
+      ],
+      "bookLore": {
+        "canonSummary": "Fiddler counts down a limited stock of quarrel-mounted Moranth munitions.",
+        "supports": [
+          "munition_quarrel_delivery",
+          "scarcity",
+          "sapper_crossbow_use"
+        ],
+        "limits": [
+          "Does not make all crossbows compatible with heavy munitions."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Ammo-limited sapper crossbow payloads with explicit counter.",
+        "prototypeImpact": "Future Fiddler ranged kit can add munition quarrels after throw/plant UX stabilizes."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_393_post_cusser_stock_sharpers_burners",
+      "bookId": "dhg",
+      "page": 393,
+      "searchQuery": "crate or two of sharpers and burners",
+      "referencedSubtypeIds": [
+        "sharper",
+        "burner"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "After cussers are gone, remaining sapper stocks are described as sharpers and burners, reinforcing burner as a counted field payload.",
+        "supports": [
+          "burner_dhg_field_stock",
+          "sharper_burner_counted_stock",
+          "scarcity_after_cussers"
+        ],
+        "limits": [
+          "Does not define exact burner visual form or separate it from flamer by itself."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Inventory counts can leave burners as remaining area-fire payload after heavy charges are spent.",
+        "prototypeImpact": "Supports separate burner ammo pool after DHG gate."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_455_flamer_whoosh",
+      "bookId": "dhg",
+      "page": 455,
+      "searchQuery": "thumping whoosh of flamers",
+      "referencedSubtypeIds": [
+        "flamer"
+      ],
+      "referencedDeliveryForms": [
+        "throw"
+      ],
+      "bookLore": {
+        "canonSummary": "Flamers are recognized in battle by a distinctive heavy whoosh, supporting an immediate flame-burst identity.",
+        "supports": [
+          "flamer_sound_signature",
+          "flamer_battlefield_effect",
+          "incendiary_burst"
+        ],
+        "limits": [
+          "Does not establish object shape."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Use a short burst/flash audio-visual identity for flamer, distinct from lingering burner area fire.",
+        "prototypeImpact": "Supports flamer as burst payload rather than only damage-over-time tile."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_526_sharpers_burners_flamers_mass_use",
+      "bookId": "dhg",
+      "page": 526,
+      "searchQuery": "Sharpers, burners, flamers",
+      "referencedSubtypeIds": [
+        "sharper",
+        "burner",
+        "flamer"
+      ],
+      "referencedDeliveryForms": [
+        "throw"
+      ],
+      "bookLore": {
+        "canonSummary": "Sharpers, burners and flamers are grouped as remaining sapper munitions thrown into massed infantry.",
+        "supports": [
+          "burner_and_flamer_are_distinct_names",
+          "field_throw_context",
+          "anti_infantry_munition_mix"
+        ],
+        "limits": [
+          "Grouping does not fully define the mechanical difference between burner and flamer."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Let burner and flamer share incendiary family while preserving separate payload labels and effect emphasis.",
+        "prototypeImpact": "Supports mixed payload selection instead of one generic fire bomb."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_707_liquid_fire_grenado",
+      "bookId": "dhg",
+      "page": 707,
+      "searchQuery": "flung the grenado liquid fire",
+      "referencedSubtypeIds": [
+        "flamer",
+        "burner"
+      ],
+      "referencedDeliveryForms": [
+        "throw",
+        "grenado_body"
+      ],
+      "bookLore": {
+        "canonSummary": "Fiddler throws a grenado producing liquid-fire style effect, supporting thrown incendiary payloads but not final subtype naming.",
+        "supports": [
+          "thrown_grenado_form",
+          "incendiary_payload"
+        ],
+        "limits": [
+          "Payload label needs exact scene audit before assigning burner or flamer."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Thrown incendiary payload with area fire and direct danger.",
+        "prototypeImpact": "Supports grenado as carrier form with payload-first label."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dhg_page_762_supply_cache_counts",
+      "bookId": "dhg",
+      "page": 762,
+      "searchQuery": "seven cussers thirteen masonry crackers and four flamers",
+      "referencedSubtypeIds": [
+        "cusser",
+        "cracker",
+        "flamer"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "A supply cache explicitly lists cussers, masonry crackers and flamers as counted scarce resources.",
+        "supports": [
+          "cusser_dhg_field_stock",
+          "cracker_masonry_role",
+          "flamer_dhg_field_stock",
+          "scarcity"
+        ],
+        "limits": [
+          "Does not define exact damage numbers."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Inventory counts for sapper payloads, with crackers biased toward masonry/breach.",
+        "prototypeImpact": "Supports per-subtype ammo counts instead of generic bomb pool."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "moi_page_1016_breach_stock",
+      "bookId": "moi",
+      "page": 1016,
+      "searchQuery": "six cussers ten crackers and twenty sharpers",
+      "referencedSubtypeIds": [
+        "cusser",
+        "cracker",
+        "sharper"
+      ],
+      "referencedDeliveryForms": [
+        "plant"
+      ],
+      "bookLore": {
+        "canonSummary": "Bridgeburner/sapper breach planning lists cussers, crackers and sharpers in counted stocks.",
+        "supports": [
+          "breach_combo",
+          "subtype_counts",
+          "sharper_moi_gate"
+        ],
+        "limits": [
+          "Exact tactical placement needs scene audit around full engagement."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Mission supply screen with counted breach assets and limited payload roles.",
+        "prototypeImpact": "Supports wall/object destruction combos after basic prototype."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "hoc_page_353_cracker_cusser_breach_angle",
+      "bookId": "hoc",
+      "page": 353,
+      "searchQuery": "angle these crackers with the cusser",
+      "referencedSubtypeIds": [
+        "cracker",
+        "cusser"
+      ],
+      "referencedDeliveryForms": [
+        "plant",
+        "wall_breaker_bundle"
+      ],
+      "bookLore": {
+        "canonSummary": "Sappers discuss angling crackers with a cusser deeper for breach work, supporting directional placement and combined charges.",
+        "supports": [
+          "cracker_directional_breach",
+          "cusser_combo",
+          "placement_geometry"
+        ],
+        "limits": [
+          "Later than GotM; do not reveal as early tutorial canon without gate."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Directional breach UI with placement angle and payload stack.",
+        "prototypeImpact": "Future level-editor wall-breaker rule."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_359_crate_padding_grenados",
+      "bookId": "bh",
+      "page": 359,
+      "searchQuery": "crate Moranth munitions grenados padding",
+      "referencedSubtypeIds": [],
+      "referencedDeliveryForms": [
+        "grenado_body"
+      ],
+      "bookLore": {
+        "canonSummary": "Moranth munitions are packed carefully in padded crates and handled as dangerous physical objects.",
+        "supports": [
+          "storage_padding",
+          "grenado_body_form",
+          "handling_risk"
+        ],
+        "limits": [
+          "Does not define payload by itself."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Crate prop, storage state and unpack/arm distinction.",
+        "prototypeImpact": "Supports object icons and inventory risk states."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_192_sealed_flamer_dust",
+      "bookId": "bh",
+      "page": 192,
+      "searchQuery": "sealed Flamer dust",
+      "referencedSubtypeIds": [
+        "flamer"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Flamer dust is handled as alarming sealed material, supporting flamer as dangerous incendiary substance as well as payload label.",
+        "supports": [
+          "flamer_dust_material",
+          "handling_fear",
+          "sealed_container"
+        ],
+        "limits": [
+          "Does not by itself define ordinary grenade form."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Represent flamer with sealed dust/powder handling risk and burst ignition identity.",
+        "prototypeImpact": "Visual and icon rules can use powder/sealed accent rather than only clay ball."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_364_sharper_grenado_handling",
+      "bookId": "bh",
+      "page": 364,
+      "searchQuery": "grenado a sharper",
+      "referencedSubtypeIds": [
+        "sharper"
+      ],
+      "referencedDeliveryForms": [
+        "grenado_body",
+        "throw"
+      ],
+      "bookLore": {
+        "canonSummary": "A handled grenado is identified as a sharper, reinforcing grenado-as-form and sharper-as-payload.",
+        "supports": [
+          "sharper_payload",
+          "grenado_body_form",
+          "handling_danger"
+        ],
+        "limits": [
+          "This is BH-era handling and should not expose late marine details early."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Tooltip should read payload first, such as Sharper Grenado.",
+        "prototypeImpact": "Supports icon/body split."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_429_wall_breaker_assembly",
+      "bookId": "bh",
+      "page": 429,
+      "searchQuery": "cussers crackers wall-breaker spike-shaped explosives",
+      "referencedSubtypeIds": [
+        "cusser",
+        "cracker"
+      ],
+      "referencedDeliveryForms": [
+        "wall_breaker_bundle",
+        "plant"
+      ],
+      "bookLore": {
+        "canonSummary": "A wall-breaker assembly uses cussers and spike-shaped crackers, supporting cracker shape and combined breach charges.",
+        "supports": [
+          "wall_breaker_bundle",
+          "cracker_spike_visual",
+          "cusser_cracker_combo"
+        ],
+        "limits": [
+          "Advanced BH technique; gate away from GotM-only player."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Advanced placed wall-breaker prefab for later missions.",
+        "prototypeImpact": "Supports cracker visual as spike/wedge rather than generic ball."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_431_sacks_sharpers_smokers_burners",
+      "bookId": "bh",
+      "page": 431,
+      "searchQuery": "sacks of sharpers smokers and burners",
+      "referencedSubtypeIds": [
+        "sharper",
+        "smoker",
+        "burner"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "BH urban/siege context names sharpers, smokers and burners as separate munition stocks.",
+        "supports": [
+          "smoker_bh_gate",
+          "burner_bh_stock",
+          "sharper_bh_stock"
+        ],
+        "limits": [
+          "Does not define smoker duration or damage."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Separate item stacks and payload roles in later-era missions.",
+        "prototypeImpact": "Supports no generic bomb pool."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_435_burners_spreading_fire",
+      "bookId": "bh",
+      "page": 435,
+      "searchQuery": "innumerable burners among the sapper-kits",
+      "referencedSubtypeIds": [
+        "burner"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Burners among sapper kits are linked to spreading fire in the surrounding battle space.",
+        "supports": [
+          "burner_lingering_fire",
+          "sapper_kit_stock",
+          "area_fire_consequence"
+        ],
+        "limits": [
+          "Does not lock exact duration, radius or visual color."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Use burner for lingering burning tiles, spreading fire and environmental hazard.",
+        "prototypeImpact": "Distinguishes burner from flamer's burst emphasis."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_451_smokers_building_assault",
+      "bookId": "bh",
+      "page": 451,
+      "searchQuery": "They're smokers and one cracker",
+      "referencedSubtypeIds": [
+        "smoker",
+        "cracker"
+      ],
+      "referencedDeliveryForms": [
+        "throw"
+      ],
+      "bookLore": {
+        "canonSummary": "Smokers are recognized as useful for fast building assault, with a cracker separately named.",
+        "supports": [
+          "smoker_assault_entry_role",
+          "cracker_separate_payload"
+        ],
+        "limits": [
+          "Exact smoke behavior remains audit-needed."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Smoker blocks or degrades line of sight during entry; cracker remains breach tool.",
+        "prototypeImpact": "Supports stealth/entry combos with Kalam or sapper escape."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_492_cracker_stone_chips",
+      "bookId": "bh",
+      "page": 492,
+      "searchQuery": "cracker detonated stone-chips tile shards",
+      "referencedSubtypeIds": [
+        "cracker"
+      ],
+      "referencedDeliveryForms": [
+        "plant"
+      ],
+      "bookLore": {
+        "canonSummary": "A set cracker detonates with stone/tile debris, supporting placed breach and hazardous shrapnel from structure.",
+        "supports": [
+          "cracker_placed_breach",
+          "stone_chip_splash",
+          "self_risk"
+        ],
+        "limits": [
+          "Not a default stun grenade."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Directional object/stone damage with small splash from debris.",
+        "prototypeImpact": "Corrects any generic stun role."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_1359_modular_cradle",
+      "bookId": "bh",
+      "page": 1359,
+      "searchQuery": "cusser-sized grenado five sharpers three burners",
+      "referencedSubtypeIds": [
+        "cusser",
+        "sharper",
+        "burner"
+      ],
+      "referencedDeliveryForms": [
+        "grenado_body",
+        "munition_quarrel"
+      ],
+      "bookLore": {
+        "canonSummary": "A later modular cradle idea compares payload configurations for cussers, sharpers and burners.",
+        "supports": [
+          "modular_payload_logic",
+          "grenado_body_carrier",
+          "burner_payload"
+        ],
+        "limits": [
+          "Late equipment; not early Bridgeburner baseline."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Late unlock for special sapper launcher with payload slot rules.",
+        "prototypeImpact": "Keep out of first Darujhistan prototype unless clearly marked test-only."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "bh_page_1381_sharper_clay_grenados",
+      "bookId": "bh",
+      "page": 1381,
+      "searchQuery": "hefting sharpers threw the clay grenados",
+      "referencedSubtypeIds": [
+        "sharper"
+      ],
+      "referencedDeliveryForms": [
+        "throw",
+        "grenado_body"
+      ],
+      "bookLore": {
+        "canonSummary": "Sharpers are thrown as clay grenados in combat and detonate among attackers.",
+        "supports": [
+          "sharper_throw",
+          "clay_grenado_visual",
+          "anti_personnel_splash"
+        ],
+        "limits": [
+          "BH scene; exact early availability still gate-sensitive."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Fiddler-style throw action with direct and adjacent splash.",
+        "prototypeImpact": "Supports current 7-hex prototype throw rule as non-canon tuning."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "rg_page_1019_grenado_shapes_crackers_burners",
+      "bookId": "rg",
+      "page": 1019,
+      "searchQuery": "grenados small round long tapered crackers burners sharpers",
+      "referencedSubtypeIds": [
+        "cracker",
+        "burner",
+        "sharper"
+      ],
+      "referencedDeliveryForms": [
+        "grenado_body"
+      ],
+      "bookLore": {
+        "canonSummary": "Later scene differentiates packed grenado shapes and mentions crackers, burners and sharpers in secondary use.",
+        "supports": [
+          "visual_shape_variation",
+          "payload_distinctions"
+        ],
+        "limits": [
+          "Later Lether context; use for visual audit, not early UI."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Visual differentiation pass: small round, tapered/wedge and payload accent forms.",
+        "prototypeImpact": "Art bible input only until full visual lock."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tth_page_652_picker_cusser_grenado",
+      "bookId": "tth",
+      "page": 652,
+      "searchQuery": "Moranth grenado Cusser",
+      "referencedSubtypeIds": [
+        "cusser"
+      ],
+      "referencedDeliveryForms": [
+        "grenado_body",
+        "throw"
+      ],
+      "bookLore": {
+        "canonSummary": "A cusser can be identified as a Moranth grenado and used as an extreme threat.",
+        "supports": [
+          "cusser_grenado_body",
+          "ally_enemy_fear"
+        ],
+        "limits": [
+          "TtH context should not rewrite early Bridgeburner inventory."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Threat/display state for armed cusser, with extreme friendly-fire warning.",
+        "prototypeImpact": "Supports heavy warning UI."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "dod_page_1443_late_inventory_counting",
+      "bookId": "dod",
+      "page": 1443,
+      "searchQuery": "sharpers and smokers one-cracker hidden cusser",
+      "referencedSubtypeIds": [
+        "sharper",
+        "smoker",
+        "cracker",
+        "cusser"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Later sapper inventory culture shows careful counting of sharpers, smokers, a cracker and hidden cusser.",
+        "supports": [
+          "inventory_scarcity",
+          "late_bonehunter_stock"
+        ],
+        "limits": [
+          "Later-era logistics should not explain early supplies directly."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Late campaign inventory screen with exact counts and hidden reserve logic.",
+        "prototypeImpact": "Supports finite ammunition UI."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_975_redbolts_named",
+      "bookId": "tcg",
+      "page": 975,
+      "searchQuery": "cussers and redbolts",
+      "referencedSubtypeIds": [
+        "cusser",
+        "redbolt",
+        "sharper",
+        "burner",
+        "smoker"
+      ],
+      "referencedDeliveryForms": [
+        "munition_quarrel"
+      ],
+      "bookLore": {
+        "canonSummary": "Redbolts are named very late alongside cussers and other munition stocks and described as bolt-like heavy ammunition.",
+        "supports": [
+          "redbolt_tcg_gate",
+          "late_special_ammunition",
+          "redbolt_not_energy_projectile"
+        ],
+        "limits": [
+          "Redbolts must remain hidden/audit-locked before TCG."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Late-game special ammunition after full source gate.",
+        "prototypeImpact": "Supports TCG-safe redbolt item gate while keeping exact mechanic/glossary audit open."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_976_redbolts_hidden_warren_storage",
+      "bookId": "tcg",
+      "page": 976,
+      "searchQuery": "Those cussers and redbolts where did you hide them",
+      "referencedSubtypeIds": [
+        "cusser",
+        "redbolt"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Redbolts are treated as controlled hidden ordnance alongside cussers, with storage protected from ordinary access.",
+        "supports": [
+          "redbolt_scarcity",
+          "redbolt_command_control",
+          "late_hidden_stock"
+        ],
+        "limits": [
+          "Does not prove ordinary sapper inventory access.",
+          "Does not define exact launcher mechanics."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Late mission-only ammunition crate or command-gated supply, not random loot.",
+        "prototypeImpact": "Supports hidden-by-default inventory policy before TCG and command unlocks after TCG."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_976_redbolt_symbol",
+      "bookId": "tcg",
+      "page": 976,
+      "searchQuery": "Redbolt symbol funny red slash like lightning colour of blood",
+      "referencedSubtypeIds": [
+        "redbolt"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "A redbolt symbol is associated with a red slash-like mark, but the symbol is not itself proof of magical energy ammunition.",
+        "supports": [
+          "redbolt_visual_symbol",
+          "redbolt_red_mark"
+        ],
+        "limits": [
+          "Symbol language must not become a laser or spell visual.",
+          "Exact heraldry or marking needs page-neighborhood audit."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Use a dull red slash or painted mark on the UI icon, not a glowing projectile.",
+        "prototypeImpact": "Supports icon spec red paint cue."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_977_redbolt_sapper_unfamiliarity",
+      "bookId": "tcg",
+      "page": 977,
+      "searchQuery": "We ain't never used one of those redbolts",
+      "referencedSubtypeIds": [
+        "redbolt"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Experienced sappers can be unfamiliar with redbolts, supporting a rare or newly encountered late ordnance status.",
+        "supports": [
+          "redbolt_unfamiliar_to_sappers",
+          "redbolt_not_standard_kit",
+          "redbolt_late_unlock"
+        ],
+        "limits": [
+          "Do not treat redbolts as standard Bridgeburner or Bonehunter sapper kit."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Require special tutorial, command order or scenario unlock before any player use.",
+        "prototypeImpact": "Supports disabled tooltip/locked action until the late scene gate."
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "sceneId": "tcg_page_984_redbolt_stations",
+      "bookId": "tcg",
+      "page": 984,
+      "searchQuery": "line of redbolt stations crates cracked",
+      "referencedSubtypeIds": [
+        "redbolt"
+      ],
+      "referencedDeliveryForms": [],
+      "bookLore": {
+        "canonSummary": "Redbolts are deployed from organized stations with crates and padding, supporting physical ammunition handling rather than spellcasting.",
+        "supports": [
+          "redbolt_station_deployment",
+          "redbolt_crated_physical_ammunition",
+          "redbolt_padding_storage"
+        ],
+        "limits": [
+          "Does not define exact device geometry.",
+          "Does not make redbolts personal sidearm ammunition."
+        ]
+      },
+      "gameAdaptation": {
+        "useCandidate": "Late battlefield emplacement ammunition with station/crate UI and cease-fire commands.",
+        "prototypeImpact": "Supports terrain-station interaction instead of ordinary hand-thrown munition."
+      },
+      "auditStatus": "corpus-sampled"
+    }
+  ],
+  "sceneAuditBacklog": [
+    "Add exact chapter/window metadata for each scene.",
+    "Add more MOI Coral and Pannion War munition scenes.",
+    "Separate burner and flamer with direct scene-by-scene evidence.",
+    "Resolve whether GotM smoker mention should unlock only family mention or subtype tooltip.",
+    "Promote redbolt page-window records to scene-audited before final launcher/damage rules.",
+    "Promote selected records from corpus-sampled to scene-audited after manual page-window review."
+  ]
+}

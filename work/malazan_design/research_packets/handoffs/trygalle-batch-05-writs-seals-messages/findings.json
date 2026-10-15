@@ -1,0 +1,240 @@
+{
+  "topic": "Writs, seals, messages, courier systems and official written authority",
+  "status": "pending-parent-review",
+  "searchedBooks": [
+    "gotm",
+    "dhg",
+    "dod",
+    "tcg"
+  ],
+  "method": {
+    "corpus": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\malazan_corpus",
+    "sourcePagesRoot": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages",
+    "searches": [
+      "writ writs sealed seal signet token letter letters message messages courier orders written scroll missive missives dispatch dispatches",
+      "writs of passage sealed scroll sealed orders signet missive courier dispatch written orders official mark token",
+      "wax tablet wax tablets parchment note ornamental murder holes own hand pennon Imperial messenger red ochre handprint written missive",
+      "seal sealed signet official"
+    ],
+    "limitations": [
+      "This batch avoids repeating contracts/payments and assassin-contract material unless the scene contributes a new administrative or material communication detail.",
+      "Scenes about magical seals are excluded unless they function as social communication or official authority.",
+      "Page numbers are extracted PDF page numbers, not printed page numbers."
+    ]
+  },
+  "findings": [
+    {
+      "id": "writs-01-gotm-moranth-quorl-courier-network",
+      "claim": "GotM describes a colour-coded Moranth Quorl transport system used by the Malazans for courier work and moving personnel across long distances.",
+      "bookId": "gotm",
+      "pdfPage": 97,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0097.txt",
+      "paraphrase": "An agent tells Captain Paran that a Green Quorl will take him to Cloud Forest and then a Black will take him to Pale; the agent explains that Green Moranth do most courier work and people-moving, while Black Moranth are stationed in Pale.",
+      "physicalSocialDetails": [
+        "Courier movement depends on Quorls, not only human riders.",
+        "Green and Black Moranth clans have different transport roles.",
+        "Colour names and clothing prevent confusion between clans.",
+        "The Malazan military uses Moranth infrastructure for personnel transfer and courier work."
+      ],
+      "observerSpeaker": "An unnamed agent explaining the route to Captain Paran.",
+      "evidenceKind": "operational explanation by a transport agent",
+      "uncertainty": "The page does not show a physical dispatch being carried, only the transport system supporting courier work.",
+      "unresolvedQuestions": [
+        "What kinds of messages or packages travel by Green Quorl courier?",
+        "Who authorizes Moranth courier use for Malazan officers?",
+        "Are Moranth courier routes scheduled or ad hoc?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "writs-02-gotm-circle-breaker-parchment-murder-hole-drop",
+      "claim": "GotM gives a concrete clandestine message-drop protocol: Circle Breaker's parchment notes are tucked into ornamental murder holes at Baruk's rear postern gate, then delivered by a servant and acted on through messengers.",
+      "bookId": "gotm",
+      "pdfPage": 193,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0193.txt",
+      "paraphrase": "Baruk reads a parchment note that opens with a repeated formula; Roald delivered it after it was found in the estate's rear postern murder hole, matching a pattern of notes received over the prior year, after which Baruk sends messengers into the city.",
+      "physicalSocialDetails": [
+        "The message object is a parchment note.",
+        "The drop location is an ornamental murder hole in the rear postern gate.",
+        "A repeated opening line authenticates the note pattern.",
+        "Roald acts as household intermediary and Baruk dispatches messengers after reading."
+      ],
+      "observerSpeaker": "Baruk reading and reflecting on Circle Breaker's note.",
+      "evidenceKind": "direct observation of clandestine written communication",
+      "uncertainty": "The note's exact sender is known to Baruk only by the code-name Circle Breaker; the physical handoff before the drop is not shown.",
+      "unresolvedQuestions": [
+        "Does Circle Breaker write the note personally or pass it through another hand?",
+        "How often are the postern murder holes checked?",
+        "Are Baruk's outgoing messengers carrying written replies or oral instructions?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "writs-03-gotm-handwritten-missives-identify-spy",
+      "claim": "GotM shows handwriting and parchment as identifying evidence: Baruk has a score of Circle Breaker's missives and says the parchment alone is enough to identify him.",
+      "bookId": "gotm",
+      "pdfPage": 551,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_1_gardens_of_the_moon\\p0551.txt",
+      "paraphrase": "Baruk tells Kruppe that Circle Breaker has supplied vital City Council information for a year, that Baruk possesses about twenty missives written in his own hand, and that the parchment by itself would allow identification.",
+      "physicalSocialDetails": [
+        "The archive consists of roughly twenty missives.",
+        "Handwriting is treated as a source of identity.",
+        "Parchment quality or provenance is also identifying evidence.",
+        "Kruppe can carry a message and obtain a same-day reply."
+      ],
+      "observerSpeaker": "Baruk speaking to Kruppe.",
+      "evidenceKind": "elite explanation of accumulated written evidence",
+      "uncertainty": "Baruk does not explain exactly how the parchment alone identifies Circle Breaker.",
+      "unresolvedQuestions": [
+        "Is the parchment rare, official, estate-specific or otherwise traceable?",
+        "Where does Baruk store the score of missives?",
+        "Does Kruppe's reply channel use the same postern-drop system?"
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "writs-04-dhg-imperial-messenger-pennon-lancer-guard",
+      "claim": "DHG shows an Imperial messenger visually marked by an Imperial pennon and protected by a Lancer guard while riding toward Ehrlitan.",
+      "bookId": "dhg",
+      "pdfPage": 36,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0036.txt",
+      "paraphrase": "Kalam and Fiddler observe six riders on the coastal track; Fiddler identifies the second rider's Imperial pennon and calls the group a messenger with Lancer guard heading for Ehrlitan.",
+      "physicalSocialDetails": [
+        "The messenger's authority is signalled by an Imperial pennon.",
+        "The messenger travels with a Lancer guard.",
+        "The riders use a coastal track toward an imperial city.",
+        "Experienced soldiers can identify the role visually at a distance."
+      ],
+      "observerSpeaker": "Apsalar spots the riders; Kalam counts them; Fiddler identifies the pennon and guard.",
+      "evidenceKind": "direct observation and military recognition",
+      "uncertainty": "The content of the message is unknown and may be unrelated to the observers.",
+      "unresolvedQuestions": [
+        "What object or pouch holds the messenger's dispatch?",
+        "Is the pennon tied to the messenger office, army command or Empire generally?",
+        "How standard is six riders for a messenger escort?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "writs-05-dhg-red-ochre-handprint-pictographic-code",
+      "claim": "DHG presents Seven Cities wall markings as a public, impermanent pictographic communication system that Malazan authorities fail to read.",
+      "bookId": "dhg",
+      "pdfPage": 42,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_2_deadhouse_gates\\p0042.txt",
+      "paraphrase": "Duiker watches a red ochre handprint dissolve in rain on the palace wall at Hissar and reflects that Seven Cities cultures use symbols as a secret pictographic language, making every city wall a temporary scroll of code.",
+      "physicalSocialDetails": [
+        "The sign is a red ochre handprint on fired mudbrick.",
+        "Rain erases the sign, making the system deliberately or naturally temporary.",
+        "Walls across cities function as public writing surfaces.",
+        "The communication is meaningful locally but opaque to Malazan outsiders."
+      ],
+      "observerSpeaker": "Duiker observing and interpreting the handprint.",
+      "evidenceKind": "direct observation plus cultural interpretation",
+      "uncertainty": "Duiker recognizes the system but cannot decode the specific handprint before it dissolves.",
+      "unresolvedQuestions": [
+        "What did the red ochre handprint specifically mean?",
+        "Who painted it, and for what audience?",
+        "Which groups in Seven Cities can reliably read the code?"
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "writs-06-dod-royal-advocate-seal-on-death-orders",
+      "claim": "DoD shows Letherii execution orders requiring a Royal Advocate officer's seal before a death sentence can be carried out.",
+      "bookId": "dod",
+      "pdfPage": 76,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_9_dust_of_dreams\\p0076.txt",
+      "paraphrase": "Preda Norlo Trumb says prisoners have been sentenced to death but they are waiting for a Royal Advocate officer to stamp the seal on the orders; a Malazan sergeant replies that without the seal there is no death.",
+      "physicalSocialDetails": [
+        "The death sentence exists as orders requiring a stamped seal.",
+        "The seal belongs to or is applied by an officer of the Royal Advocate.",
+        "A missing seal suspends execution even after sentencing.",
+        "The seal's absence gives outsiders leverage to seize the prisoners."
+      ],
+      "observerSpeaker": "Preda Norlo Trumb and an unnamed Malazan sergeant.",
+      "evidenceKind": "spoken explanation of official procedure",
+      "uncertainty": "The orders themselves are not physically displayed on the page.",
+      "unresolvedQuestions": [
+        "What does the Royal Advocate seal look like?",
+        "Where are the orders held while awaiting the seal?",
+        "Can any Royal Advocate officer stamp it, or only a specific rank?"
+      ],
+      "safeFromBook": "dod"
+    },
+    {
+      "id": "writs-07-tcg-pores-wax-tablet-field-box-private-missive",
+      "claim": "TCG gives a detailed Malazan field-writing workflow: a clerk uses a field box, stylus, wax tablets and lamp to take a private official missive, then dispatches it by runner.",
+      "bookId": "tcg",
+      "pdfPage": 430,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0430.txt",
+      "paraphrase": "Pores has Himble prepare to scribe; Himble takes out his field box of stylus, wax tablets and wick lamp, warms the stylus, records a private missive from Pores to Fist Kindly, reads it back, and is ordered to dispatch it before a message to the Adjunct.",
+      "physicalSocialDetails": [
+        "The writing kit includes field box, stylus, wax tablets and wick lamp.",
+        "The stylus is warmed before writing.",
+        "The missive has sender, addressee, privacy status and official framing.",
+        "Dispatch priority is explicitly managed against another message."
+      ],
+      "observerSpeaker": "Pores dictating to Corporal Himble.",
+      "evidenceKind": "direct observation of dictation and field dispatch process",
+      "uncertainty": "The final delivered text may differ because Himble compresses the read-back and later memory becomes important.",
+      "unresolvedQuestions": [
+        "Is Himble's compressed read-back accepted because of shared shorthand or incompetence?",
+        "How are wax tablet messages protected during heat and travel?",
+        "Who carries the separate message to the Adjunct?"
+      ],
+      "safeFromBook": "tcg",
+      "supportingSources": [
+        {
+          "bookId": "tcg",
+          "pdfPage": 431,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0431.txt",
+          "evidenceSummary": "Himble reads back the message, Pores orders it dispatched at once, and prioritizes it before the message to the Adjunct."
+        },
+        {
+          "bookId": "tcg",
+          "pdfPage": 441,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0441.txt",
+          "evidenceSummary": "A runner delivers the wax tablet to Kindly; the wax has melted in the sun, so Kindly requires the soldier to recite the memorized private missive."
+        }
+      ]
+    },
+    {
+      "id": "writs-08-tcg-king-tehol-written-missive-carried-and-read",
+      "claim": "TCG shows a commander carrying a written royal missive from King Tehol to Brys, addressed to a specific recipient and read aloud in a command setting.",
+      "bookId": "tcg",
+      "pdfPage": 919,
+      "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0919.txt",
+      "paraphrase": "Commander Idist Tennedict arrives with the Chancel Battalion and resupply, tells Brys he carries a written missive from the king addressed to him, and later reads Tehol's dictated royal message aloud.",
+      "physicalSocialDetails": [
+        "The missive is written, royal and addressed to Brys.",
+        "It travels with a named battalion commander, not an anonymous courier.",
+        "The missive accompanies troops and resupply as administrative communication.",
+        "The text is read aloud before other leaders, creating an awkward public audience."
+      ],
+      "observerSpeaker": "Commander Idist Tennedict speaking to Brys and reading Tehol's message.",
+      "evidenceKind": "direct report of carried written missive plus public reading",
+      "uncertainty": "The page does not describe the physical material, seal, handwriting or container of the missive.",
+      "unresolvedQuestions": [
+        "Was the missive sealed or authenticated before Idist carried it?",
+        "Did Tehol dictate it verbatim to Janath or another scribe?",
+        "Was Idist expected to read it publicly or privately to Brys?"
+      ],
+      "safeFromBook": "tcg",
+      "supportingSources": [
+        {
+          "bookId": "tcg",
+          "pdfPage": 921,
+          "sourcePath": "C:\\Users\\morib\\.codex\\.chatgpt-projects\\g-p-6ab6d03553988191a6cb00591cefa30f\\work\\source_cache\\malazan_text_pages\\malazan_10_the_crippled_god\\p0921.txt",
+          "evidenceSummary": "Idist reads the message, which identifies itself as official, discusses battalion formation/resupply and closes from King Tehol."
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "DHG p0055 sealed scroll from Mallick Rel is highly relevant to sealed orders but was already used in the contracts/payments batch; include only if parent wants cross-topic duplication for administrative/seal evidence.",
+    "TCG p0762 has a K'ell Hunter delivering a message scratched on a wax tablet to summon Brys and Aranict to the Che'Malle encampment; excluded to avoid a second wax-tablet finding.",
+    "DoD p0307 was previously flagged as possible writs of passage; not fully audited here because targeted searches did not surface the exact source page before drafting.",
+    "GotM p0320 has an inn wax-tablet reservation and servant-delivered message for Toc under an alias; useful if a later batch focuses on aliases and meeting arrangements.",
+    "BH p1410-p1411 has oral command relay through the Clawmaster rather than physical written order; excluded because the batch prioritizes material communication objects."
+  ]
+}

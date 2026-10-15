@@ -1,0 +1,542 @@
+{
+  "contentId": "malazan_chain_of_dogs_battle_order_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "First battle-order layer for the Chain of Dogs in Deadhouse Gates, built below the route-state seed so tactical encounters do not overwrite the refugee-column campaign structure.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "chain_of_dogs_route_sequence_seed.json",
+      "canon_evidence_index_seed.json",
+      "book_event_timeline_seed.json",
+      "work/malazan_corpus/dhg_pages.jsonl"
+    ],
+    "rule": "Battle records must separate bookLore from gameAdaptation and must reference existing Chain of Dogs route beats.",
+    "copyrightNote": "Battle notes are paraphrased summaries tied to page refs and short search anchors."
+  },
+  "bookId": "dhg",
+  "timelineEventId": "event_dhg_seven_cities_campaign_window",
+  "routeSequenceId": "malazan_chain_of_dogs_route_sequence_seed",
+  "auditStatus": "corpus-sampled",
+  "battleOrderRules": [
+    "This is a first battle-order seed, not the final complete tactical atlas of the Chain of Dogs.",
+    "Battle order follows the reader-visible DHG progression and is linked to the existing route-state beats.",
+    "Do not make these battles clean victory/failure nodes; several are costly survival, massacre, witness or delay events.",
+    "Later propaganda, cult, Coltaine legacy and Wickan persecution interpretations remain outside this DHG battle-order seed."
+  ],
+  "battleCategories": [
+    {
+      "battleCategoryId": "ambush",
+      "bookLoreMeaning": "A surprise or counter-surprise action, usually cavalry/tribal or Wickan-led.",
+      "gameAdaptationUse": "Scenario starts with hidden deployment, sudden flanking or delayed reveal."
+    },
+    {
+      "battleCategoryId": "crossing_battle",
+      "bookLoreMeaning": "A battle shaped by river/ford crossing logistics and civilian movement.",
+      "gameAdaptationUse": "Objectives prioritize crossing order, civilian lanes and rear-guard integrity."
+    },
+    {
+      "battleCategoryId": "special_operation",
+      "bookLoreMeaning": "A small, high-risk mission inside a larger campaign pressure.",
+      "gameAdaptationUse": "Stealth, extraction, targeted kill or sapper breach mission."
+    },
+    {
+      "battleCategoryId": "set_piece_battle",
+      "bookLoreMeaning": "A major battle with prepared forces and visible command structure.",
+      "gameAdaptationUse": "Multi-phase battlefield with reserves, terrain, munitions and morale changes."
+    },
+    {
+      "battleCategoryId": "massacre",
+      "bookLoreMeaning": "A catastrophic event where the moral fact is loss and betrayal more than tactical play.",
+      "gameAdaptationUse": "Use as trauma/witness gate, not as a conventional win screen."
+    },
+    {
+      "battleCategoryId": "running_battle",
+      "bookLoreMeaning": "Continuous attacks over extended movement without clean recovery.",
+      "gameAdaptationUse": "Linked encounters, attrition, no full rest and persistent flank/rear threats."
+    },
+    {
+      "battleCategoryId": "final_witness",
+      "bookLoreMeaning": "A final witnessed atrocity or mercy moment that defines legacy.",
+      "gameAdaptationUse": "Narrative end-state with constrained player agency and witness/codex consequences."
+    }
+  ],
+  "battleStoryBeatGates": [
+    {
+      "battleStoryBeatGate": "dhg_chain_tithansi_oasis_ambush_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_tithansi_oasis_ambush",
+      "meaning": "Wickan mobility and terror tactics against Tithansi pressure are visible."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_sekala_ford_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_sekala_ford_crossing",
+      "meaning": "The Sekala crossing becomes a major logistics battle involving refugees, livestock, Semk pressure and munitions."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_tithansi_warleader_raid_revealed",
+      "firstSupportedByBattleId": "dhg_battle_tithansi_warleader_night_raid",
+      "meaning": "The campaign includes targeted special operations, not only mass battles."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_patha_reloe_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_river_patha_reloe_basin",
+      "meaning": "Coltaine forces a prepared battle through Kamist Reloe's army rather than detouring."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_vathar_crossing_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_vathar_crossing_massacre",
+      "meaning": "Vathar Crossing is a catastrophic civilian-loss event, not a clean tactical win."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_sanimon_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_sanimon_khundryl_intervention",
+      "meaning": "Sanimon becomes a near-trap changed by Khundryl intervention."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_post_sanimon_running_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_post_sanimon_running_battle",
+      "meaning": "The late Chain is a sustained running battle over many hours."
+    },
+    {
+      "battleStoryBeatGate": "dhg_chain_aren_final_witness_battle_revealed",
+      "firstSupportedByBattleId": "dhg_battle_aren_final_witness",
+      "meaning": "Aren culminates in betrayal, witness trauma and Coltaine's final mercy shot."
+    }
+  ],
+  "battleBeats": [
+    {
+      "battleId": "dhg_battle_tithansi_oasis_ambush",
+      "battleOrder": 1,
+      "campaignStateOrder": 1,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_mobile_city_scale"
+      ],
+      "battleCategoryId": "ambush",
+      "pageRefs": [
+        274,
+        275
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 274,
+          "anchorQuery": "Tithansi tribesmen",
+          "supports": "The Tithansi are caught by a Wickan ambush action."
+        },
+        {
+          "page": 275,
+          "anchorQuery": "ambush the Tithansi",
+          "supports": "The route moves while Wickan horsewarriors conduct the ambush."
+        }
+      ],
+      "bookLore": {
+        "summary": "Wickan horsewarriors ambush the Tithansi while the Seventh and refugees keep moving, showing Coltaine's use of mobility and misdirection under refugee constraints.",
+        "canonBoundary": "This supports a Wickan ambush beat and continued movement, not a pause for normal battlefield consolidation."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as an early cavalry ambush mission where success buys movement time for the column.",
+        "forbiddenUse": "Do not make the refugee train stop and loot the battlefield as a reward loop."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "wickan_cavalry",
+        "ambush",
+        "column_keeps_moving"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_tithansi_oasis_ambush_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_sekala_ford_crossing",
+      "battleOrder": 2,
+      "campaignStateOrder": 2,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_crossing_priority_and_noble_friction"
+      ],
+      "battleCategoryId": "crossing_battle",
+      "pageRefs": [
+        370,
+        375,
+        388,
+        391
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 370,
+          "anchorQuery": "Who is in charge of the refugees",
+          "supports": "The crossing battle is inseparable from refugee management."
+        },
+        {
+          "page": 375,
+          "anchorQuery": "Sorcery. The Semk wizard-priests.",
+          "supports": "The crossing includes magical/Semk pressure."
+        },
+        {
+          "page": 388,
+          "anchorQuery": "Fifty",
+          "supports": "Moranth cussers are used decisively at the ford."
+        },
+        {
+          "page": 391,
+          "anchorQuery": "refugees were led out",
+          "supports": "The crossing aftermath returns to refugee movement and camp order."
+        }
+      ],
+      "bookLore": {
+        "summary": "At the Sekala crossing, Coltaine's force manages refugees, livestock, Semk sorcery, infantry pressure and stored munitions in one major crossing battle.",
+        "canonBoundary": "This supports a multi-front crossing battle; exact casualty totals and every unit movement remain future deeper audit."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Build a crossing scenario with civilian lanes, livestock timing, rear-guard pressure, Semk magic and one-use munition expenditure.",
+        "forbiddenUse": "Do not let the player save all resources and still keep the crossing canonically intact."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "crossing",
+        "refugee_lanes",
+        "semk_sorcery",
+        "moranth_munitions",
+        "rear_guard"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_sekala_ford_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_tithansi_warleader_night_raid",
+      "battleOrder": 3,
+      "campaignStateOrder": 3,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_aren_distance_named"
+      ],
+      "battleCategoryId": "special_operation",
+      "pageRefs": [
+        445,
+        451,
+        455,
+        461
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 445,
+          "anchorQuery": "Reloe's raiding parties",
+          "supports": "The warleader's harassment creates the operational need."
+        },
+        {
+          "page": 451,
+          "anchorQuery": "warleader's head",
+          "supports": "Lull frames the mission as a targeted decapitation."
+        },
+        {
+          "page": 455,
+          "anchorQuery": "sharpers and thumping",
+          "supports": "Sappers and munitions support the operation."
+        },
+        {
+          "page": 461,
+          "anchorQuery": "Malazan sappers were blasting a hole",
+          "supports": "The extraction/breach is achieved by sapper action."
+        }
+      ],
+      "bookLore": {
+        "summary": "A targeted night raid goes after the Tithansi warleader whose raids are tearing at the column, using stealth, sappers and desperate extraction.",
+        "canonBoundary": "This supports a special operation against a raiding commander; it is not a generic assassination template for every Chain battle."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a stealth/target/extraction mission with sapper breach and limited visibility.",
+        "forbiddenUse": "Do not make it a clean rogue-only assassination divorced from the column's survival pressure."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "night_raid",
+        "targeted_kill",
+        "sappers",
+        "extraction",
+        "harassment_counter"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_tithansi_warleader_raid_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_river_patha_reloe_basin",
+      "battleOrder": 4,
+      "campaignStateOrder": 4,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_vathar_strategy_locked"
+      ],
+      "battleCategoryId": "set_piece_battle",
+      "pageRefs": [
+        506,
+        516,
+        517,
+        526
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 506,
+          "anchorQuery": "go around him",
+          "supports": "Coltaine's command chooses to go through Reloe's prepared position."
+        },
+        {
+          "page": 516,
+          "anchorQuery": "River P'atha bisected",
+          "supports": "The battlefield geography is established."
+        },
+        {
+          "page": 517,
+          "anchorQuery": "only one point of exit",
+          "supports": "Reloe has prepared a constricting battle space."
+        },
+        {
+          "page": 526,
+          "anchorQuery": "elite soldiers disintegrated",
+          "supports": "Munitions and charge break Reloe's elite line."
+        }
+      ],
+      "bookLore": {
+        "summary": "At the River P'atha basin, Coltaine forces a prepared battle through Kamist Reloe's blocking army, with terrain, elite troops and sapper munitions shaping the result.",
+        "canonBoundary": "This supports a major set-piece battle and Reloe's prepared position; exact phase-by-phase unit orders need a later dedicated pass."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Build a multi-phase set-piece with constrained exits, enemy elites, sapper munitions and cavalry timing.",
+        "forbiddenUse": "Do not make bypassing the battle the canonical solution."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "prepared_position",
+        "restricted_exit",
+        "moranth_munitions",
+        "elite_infantry",
+        "wickan_charge"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_patha_reloe_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_vathar_crossing_massacre",
+      "battleOrder": 5,
+      "campaignStateOrder": 5,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_vathar_crossing_slaughter"
+      ],
+      "battleCategoryId": "massacre",
+      "pageRefs": [
+        654,
+        656,
+        657,
+        712
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 654,
+          "anchorQuery": "mass of refugees surged forward",
+          "supports": "Refugee movement overwhelms control at the crossing."
+        },
+        {
+          "page": 656,
+          "anchorQuery": "entire ford was packed with refugees",
+          "supports": "The ford is filled with vulnerable civilians."
+        },
+        {
+          "page": 657,
+          "anchorQuery": "The ford was blocked",
+          "supports": "The crossing becomes physically and tactically trapped."
+        },
+        {
+          "page": 712,
+          "anchorQuery": "Over twenty thousand refugees",
+          "supports": "The aftermath emphasizes catastrophic refugee losses."
+        }
+      ],
+      "bookLore": {
+        "summary": "Vathar Crossing becomes a catastrophic civilian-loss event as refugees surge into a contested ford and the crossing collapses into slaughter.",
+        "canonBoundary": "This supports massacre/trauma framing; it should not be converted into a fair tactical challenge with full player control."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a constrained survival/witness sequence that damages campaign morale, capacity and later narration.",
+        "forbiddenUse": "Do not reward the event as a victorious objective-clear moment."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "refugee_panic",
+        "blocked_ford",
+        "civilian_losses",
+        "witness_trauma"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_vathar_crossing_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_sanimon_khundryl_intervention",
+      "battleOrder": 6,
+      "campaignStateOrder": 6,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_sanimon_hammer_anvil_khundryl"
+      ],
+      "battleCategoryId": "set_piece_battle",
+      "pageRefs": [
+        749,
+        751,
+        752
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 749,
+          "anchorQuery": "Khundryl",
+          "supports": "Khundryl forces arrive around the Sanimon battle space."
+        },
+        {
+          "page": 751,
+          "anchorQuery": "hammer of Korbolo Dom and the anvil",
+          "supports": "The Chain is caught between converging threats."
+        },
+        {
+          "page": 752,
+          "anchorQuery": "drove back the Khundryl",
+          "supports": "The Khundryl intervention is costly and not simple victory."
+        }
+      ],
+      "bookLore": {
+        "summary": "At Sanimon, the Chain is nearly crushed between Korbolo Dom and other forces before Khundryl intervention breaks the trap at great cost.",
+        "canonBoundary": "This supports the intervention and near-trap; exact Khundryl troop movements remain future audit."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a multi-front battle where an allied intervention changes the objective from holding to survival passage.",
+        "forbiddenUse": "Do not make the Khundryl a guaranteed rescue button or permanent allied army."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "multi_front",
+        "khundryl_intervention",
+        "korbolo_dom",
+        "near_trap"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_sanimon_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_post_sanimon_running_battle",
+      "battleOrder": 7,
+      "campaignStateOrder": 7,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_running_battle_after_sanimon"
+      ],
+      "battleCategoryId": "running_battle",
+      "pageRefs": [
+        767
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 767,
+          "anchorQuery": "running battle over forty hours long",
+          "supports": "The late battle pressure is continuous over a long period."
+        },
+        {
+          "page": 767,
+          "anchorQuery": "from behind",
+          "supports": "The Chain is struck repeatedly from multiple directions."
+        }
+      ],
+      "bookLore": {
+        "summary": "After Sanimon, the Chain endures sustained attack over many hours, with pressure from flanks and rear instead of cleanly separated battles.",
+        "canonBoundary": "This supports a running-battle structure; it does not identify every sub-engagement."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use linked encounters without full rest, carrying injury, panic and ammunition state forward.",
+        "forbiddenUse": "Do not split this into disconnected arena fights with full recovery."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "running_battle",
+        "no_full_recovery",
+        "flank_attacks",
+        "rear_attacks"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_post_sanimon_running_battle_revealed"
+      ]
+    },
+    {
+      "battleId": "dhg_battle_aren_final_witness",
+      "battleOrder": 8,
+      "campaignStateOrder": 8,
+      "bookId": "dhg",
+      "associatedRouteBeatIds": [
+        "dhg_chain_fall_outside_aren"
+      ],
+      "battleCategoryId": "final_witness",
+      "pageRefs": [
+        804,
+        809,
+        830
+      ],
+      "excerptNeighborhoodAnchors": [
+        {
+          "page": 804,
+          "anchorQuery": "army, ten thousand fellow soldiers",
+          "supports": "Aren's soldiers witness the catastrophe from the walls."
+        },
+        {
+          "page": 809,
+          "anchorQuery": "like a Hood-damned prayer",
+          "supports": "Squint's name becomes a charged witness/mercy moment."
+        },
+        {
+          "page": 830,
+          "anchorQuery": "panicked",
+          "supports": "The aftermath shows Korbolo Dom's army in flight rather than a tidy battlefield resolution."
+        }
+      ],
+      "bookLore": {
+        "summary": "Outside Aren, the Chain's final scene is a witnessed atrocity and mercy shot rather than a normal battlefield resolution.",
+        "canonBoundary": "This supports the DHG end-state and witness trauma; later political reinterpretation remains later-gated."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a constrained final witness sequence with codex/legacy consequences and no false canonical rescue.",
+        "forbiddenUse": "Do not make a standard tactical victory ending unless clearly marked non-canon alternate mode."
+      },
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "tacticalTags": [
+        "aren",
+        "witness",
+        "betrayal",
+        "squint",
+        "coltaine"
+      ],
+      "unlocksBattleStoryBeatGates": [
+        "dhg_chain_aren_final_witness_battle_revealed"
+      ]
+    }
+  ],
+  "nextProductionSteps": [
+    "Split each battle beat into phase-level records only after page windows and unit movements are audited more deeply.",
+    "Add remaining Chain support figures such as Baria Setral, Mesker Setral and other DHG scene-specific officers/refugees only after page windows are audited.",
+    "Add later reinterpretation gates for BH/DOD Chain legacy, cult, propaganda and Wickan persecution material."
+  ]
+}

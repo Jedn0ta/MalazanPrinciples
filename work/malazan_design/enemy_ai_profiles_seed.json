@@ -1,0 +1,644 @@
+{
+  "registryId": "enemy_ai_profiles_seed",
+  "status": "seed",
+  "purpose": "Structured AI profile data for gotm-darujhistan prototype enemies.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "enemy_ai_behavior_bible.md",
+      "organizations_military_units_canon_bible.md",
+      "warfare_armies_tactics_canon_bible.md",
+      "darujhistan_mission_seed_gotm.json",
+      "warren_residue_model_seed.json",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "Profiles are game-facing translations of canon-first doctrine. Exact organization structures remain audit-tagged where the books need deeper checking.",
+    "missionEraDefault": "gotm-darujhistan",
+    "readerSpoilerDefault": "read-through-gotm"
+  },
+  "globalAwarenessStates": [
+    "unaware",
+    "suspicious",
+    "alerted",
+    "engaged",
+    "broken"
+  ],
+  "globalInputs": [
+    "lineOfSight",
+    "coneOfSight",
+    "lightState",
+    "noise",
+    "bodyDiscovery",
+    "warrenResidue",
+    "explosion",
+    "smoke",
+    "allyShout",
+    "storyKnowledge"
+  ],
+  "magicDetectionDefaults": {
+    "sourceModel": "warren_residue_model_seed.json",
+    "rule": "Enemies react according to detector tier and fiction. Detection may raise alarm or heat, but it must not reveal hidden canon truth by default.",
+    "forbiddenDefaultKnowledge": [
+      "Quick Ben hidden access",
+      "specific warren taxonomy for mundane witnesses",
+      "hidden mission owner",
+      "future-book metaphysical explanation"
+    ]
+  },
+  "profiles": [
+    {
+      "aiProfileId": "darujhistan_street_tough",
+      "displayName": "Hired Blade",
+      "canonStatus": "inferred",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "lowDisciplineMelee",
+      "doctrine": [
+        "useNumbers",
+        "threaten",
+        "surround",
+        "fleeWhenBroken"
+      ],
+      "awarenessBias": "shortSighted",
+      "preferredActions": [
+        "surround",
+        "threaten",
+        "cheapShot",
+        "callNearbyAlly"
+      ],
+      "targetPriority": [
+        "isolatedEnemy",
+        "woundedEnemy",
+        "nearestEnemy"
+      ],
+      "terrainUse": [
+        "doorway",
+        "alley",
+        "crowd",
+        "lowCover"
+      ],
+      "morale": {
+        "breakAtHpPercent": 35,
+        "breakIfLeaderDown": true,
+        "fleeIfOutnumberedByVeterans": true,
+        "selfPreservation": "medium"
+      },
+      "riskRead": {
+        "munitions": "poor",
+        "warrens": "poor",
+        "otataral": "none",
+        "shadow": "medium",
+        "height": "low"
+      },
+      "magicDetection": {
+        "detectorTypeId": "mundane_witness",
+        "reactsToResidueIds": [],
+        "canIdentifySpecificWarren": false,
+        "defaultResponses": [
+          "panic",
+          "callNearbyAlly",
+          "avoidWrongTile"
+        ],
+        "socialHeatOnDetection": {
+          "public": 1
+        },
+        "forbiddenKnowledge": [
+          "specific_warren",
+          "caster_signature",
+          "hidden_owner"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 6,
+        "flank": 4,
+        "holdPosition": 2,
+        "retreat": 5,
+        "callHelp": 5,
+        "useShadow": 3
+      },
+      "tests": [
+        "Should flee sooner than Claw when leader is down.",
+        "Should not detect sneaking party through shadow without line of sight."
+      ]
+    },
+    {
+      "aiProfileId": "darujhistan_guild_assassin",
+      "displayName": "City Assassin",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "urbanAmbusher",
+      "doctrine": [
+        "avoidFairFight",
+        "markTarget",
+        "useShadow",
+        "disengageWhenCompromised"
+      ],
+      "preferredActions": [
+        "holdShadow",
+        "markTarget",
+        "backstab",
+        "disengage",
+        "useRoofRoute"
+      ],
+      "targetPriority": [
+        "isolatedMage",
+        "markedTarget",
+        "woundedEnemy",
+        "witnessIfContractDemands"
+      ],
+      "terrainUse": [
+        "shadowTile",
+        "highGround",
+        "corner",
+        "gardenWall",
+        "roofRoute"
+      ],
+      "morale": {
+        "breakAtHpPercent": 25,
+        "retreatIfContractCompromised": true,
+        "avoidFairFight": true,
+        "selfPreservation": "high"
+      },
+      "riskRead": {
+        "munitions": "medium",
+        "warrens": "low",
+        "otataral": "low",
+        "shadow": "high",
+        "height": "high"
+      },
+      "magicDetection": {
+        "detectorTypeId": "assassin_or_scout",
+        "reactsToResidueIds": [
+          "imperial_grey_trace",
+          "meanas_false_texture",
+          "rashan_dark_absence"
+        ],
+        "canIdentifySpecificWarren": false,
+        "defaultResponses": [
+          "markCaster",
+          "changeRoofRoute",
+          "raiseGuildSuspicion"
+        ],
+        "socialHeatOnDetection": {
+          "guild": 1
+        },
+        "forbiddenKnowledge": [
+          "elder_context",
+          "ascendant_owner",
+          "full Quick Ben access"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 5,
+        "flank": 8,
+        "holdPosition": 6,
+        "retreat": 7,
+        "callHelp": 2,
+        "useShadow": 10
+      },
+      "spoilerFields": [
+        {
+          "field": "guildAffiliation",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "assassin_guild_context_revealed",
+          "fallback": "City killer"
+        }
+      ],
+      "tests": [
+        "Should prefer shadow/high ground over direct charge.",
+        "Should mark target before attacking if undetected."
+      ]
+    },
+    {
+      "aiProfileId": "malazan_claw_cell",
+      "displayName": "Imperial Assassin",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "covertKillTeam",
+      "doctrine": [
+        "statePurpose",
+        "isolatePriorityTarget",
+        "useAmbush",
+        "destroyWitness",
+        "retreatWhenMissionFails"
+      ],
+      "preferredActions": [
+        "warrenEntry",
+        "isolateMage",
+        "poisonStrike",
+        "garrote",
+        "vanish",
+        "destroyWitness"
+      ],
+      "targetPriority": [
+        "mage",
+        "commander",
+        "witness",
+        "injuredUnit"
+      ],
+      "terrainUse": [
+        "shadowTile",
+        "doorway",
+        "behindLine",
+        "warrenExit"
+      ],
+      "morale": {
+        "breakAtHpPercent": 20,
+        "retreatIfMissionFailed": true,
+        "selfPreservation": "high",
+        "breakIfLeaderDown": false
+      },
+      "riskRead": {
+        "munitions": "medium",
+        "warrens": "high",
+        "otataral": "high",
+        "shadow": "high",
+        "height": "medium"
+      },
+      "magicDetection": {
+        "detectorTypeId": "claw_cadre",
+        "reactsToResidueIds": [
+          "imperial_grey_trace",
+          "sealed_edge_trace",
+          "otataral_suppression"
+        ],
+        "canIdentifySpecificWarren": "maybe_if_briefed_or_mage_supported",
+        "defaultResponses": [
+          "markCaster",
+          "reportImperialRelevance",
+          "interceptOrWithdraw"
+        ],
+        "socialHeatOnDetection": {
+          "imperialExposure": 1,
+          "hiddenPower": 1
+        },
+        "forbiddenKnowledge": [
+          "Quick Ben hidden access",
+          "full ascendant truth",
+          "local hidden owner unless briefed"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 7,
+        "flank": 9,
+        "holdPosition": 4,
+        "retreat": 8,
+        "callHelp": 3,
+        "useShadow": 9
+      },
+      "spoilerFields": [
+        {
+          "field": "displayName.fullClawIdentity",
+          "visibleFromBook": "gotm",
+          "storyBeatGate": "claw_identity_revealed",
+          "fallback": "Imperial assassin"
+        }
+      ],
+      "auditNotes": [
+        "Exact Claw Hand/cell structures and warren-entry limits need deeper audit."
+      ],
+      "tests": [
+        "Should feel unfair but readable through warnings.",
+        "Should retreat if objective fails rather than fight to the last."
+      ]
+    },
+    {
+      "aiProfileId": "malazan_regular_soldier",
+      "displayName": "Soldier",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "disciplinedInfantry",
+      "doctrine": [
+        "holdLine",
+        "protectSpecialists",
+        "advanceInPairs",
+        "regroupAroundSergeant"
+      ],
+      "preferredActions": [
+        "holdLine",
+        "protectMage",
+        "advanceInPairs",
+        "guardObjective",
+        "fallBackToSergeant"
+      ],
+      "targetPriority": [
+        "exposedEnemy",
+        "sapperWithMunition",
+        "flanker"
+      ],
+      "terrainUse": [
+        "lowCover",
+        "doorway",
+        "guardPoint",
+        "litTile"
+      ],
+      "morale": {
+        "breakAtHpPercent": 30,
+        "bonusIfSergeantAlive": true,
+        "penaltyIfFormationBroken": true,
+        "selfPreservation": "medium"
+      },
+      "riskRead": {
+        "munitions": "medium",
+        "warrens": "medium",
+        "otataral": "low",
+        "shadow": "medium",
+        "height": "medium"
+      },
+      "magicDetection": {
+        "detectorTypeId": "trained_soldier",
+        "reactsToResidueIds": [
+          "imperial_grey_trace"
+        ],
+        "canIdentifySpecificWarren": false,
+        "defaultResponses": [
+          "targetCaster",
+          "callSupport",
+          "avoidResidueTile"
+        ],
+        "socialHeatOnDetection": {
+          "public": 1,
+          "imperialExposure": 1
+        },
+        "forbiddenKnowledge": [
+          "specific_warren",
+          "masked_signature"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 6,
+        "flank": 4,
+        "holdPosition": 7,
+        "retreat": 4,
+        "callHelp": 6,
+        "useShadow": 3
+      },
+      "tests": [
+        "Should protect or regroup around a leader.",
+        "Should not behave like Bridgeburner veterans unless given a veteran variant."
+      ]
+    },
+    {
+      "aiProfileId": "enemy_sapper",
+      "displayName": "Sapper",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "terrainController",
+      "doctrine": [
+        "alterTerrain",
+        "respectBlastRadius",
+        "retreatAfterPlanting",
+        "useSmokeOrBreach"
+      ],
+      "preferredActions": [
+        "plantCharge",
+        "retreatFromBlast",
+        "throwSharper",
+        "smokeEscape",
+        "breachWall"
+      ],
+      "targetPriority": [
+        "clusteredEnemies",
+        "doorway",
+        "coverObject",
+        "bridgeOrChokepoint"
+      ],
+      "terrainUse": [
+        "corner",
+        "coverObject",
+        "chokepoint",
+        "escapeRoute"
+      ],
+      "ammoLimits": {
+        "sharper": 2,
+        "cusser": 0,
+        "smoker": 1
+      },
+      "morale": {
+        "breakAtHpPercent": 25,
+        "panicIfOwnChargeThreatensSelf": false,
+        "retreatAfterPlanting": true,
+        "selfPreservation": "high"
+      },
+      "riskRead": {
+        "munitions": "high",
+        "warrens": "medium",
+        "otataral": "medium",
+        "shadow": "medium",
+        "height": "medium"
+      },
+      "magicDetection": {
+        "detectorTypeId": "trained_soldier",
+        "reactsToResidueIds": [
+          "imperial_grey_trace",
+          "otataral_suppression"
+        ],
+        "canIdentifySpecificWarren": false,
+        "defaultResponses": [
+          "avoidCastingNearMunition",
+          "retreatFromUnstableTile",
+          "warnAllies"
+        ],
+        "socialHeatOnDetection": {
+          "public": 1,
+          "imperialExposure": 1
+        },
+        "forbiddenKnowledge": [
+          "specific_warren",
+          "masked_signature"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 4,
+        "flank": 5,
+        "holdPosition": 3,
+        "retreat": 8,
+        "callHelp": 4,
+        "useShadow": 4,
+        "useTerrainDestruction": 9
+      },
+      "tests": [
+        "Must move away from a planted blast if movement is available.",
+        "Must not throw heavy munition inside minimum safe range except scripted desperation."
+      ]
+    },
+    {
+      "aiProfileId": "enemy_cadre_mage",
+      "displayName": "Mage",
+      "canonStatus": "supported",
+      "safeVisibleFromBook": "gotm",
+      "missionEra": "gotm-darujhistan",
+      "role": "backlineCaster",
+      "doctrine": [
+        "maintainRange",
+        "controlBattlefield",
+        "avoidAssassinPressure",
+        "respectOtataralAndWarrenRisk"
+      ],
+      "preferredActions": [
+        "maintainRange",
+        "castControl",
+        "shieldAlly",
+        "withdrawFromAssassin",
+        "counterWarren"
+      ],
+      "targetPriority": [
+        "sapper",
+        "enemyMage",
+        "clusteredEnemies",
+        "lowResolveUnit"
+      ],
+      "terrainUse": [
+        "backline",
+        "highGround",
+        "wardedTile",
+        "protectedDoorway"
+      ],
+      "morale": {
+        "breakAtHpPercent": 35,
+        "panicIfOtataralAdjacent": true,
+        "retreatIfLineBroken": true,
+        "selfPreservation": "high"
+      },
+      "riskRead": {
+        "munitions": "medium",
+        "warrens": "high",
+        "otataral": "high",
+        "shadow": "medium",
+        "height": "medium"
+      },
+      "magicDetection": {
+        "detectorTypeId": "mage",
+        "reactsToResidueIds": [
+          "imperial_grey_trace",
+          "sealed_edge_trace",
+          "denul_warmth",
+          "mockra_unease",
+          "meanas_false_texture",
+          "rashan_dark_absence",
+          "driss_stone_pressure",
+          "telas_heat_scar",
+          "otataral_suppression"
+        ],
+        "canIdentifySpecificWarren": "broad_family_unless_scene_supports_specific",
+        "defaultResponses": [
+          "counterWarren",
+          "warnAllies",
+          "investigateResidue",
+          "avoidOtataralPressure"
+        ],
+        "socialHeatOnDetection": {
+          "hiddenPower": 1,
+          "imperialExposure": 1
+        },
+        "forbiddenKnowledge": [
+          "Quick Ben hidden access",
+          "full ascendant truth"
+        ]
+      },
+      "behaviorWeights": {
+        "attack": 5,
+        "flank": 1,
+        "holdPosition": 5,
+        "retreat": 8,
+        "callHelp": 6,
+        "useShadow": 3,
+        "castControl": 9
+      },
+      "tests": [
+        "Should retreat from adjacent assassin if possible.",
+        "Should avoid casting near armed munitions if Warren Draw risk is active unless desperate."
+      ]
+    }
+  ],
+  "observedThreatRules": [
+    {
+      "observedThreat": "fiddlerBombPlanted",
+      "qualifiedProfiles": [
+        "enemy_sapper",
+        "malazan_regular_soldier",
+        "malazan_claw_cell"
+      ],
+      "response": "spreadOutAndAvoidMarkedTile"
+    },
+    {
+      "observedThreat": "kalamBackstabSeen",
+      "qualifiedProfiles": [
+        "malazan_claw_cell",
+        "darujhistan_guild_assassin",
+        "malazan_regular_soldier"
+      ],
+      "response": "protectMageAndFaceShadowLane"
+    },
+    {
+      "observedThreat": "quickBenWarrenUsed",
+      "qualifiedProfiles": [
+        "enemy_cadre_mage",
+        "malazan_claw_cell"
+      ],
+      "response": "trackResidueOrCounterWarren"
+    }
+  ],
+  "terrainScoreWeights": {
+    "shadowTile": {
+      "darujhistan_street_tough": 3,
+      "darujhistan_guild_assassin": 10,
+      "malazan_claw_cell": 9,
+      "malazan_regular_soldier": 3,
+      "enemy_sapper": 4,
+      "enemy_cadre_mage": 3
+    },
+    "highGround": {
+      "darujhistan_street_tough": 1,
+      "darujhistan_guild_assassin": 8,
+      "malazan_claw_cell": 6,
+      "malazan_regular_soldier": 4,
+      "enemy_sapper": 5,
+      "enemy_cadre_mage": 6
+    },
+    "adjacentToBomb": {
+      "darujhistan_street_tough": -3,
+      "darujhistan_guild_assassin": -6,
+      "malazan_claw_cell": -7,
+      "malazan_regular_soldier": -7,
+      "enemy_sapper": -10,
+      "enemy_cadre_mage": -7
+    },
+    "blockedByHeight3": {
+      "allNormalUnits": -999
+    }
+  },
+  "validationRules": [
+    {
+      "ruleId": "profile_missing_morale",
+      "severity": "error"
+    },
+    {
+      "ruleId": "profile_missing_risk_read",
+      "severity": "error"
+    },
+    {
+      "ruleId": "profile_magic_detection_refs_resolve",
+      "severity": "error"
+    },
+    {
+      "ruleId": "profile_missing_spoiler_gate_for_hidden_identity",
+      "severity": "warning"
+    },
+    {
+      "ruleId": "sapper_without_blast_avoidance",
+      "severity": "error"
+    },
+    {
+      "ruleId": "assassin_without_shadow_preference",
+      "severity": "warning"
+    }
+  ],
+  "nextProductionSteps": [
+    "Implement AI debug overlay using awareness, chosen action, morale and terrain score.",
+    "Add automated tests for sapper blast avoidance, assassin shadow use, mage retreat from adjacent assassin and residue-triggered social heat."
+  ]
+}

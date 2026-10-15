@@ -1,0 +1,532 @@
+{
+  "schemaId": "malazan_food_supply_economy_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first bridge from audited food, drink, substance and material records into region, travel, storage, ritual and campaign-supply rules. Separates book evidence from game economy so item props do not become universal crafting resources.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/item_material_visual_audit_seed.json",
+      "work/malazan_design/ecology_life_culture_registry_seed.json",
+      "work/malazan_design/substance_status_effect_model_seed.json"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Use paraphrase, evidence ids and page/context anchors. Do not store long direct book passages."
+  },
+  "globalRules": {
+    "bookLoreRules": [
+      "Food, drink and supply records must not turn one scene into a universal economy.",
+      "A ration, crop, drink, ink or ritual substance is not a crafting resource unless its book context supports handling, storage or trade.",
+      "Specific speaker labels and insults, such as rice piss, are dialogue voice, not neutral UI labels.",
+      "Contaminated, failed or exceptional preparations must be separated from normal item effects.",
+      "Exact species, recipes, trade routes and prices stay unknown unless anchored by source evidence."
+    ],
+    "gameAdaptationRules": [
+      "Game use may create ration, vendor, prop, quest or survival hooks only below the game separator.",
+      "Region gates and book-spine gates must win over asset reuse convenience.",
+      "Economy profiles should feed level dressing, inventory tooltips, camp scenes and quest logic without inventing canon production chains.",
+      "Any positive gameplay effect from food or ritual supply must be modest and paired with context or cost."
+    ],
+    "forbiddenFlattening": [
+      "universal food pantry",
+      "all spices are alchemy reagents",
+      "all berries are healing items",
+    "regional drink as generic tavern ale",
+    "ritual substance as safe buff potion",
+    "writing materials as magic ink by default",
+    "Trygalle as normal vendor or safe fast-travel service"
+    ]
+  },
+  "supplyProfiles": [
+    {
+      "profileId": "supply_travel_rations_stored_foods",
+      "domain": "travel_ration",
+      "safeVisibleFromBook": "dhg",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_dried_preserved_fruit_travel_storage_dhg_hoc_mt_rg_tth",
+        "claim_pine_nut_paste_edur_field_ration_mt"
+      ],
+      "itemIds": [
+        "dried_preserved_fruit",
+        "pine_nut_paste"
+      ],
+      "ecologyProfileIds": [],
+      "sourceRefs": [
+        "item_registry_seed.json",
+        "item_material_visual_audit_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "fallback": "Travel ration and stored food."
+      },
+      "bookLore": {
+        "canonSummary": "Dried fruit, preserved fruits, pine nut paste, dried salmon, thin bread, smoked meat, cheese and related food appear as practical rations, recovery food, storage supplies and campaign/travel provisions across audited scenes.",
+        "sourceBoundary": "Dried/preserved fruit is broadly supported from DHG onward; pine nut paste is only MT-gated in Trull's company field-ration context.",
+        "economyContexts": [
+          "desert and hard-travel ration scarcity",
+          "pack food during movement",
+          "old storage rooms and preserved supplies",
+          "field meal after exertion"
+        ],
+        "visualMaterialNotes": [
+          "ration packets, saddlebag bundles and fired clay jugs are supported by separate contexts",
+          "pine nut paste should stay tied to thin bread and dried salmon until broader evidence exists"
+        ],
+        "unknowns": [
+          "exact fruit species",
+          "ordinary prices",
+          "production routes",
+          "pine source and paste preparation method"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "travel ration inventory",
+          "camp supply prop",
+          "storage-room dressing",
+          "march fatigue scene detail"
+        ],
+        "mechanicalHooks": [
+          "minor exhaustion recovery when enough safe water exists",
+          "supply-count objective",
+          "ration scarcity pressure"
+        ],
+        "uiRules": [
+          "show exact item name only after its book gate",
+          "do not list fruit species unless the scene profile supports them"
+        ],
+        "forbiddenFlattening": [
+          "healing fruit",
+          "universal stamina food",
+          "modern trail mix",
+          "pine nut paste as generic economy crop"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_regional_drinks_wines",
+      "domain": "regional_drink",
+      "safeVisibleFromBook": "gotm",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_rice_wine_kanese_itko_kan_social_drink_bh_dod",
+        "claim_vineyards_grapes_wine_crop_trade_gotm_dhg_hoc_mt_bh"
+      ],
+      "itemIds": [
+        "rice_wine"
+      ],
+      "ecologyProfileIds": [
+        "eco_vineyards_grapes_wine"
+      ],
+      "sourceRefs": [
+        "item_registry_seed.json",
+        "ecology_life_culture_registry_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "fallback": "Regional wine or drink."
+      },
+      "bookLore": {
+        "canonSummary": "The books support wine as a recurring social, estate, crop and tavern layer, while rice wine has more specific BH/DOD evidence with Kanese and Itko Kan associations and soldier derision.",
+        "sourceBoundary": "Vineyards/grapes/wine are broader crop/social ecology; rice wine remains BH-gated as a specific audited item.",
+        "economyContexts": [
+          "tavern purchase",
+          "estate and vineyard identity",
+          "banquet or formal provision",
+          "soldier voice and social drinking"
+        ],
+        "visualMaterialNotes": [
+          "rice wine may use dusty clay or amber glass bottle contexts",
+          "generic wine art must not overwrite named regional bottles"
+        ],
+        "unknowns": [
+          "brewing process for rice wine",
+          "complete regional price/supply chain",
+          "full list of named vintages"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "tavern prop",
+          "regional vendor inventory",
+          "social-scene item",
+          "estate/crop codex entry"
+        ],
+        "mechanicalHooks": [
+          "minor social cover",
+          "hospitality marker",
+          "regional clue",
+          "camp conversation trigger"
+        ],
+        "uiRules": [
+          "use Rice Wine as neutral UI name",
+          "reserve rice piss for supported dialogue voice"
+        ],
+        "forbiddenFlattening": [
+          "universal ale bottle",
+          "generic red wine icon",
+          "buff drink",
+          "rice piss as neutral codex label"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_crop_trade_ecology",
+      "domain": "crop_trade",
+      "safeVisibleFromBook": "gotm",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_olives_oil_trade_yghatan_moi_mt_bh",
+        "claim_vineyards_grapes_wine_crop_trade_gotm_dhg_hoc_mt_bh",
+        "claim_anibar_black_grain_reedbed_harvest_bh",
+        "claim_darujhistan_market_grains_fruits_root_crops_gotm",
+        "claim_irrigated_oasis_field_crops_supply_dhg_hoc_bh"
+      ],
+      "itemIds": [],
+      "ecologyProfileIds": [
+        "eco_olives_olive_oil",
+        "eco_vineyards_grapes_wine",
+        "eco_anibar_black_grain",
+        "eco_darujhistan_market_crops",
+        "eco_irrigated_oasis_field_crops"
+      ],
+      "sourceRefs": [
+        "ecology_life_culture_registry_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "fallback": "Regional crop and market supply."
+      },
+      "bookLore": {
+        "canonSummary": "Audited crop and supply ecology includes olives/oil, vineyards/grapes/wine, Anibar black grain, Darujhistan market produce and irrigated/oasis crops, each with its own region and scene boundary.",
+        "sourceBoundary": "This profile links existing crop profiles; it does not add new species or production routes.",
+        "economyContexts": [
+          "market food flow",
+          "estate and vineyard labor",
+          "wetland/reed-bed subsistence",
+          "oasis and irrigation supply pressure",
+          "Y'Ghatan oil/grove context with BH gate"
+        ],
+        "visualMaterialNotes": [
+          "region-specific fields and storage props only",
+          "Y'Ghatan oil/fire context cannot be reused as generic oil barrels"
+        ],
+        "unknowns": [
+          "crop prices",
+          "full agricultural calendars",
+          "labour hierarchy by region",
+          "complete map distribution"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "market district dressing",
+          "supply quest",
+          "regional farm tile rule",
+          "army forage pressure"
+        ],
+        "mechanicalHooks": [
+          "supply-route objective",
+          "crop-field region lock",
+          "civilian scarcity pressure",
+          "fire/oil hazard only where gated"
+        ],
+        "uiRules": [
+          "show regional crop names only when the profile is visible",
+          "use generic fallback for unaudited produce"
+        ],
+        "forbiddenFlattening": [
+          "one universal crop tile",
+          "generic medieval market",
+          "Y'Ghatan oil everywhere",
+          "Anibar black grain as ordinary wheat"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_dangerous_social_substances",
+      "domain": "social_substance",
+      "safeVisibleFromBook": "dhg",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_durhang_mind_altering_drug_dhg_bh",
+        "claim_rustleaf_smoke_tea_social_substance_mt_bh_tth_dod_tcg",
+        "claim_fat_root_body_altering_letherii_trade_rg"
+      ],
+      "itemIds": [
+        "durhang",
+        "rustleaf",
+        "fat_root"
+      ],
+      "ecologyProfileIds": [],
+      "sourceRefs": [
+        "item_registry_seed.json",
+        "substance_status_effect_model_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "fallback": "Dangerous social substance."
+      },
+      "bookLore": {
+        "canonSummary": "Durhang, rustleaf and fat root occupy different social/substance spaces: drug smoke and dependency, smoke/tea/sticks with bodily effects, and an RG mature oddity rooted in private trade and body-altering jokes.",
+        "sourceBoundary": "These records are linked for UI/economy policy only; they are not one unified drug family.",
+        "economyContexts": [
+          "drug-den or tavern smoke",
+          "pipe/stick/tea social sharing",
+          "Letheras private oddity trade",
+          "mature-content tooltip gating"
+        ],
+        "visualMaterialNotes": [
+          "smoke, pipe, stick, pouch and odd root visuals must remain distinct",
+          "avoid bright magic vapour and clean buff iconography"
+        ],
+        "unknowns": [
+          "itralbe exact form",
+          "rustleaf plant appearance",
+          "fat root botanical appearance",
+          "ordinary market legality"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "social hazard",
+          "black-market clue",
+          "camp or tavern prop",
+          "mature tooltip-gated quest object"
+        ],
+        "mechanicalHooks": [
+          "clarity/reaction cost",
+          "dialogue vulnerability",
+          "handling warning",
+          "dependency or craving flag only where supported"
+        ],
+        "uiRules": [
+          "show costs beside any benefit",
+          "hide mature item details before gate"
+        ],
+        "forbiddenFlattening": [
+          "clean courage buff",
+          "generic tobacco reskin",
+          "comic combat debuff",
+          "healing herb"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_ritual_vision_substances",
+      "domain": "ritual_substance",
+      "safeVisibleFromBook": "bh",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_carelbarra_honey_yghatan_healing_vision_bh",
+        "claim_eight_spices_trell_jegurra_vision_concoction_bh"
+      ],
+      "itemIds": [
+        "carelbarra_honey",
+        "eight_spices"
+      ],
+      "ecologyProfileIds": [],
+      "sourceRefs": [
+        "item_registry_seed.json",
+        "substance_status_effect_model_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "fallback": "Rare vision-linked substance."
+      },
+      "bookLore": {
+        "canonSummary": "Carelbarra honey and The Eight Spices are both vision/altered-state adjacent, but their contexts differ sharply: one is a Y'Ghatan survival/healing substance, the other a Trell/Jegurra ritual preparation with contamination risk.",
+        "sourceBoundary": "This profile links exceptional substances by altered-state/vision handling, not by shared origin or identical effect.",
+        "economyContexts": [
+          "scenario survival cache",
+          "ritual preparation",
+          "dangerous restorative use",
+          "contaminated failed brew"
+        ],
+        "visualMaterialNotes": [
+          "Carelbarra honey uses sealed ancient urns and salve context",
+          "Eight Spices use ritual mixture, water and cactus preparation context"
+        ],
+        "unknowns": [
+          "Carelbarra container decoration",
+          "Eight Spices components",
+          "normal ritual procedure",
+          "final VFX language"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "scenario substance",
+          "ritual hazard",
+          "vision-state gate",
+          "rare codex reveal"
+        ],
+        "mechanicalHooks": [
+          "wound stabilization with unresolved cost",
+          "preparation check",
+          "altered vision state",
+          "coma/incapacitation on severe contaminated failure"
+        ],
+        "uiRules": [
+          "show context and risk before use",
+          "do not offer as shop consumables"
+        ],
+        "forbiddenFlattening": [
+          "safe vision potion",
+          "ordinary healing honey",
+          "universal ritual reagent",
+          "repeatable full heal"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_writing_record_materials",
+      "domain": "writing_material",
+      "safeVisibleFromBook": "rg",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_gaenth_berry_ink_awl_toc_writing_material_rg"
+      ],
+      "itemIds": [
+        "gaenth_berry_ink"
+      ],
+      "ecologyProfileIds": [],
+      "sourceRefs": [
+        "item_registry_seed.json",
+        "item_material_visual_audit_seed.json"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "fallback": "Campaign writing material."
+      },
+      "bookLore": {
+        "canonSummary": "Gaenth-berry ink is anchored as campaign writing/marking material in Toc's RG kit with hide scroll, softened wood brush and a resealed bowl of charcoal, marrow and gaenth-berry ink.",
+        "sourceBoundary": "This is not evidence for a broad stationery trade, magic ink or food berry economy.",
+        "economyContexts": [
+          "campaign note or mark making",
+          "portable satchel kit",
+          "hide scroll handling"
+        ],
+        "visualMaterialNotes": [
+          "dark mixed ink and low-tech writing kit",
+          "rolled hide and softened wood brush"
+        ],
+        "unknowns": [
+          "berry appearance",
+          "ordinary ink production",
+          "exact marks made",
+          "whether maps, notes or both are implied"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "map annotation prop",
+          "campaign notes prop",
+          "intelligence-record detail"
+        ],
+        "mechanicalHooks": [
+          "mission note creation",
+          "map clue update",
+          "record-keeping codex tie"
+        ],
+        "uiRules": [
+          "do not show as magical ink",
+          "gate exact name until RG"
+        ],
+        "forbiddenFlattening": [
+          "bright rune ink",
+          "modern ink bottle",
+          "food berry item",
+          "universal scribe kit"
+        ]
+      }
+    },
+    {
+      "profileId": "supply_trygalle_warren_logistics",
+      "domain": "warren_logistics",
+      "safeVisibleFromBook": "dhg",
+      "sourceConfidence": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_trygalle_trade_guild_warren_logistics_supply_dhg_later"
+      ],
+      "itemIds": [],
+      "ecologyProfileIds": [],
+      "sourceRefs": [
+        "canon_evidence_index_seed.json",
+        "chain_of_dogs_route_sequence_seed.json",
+        "organizations_military_units_canon_bible.md",
+        "peoples_cultures_canon_bible.md",
+        "places_geography_canon_bible.md"
+      ],
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "fallback": "High-risk warren logistics service."
+      },
+      "bookLore": {
+        "canonSummary": "The Trygalle Trade Guild operates as an extraordinary trade and logistics organization whose caravans can move through warrens, taking expensive, dangerous passages to deliver supplies, gifts, information, people and other creatures. DHG anchors them through Karpolan Demesand, shareholder guards, mage-supported roads and urgent deliveries to the Chain of Dogs and Fiddler.",
+        "sourceBoundary": "This profile is anchored to DHG delivery scenes. It does not yet lock later-series routes, all guild personnel, carriage variants, full fee structures or ordinary availability.",
+        "economyContexts": [
+          "emergency food and water relief",
+          "high-risk warren passage",
+          "Darujhistan-funded logistics",
+          "clandestine delivery of goods, information, gifts, people and creatures",
+          "armed shareholder caravan"
+        ],
+        "visualMaterialNotes": [
+          "huge ornate carriages",
+          "white or pale horse teams",
+          "fire-scorched paint and smoke after warren passage",
+          "merchant bell as arrival control signal",
+          "armed shareholder guards and sweat-soaked Karpolan presentation"
+        ],
+        "unknowns": [
+          "complete route mechanics",
+          "full later-era personnel and offices",
+          "exact prices and contracts",
+          "all carriage and horse variants",
+          "final visual differences between ordinary Daru carriage craft and Trygalle scale"
+        ]
+      },
+      "gameAdaptation": {
+        "usage": [
+          "rare emergency supply delivery",
+          "story-gated quest transport",
+          "dangerous courier or information delivery",
+          "cinematic arrival event",
+          "late-map logistics codex entry"
+        ],
+        "mechanicalHooks": [
+          "very high cost or sponsor requirement",
+          "route hazard and damage risk",
+          "arrival/departure timing pressure",
+          "one-off delivery objective",
+          "shareholder guard encounter or escort complication"
+        ],
+        "uiRules": [
+          "never present as a normal shop",
+          "show risk, sponsor and destination context before any use",
+          "render route availability as story-gated contract rather than player-owned fast travel",
+          "use generic fallback before DHG"
+        ],
+        "forbiddenFlattening": [
+          "free resupply",
+          "safe fast travel",
+          "standard merchant caravan",
+          "repeatable vendor menu",
+          "summonable courier",
+          "generic warren taxi"
+        ]
+      }
+    }
+  ],
+  "openAudits": [
+    "Scene-audit ordinary prices, storage methods and transport routes before building vendor economy.",
+    "Split region-specific food sprites before final environment art; do not reuse one universal ration icon everywhere.",
+    "Audit Weeping Jegurra cactus and Antelope spider in ecology/bestiary before final Eight Spices ritual VFX.",
+    "Audit writing materials and map/intelligence systems before making Gaenth-Berry Ink mechanically useful.",
+    "Run a later-book Trygalle carriage and personnel audit before using the guild outside DHG-gated delivery scenes.",
+    "Promote no broad berries/spices/medicines trade-goods profile until stronger non-ironic evidence exists."
+  ]
+}

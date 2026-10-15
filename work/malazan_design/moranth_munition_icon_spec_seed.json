@@ -1,0 +1,336 @@
+{
+  "schemaId": "malazan_moranth_munition_icon_spec_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Validated pixel-icon specification for Moranth munitions so prototype assets stay readable, book-respectful and distinct by subtype.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/item_visual_bible.md",
+      "work/malazan_design/moranth_munition_subtype_model_seed.json",
+      "work/malazan_design/moranth_burner_flamer_split_seed.json",
+      "work/malazan_design/moranth_munition_scene_table_seed.json",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/visual_do_not_break_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_moranth_munitions_are_material_weapons_not_spells"
+    ],
+    "sourceStatus": "doc-crosschecked",
+    "rule": "bookLore lists what the books support or forbid. gameAdaptation lists icon decisions for readable prototype art."
+  },
+  "bookLore": {
+    "canonBoundaries": [
+      "Moranth munitions are physical alchemical ordnance, not spell icons.",
+      "Clay/grenado forms, padding/crates, plugs, powder and quarrel/bolt forms are safer visual anchors than modern grenades.",
+      "Some visual details remain provisional because subtype object forms are not fully scene-audited.",
+      "Grenado is a carrier/form and should not erase payload identity."
+    ],
+    "doNotUse": [
+      "modern pineapple grenade silhouette",
+      "glass molotov bottle",
+      "blinking modern bomb",
+      "mana orb",
+      "glowing rune as default",
+      "energy projectile for redbolt",
+      "skull sticker to imply danger",
+      "text letters inside icon"
+    ]
+  },
+  "gameAdaptation": {
+    "pixelStyle": {
+      "canvasSizes": [
+        24,
+        32
+      ],
+      "preferredCanvas": 32,
+      "outline": "1px dark silhouette only inside the sprite; no permanent UI frame around the icon.",
+      "detailBudget": "One main silhouette, one payload cue and one small highlight. Avoid noisy texture.",
+      "palettePolicy": "Muted clay, soot, copper, grey and restrained fire accents. Do not recolor into bright arcade palette.",
+      "background": "transparent",
+      "activeHoverState": "Add external white outline in UI only, not baked into asset."
+    },
+    "sharedReadabilityRules": [
+      "The silhouette must remain readable at 24px.",
+      "Payload cue must distinguish subtype without relying on text.",
+      "Use icon shape before color: sphere, heavy sphere, wedge, soot packet, sealed dust, grey smoker, bolt.",
+      "Do not make every munition a round bomb."
+    ]
+  },
+  "iconSpecs": [
+    {
+      "iconId": "icon_munition_sharper",
+      "subtypeId": "sharper",
+      "itemId": "sharper",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": {
+        "visualBasis": "Clay ball / grenado form with anti-personnel payload.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact markings and color remain provisional."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "small tan clay sphere",
+        "payloadCue": "wax plug plus two or three tiny metal sliver pixels",
+        "accentColors": [
+          "tan_clay",
+          "dark_brown_outline",
+          "dull_iron",
+          "tiny_orange_crack_optional"
+        ],
+        "avoid": [
+          "fireball",
+          "smoke cloud",
+          "modern grenade ridges"
+        ],
+        "uiMeaning": [
+          "anti_personnel",
+          "splash",
+          "friendly_fire"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_cusser",
+      "subtypeId": "cusser",
+      "itemId": "cusser",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "visualBasis": "Heavier, more dangerous Moranth munition; can be oversized grenado/body in later scenes.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact markings and scale vary by delivery form."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "large dark clay sphere, visibly heavier than sharper",
+        "payloadCue": "thick plug or dark banding; one mass/weight pixel shadow inside silhouette",
+        "accentColors": [
+          "dark_clay",
+          "black_brown_outline",
+          "dull_wax",
+          "muted_red_warning_dot"
+        ],
+        "avoid": [
+          "skull sticker",
+          "comic bomb fuse",
+          "identical size to sharper"
+        ],
+        "uiMeaning": [
+          "heavy_blast",
+          "breach",
+          "minimum_safe_range"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_cracker",
+      "subtypeId": "cracker",
+      "itemId": "cracker",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": {
+        "visualBasis": "Breach/demolition munition; later wall-breaker context supports spike/wedge placement.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact earliest object form needs deeper audit."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "short wedge or spike angled down-right",
+        "payloadCue": "split-stone notch or directional point",
+        "accentColors": [
+          "pale_clay",
+          "copper_brown",
+          "dark_outline",
+          "stone_grey"
+        ],
+        "avoid": [
+          "round bomb",
+          "stun starburst",
+          "fireball"
+        ],
+        "uiMeaning": [
+          "placed_breach",
+          "directional",
+          "object_destruction"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_burner",
+      "subtypeId": "burner",
+      "itemId": "burner",
+      "safeVisibleFromBook": "dhg",
+      "bookLore": {
+        "visualBasis": "Incendiary munition; split model treats Burner as lingering/area-fire emphasis pending scene-audited lock.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact object form and duration remain audit-needed."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "soot-dark clay ball or small packet",
+        "payloadCue": "low ember mark and tiny oil stain, not flame plume",
+        "accentColors": [
+          "soot_brown",
+          "dark_outline",
+          "dull_red",
+          "low_orange"
+        ],
+        "avoid": [
+          "bright fireball",
+          "clean magic flame",
+          "same sealed powder cue as flamer"
+        ],
+        "uiMeaning": [
+          "burning_tile",
+          "area_denial",
+          "fire_spread"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_flamer",
+      "subtypeId": "flamer",
+      "itemId": "flamer",
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "visualBasis": "Incendiary munition named in GotM mine plan; later scenes support field incendiary and sealed flamer dust.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact object form and relationship to flamer dust remain audit-needed."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "sealed dust packet or clay payload with clear seal",
+        "payloadCue": "short flame-wash slash or brighter sealed powder mark",
+        "accentColors": [
+          "clay_brown",
+          "wax_red",
+          "bright_orange_small",
+          "dark_outline"
+        ],
+        "avoid": [
+          "molotov bottle",
+          "long lingering burner tile cue",
+          "generic spell flame"
+        ],
+        "uiMeaning": [
+          "incendiary_burst",
+          "flame_wash",
+          "sealed_handling_risk"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_smoker",
+      "subtypeId": "smoker",
+      "itemId": "smoker",
+      "safeVisibleFromBook": "bh",
+      "bookLore": {
+        "visualBasis": "Moranth munition strongly associated with smoke/concealment or obscuring assault contexts.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Exact smoke density, duration and color remain audit-needed."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "grey clay sphere with powder residue",
+        "payloadCue": "two blocky beige-grey smoke pixels rising from plug",
+        "accentColors": [
+          "grey_clay",
+          "beige_smoke",
+          "dark_outline",
+          "dull_wax"
+        ],
+        "avoid": [
+          "black magical fog",
+          "poison green",
+          "invisibility sparkle"
+        ],
+        "uiMeaning": [
+          "line_of_sight_block",
+          "retreat_cover",
+          "stealth_entry"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_sparker",
+      "subtypeId": "sparker",
+      "itemId": null,
+      "safeVisibleFromBook": "gotm",
+      "bookLore": {
+        "visualBasis": "Context-limited GotM mine-plan term; also appears in non-munition lighting context.",
+        "confidence": "needs-audit",
+        "unknowns": [
+          "Whether munition Sparker is igniter, small blast, mine trigger or distinct payload."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "small audit-locked igniter tag or mine component, not a standalone grenade",
+        "payloadCue": "single tiny spark near a sealed plug",
+        "accentColors": [
+          "dark_clay",
+          "dull_yellow",
+          "dark_outline"
+        ],
+        "avoid": [
+          "general lightning icon",
+          "ordinary inventory bomb",
+          "gas-lamp tool conflation"
+        ],
+        "uiMeaning": [
+          "scripted_mine_component",
+          "audit_locked"
+        ]
+      }
+    },
+    {
+      "iconId": "icon_munition_redbolt",
+      "subtypeId": "redbolt",
+      "itemId": "redbolt",
+      "safeVisibleFromBook": "tcg",
+      "bookLore": {
+        "visualBasis": "Late special ammunition / bolt-like heavy ordnance; not an energy projectile.",
+        "confidence": "source-supported",
+        "unknowns": [
+          "Final relation to Moranth munition family and exact launcher behavior need audit."
+        ]
+      },
+      "gameAdaptation": {
+        "silhouette": "heavy crossbow/onager-like bolt angled up-right",
+        "payloadCue": "red-painted shaft or fletching, dark iron head",
+        "accentColors": [
+          "dark_iron",
+          "dull_red",
+          "wood_brown",
+          "dark_outline"
+        ],
+        "avoid": [
+          "laser bolt",
+          "glowing red projectile",
+          "fire arrow"
+        ],
+        "uiMeaning": [
+          "late_special_ammunition",
+          "anti_armor",
+          "tcg_gate"
+        ]
+      }
+    }
+  ],
+  "assetProductionRules": [
+    "Generate or hand-author icons as transparent-background pixel sprites.",
+    "Do not bake UI button frame into the icon asset.",
+    "Keep hover/active outline as UI state, not as permanent icon pixels.",
+    "Every icon must remain distinguishable in grayscale by silhouette.",
+    "If icon and book lore conflict, book lore wins and icon spec must be revised."
+  ],
+  "auditBacklog": [
+    "Promote visual confidence after exact scene windows are reviewed.",
+    "Create actual first icon sheet and validate against this spec.",
+    "Resolve redbolt final ammunition mechanics before late-game tooltip lock.",
+    "Resolve sparker object form before inventory exposure."
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schemaId": "malazan_bridgeburner_whiskeyjack_leg_origin_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "GotM Darujhistan origin model for Whiskeyjack's persistent leg injury, linking the Sinital estate/Raest chaos to Mallet treatment, partial healing and later story-locked consequence.",
+  "sourcePolicy": {
+    "sourceStatus": "scene-audited",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/injury_state_model_seed.json",
+      "work/malazan_design/bridgeburner_named_route_table_seed.json",
+      "work/malazan_design/bridgeburner_whiskeyjack_coral_route_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_gotm_whiskeyjack_leg_origin_sinital_estate"
+    ],
+    "persistentInjuryId": "whiskeyjack_leg",
+    "quotePolicy": "Use paraphrase plus page/search anchors only; do not store long direct book passages."
+  },
+  "bookId": "gotm",
+  "safeVisibleFromBook": "gotm",
+  "sceneId": "gotm_whiskeyjack_leg_origin_sinital_estate",
+  "sceneScope": {
+    "bookLore": "GotM shows the origin and immediate aftermath of Whiskeyjack's leg injury during the Sinital estate/Raest chaos, then shows Mallet's partial treatment and concern.",
+    "gameAdaptation": "Use this model to justify a GotM-visible persistent injury flag while keeping MoI/Coral consequences hidden until later book gates."
+  },
+  "sceneBeats": [
+    {
+      "beatId": "gotm_estate_pre_blast_position",
+      "pageRefs": [624, 638],
+      "excerptNeighborhoodAnchors": [
+        "Whiskeyjack and the squad",
+        "rough line",
+        "Quick Ben and Whiskeyjack stood together",
+        "marble pillar"
+      ],
+      "bookLore": "Before the injury, Whiskeyjack and the squad are positioned at the estate/garden edge during the unstable Darujhistan climax.",
+      "gameAdaptation": "Use as scene placement evidence only; do not mark him injured before the estate chaos starts."
+    },
+    {
+      "beatId": "gotm_raest_blast_and_pillar_impact",
+      "pageRefs": [638, 639],
+      "excerptNeighborhoodAnchors": [
+        "wave of energy",
+        "stone and marble exploded",
+        "hard and massive",
+        "toppled pillar"
+      ],
+      "bookLore": "The estate fight releases destructive power through the terrace; Whiskeyjack is hit by something massive and is pinned against a toppled pillar.",
+      "gameAdaptation": "The injury source is environmental/magical-battle trauma, not a normal weapon hit or random combat wound."
+    },
+    {
+      "beatId": "gotm_fiddler_extracts_whiskeyjack",
+      "pageRefs": [639],
+      "excerptNeighborhoodAnchors": [
+        "pinned leg",
+        "I got you",
+        "Fiddler",
+        "dragged him"
+      ],
+      "bookLore": "Fiddler physically extracts Whiskeyjack from the immediate danger after the leg injury.",
+      "gameAdaptation": "If adapted, use as an extraction/carry beat or incapacitation response, not as free self-recovery."
+    },
+    {
+      "beatId": "gotm_mallet_tending_and_broken_leg",
+      "pageRefs": [646],
+      "excerptNeighborhoodAnchors": [
+        "Mallet's tending",
+        "Whiskeyjack's hurt",
+        "Broken leg",
+        "Pretty bad"
+      ],
+      "bookLore": "After the estate climax, Fiddler reports Mallet is tending Whiskeyjack and identifies the wound as a serious broken leg.",
+      "gameAdaptation": "Mallet can stabilize and treat the injury, but this beat does not authorize a full permanent clear."
+    },
+    {
+      "beatId": "gotm_partial_healing_damage_remains",
+      "pageRefs": [676],
+      "excerptNeighborhoodAnchors": [
+        "newly healed leg",
+        "Mallet had done what he could",
+        "some damage remained",
+        "fragile"
+      ],
+      "bookLore": "Later in GotM, Whiskeyjack's leg has been healed enough for movement, but the text directly says damage remains.",
+      "gameAdaptation": "Set the persistent injury flag to active with partial suppression possible; do not clear it at mission end."
+    },
+    {
+      "beatId": "gotm_epilogue_mallet_followup",
+      "pageRefs": [684, 685],
+      "excerptNeighborhoodAnchors": [
+        "helped Whiskeyjack",
+        "It's the leg that worries me",
+        "work on it some more",
+        "Mallet supporting his sergeant"
+      ],
+      "bookLore": "In the epilogue, Mallet remains worried and supports Whiskeyjack physically, confirming the injury persists after the climax.",
+      "gameAdaptation": "GotM UI may show an old-wound or mobility-risk flag, while later Coral consequences remain hidden."
+    },
+    {
+      "beatId": "moi_coral_chain_requires_later_gate",
+      "pageRefs": [74, 1036, 1144],
+      "sourceBookId": "moi",
+      "excerptNeighborhoodAnchors": [
+        "healed badly",
+        "Which buckled",
+        "It was his leg"
+      ],
+      "bookLore": "MoI later confirms that this injury line persists into the Coral route, but those consequences are later-book information.",
+      "gameAdaptation": "The same persistent injury id can carry forward, but death/interment consequences remain MoI-gated."
+    }
+  ],
+  "persistentInjuryReconciliation": {
+    "persistentInjuryId": "whiskeyjack_leg",
+    "characterId": "whiskeyjack",
+    "firstVisibleFromBook": "gotm",
+    "laterConsequenceVisibleFromBook": "moi",
+    "sourceStatus": "scene-audited",
+    "evidenceClaimIds": [
+      "claim_gotm_whiskeyjack_leg_origin_sinital_estate",
+      "claim_whiskeyjack_leg_persistent_consequence",
+      "claim_moi_whiskeyjack_coral_death_leg_kallor_route"
+    ],
+    "bookLore": {
+      "injurySummary": "The leg injury originates in the GotM Darujhistan estate chaos, is treated but not fully erased by Mallet, persists as a damaged/healed leg, and later has MoI Coral consequences.",
+      "notSameAs": [
+        "ordinary cut",
+        "temporary hp loss",
+        "random limp",
+        "Mallet negligence"
+      ]
+    },
+    "gameAdaptation": {
+      "allowedUses": [
+        "GotM-visible old-wound flag",
+        "mobility risk or pain event",
+        "temporary suppression after treatment",
+        "MoI-gated story consequence"
+      ],
+      "blockedUses": [
+        "generic_full_heal_solution",
+        "mission_end_auto_recover",
+        "erase_whiskeyjack_leg",
+        "random_combat_injury_origin"
+      ],
+      "uiPolicy": "GotM can show a restrained old-wound marker; MoI death/failure wording stays hidden until later gates."
+    }
+  },
+  "misuseBlocks": [
+    {
+      "blockId": "no_random_leg_origin",
+      "bookLore": "GotM gives a scene-specific estate/pillar injury origin.",
+      "gameAdaptation": "Do not generate the leg as a random battlefield limp or ordinary weapon wound."
+    },
+    {
+      "blockId": "no_generic_full_heal_solution",
+      "bookLore": "Mallet treats Whiskeyjack, but GotM still shows remaining damage and later concern.",
+      "gameAdaptation": "Generic healing, rest or mission completion cannot clear `whiskeyjack_leg`."
+    },
+    {
+      "blockId": "no_mallet_negligence_flattening",
+      "bookLore": "Mallet tends the injury and remains concerned; the text does not make him careless.",
+      "gameAdaptation": "Do not label Mallet as negligent or apply a simple failed-healer debuff from GotM."
+    },
+    {
+      "blockId": "no_moi_spoiler_from_gotm_wound",
+      "bookLore": "GotM shows the injury and concern, not the later Coral outcome.",
+      "gameAdaptation": "GotM UI must not reveal Kallor, Coral, interment or Fallen Bridgeburner consequences."
+    }
+  ],
+  "auditBacklog": [
+    "Add a visual/injury animation note for limp, support and pain without overplaying weakness.",
+    "Cross-check whether later books add any extra description of the injury origin beyond the GotM and MoI anchors.",
+    "Audit Korlat/Whiskeyjack relationship separately from the injury chain."
+  ]
+}

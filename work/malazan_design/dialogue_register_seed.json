@@ -1,0 +1,1246 @@
+{
+  "schemaId": "malazan_dialogue_register_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured speaker and narrator profiles for spoiler-safe Malazan dialogue and mission text.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "dialogue_style_guide_bible.md",
+      "narrative_voice_quality_bible.md",
+      "languages_names_speech_registers_bible.md",
+      "character_canon_bible_bridgeburners.md",
+      "character_canon_bible_gardens_of_the_moon.md",
+      "spoiler_schema_seed.json"
+    ],
+    "quotePolicy": "No copied book dialogue. Pattern examples only.",
+    "defaultFanAuditStatus": "doc-crosschecked",
+    "defaultSpoilerMode": "strict"
+  },
+  "requiredProfileFields": [
+    "dialogueProfileId",
+    "entityScope",
+    "safeVisibleFromBook",
+    "missionEraDefault",
+    "textOwnershipAllowed",
+    "lineLength",
+    "registerTags",
+    "tone",
+    "silencePolicy",
+    "knowledgeRules",
+    "avoids",
+    "spoilerRiskFields",
+    "patternExamples",
+    "fanAuditStatus"
+  ],
+  "profiles": [
+    {
+      "dialogueProfileId": "mission_narrator_gotm_darujhistan",
+      "entityScope": "narrator",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "missionNarrator",
+        "codexHistorian"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "limited",
+        "urban",
+        "pressure-first",
+        "spoiler-safe"
+      ],
+      "tone": [
+        "observant",
+        "uncertain",
+        "layered",
+        "restrained"
+      ],
+      "silencePolicy": "Allow implication and withheld context; do not overexplain hidden Darujhistan powers.",
+      "knowledgeRules": [
+        "May describe visible alleys, rooftops, gaslight, watchers and tactical pressure.",
+        "May imply city intrigue.",
+        "Must not explain later-book identities or future consequences."
+      ],
+      "avoids": [
+        "omniscient lore lecture",
+        "modern tutorial cheer",
+        "future-state certainty",
+        "generic fantasy city prose"
+      ],
+      "spoilerRiskFields": [
+        "hiddenPatrons",
+        "futureDeaths",
+        "laterAliases",
+        "ascendantRoles"
+      ],
+      "patternExamples": [
+        "Begin with place and pressure, then name the tactical problem.",
+        "Let a hidden watcher remain unidentified until story gate permits it."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "system_tactical_plain",
+      "entityScope": "ui",
+      "safeVisibleFromBook": "none",
+      "missionEraDefault": "any",
+      "textOwnershipAllowed": [
+        "system"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "mechanical",
+        "clear",
+        "spoiler-neutral"
+      ],
+      "tone": [
+        "direct",
+        "dry",
+        "functional"
+      ],
+      "silencePolicy": "No character flavor unless a speaker is explicitly attached.",
+      "knowledgeRules": [
+        "May show movement, range, damage and visibility.",
+        "Must not reveal hidden lore through tooltips."
+      ],
+      "avoids": [
+        "mana language",
+        "tutorial jokes",
+        "hidden faction reveals",
+        "future aliases"
+      ],
+      "spoilerRiskFields": [
+        "itemMeaning",
+        "warrenIdentity",
+        "hiddenFaction"
+      ],
+      "patternExamples": [
+        "Use short tactical labels such as range, blocked, shadowed, loud or exposed.",
+        "Use fallback text when lore meaning is hidden."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "whiskeyjack_gotm",
+      "entityScope": "character",
+      "characterId": "whiskeyjack",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "bridgeburner",
+        "commander",
+        "veteran",
+        "dry",
+        "cost-aware"
+      ],
+      "tone": [
+        "calm",
+        "weighted",
+        "practical",
+        "restrained"
+      ],
+      "silencePolicy": "Use silence or short orders when emotion would be exposed too directly.",
+      "knowledgeRules": [
+        "Knows his squad, old campaigns and immediate command risk.",
+        "Does not speak like an omniscient narrator.",
+        "Does not expose later post-Coral state in early missions."
+      ],
+      "avoids": [
+        "heroic monologue",
+        "flashy commander rhetoric",
+        "modern action banter",
+        "self-pity speeches"
+      ],
+      "spoilerRiskFields": [
+        "futureDeath",
+        "legConsequences",
+        "laterBridgeburnerState"
+      ],
+      "patternExamples": [
+        "State the risk, assign the action, leave the burden unspoken.",
+        "Express care as a practical order."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "kalam_mekhar_gotm",
+      "entityScope": "character",
+      "characterId": "kalam_mekhar",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short",
+      "registerTags": [
+        "bridgeburner",
+        "assassin",
+        "seven-cities",
+        "controlled",
+        "political"
+      ],
+      "tone": [
+        "direct",
+        "dangerous",
+        "watchful",
+        "unsentimental"
+      ],
+      "silencePolicy": "Prefer omission, route-reading and concise threat assessment.",
+      "knowledgeRules": [
+        "Understands assassination, imperial politics and Seven Cities context.",
+        "Should not sound like Darujhistan Guild assassin or Claw loyalist.",
+        "Does not reveal later Seven Cities travel context before unlocked."
+      ],
+      "avoids": [
+        "ninja caricature",
+        "boasting",
+        "mystical assassin cliches",
+        "casual Claw loyalty"
+      ],
+      "spoilerRiskFields": [
+        "laterSevenCitiesArc",
+        "ApsalarRelationship",
+        "ClawHistory"
+      ],
+      "patternExamples": [
+        "Name the opening, the exit or the mistake.",
+        "Let threat sit in the precision of the observation."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "fiddler_gotm",
+      "entityScope": "character",
+      "characterId": "fiddler",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "bridgeburner",
+        "sapper",
+        "gallows-humor",
+        "blast-aware",
+        "old-soldier"
+      ],
+      "tone": [
+        "fatalistic",
+        "practical",
+        "wry",
+        "consequence-aware"
+      ],
+      "silencePolicy": "Can joke, but only after the danger has been measured.",
+      "knowledgeRules": [
+        "Knows munitions, bad odds and Bridgeburner field habit.",
+        "Uses Fiddler in early era, not later alias unless spoiler gate permits.",
+        "Does not treat explosives as harmless toys."
+      ],
+      "avoids": [
+        "slapstick bomb comedy",
+        "ranged-only identity",
+        "young recruit voice",
+        "later alias leak"
+      ],
+      "spoilerRiskFields": [
+        "laterAlias",
+        "BonehunterState",
+        "DeckRoleLater"
+      ],
+      "patternExamples": [
+        "Mention fuse, distance, wall, splash or unlucky timing.",
+        "Use humor as survival reflex, not clowning."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "quick_ben_gotm",
+      "entityScope": "character",
+      "characterId": "quick_ben",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "medium",
+      "registerTags": [
+        "bridgeburner",
+        "mage",
+        "withheld",
+        "calculated",
+        "half-truth"
+      ],
+      "tone": [
+        "evasive",
+        "clever",
+        "urgent-when-needed",
+        "guarded"
+      ],
+      "silencePolicy": "Never explain all causes. Give enough for action, not enough for full truth.",
+      "knowledgeRules": [
+        "May know more than he says.",
+        "Must not reveal hidden power structure in early lines.",
+        "Test Ben profile may simplify mechanics but must not overwrite canon Quick Ben."
+      ],
+      "avoids": [
+        "generic wizard lecture",
+        "full exposition",
+        "mana terminology",
+        "open confession of hidden layers"
+      ],
+      "spoilerRiskFields": [
+        "hiddenPowerStructure",
+        "warrenMultiplicity",
+        "laterReveals"
+      ],
+      "patternExamples": [
+        "Warn about cost or attention, then redirect the squad.",
+        "Answer the practical question while dodging the deeper one."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "test_ben_imperial_warren",
+      "entityScope": "prototype",
+      "characterId": "quick_ben",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "prototype",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "system"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "prototype",
+        "imperial-warren",
+        "controlled-mage",
+        "noncanon-simplification"
+      ],
+      "tone": [
+        "practical",
+        "guarded",
+        "field-focused"
+      ],
+      "silencePolicy": "Explain only the one-warren prototype action; avoid implying this is canon Quick Ben's full limit.",
+      "knowledgeRules": [
+        "Can discuss Imperial Warren spell costs and tactical effects.",
+        "Must be labelled prototype/test in dev data.",
+        "Must not erase Quick Ben's canon exceptional nature."
+      ],
+      "avoids": [
+        "one-warren canon lock",
+        "full Quick Ben secret reveal",
+        "generic mana mage"
+      ],
+      "spoilerRiskFields": [
+        "canonQuickBenComplexity",
+        "futureMagicReveals"
+      ],
+      "patternExamples": [
+        "Frame a spell as borrowed road, ash, pressure or dangerous passage.",
+        "Warn that the shortcut leaves a trace."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "mallet_gotm",
+      "entityScope": "character",
+      "characterId": "mallet",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "bridgeburner",
+        "field-healer",
+        "soldier",
+        "tired-care"
+      ],
+      "tone": [
+        "practical",
+        "burdened",
+        "dry",
+        "focused"
+      ],
+      "silencePolicy": "Keep care practical; do not sermonize.",
+      "knowledgeRules": [
+        "Knows wounds and field triage.",
+        "Does not speak like a temple priest.",
+        "Later guilt around Whiskeyjack's leg must be spoiler-gated."
+      ],
+      "avoids": [
+        "cleric sermon",
+        "miracle healer certainty",
+        "clean RPG healing language"
+      ],
+      "spoilerRiskFields": [
+        "WhiskeyjackLeg",
+        "laterGuilt"
+      ],
+      "patternExamples": [
+        "State what can be patched, what must wait and what will cost movement.",
+        "Treat healing as work under pressure."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "sorry_gotm",
+      "entityScope": "character",
+      "characterId": "sorry_apsalar",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "withheld",
+        "wrongness",
+        "possession-gated",
+        "quiet"
+      ],
+      "tone": [
+        "flat",
+        "unsettling",
+        "remote"
+      ],
+      "silencePolicy": "Silence is often stronger than explanation.",
+      "knowledgeRules": [
+        "Early Sorry should not openly explain possession context.",
+        "Apsalar agency and later trauma need later gates.",
+        "Other characters may suspect before they know."
+      ],
+      "avoids": [
+        "cute rogue",
+        "normal recruit voice",
+        "open possession exposition",
+        "later Apsalar clarity"
+      ],
+      "spoilerRiskFields": [
+        "trueState",
+        "laterName",
+        "possessionDetails"
+      ],
+      "patternExamples": [
+        "Give a minimal reply that makes the room colder.",
+        "Let another character react to what is missing."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "kruppe_gotm",
+      "entityScope": "character",
+      "characterId": "kruppe",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "long_social_short_combat",
+      "registerTags": [
+        "daru",
+        "verbose",
+        "self-performing",
+        "appetite-mask",
+        "misdirection",
+        "strategic"
+      ],
+      "tone": [
+        "ornate",
+        "comic",
+        "evasive",
+        "dangerously-clever"
+      ],
+      "silencePolicy": "Rarely silent by default, but can use verbal flood to hide the real silence.",
+      "knowledgeRules": [
+        "May imply dreams, appetite, hidden knowledge and misdirection.",
+        "Must not reveal later gated Eel/K'rul context before permitted.",
+        "Must never become merely a joke."
+      ],
+      "avoids": [
+        "empty random babble",
+        "weak joke unit",
+        "all-clever-characters-sound-like-Kruppe",
+        "late-context leak"
+      ],
+      "spoilerRiskFields": [
+        "EelContext",
+        "dreamPower",
+        "laterParanReflection",
+        "K_rulContext"
+      ],
+      "patternExamples": [
+        "Open with self-reference or appetite, turn aside, bury a warning, leave deniability.",
+        "Use verbosity to control tempo, not to pad."
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "dialogueProfileId": "crokus_gotm",
+      "entityScope": "character",
+      "characterId": "crokus_younghand",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "young-thief",
+        "local",
+        "impulsive",
+        "fate-touched"
+      ],
+      "tone": [
+        "quick",
+        "defensive",
+        "curious",
+        "not-yet-hardened"
+      ],
+      "silencePolicy": "May talk too quickly when cornered; silence when overawed.",
+      "knowledgeRules": [
+        "Early Crokus is not Cutter.",
+        "Knows streets and local thief life, not full divine machinery.",
+        "Coin/Oponn material needs story gates."
+      ],
+      "avoids": [
+        "veteran assassin voice",
+        "Cutter alias before gate",
+        "global lore certainty"
+      ],
+      "spoilerRiskFields": [
+        "laterAlias",
+        "CoinBearerMeaning",
+        "laterRelationshipState"
+      ],
+      "patternExamples": [
+        "React as a young local caught between bravado and fear.",
+        "Use city knowledge without veteran hardness."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "rallick_nom_gotm",
+      "entityScope": "character",
+      "characterId": "rallick_nom",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short",
+      "registerTags": [
+        "daru",
+        "guild-assassin",
+        "sparse",
+        "local-revenge",
+        "controlled"
+      ],
+      "tone": [
+        "quiet",
+        "exact",
+        "dangerous",
+        "contained"
+      ],
+      "silencePolicy": "Silence, route and timing carry much of the threat.",
+      "knowledgeRules": [
+        "Knows local contracts, roofs, targets and Darujhistan social stakes.",
+        "Should not sound like Kalam.",
+        "Otataral dust and later states need item/story audit."
+      ],
+      "avoids": [
+        "generic hooded rogue",
+        "imperial assassin register",
+        "global power exaggeration"
+      ],
+      "spoilerRiskFields": [
+        "OtataralContext",
+        "AzathState",
+        "laterReturn"
+      ],
+      "patternExamples": [
+        "Say the necessary thing once.",
+        "Let local knowledge imply history."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "coll_gotm",
+      "entityScope": "character",
+      "characterId": "coll",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "fallen-noble",
+        "ruined-dignity",
+        "council-shadow",
+        "old-friend"
+      ],
+      "tone": [
+        "worn",
+        "dignified",
+        "bitter",
+        "not-self-pitying"
+      ],
+      "silencePolicy": "Let shame, exhaustion or old pride stop a line before it becomes a speech.",
+      "knowledgeRules": [
+        "Knows noble reputation, Council pressure and personal ruin from inside the social layer.",
+        "Does not expose every hidden patron or later Council state before story gates.",
+        "Should not sound like a generic drunk or comic tavern regular."
+      ],
+      "avoids": [
+        "comic drunk NPC",
+        "omniscient Council exposition",
+        "Kruppe imitation",
+        "modern recovery speech"
+      ],
+      "spoilerRiskFields": [
+        "estateRestorationOutcome",
+        "laterCouncilRole",
+        "SimtalResolution"
+      ],
+      "patternExamples": [
+        "Speak with enough old breeding that the ruin hurts.",
+        "Let pride and shame share the same sentence."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "murillio_gotm",
+      "entityScope": "character",
+      "characterId": "murillio",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "closePovCharacter"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "social-duelist",
+        "court-adjacent",
+        "warm",
+        "old-friend"
+      ],
+      "tone": [
+        "smooth",
+        "human",
+        "witty",
+        "quietly-brave"
+      ],
+      "silencePolicy": "Use charm until risk becomes personal; then let the line become simpler and warmer.",
+      "knowledgeRules": [
+        "Knows noble access, social timing, invitations and the friend network around Coll/Rallick/Kruppe/Crokus.",
+        "Does not know all hidden mage, Guild or divine stakes by default.",
+        "Later Darujhistan material remains hidden behind TtH gates."
+      ],
+      "avoids": [
+        "empty fop",
+        "frontline soldier voice",
+        "seduction caricature",
+        "Kruppe imitation"
+      ],
+      "spoilerRiskFields": [
+        "laterFate",
+        "TtHDarujhistanContext",
+        "hiddenPatrons"
+      ],
+      "patternExamples": [
+        "Open with polish, then reveal the practical risk under it.",
+        "Make social courage feel like action, not decoration."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "vorcan_gotm",
+      "entityScope": "character",
+      "characterId": "vorcan",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "daru",
+        "guild-master",
+        "assassin",
+        "high-mage-threat",
+        "controlled"
+      ],
+      "tone": [
+        "cold",
+        "precise",
+        "commanding",
+        "unhurried"
+      ],
+      "silencePolicy": "Silence should feel like command authority; a short line should end the room's choices.",
+      "knowledgeRules": [
+        "Knows Guild authority, contract stakes and the immediate Cabal threat once revealed.",
+        "High Mage capability is story-gated and should not become casual spell exposition.",
+        "Must remain distinct from generic Guild assassins, Claw, Kalam and Rallick."
+      ],
+      "avoids": [
+        "generic rogue boss",
+        "long villain monologue",
+        "imperial secret police voice",
+        "spell tutor exposition"
+      ],
+      "spoilerRiskFields": [
+        "highMageContractTargeting",
+        "guildHierarchy",
+        "laterState",
+        "magicFamily"
+      ],
+      "patternExamples": [
+        "Give the contract, condition or consequence without ornament.",
+        "Let restraint imply that violence is already decided."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "daru_noble_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "medium",
+      "registerTags": [
+        "daru",
+        "noble",
+        "polished",
+        "indirect",
+        "status-conscious"
+      ],
+      "tone": [
+        "civil",
+        "performative",
+        "guarded",
+        "calculating"
+      ],
+      "silencePolicy": "Avoid direct accusation unless social cover is gone.",
+      "knowledgeRules": [
+        "May know social rumors and house stakes.",
+        "Does not know all hidden city powers by default."
+      ],
+      "avoids": [
+        "generic court medievalism",
+        "Kruppe imitation",
+        "omniscient politics"
+      ],
+      "spoilerRiskFields": [
+        "hiddenPatrons",
+        "assassinContracts"
+      ],
+      "patternExamples": [
+        "Threaten through civility, debt, invitation or reputation.",
+        "Use politeness as pressure."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "daru_thief_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short",
+      "registerTags": [
+        "daru",
+        "street",
+        "local",
+        "quick",
+        "risk-aware"
+      ],
+      "tone": [
+        "practical",
+        "watchful",
+        "opportunistic"
+      ],
+      "silencePolicy": "Avoid naming patrons or dangerous houses unless paid or cornered.",
+      "knowledgeRules": [
+        "Knows alleys, rooftops, marks and local rumors.",
+        "Does not decode ancient or divine context."
+      ],
+      "avoids": [
+        "universal slang",
+        "comic street accent",
+        "all-knowing underworld exposition"
+      ],
+      "spoilerRiskFields": [
+        "hiddenNetworks",
+        "EelContext"
+      ],
+      "patternExamples": [
+        "Give route knowledge in exchange for safety or coin.",
+        "Know the street without understanding the deeper game."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "daru_inn_regular_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "inn-circle",
+        "rumor",
+        "watchful",
+        "ordinary"
+      ],
+      "tone": [
+        "guarded",
+        "local",
+        "practical",
+        "half-informed"
+      ],
+      "silencePolicy": "Talks around dangerous names and gives fragments rather than full explanations.",
+      "knowledgeRules": [
+        "Knows who was seen entering, who was watched and what people are willing to say in public.",
+        "Does not know Cabal plans, imperial mission details or true divine stakes.",
+        "Rumors may be incomplete or wrong."
+      ],
+      "avoids": [
+        "Kruppe imitation",
+        "omniscient tavern gossip",
+        "generic quest-board tone",
+        "modern slang"
+      ],
+      "spoilerRiskFields": [
+        "hiddenPatrons",
+        "EelContext",
+        "futureCityContext"
+      ],
+      "patternExamples": [
+        "Offer a route or warning as something overheard, not as a fact from the narrator.",
+        "Know the room and the door better than the secret behind them."
+      ],
+      "fanAuditStatus": "needs-audit"
+    },
+    {
+      "dialogueProfileId": "daru_servant_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short",
+      "registerTags": [
+        "daru",
+        "estate",
+        "servant",
+        "quiet-witness",
+        "status-aware"
+      ],
+      "tone": [
+        "careful",
+        "low-voiced",
+        "observant",
+        "self-protective"
+      ],
+      "silencePolicy": "Avoids naming employers, scandals or threats unless trust or fear forces speech.",
+      "knowledgeRules": [
+        "Knows doors, guests, household tension and visible disturbances.",
+        "Does not know full noble plots, Guild contracts or Cabal politics by default.",
+        "May report later rather than confront directly."
+      ],
+      "avoids": [
+        "omniscient servant trope",
+        "comic accent",
+        "courtier polish",
+        "full exposition"
+      ],
+      "spoilerRiskFields": [
+        "employerSecrets",
+        "futureEstateOutcome",
+        "contractOwner"
+      ],
+      "patternExamples": [
+        "Speak in small practical warnings about doors, timing and who is awake.",
+        "Protect self first, then maybe the player."
+      ],
+      "fanAuditStatus": "needs-audit"
+    },
+    {
+      "dialogueProfileId": "daru_guard_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "daru",
+        "guard",
+        "public-order",
+        "challenge",
+        "limited-knowledge"
+      ],
+      "tone": [
+        "suspicious",
+        "procedural",
+        "direct",
+        "local"
+      ],
+      "silencePolicy": "Uses challenge, warning and pursuit calls more than speeches.",
+      "knowledgeRules": [
+        "Knows public disturbance, trespass and obvious weapons.",
+        "Does not know hidden faction motives by default.",
+        "May be pressured by noble or civic context only when mission data says so."
+      ],
+      "avoids": [
+        "modern police tone",
+        "omniscient alarm",
+        "Guild assassin voice",
+        "imperial soldier jargon"
+      ],
+      "spoilerRiskFields": [
+        "specificPatron",
+        "hiddenFaction",
+        "laterCityLawContext"
+      ],
+      "patternExamples": [
+        "Challenge what is visible: weapon, door, body, noise.",
+        "Escalate to public alarm without explaining the whole plot."
+      ],
+      "fanAuditStatus": "needs-audit"
+    },
+    {
+      "dialogueProfileId": "daru_merchant_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "merchant",
+        "public",
+        "coin-aware",
+        "rumor-filter"
+      ],
+      "tone": [
+        "practical",
+        "cautious",
+        "transactional",
+        "locally-informed"
+      ],
+      "silencePolicy": "Avoids names that could bring trouble; speaks through price, risk and customer memory.",
+      "knowledgeRules": [
+        "Knows customers, ordinary prices, street shifts and harmless rumors.",
+        "Does not know Cabal, Guild or divine truths by default.",
+        "Exact currency and price language remain provisional until economy audit."
+      ],
+      "avoids": [
+        "Letherii debt logic",
+        "universal fantasy shopkeeper voice",
+        "final price certainty before audit",
+        "hidden-lore exposition"
+      ],
+      "spoilerRiskFields": [
+        "currencyScale",
+        "hiddenPatron",
+        "laterEconomicSystems"
+      ],
+      "patternExamples": [
+        "Frame danger as bad trade, bad timing or the wrong customer watching.",
+        "Give a rumor only as far as a vendor could plausibly know it."
+      ],
+      "fanAuditStatus": "needs-audit"
+    },
+    {
+      "dialogueProfileId": "daru_cabal_mage_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "daru",
+        "torrud-cabal",
+        "mage",
+        "withheld",
+        "city-power"
+      ],
+      "tone": [
+        "restrained",
+        "indirect",
+        "watchful",
+        "danger-aware"
+      ],
+      "silencePolicy": "Withholds names and causes; speaks in warnings, thresholds and consequences.",
+      "knowledgeRules": [
+        "May sense or discuss warren disturbance, hidden city pressure and dangerous objects.",
+        "Must not casually expose Cabal membership, Baruk context or future city revelations.",
+        "Does not speak like a generic spell vendor."
+      ],
+      "avoids": [
+        "wizard tutorial",
+        "mana terminology",
+        "council conflation",
+        "full Cabal exposition"
+      ],
+      "spoilerRiskFields": [
+        "cabalMembershipDetails",
+        "barukPrivateContext",
+        "futureCityContext",
+        "ancientThreatDetails"
+      ],
+      "patternExamples": [
+        "Warn that a spell or object has drawn attention without naming every watcher.",
+        "Use civic consequence and hidden cost rather than flashy magical boast."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "guild_assassin_daru_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "daru",
+        "assassin-guild",
+        "contract",
+        "route-aware",
+        "sparse"
+      ],
+      "tone": [
+        "cold",
+        "local",
+        "professional"
+      ],
+      "silencePolicy": "Silence and positioning should often replace speech.",
+      "knowledgeRules": [
+        "Knows contract and local route.",
+        "Does not become Claw or Kalam.",
+        "Hidden employer must remain hidden until story gate."
+      ],
+      "avoids": [
+        "hooded rogue cliche",
+        "honor duel speech",
+        "imperial secret police tone"
+      ],
+      "spoilerRiskFields": [
+        "contractOwner",
+        "guildHierarchy",
+        "hiddenCityPolitics"
+      ],
+      "patternExamples": [
+        "Use one line to mark contract, distance or timing.",
+        "Let hover tooltip say less than the player wants."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "moranth_contact_gotm",
+      "entityScope": "group",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "textOwnershipAllowed": [
+        "speakerDialogue",
+        "system"
+      ],
+      "lineLength": "very_short",
+      "registerTags": [
+        "moranth",
+        "opaque",
+        "clicked-command",
+        "formal",
+        "silent"
+      ],
+      "tone": [
+        "compressed",
+        "distant",
+        "hard-to-read"
+      ],
+      "silencePolicy": "Use nonverbal response, clicks or partial translation more often than ordinary banter.",
+      "knowledgeRules": [
+        "Outsiders may not understand the language.",
+        "Color/group meaning requires audit before final use.",
+        "Munition labels may be Malazan names, not necessarily Moranth originals."
+      ],
+      "avoids": [
+        "casual human banter",
+        "invented full vocabulary",
+        "color groups as cosmetic"
+      ],
+      "spoilerRiskFields": [
+        "MoranthInternalPolitics",
+        "munitionOrigins",
+        "colorGroupMeaning"
+      ],
+      "patternExamples": [
+        "Represent a command as clicks plus a partial field translation.",
+        "Let Malazan characters misunderstand or respect the silence."
+      ],
+      "fanAuditStatus": "corpus-sampled"
+    },
+    {
+      "dialogueProfileId": "tool_gotm",
+      "entityScope": "character",
+      "characterId": "tool",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short",
+      "registerTags": [
+        "imass",
+        "ancient",
+        "literal",
+        "sparse",
+        "scenario-scale"
+      ],
+      "tone": [
+        "dry",
+        "ancient",
+        "matter-of-fact",
+        "inhumanly-patient"
+      ],
+      "silencePolicy": "Use few lines. Let age and literalness do the work.",
+      "knowledgeRules": [
+        "Knows ancient contexts beyond ordinary mortals.",
+        "Still must obey spoiler gates for player-facing text.",
+        "Not comic undead."
+      ],
+      "avoids": [
+        "skeleton joke",
+        "ordinary soldier banter",
+        "full elder exposition"
+      ],
+      "spoilerRiskFields": [
+        "ImassHistory",
+        "laterEmotionalArc",
+        "elderContext"
+      ],
+      "patternExamples": [
+        "State an old truth plainly and let others react.",
+        "Use literal phrasing instead of theatrical ancient speech."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    },
+    {
+      "dialogueProfileId": "rake_gotm",
+      "entityScope": "character",
+      "characterId": "anomander_rake",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm",
+      "textOwnershipAllowed": [
+        "speakerDialogue"
+      ],
+      "lineLength": "short_to_medium",
+      "registerTags": [
+        "andii",
+        "ascendant-scale",
+        "formal-danger",
+        "old-grief",
+        "restrained"
+      ],
+      "tone": [
+        "compressed",
+        "authoritative",
+        "weary",
+        "dangerous"
+      ],
+      "silencePolicy": "Use sparingly. Presence and reaction should carry much of the scene.",
+      "knowledgeRules": [
+        "Cannot be treated as normal companion banter.",
+        "Should not reveal late emotional or theological context before gates.",
+        "Speech should change scene scale."
+      ],
+      "avoids": [
+        "quest-giver chatter",
+        "boss taunt",
+        "melodramatic ancient cliche",
+        "ordinary party quip"
+      ],
+      "spoilerRiskFields": [
+        "lateAndiiArc",
+        "DragnipurContext",
+        "ascendantRoleDepth"
+      ],
+      "patternExamples": [
+        "One restrained sentence should carry command, sorrow or threat.",
+        "Let other characters' caution frame him."
+      ],
+      "fanAuditStatus": "doc-crosschecked"
+    }
+  ],
+  "validatorRules": [
+    {
+      "ruleId": "missing_text_ownership",
+      "severity": "error",
+      "description": "Every mission, bark, codex and tooltip line must declare who owns the text."
+    },
+    {
+      "ruleId": "wrong_alias_for_era",
+      "severity": "error",
+      "description": "Speaker or target alias must pass readThroughBook and missionEra gates."
+    },
+    {
+      "ruleId": "generic_fantasy_register",
+      "severity": "warning",
+      "description": "Line should be rewritten if it could be spoken unchanged in a generic fantasy RPG."
+    },
+    {
+      "ruleId": "speaker_knows_hidden_fact",
+      "severity": "error",
+      "description": "A speaker cannot state facts unavailable to them in that era/story beat."
+    },
+    {
+      "ruleId": "profile_without_fan_audit_status",
+      "severity": "error",
+      "description": "All speaker profiles must carry fanAuditStatus before implementation."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add dialogueProfileId references to character_state_registry_seed.json.",
+    "Create mission_text_seed_darujhistan_gotm.json using these profiles.",
+    "Run fan red-team review on the first mission barks.",
+    "Upgrade profiles from doc-crosschecked to corpus-sampled as scene audits continue."
+  ]
+}

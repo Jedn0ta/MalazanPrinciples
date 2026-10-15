@@ -1,0 +1,725 @@
+{
+  "schemaId": "malazan_name_registry_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Book-spine-aware registry for canon display names, aliases and generated role labels.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "name_generation_rules_bible.md",
+      "languages_names_speech_registers_bible.md",
+      "character_state_registry_seed.json",
+      "npc_archetypes_darujhistan_seed.json",
+      "spoiler_schema_seed.json"
+    ],
+    "rule": "Canon names, aliases and generated role labels stay separate. Generated names are game adaptation unless directly backed by canon.",
+    "quotePolicy": "Names and short terms are identifiers; descriptions remain paraphrased."
+  },
+  "requiredNameRecordFields": [
+    "nameRecordId",
+    "displayName",
+    "nameType",
+    "cultureScope",
+    "canonStatus",
+    "safeVisibleFromBook",
+    "missionEraDefault",
+    "allowedInPlayerFacingUi",
+    "bookLore",
+    "gameAdaptation",
+    "auditStatus"
+  ],
+  "nameTypes": [
+    "personalName",
+    "familyName",
+    "militaryNickname",
+    "alias",
+    "rankTitle",
+    "roleLabel",
+    "hiddenFactionLabel",
+    "debugId",
+    "prototypeVariantName"
+  ],
+  "culturePoolStatus": [
+    {
+      "cultureScope": "darujhistan",
+      "status": "role-label-only",
+      "reason": "Daru personal name pool needs GotM/TtH audit before generated personal names are safe."
+    },
+    {
+      "cultureScope": "malazan_army",
+      "status": "role-label-only",
+      "reason": "Malazan armies mix origins and nicknames; generated personal names need origin-specific pools."
+    },
+    {
+      "cultureScope": "seven_cities",
+      "status": "role-label-only",
+      "reason": "Seven Cities is not one naming block; city, tribe, rebel and imperial contexts need separation."
+    },
+    {
+      "cultureScope": "moranth",
+      "status": "role-label-only",
+      "reason": "Moranth personal names and ranks are not yet audited; use color/role labels only."
+    },
+    {
+      "cultureScope": "tiste",
+      "status": "locked",
+      "reason": "Tiste Andii, Edur and Liosan pools must be audited separately."
+    },
+    {
+      "cultureScope": "jaghut",
+      "status": "locked",
+      "reason": "Jaghut names are ancient/canon-sensitive, not generic enemy names."
+    },
+    {
+      "cultureScope": "imass",
+      "status": "locked",
+      "reason": "Imass/T'lan Imass names need dedicated elder-history audit."
+    },
+    {
+      "cultureScope": "letherii",
+      "status": "locked",
+      "reason": "Letherii naming belongs to later-book debt/class context."
+    }
+  ],
+  "nameRecords": [
+    {
+      "nameRecordId": "whiskeyjack_display_gotm",
+      "entityId": "whiskeyjack",
+      "displayName": "Whiskeyjack",
+      "nameType": "militaryNickname",
+      "cultureScope": "malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe Bridgeburner commander display name.",
+        "doNotContradict": [
+          "Do not replace with a formal full name in the first prototype unless source audit requires it."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "portrait",
+          "statusSheet",
+          "missionParty"
+        ],
+        "debugId": "whiskeyjack"
+      },
+      "spoilerFields": [],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "kalam_display_gotm",
+      "entityId": "kalam_mekhar",
+      "displayName": "Kalam",
+      "nameType": "personalName",
+      "cultureScope": "seven_cities_malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe short display name for Kalam Mekhar in the Bridgeburner party.",
+        "doNotContradict": [
+          "Do not erase Seven Cities context in later dialogue or codex."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "portrait",
+          "statusSheet",
+          "missionParty"
+        ],
+        "debugId": "kalam_mekhar"
+      },
+      "spoilerFields": [
+        {
+          "field": "fullSevenCitiesHistory",
+          "visibleFromBook": "dhg",
+          "fallback": "Kalam"
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "fiddler_display_gotm",
+      "entityId": "fiddler",
+      "displayName": "Fiddler",
+      "nameType": "militaryNickname",
+      "cultureScope": "malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe sapper display name.",
+        "doNotContradict": [
+          "Do not use later alias as early display name."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "portrait",
+          "statusSheet",
+          "missionParty",
+          "skillTooltip"
+        ],
+        "debugId": "fiddler"
+      },
+      "spoilerFields": [
+        {
+          "field": "alias.strings",
+          "visibleFromBook": "bh",
+          "fallback": "Fiddler"
+        }
+      ],
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "strings_alias_later",
+      "entityId": "fiddler",
+      "displayName": "Strings",
+      "nameType": "alias",
+      "cultureScope": "malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "bh",
+      "missionEraDefault": "bh-bonehunters",
+      "storyBeatGate": "bh_strings_identity_available",
+      "fallbackName": "Fiddler",
+      "allowedInPlayerFacingUi": false,
+      "bookLore": {
+        "summary": "Later alias/name context for Fiddler; not GotM-safe.",
+        "doNotContradict": [
+          "Do not show this in GotM mission UI."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "lateCodexOnly"
+        ],
+        "debugId": "fiddler_alias_strings"
+      },
+      "spoilerFields": [
+        {
+          "field": "displayName",
+          "visibleFromBook": "bh",
+          "fallback": "Fiddler"
+        }
+      ],
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "quick_ben_display_gotm",
+      "entityId": "quick_ben",
+      "displayName": "Quick Ben",
+      "nameType": "militaryNickname",
+      "cultureScope": "malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe display name for the Bridgeburner mage.",
+        "doNotContradict": [
+          "Do not use this name to imply full power disclosure."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "portrait",
+          "statusSheet",
+          "missionParty"
+        ],
+        "debugId": "quick_ben"
+      },
+      "spoilerFields": [
+        {
+          "field": "hiddenPowerStructure",
+          "visibleFromBook": "later-audit-required",
+          "fallback": "A secretive Bridgeburner mage."
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "test_ben_prototype_display",
+      "entityId": "quick_ben",
+      "displayName": "Test Ben",
+      "nameType": "prototypeVariantName",
+      "cultureScope": "game_prototype",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "prototype",
+      "storyBeatGate": null,
+      "fallbackName": "Quick Ben",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Non-canon prototype label for simplified one-warren gameplay testing.",
+        "doNotContradict": [
+          "Do not treat Test Ben as canon Quick Ben's true limit."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "prototypeHUD",
+          "debugBuild"
+        ],
+        "debugId": "test_ben_imperial_warren"
+      },
+      "spoilerFields": [],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "crokus_display_gotm",
+      "entityId": "crokus_younghand",
+      "displayName": "Crokus",
+      "nameType": "personalName",
+      "cultureScope": "darujhistan",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe young Daru thief name.",
+        "doNotContradict": [
+          "Do not show later alias in GotM-era mission UI."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "codex",
+          "dialogue"
+        ],
+        "debugId": "crokus_younghand"
+      },
+      "spoilerFields": [
+        {
+          "field": "alias.cutter",
+          "visibleFromBook": "hoc",
+          "fallback": "Crokus"
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "cutter_alias_later",
+      "entityId": "crokus_younghand",
+      "displayName": "Cutter",
+      "nameType": "alias",
+      "cultureScope": "darujhistan_later",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "hoc",
+      "missionEraDefault": "later",
+      "storyBeatGate": "cutter_identity_available",
+      "fallbackName": "Crokus",
+      "allowedInPlayerFacingUi": false,
+      "bookLore": {
+        "summary": "Later alias for Crokus; not safe in GotM-era UI.",
+        "doNotContradict": [
+          "Do not use Cutter in Gardens-era missions."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "lateCodexOnly"
+        ],
+        "debugId": "crokus_alias_cutter"
+      },
+      "spoilerFields": [
+        {
+          "field": "displayName",
+          "visibleFromBook": "hoc",
+          "fallback": "Crokus"
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "sorry_display_gotm",
+      "entityId": "sorry_apsalar",
+      "displayName": "Sorry",
+      "nameType": "alias",
+      "cultureScope": "malazan_army",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Early first-book display name for Sorry.",
+        "doNotContradict": [
+          "Do not reveal later name or agency before gate."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "portrait",
+          "dialogue",
+          "codex"
+        ],
+        "debugId": "sorry_apsalar"
+      },
+      "spoilerFields": [
+        {
+          "field": "apsalarNameAndAgency",
+          "visibleFromBook": "dhg",
+          "fallback": "Sorry"
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "apsalar_display_later",
+      "entityId": "sorry_apsalar",
+      "displayName": "Apsalar",
+      "nameType": "personalName",
+      "cultureScope": "itko_kanese_later_audit",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "dhg",
+      "missionEraDefault": "dhg-seven-cities",
+      "storyBeatGate": "apsalar_identity_available",
+      "fallbackName": "Sorry",
+      "allowedInPlayerFacingUi": false,
+      "bookLore": {
+        "summary": "Later safer identity/name state; not default for early GotM.",
+        "doNotContradict": [
+          "Do not overwrite early Sorry scenes with later clarity."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "lateCodexOnly"
+        ],
+        "debugId": "apsalar_later"
+      },
+      "spoilerFields": [
+        {
+          "field": "displayName",
+          "visibleFromBook": "dhg",
+          "fallback": "Sorry"
+        }
+      ],
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "rallick_nom_display_gotm",
+      "entityId": "rallick_nom",
+      "displayName": "Rallick Nom",
+      "nameType": "personalName",
+      "cultureScope": "darujhistan",
+      "canonStatus": "explicit",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "storyBeatGate": null,
+      "fallbackName": null,
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "GotM-safe Darujhistan assassin name.",
+        "doNotContradict": [
+          "Do not use this single name as proof of a whole Daru naming pattern."
+        ]
+      },
+      "gameAdaptation": {
+        "uiSurfaces": [
+          "codex",
+          "dialogue"
+        ],
+        "debugId": "rallick_nom"
+      },
+      "spoilerFields": [],
+      "auditStatus": "doc-crosschecked"
+    }
+  ],
+  "generatedRoleLabels": [
+    {
+      "nameRecordId": "role_label_city_guard_gotm",
+      "displayName": "City Guard",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Role label for an unaudited Darujhistan public-order NPC.",
+        "doNotContradict": [
+          "Do not imply exact guard rank or legal procedure before audit."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_city_guard",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "nameRecordId": "role_label_estate_servant_gotm",
+      "displayName": "Estate Servant",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Role label for a private-house witness before servant naming hierarchy is audited.",
+        "doNotContradict": [
+          "Do not invent household rank as canon."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_estate_servant",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "nameRecordId": "role_label_guild_watcher_gotm",
+      "displayName": "Guild Watcher",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_assassins_guild",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Spoiler-safe role label for a Darujhistan Guild-associated watcher.",
+        "doNotContradict": [
+          "Do not reveal contract owner or guild hierarchy through the nameplate."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "guild_roof_watcher",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "role_label_cabal_observer_gotm",
+      "displayName": "Hidden City Mage",
+      "nameType": "hiddenFactionLabel",
+      "cultureScope": "darujhistan_torrud_cabal",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Fallback label for Cabal-linked mage attention before exact Cabal context is revealed.",
+        "doNotContradict": [
+          "Do not expose Cabal membership list or Baruk context through nameplate."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "cabal_observer",
+        "personalNameAllowed": false,
+        "fallbackForOwnerId": "torrud_cabal_attention"
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "role_label_inn_regular_gotm",
+      "displayName": "Inn Regular",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Role label for a Darujhistan inn-circle witness.",
+        "doNotContradict": [
+          "Do not make every inn regular sound or read like Kruppe."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_inn_regular",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "role_label_market_vendor_gotm",
+      "displayName": "Market Vendor",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Role label for unaudited public-commerce NPC.",
+        "doNotContradict": [
+          "Do not imply final currency or market system."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_market_vendor",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "role_label_quiet_contact_gotm",
+      "displayName": "Quiet Contact",
+      "nameType": "hiddenFactionLabel",
+      "cultureScope": "darujhistan_hidden_network",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Fallback label for hidden local contact/network activity before identity is discovered.",
+        "doNotContradict": [
+          "Do not reveal Eel identity or exact network structure through the label."
+        ]
+      },
+      "gameAdaptation": {
+        "personalNameAllowed": false,
+        "fallbackForOwnerId": "eel_network"
+      },
+      "auditStatus": "doc-crosschecked"
+    },
+    {
+      "nameRecordId": "role_label_hired_knives_gotm",
+      "displayName": "Hired Knives",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_street",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Role label for unaudited Darujhistan street violence or hired muscle.",
+        "doNotContradict": [
+          "Do not imply a named faction, guild rank or canon gang before scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "nameRecordId": "role_label_roof_watcher_gotm",
+      "displayName": "Roof Watcher",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_assassins_guild",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Spoiler-soft role label for a rooftop watcher before their exact affiliation is confirmed.",
+        "doNotContradict": [
+          "Do not expose a contract owner, guild hierarchy or later assassin-war detail through the nameplate."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "guild_roof_watcher",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "corpus-sampled"
+    },
+    {
+      "nameRecordId": "role_label_city_assassin_gotm",
+      "displayName": "City Assassin",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_assassins_guild",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Discovered combat label for an assassin-like Darujhistan opponent in the GotM city pressure window.",
+        "doNotContradict": [
+          "Do not reveal named Guild membership or contract origin without a separate scene gate."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "guild_roof_watcher",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "nameRecordId": "role_label_noble_agent_gotm",
+      "displayName": "Noble Agent",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_noble",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Fallback label for noble-house service, observation or interference before a house and rank are audited.",
+        "doNotContradict": [
+          "Do not imply a specific noble house, title or political command chain before audit."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_noble_agent",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    },
+    {
+      "nameRecordId": "role_label_priest_contact_gotm",
+      "displayName": "Shrine Contact",
+      "nameType": "roleLabel",
+      "cultureScope": "darujhistan_religious",
+      "canonStatus": "game-adaptation",
+      "safeVisibleFromBook": "gotm",
+      "missionEraDefault": "gotm-darujhistan",
+      "allowedInPlayerFacingUi": true,
+      "bookLore": {
+        "summary": "Fallback label for a public-religion or old-shrine contact before cult, rite and hierarchy are audited.",
+        "doNotContradict": [
+          "Do not assert a specific god, priestly rank or rite unless a source claim has been added."
+        ]
+      },
+      "gameAdaptation": {
+        "npcArchetypeId": "daru_priest_contact",
+        "personalNameAllowed": false
+      },
+      "auditStatus": "needs-audit"
+    }
+  ],
+  "validationRules": [
+    {
+      "ruleId": "name_record_required_fields",
+      "severity": "error",
+      "description": "Every name record must include requiredNameRecordFields."
+    },
+    {
+      "ruleId": "locked_culture_personal_name",
+      "severity": "error",
+      "description": "Cultures marked locked or role-label-only must not generate player-facing personal names without audit upgrade."
+    },
+    {
+      "ruleId": "late_alias_in_early_mission",
+      "severity": "error",
+      "description": "Aliases with safeVisibleFromBook later than mission era must not be player-facing in early mission UI."
+    },
+    {
+      "ruleId": "hidden_faction_label_without_fallback",
+      "severity": "error",
+      "description": "Hidden faction labels must include a fallback or gate."
+    }
+  ],
+  "nextProductionSteps": [
+    "Replace remaining needs-audit Darujhistan role labels with stronger records after scene/economy audits.",
+    "Extract Darujhistan name examples from GotM into an audited Daru pool.",
+    "Add exact book gates for Apsalar, Cutter, Strings and other high-risk aliases after focused audits."
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "batchId": "worker_languages_speech_batch_01",
+  "status": "pending-parent-review",
+  "scope": "Book-source candidates for languages, scripts, translation, titulature, slang and speech registers. No game dialogue or mechanics.",
+  "createdBy": "source-research-worker",
+  "findings": [
+    {
+      "id": "lang-speech-001",
+      "claim": "Kalam's speech is identifiable by a north Seven Cities accent described as melodic and round.",
+      "bookId": "gotm",
+      "pdfPage": 81,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0081.txt",
+      "paraphrase": "After the Hairlock scene, Tattersail hears Kalam address her quietly; the narration marks his accent as north Seven Cities and gives it a rounded, melodic quality.",
+      "speechLanguageDetails": {
+        "type": "accent",
+        "languageOrRegister": "Malazan speech with north Seven Cities accent",
+        "sensoryOrStylisticNotes": "Quiet delivery; melodic and round accent marker.",
+        "speaker": "Kalam Mekhar",
+        "observer": "Tattersail / third-person narration"
+      },
+      "evidenceKind": "narrative observation",
+      "uncertainty": "The page describes the accent in this scene but does not define whether this is constant across every later appearance.",
+      "unresolvedQuestions": [
+        "Check later books for whether Kalam's accent is repeatedly noted or fades from narration.",
+        "Compare Seven Cities regional accent markers across Kalam, Pearl, Lostara, Apsalar/Sorry and other speakers."
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "lang-speech-002",
+      "claim": "Moranth warriors are described as speaking rarely, and when they speak among themselves their tongue is incomprehensible to Paran.",
+      "bookId": "gotm",
+      "pdfPage": 112,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0112.txt",
+      "paraphrase": "While waiting after time spent among the Moranth, Paran reflects that they hardly speak, and that their own language leaves him unable to gather current information.",
+      "speechLanguageDetails": {
+        "type": "language barrier",
+        "languageOrRegister": "Moranth tongue",
+        "sensoryOrStylisticNotes": "Sparse speech; language is opaque to a Malazan officer embedded with them.",
+        "speaker": "Moranth warriors, indirectly",
+        "observer": "Ganoes Paran"
+      },
+      "evidenceKind": "limited character observation",
+      "uncertainty": "This proves Paran does not understand the Moranth language in this situation; it does not establish whether trained translators, other officers or Moranth allies can understand it elsewhere.",
+      "unresolvedQuestions": [
+        "Search later Moranth scenes for named translators or shared military vocabulary.",
+        "Separate Moranth language facts from Moranth cultural silence or military secrecy."
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "lang-speech-003",
+      "claim": "Daru is a recognizable local tongue, and a careful listener can detect outsiders even when they speak it well.",
+      "bookId": "gotm",
+      "pdfPage": 355,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0355.txt",
+      "paraphrase": "Kruppe notices two men speaking Daru competently, but detects an accent that does not belong, which helps him recognize that something is wrong.",
+      "speechLanguageDetails": {
+        "type": "local language and accent detection",
+        "languageOrRegister": "Daru",
+        "sensoryOrStylisticNotes": "Competent but imperfect local speech; accent is a social/infiltration clue.",
+        "speaker": "two disguised men in Darujhistan",
+        "observer": "Kruppe"
+      },
+      "evidenceKind": "character observation",
+      "uncertainty": "Kruppe is unusually perceptive; this should not be generalized into every Daru speaker detecting outsiders equally well.",
+      "unresolvedQuestions": [
+        "Collect more Daru-language scenes for Crokus, Murillio, Baruk and city commoners.",
+        "Check whether Daru is consistently distinct from Malazan and other Genabackan languages."
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "lang-speech-004",
+      "claim": "Bridgeburner speech includes idiomatic strategic slang, such as 'the old Emperor's language' for a specific ruthless Malazan political method.",
+      "bookId": "gotm",
+      "pdfPage": 373,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0373.txt",
+      "paraphrase": "Kalam tells Quick Ben that Whiskeyjack and Dujek were speaking the old Emperor's language when planning to use an assassin contract against Darujhistan's rulers.",
+      "speechLanguageDetails": {
+        "type": "military-political idiom",
+        "languageOrRegister": "Bridgeburner/Malazan veteran slang",
+        "sensoryOrStylisticNotes": "Dry, cynical shorthand rooted in old imperial practice.",
+        "speaker": "Kalam Mekhar",
+        "observer": "Quick Ben / scene narration"
+      },
+      "evidenceKind": "direct character statement",
+      "uncertainty": "This is Kalam's framing of a tactic, not a formal doctrine name. It should be treated as idiomatic veteran speech unless later sources formalize it.",
+      "unresolvedQuestions": [
+        "Track other references to the old Emperor as a speech register or strategic culture.",
+        "Compare with later Bridgeburner and Bonehunter slang before defining a full military lexicon."
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "lang-speech-005",
+      "claim": "The Rhivi language is described as quick and lilting, and communication with Paran is mediated through Daru.",
+      "bookId": "gotm",
+      "pdfPage": 496,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0496.txt",
+      "paraphrase": "A young Rhivi girl speaks in her own language, described as quick and lilting, then an older woman addresses Paran in Daru to communicate the group's decision.",
+      "speechLanguageDetails": {
+        "type": "tribal language plus contact language",
+        "languageOrRegister": "Rhivi; Daru as cross-cultural contact language",
+        "sensoryOrStylisticNotes": "Quick, lilting Rhivi speech, unexpectedly low-pitched from the child.",
+        "speaker": "Rhivi child and old woman",
+        "observer": "Ganoes Paran"
+      },
+      "evidenceKind": "narrative observation plus translated/interpreted exchange",
+      "uncertainty": "The old woman uses Daru with Paran here; this does not prove Daru is universal among Rhivi or all Genabackan peoples.",
+      "unresolvedQuestions": [
+        "Check Rhivi scenes in Memories of Ice for whether Silverfox/Tattersail affects language use.",
+        "Audit whether Daru operates as a regional lingua franca or only in specific Genabackan contexts."
+      ],
+      "safeFromBook": "gotm"
+    },
+    {
+      "id": "lang-speech-006",
+      "claim": "The Bridgeburner phrase 'shaved knuckle in the hole' is explicitly explained as a cheating-gambler idiom for a concealed decisive advantage.",
+      "bookId": "dhg",
+      "pdfPage": 41,
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0041.txt",
+      "paraphrase": "When Crokus does not understand the expression, Fiddler explains that it comes from cheating at knuckles and applies it to Quick Ben as a hidden asset able to help Kalam.",
+      "speechLanguageDetails": {
+        "type": "idiom / gambling-derived military slang",
+        "languageOrRegister": "Bridgeburner/Bonehunter veteran idiom",
+        "sensoryOrStylisticNotes": "Earthy, practical metaphor based on physical cheating in a game.",
+        "speaker": "Fiddler",
+        "observer": "Crokus, Kalam, Apsalar"
+      },
+      "evidenceKind": "direct explanation by character",
+      "uncertainty": "This scene gives a strong definition for the idiom, but later use broadens it across different people and contexts; those later uses need separate gates.",
+      "unresolvedQuestions": [
+        "Track later applications to Quick Ben, Bottle, Tayschrenn and broader Bonehunter usage.",
+        "Decide whether the game bible should record the phrase as slang, status label or both during the later design phase."
+      ],
+      "safeFromBook": "dhg"
+    },
+    {
+      "id": "lang-speech-007",
+      "claim": "The language of the First Empire appears both as readable/visible script on a body and as an ancient spoken language in other scenes, making it a recurring antiquarian language marker.",
+      "bookId": "bh",
+      "pdfPage": 77,
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0077.txt",
+      "paraphrase": "Apsalar examines an assassin's tattoos and recognizes arcane script on the body as the language of the First Empire, connecting it to other First Empire traces and the Nameless Ones.",
+      "speechLanguageDetails": {
+        "type": "script / ancient language",
+        "languageOrRegister": "Language of the First Empire",
+        "sensoryOrStylisticNotes": "Arcane script wound across limbs; tied visually to ruins and ritual identity marking.",
+        "speaker": "not spoken in this scene",
+        "observer": "Apsalar"
+      },
+      "evidenceKind": "character observation and recognition",
+      "uncertainty": "This page supports visible script and Apsalar's recognition; a full entry should cross-link other spoken First Empire language scenes before generalizing.",
+      "unresolvedQuestions": [
+        "Compare with Memories of Ice page 293, where an ancient First Empire language is spoken to Treach.",
+        "Check Reaper's Gale for religious/titulary terms such as T'orrud Segul and other First Empire survivals."
+      ],
+      "safeFromBook": "bh"
+    },
+    {
+      "id": "lang-speech-008",
+      "claim": "The Malazan marines use a hand-language for silent communication in combat conditions.",
+      "bookId": "tcg",
+      "pdfPage": 1106,
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1106.txt",
+      "paraphrase": "During the climb around the Spire, Stormy physically blocks Gesler and uses marine hand-language to communicate a tactical plan without relying on spoken orders.",
+      "speechLanguageDetails": {
+        "type": "gesture code",
+        "languageOrRegister": "Malazan marine hand-language",
+        "sensoryOrStylisticNotes": "Silent, tactical gestures under extreme battlefield stress.",
+        "speaker": "Stormy, by gesture",
+        "observer": "Gesler / scene narration"
+      },
+      "evidenceKind": "narrative observation",
+      "uncertainty": "This proves a marine hand-language exists and is usable by Gesler and Stormy; it does not yet define its full vocabulary, origin or whether all marine units share the same code.",
+      "unresolvedQuestions": [
+        "Search earlier books for marine hand signals and squad-level silent commands.",
+        "Distinguish formal military gesture language from improvised battlefield gestures."
+      ],
+      "safeFromBook": "tcg"
+    }
+  ]
+}

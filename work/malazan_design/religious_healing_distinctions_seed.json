@@ -1,0 +1,267 @@
+{
+  "schemaId": "malazan_religious_healing_distinctions_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Separate Denul, High Denul, Soliel, Poliel, Shedenul invocations, army cutters and local mundane healers so book lore does not collapse into a generic healing class.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/medicine_wounds_healing_death_bible.md",
+      "work/malazan_design/healing_capability_model_seed.json",
+      "work/malazan_design/denul_user_registry_seed.json",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_denul_healing_limited_resource",
+      "claim_high_denul_capability_and_limits_dhg_bh_moi",
+      "claim_soliel_divine_healing_bh",
+      "claim_poliel_plague_divine_opposition_bh",
+      "claim_shedenul_health_mercy_invocation_gotm_moi",
+      "claim_noto_boil_disavowed_soliel_cutter_bh",
+      "claim_mulch_lutes_army_healer_cutters_moi_bh",
+      "claim_nulliss_mundane_local_healer_bh",
+      "claim_deadsmell_denul_hood_healer_bh",
+      "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+    ],
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "healing_terms_are_not_synonyms",
+      "bookLore": "Denul, High Denul, divine Soliel intervention, Poliel plague, Shedenul invocations, cutters and mundane healers appear in different contexts.",
+      "gameAdaptation": "Every healing or disease effect must declare its source axis before receiving mechanics, iconography or UI labels."
+    },
+    {
+      "ruleId": "divine_healing_is_not_denul",
+      "bookLore": "Soliel healing is framed as divine, temple-linked and opposed to Poliel; it is not simply Denul under another name.",
+      "gameAdaptation": "Soliel effects require divine/temple/story gates and cannot be learned as a normal warren spell."
+    },
+    {
+      "ruleId": "plague_is_not_poison",
+      "bookLore": "Poliel's plague pressure is divine/pestilential and army-scale in BH contexts.",
+      "gameAdaptation": "Plague mechanics should use exposure, divine pressure, healer scarcity and campaign risk, not ordinary poison ticks."
+    },
+    {
+      "ruleId": "cutters_are_not_automatic_mages",
+      "bookLore": "Army cutters and squad healers can perform practical and limited battlefield care without necessarily being Denul practitioners.",
+      "gameAdaptation": "Cutter profiles can stabilize, triage or improvise; Denul access requires explicit evidence or a future audit."
+    }
+  ],
+  "healingSourceAxes": [
+    {
+      "axisId": "denul_warren_practice",
+      "displayName": "Denul Warren Practice",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_denul_healing_limited_resource",
+        "claim_mallet_squad_healer_denul_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Denul is the explicit healing warren/path used by specific healers and constrained by user capability, access and limits.",
+        "sourceKind": "warren",
+        "notSameAs": ["soliel_divine_health", "army_cutter_field_care", "local_mundane_healer"],
+        "limits": ["named or role-gated users", "strain", "interference", "story wounds"],
+        "unknowns": ["Full Denul practitioner list remains incomplete."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "warren_healing",
+        "allowedUses": ["denul_touch", "stabilize_with_warren", "limited_wound_repair"],
+        "blockedMechanics": ["generic_cleric", "all_healers_are_denul", "free_full_heal"],
+        "uiPolicy": "Use Denul-specific tags and strain, not generic green healing."
+      }
+    },
+    {
+      "axisId": "high_denul_specialist_intervention",
+      "displayName": "High Denul Specialist Intervention",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_high_denul_capability_and_limits_dhg_bh_moi",
+        "claim_karnadas_destriant_high_denul_moi",
+        "claim_caladan_brood_high_denul_healer_moi"
+      ],
+      "bookLore": {
+        "canonSummary": "High Denul is potent but rare, specialist and still limited by scene, availability and dead tissue or poison complications.",
+        "sourceKind": "high_warren_healing",
+        "notSameAs": ["denul_warren_practice", "soliel_divine_health", "local_mundane_healer"],
+        "limits": ["rare talent", "scene availability", "dead tissue limits", "poison complications"],
+        "unknowns": ["Exact distinction between High Denul, Destriant power and divine support needs more priesthood audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "specialist_healing",
+        "allowedUses": ["mission_gated_restoration", "severe_wound_intervention"],
+        "blockedMechanics": ["unlimited_high_denul", "combat_cooldown_heal", "common_vendor_service"],
+        "uiPolicy": "Show as rare intervention with book gates and consequences."
+      }
+    },
+    {
+      "axisId": "soliel_divine_health",
+      "displayName": "Soliel Divine Health",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_soliel_divine_healing_bh",
+        "claim_noto_boil_disavowed_soliel_cutter_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Soliel is a healing/health goddess whose intervention in BH is divine, temple-linked and mediated by story circumstances.",
+        "sourceKind": "divine",
+        "notSameAs": ["denul_warren_practice", "high_denul_specialist_intervention", "shedenul_mercy_invocation"],
+        "limits": ["divine attention", "temple/story gate", "priestly status or disavowal context"],
+        "unknowns": ["Full Soliel/Shedenul relationship needs a divine-system audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "divine_healing",
+        "allowedUses": ["story_healing_event", "temple_intervention", "plague_counterpressure"],
+        "blockedMechanics": ["learnable_warren_spell", "generic_temple_healer", "party_cooldown"],
+        "uiPolicy": "Use temple/divine presentation and BH spoiler gates; never label as Denul spell."
+      }
+    },
+    {
+      "axisId": "poliel_plague_pressure",
+      "displayName": "Poliel Plague Pressure",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_poliel_plague_divine_opposition_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Poliel is tied to divine plague pressure, the Grey Goddess frame and opposition to healing systems in BH.",
+        "sourceKind": "divine_plague",
+        "notSameAs": ["ordinary_poison", "blood_oil", "durhang", "denul_warren_practice"],
+        "limits": ["BH book gate", "divine/event context", "army-scale exposure"],
+        "unknowns": ["Exact disease stages and resistance rules need a full Poliel plague audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "campaign_plague",
+        "allowedUses": ["exposure_clock", "healer_scarcity_pressure", "temple_objective"],
+        "blockedMechanics": ["poison_tick_reskin", "ordinary_consumable_cure", "random_low_level_debuff"],
+        "uiPolicy": "Show as divine plague pressure with spoiler-safe BH gating."
+      }
+    },
+    {
+      "axisId": "shedenul_mercy_invocation",
+      "displayName": "Shedenul Mercy Invocation",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_shedenul_health_mercy_invocation_gotm_moi"
+      ],
+      "bookLore": {
+        "canonSummary": "Shedenul appears as a health/mercy-linked invocation and divine name, but current evidence does not support making Shedenul a player healing power source.",
+        "sourceKind": "religious_invocation",
+        "notSameAs": ["soliel_divine_health", "denul_warren_practice", "high_denul_specialist_intervention"],
+        "limits": ["invocation evidence", "uncertain theology", "no direct player mechanic yet"],
+        "unknowns": ["Needs all-book god-list and cult audit before formal divine mechanics."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "lore_language",
+        "allowedUses": ["barks", "oaths", "codex_note", "temple_lore"],
+        "blockedMechanics": ["shedenul_spell_tree", "early_resurrection", "denul_synonym"],
+        "uiPolicy": "Use in speech/lore surfaces unless later audit unlocks stronger mechanics."
+      }
+    },
+    {
+      "axisId": "army_cutter_field_care",
+      "displayName": "Army Cutters and Squad Healers",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "evidenceClaimIds": [
+        "claim_mulch_lutes_army_healer_cutters_moi_bh",
+        "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Mulch, Lutes and army cutters show practical battlefield healing, improvisation and limited care distinct from guaranteed Denul or High Denul.",
+        "sourceKind": "field_medicine",
+        "notSameAs": ["denul_warren_practice", "high_denul_specialist_intervention", "soliel_divine_health"],
+        "limits": ["triage pressure", "limited tools", "limited cantrips where explicitly supported", "not full restoration"],
+        "unknowns": ["Individual cutter spell access and training need character-by-character audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "field_triage",
+        "allowedUses": ["stabilize", "stop_bleeding", "improvise_airway", "prepare_for_denul"],
+        "blockedMechanics": ["all_healers_are_denul", "free_full_heal", "instant_limb_restore"],
+        "uiPolicy": "Use cutter/triage labels and practical icons before any magical badge."
+      }
+    },
+    {
+      "axisId": "local_mundane_healer",
+      "displayName": "Local Mundane Healer",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_nulliss_mundane_local_healer_bh",
+        "claim_mundane_surgery_and_clean_seal_wound_dhg_moi_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Nulliss shows local practical care, emergency ordering and triage limits without Denul or divine framing.",
+        "sourceKind": "mundane",
+        "notSameAs": ["denul_warren_practice", "soliel_divine_health", "high_denul_specialist_intervention"],
+        "limits": ["modest skill", "blood loss", "infection", "needing stronger aid"],
+        "unknowns": ["Local healer traditions across cultures remain unaudited."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "mundane_stabilization",
+        "allowedUses": ["bandage", "boil_rags", "organize_care", "delay_deterioration"],
+        "blockedMechanics": ["magic_heal_label", "generic_cleric", "story_wound_clear"],
+        "uiPolicy": "Show as practical care with no warren/divine icon."
+      }
+    },
+    {
+      "axisId": "mixed_hood_denul_healing",
+      "displayName": "Mixed Hood/Denul Healing",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_deadsmell_denul_hood_healer_bh"
+      ],
+      "bookLore": {
+        "canonSummary": "Deadsmell's healing evidence combines Denul traces with Hood or necromantic undertones, so it should remain distinct from clean Denul presentation.",
+        "sourceKind": "mixed_or_ambiguous",
+        "notSameAs": ["clean_denul", "ordinary_necromancer_heal", "soliel_divine_health"],
+        "limits": ["source ambiguity", "BH gate", "requires Deadsmell-specific audit"],
+        "unknowns": ["Exact Hood's Warren and Denul interaction remains unresolved."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "ambiguous_healing",
+        "allowedUses": ["risky_stabilize", "hood_residue_warning", "specialist_healer_profile"],
+        "blockedMechanics": ["clean_denul_reskin", "generic_necromancer_heal", "universal_death_magic_heal"],
+        "uiPolicy": "Use warning/residue language; do not reuse bright Denul visuals."
+      }
+    }
+  ],
+  "relationshipRules": [
+    {
+      "ruleId": "soliel_vs_poliel",
+      "bookLore": "Soliel and Poliel are sister/opposed healing-plague divine axes in BH context.",
+      "gameAdaptation": "Use opposition mechanics in plague missions, not shared spell lists."
+    },
+    {
+      "ruleId": "denul_vs_cutter",
+      "bookLore": "A cutter or squad healer can be medically useful without being a Denul practitioner.",
+      "gameAdaptation": "Require explicit evidence before giving a cutter Denul actions."
+    },
+    {
+      "ruleId": "invocation_vs_power",
+      "bookLore": "A god-name oath or mercy invocation is not automatically proof of direct spell access.",
+      "gameAdaptation": "Speech profiles can use invocations while mechanics remain locked."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit Noto Boil, Naval D'natha, Brokeface and Soliel's temple sequence before final divine-healing mechanics.",
+    "Build a Poliel plague state model with exposure, divine pressure, healer scarcity and book gates.",
+    "Audit Shedenul across all books and reconcile with Soliel only after direct evidence is gathered.",
+    "Add individual Mulch and Lutes profiles if they become playable or inspectable units.",
+    "Fold Nulliss into civilian/local healer archetypes once local medicine and childbirth care are modeled."
+  ]
+}

@@ -1,0 +1,46 @@
+# Ultimate Malazan Bible Roadmap
+
+> Continuous-batch rule: closing a batch is a checkpoint, not a stopping condition. Immediately after its updates and validators pass, open and begin the next highest-priority batch in the same run. Stop only when the active queue is empty, a validator fails and cannot be repaired safely, or a genuine source/authority decision requires the user.
+
+Status: `active`; the earlier bounded ten-book closure remains a valid baseline, not the endpoint of this expanded quality target.
+
+## Objective
+
+Turn the existing source-linked production bible into the most reliable and usable reference that can be derived from the ten supplied novels without inventing facts. Structural validity is necessary but insufficient: every promoted statement must survive contextual reading, identity adjudication, spoiler gating and semantic review.
+
+## Mandatory execution rules
+
+- `sources/` remains read-only. All outputs belong in `work/malazan_design/` or supporting tools in `tools/`.
+- Work in closed batches. Every batch records direct source anchors, confidence, observer/evidence status, spoiler gate, canonical unknowns and a separate game-adaptation layer.
+- Candidate hits, capitalization and name-list membership are discovery signals, never proof.
+- Common words, titles, offices, collectives and aliases require contextual adjudication before acceptance as independent identities.
+- Run the relevant validators after every batch and the full validator/link suite at every milestone.
+- Never claim completion from record counts alone. Update `TASKS.md`, `STAV_A_PLAN.md`, the relevant control log and catalog after each closed batch.
+
+## Ordered task backlog
+
+| ID | Priority | Task | Completion test |
+| --- | --- | --- | --- |
+| ULT-01 | Critical | Manually adjudicate the complete named-character census in reproducible batches, beginning with generic one-word labels and records lacking strong character-context evidence. | Every accepted identity has a verified character-bearing scene or an explicit mentioned-only proof; every rejection has a reason and anchor; no candidate is accepted from string presence alone. |
+| ULT-02 | Critical | Replace `named-being-unspecified` with an evidence-supported entity taxonomy. | Every identity is typed as far as the novels permit; genuine canonical ambiguity is labelled separately from unaudited data. |
+| ULT-03 | Critical | Build the canonical identity and alias graph. | Titles, secret names, nicknames, renamed identities and book-state aliases resolve to one canonical entity without leaking later revelations through earlier spoiler gates. |
+| ULT-04 | High | Upgrade all tier-2 major/recurring characters to connected fifteen-field dossiers. | Each tier-2 identity has visual, voice, knowledge, relationships and state-route coverage with direct scene anchors and explicit unknowns. |
+| ULT-05 | High | Upgrade tier-3 supporting/recurring characters to compact source-grounded profiles. | Each profile explains who the character is, where they belong, what they do, how they are recognized and what changes, proportionate to available evidence. |
+| ULT-06 | Medium | Replace tier-4 metadata-only cards with concise evidence-based identity summaries. | Every retained incidental or mentioned identity has at least a useful one-sentence description, book gate and direct contextual anchor. |
+| ULT-07 | High | Create exhaustive entity censuses for places, cultures/peoples, gods/cults, organizations/units, creatures/plants, items/materials and named magical concepts. | Each domain has an adjudicated long-tail ledger, typed dispositions, aliases and explicit coverage metrics comparable to the corrected character census. |
+| ULT-08 | High | Build unified relationship, affiliation, knowledge and event graphs. | Queries can recover who knows whom, allegiance by book, location/event participation, evidence direction and disputed testimony without flattening chronology. |
+| ULT-09 | High | Normalize source anchors beyond edition-dependent PDF pages. | Promoted claims carry book, chapter/section or scene locator where recoverable, local page, evidence type, viewpoint/speaker, confidence and stable source-path provenance. |
+| ULT-10 | Critical | Add semantic validators and reviewed golden sets. | Automated checks catch common-word false positives, alias duplication, title/person confusion, collective/person confusion, anchor/book mismatch and spoiler-state leakage; reviewed samples remain regression fixtures. |
+| ULT-11 | Medium | Complete the original-English literary and visual presentation layer for substantive authority profiles. | Every high-value subject has a clearly non-canonical, source-bounded, original rendering for writers/artists; it does not imitate a living author or masquerade as quotation. |
+| ULT-12 | Medium | Create a unified reader-facing encyclopedia surface. | One canonical page per entity supports search, aliases, cross-links, book/spoiler filters, relationships, timeline and canonical-unknown display. |
+| ULT-13 | Final | Conduct independent expert review in identity, chronology/spoiler and visual/voice passes. | Every reported issue is resolved or logged as an explicit canonical unknown; final claims include measured coverage and known limits. |
+
+## Immediate execution order
+
+Start with `ULT-01`, then perform `ULT-02` and `ULT-03` alongside each adjudicated identity batch. Do not begin bulk literary expansion while the identity layer can still contain duplicates, titles, collectives or lexical false positives. Once the census is semantically stable, process tier 2, tier 3 and tier 4 in that order while the domain censuses and semantic validators advance in closed batches.
+
+Use the generated [Ultimate Character Review Queue](named_character_ultimate_review_queue.md) to select the highest-risk unadjudicated labels. The queue is prioritization only: its score may choose reading order but may never determine a canon disposition.
+
+## Ultimate completion condition
+
+The project may use the phrase `ultimate ten-book reference` only when all ULT tasks are complete, the full validator and Markdown-link suites pass, the semantic golden set passes, all high-value entries are fan-ready, every long-tail entry is honestly typed and minimally informative, and the remaining gaps are demonstrably absent or unknowable in the supplied novels rather than merely unaudited.

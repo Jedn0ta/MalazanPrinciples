@@ -1,0 +1,389 @@
+{
+  "schemaId": "malazan_spoiler_schema_seed",
+  "status": "seed",
+  "purpose": "Interactive book-spine spoiler filtering for all lore-bearing game data.",
+  "coreRule": "The player selects the last book spine they consider read. Every book up to and including that spine is visible; later-book facts are hidden, softened, renamed, or replaced with fallback text.",
+  "designDecision": "The book-spine shelf is the primary spoiler setting. It is not cosmetic: every lore-bearing UI surface, registry lookup and generated dialogue line must resolve through this selected spine before text, portrait state, alias, skill, item meaning or codex detail is shown.",
+  "bookOrder": [
+    {
+      "order": 0,
+      "bookId": "none",
+      "title": "No book marked read",
+      "readState": "read-through-none"
+    },
+    {
+      "order": 1,
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "readState": "read-through-gotm"
+    },
+    {
+      "order": 2,
+      "bookId": "dhg",
+      "title": "Deadhouse Gates",
+      "readState": "read-through-dhg"
+    },
+    {
+      "order": 3,
+      "bookId": "moi",
+      "title": "Memories of Ice",
+      "readState": "read-through-moi"
+    },
+    {
+      "order": 4,
+      "bookId": "hoc",
+      "title": "House of Chains",
+      "readState": "read-through-hoc"
+    },
+    {
+      "order": 5,
+      "bookId": "mt",
+      "title": "Midnight Tides",
+      "readState": "read-through-mt"
+    },
+    {
+      "order": 6,
+      "bookId": "bh",
+      "title": "The Bonehunters",
+      "readState": "read-through-bh"
+    },
+    {
+      "order": 7,
+      "bookId": "rg",
+      "title": "Reaper's Gale",
+      "readState": "read-through-rg"
+    },
+    {
+      "order": 8,
+      "bookId": "tth",
+      "title": "Toll the Hounds",
+      "readState": "read-through-tth"
+    },
+    {
+      "order": 9,
+      "bookId": "dod",
+      "title": "Dust of Dreams",
+      "readState": "read-through-dod"
+    },
+    {
+      "order": 10,
+      "bookId": "tcg",
+      "title": "The Crippled God",
+      "readState": "read-through-tcg"
+    }
+  ],
+  "defaultSettings": {
+    "prototypeDefault": {
+      "mode": "strict",
+      "readThroughBook": "gotm",
+      "visibleBookIds": [
+        "gotm"
+      ],
+      "hiddenBookIds": [
+        "dhg",
+        "moi",
+        "hoc",
+        "mt",
+        "bh",
+        "rg",
+        "tth",
+        "dod",
+        "tcg"
+      ]
+    },
+    "saveDataContract": {
+      "settingKey": "readerSpoilerSetting",
+      "requiredFields": [
+        "mode",
+        "readThroughBook",
+        "visibleBookIds",
+        "hiddenBookIds",
+        "confirmedByPlayer"
+      ],
+      "defaultOnFreshInstall": {
+        "mode": "strict",
+        "readThroughBook": "gotm",
+        "confirmedByPlayer": false
+      },
+      "notes": [
+        "Do not infer read state from campaign progress.",
+        "Changing the selected spine recalculates all visible and hidden book id arrays.",
+        "If confirmedByPlayer is false, prompt once before opening the codex or lore-heavy character sheet."
+      ]
+    },
+    "modes": [
+      {
+        "mode": "strict",
+        "description": "Hide later facts, exact future states, aliases, deaths, power reveals and direct hints wherever possible."
+      },
+      {
+        "mode": "balanced",
+        "description": "Permit vague symbolic foreshadowing if it resembles the book's own framing, but do not confirm later facts."
+      },
+      {
+        "mode": "fullSpoilers",
+        "description": "Allow all codex data, while mission-era state still remains canonically correct."
+      }
+    ]
+  },
+  "requiredFieldsForEveryLoreEntity": [
+    "entityId",
+    "entityType",
+    "firstAppearsBook",
+    "firstMeaningfulRevealBook",
+    "safeVisibleFromBook",
+    "eraStates",
+    "spoilerFields",
+    "fallbacks",
+    "sourceConfidence",
+    "auditNotes"
+  ],
+  "entityTypes": [
+    "character",
+    "creature",
+    "people",
+    "nation",
+    "faction",
+    "militaryUnit",
+    "place",
+    "event",
+    "item",
+    "material",
+    "spell",
+    "warren",
+    "god",
+    "ascendant",
+    "deckCard",
+    "quest",
+    "mission",
+    "dialogueLine",
+    "visualAsset"
+  ],
+  "spoilerGateTypes": [
+    "identity",
+    "alias",
+    "death",
+    "survival",
+    "possession",
+    "factionChange",
+    "powerReveal",
+    "ascendance",
+    "godRole",
+    "deckRole",
+    "placeChange",
+    "relationshipReveal",
+    "itemMeaning",
+    "futureConsequence",
+    "visualState",
+    "skillUnlock",
+    "questOutcome"
+  ],
+  "visibilityFunction": {
+    "name": "isFieldVisible",
+    "logic": [
+      "Find the player's selected readThroughBook order.",
+      "Find the field's visibleFromBook order.",
+      "Show the field only when visibleFromBook order is lower than or equal to readThroughBook order.",
+      "If hidden, show the field fallback.",
+      "If no fallback exists, hide the UI element and emit an editor warning."
+    ]
+  },
+  "missionEraRule": {
+    "summary": "Reader knowledge and mission era are separate axes.",
+    "examples": [
+      {
+        "missionEra": "gotm-darujhistan",
+        "readerReadThroughBook": "tcg",
+        "rule": "The battlefield, party state, portraits and available skills stay Gardens-era unless the mission explicitly frames later commentary."
+      },
+      {
+        "missionEra": "gotm-darujhistan",
+        "readerReadThroughBook": "gotm",
+        "rule": "Later names, deaths, ascendant states, faction changes and item meanings are hidden everywhere."
+      }
+    ]
+  },
+  "uiContract": {
+    "settingsControl": {
+      "controlType": "bookSpineShelf",
+      "interaction": "Click a book spine to mark it as the last read book.",
+      "selectedState": "All spines up to the selected book are lit. Later spines are dim and closed.",
+      "label": "Spoilers visible through: {selectedTitle}",
+      "noneLabel": "I have not read the books yet",
+      "spineStates": {
+        "visibleRead": "lit spine, readable title, included in visibleBookIds",
+        "selectedReadThrough": "lit spine with small marker or clasp",
+        "lockedFuture": "dim closed spine, title visible, later facts hidden",
+        "none": "empty shelf marker for premise-safe mode"
+      },
+      "onChange": [
+        "Recompute visibleBookIds and hiddenBookIds from bookOrder.",
+        "Refresh open character panels, codex pages, tooltips, quest summaries and dialogue preview.",
+        "Replace hidden fields with fallbacks instead of leaving blank text where possible.",
+        "Show a short non-spoiler confirmation that later-book material is now hidden or visible."
+      ],
+      "playerFacingWarning": "This controls lore, names, character states and codex details. Missions still keep their own historical era."
+    },
+    "surfacesThatMustFilterSpoilers": [
+      "characterName",
+      "portrait",
+      "statusPanel",
+      "skillName",
+      "skillTooltip",
+      "itemName",
+      "itemTooltip",
+      "factionName",
+      "codexEntry",
+      "questSummary",
+      "dialogueLine",
+      "loadingTip",
+      "achievement",
+      "mapLabel",
+      "editorPreview",
+      "debugOverlayVisibleToPlayer"
+    ]
+  },
+  "recordTemplate": {
+    "entityId": "example_entity",
+    "entityType": "character",
+    "firstAppearsBook": "gotm",
+    "firstMeaningfulRevealBook": "gotm",
+    "safeVisibleFromBook": "gotm",
+    "sourceConfidence": "needs-audit",
+    "eraStates": [
+      {
+        "eraTag": "gotm-darujhistan",
+        "visibleFromBook": "gotm",
+        "displayName": "Example Name",
+        "portraitId": "example_gotm",
+        "allowedInMission": true
+      }
+    ],
+    "spoilerFields": [
+      {
+        "field": "laterAlias",
+        "gateType": "alias",
+        "visibleFromBook": "later-audit-required",
+        "fallback": "Earlier safe name",
+        "notes": "Use exact book gate only after audit."
+      }
+    ],
+    "fallbacks": {
+      "defaultDescription": "A spoiler-safe description suitable for the selected book spine."
+    },
+    "auditNotes": [
+      "Replace seed fields with audited book references before production lock."
+    ]
+  },
+  "exampleRecords": [
+    {
+      "entityId": "fiddler",
+      "entityType": "character",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "sourceConfidence": "supported",
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Fiddler",
+          "visibleFromBook": "gotm",
+          "portraitId": "fiddler_gotm",
+          "allowedInMission": true
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "laterAlias",
+          "gateType": "alias",
+          "visibleFromBook": "bh",
+          "fallback": "Fiddler"
+        }
+      ],
+      "fallbacks": {
+        "shortDescription": "A Bridgeburner sapper with Moranth munitions and veteran field craft."
+      },
+      "auditNotes": [
+        "Confirm exact first safe book for later alias before final registry lock."
+      ]
+    },
+    {
+      "entityId": "crokus",
+      "entityType": "character",
+      "firstAppearsBook": "gotm",
+      "firstMeaningfulRevealBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "sourceConfidence": "supported",
+      "eraStates": [
+        {
+          "eraTag": "gotm-darujhistan",
+          "displayName": "Crokus",
+          "visibleFromBook": "gotm",
+          "portraitId": "crokus_gotm",
+          "allowedInMission": true
+        },
+        {
+          "eraTag": "later",
+          "displayName": "Cutter",
+          "visibleFromBook": "hoc",
+          "portraitId": "cutter_later",
+          "allowedInMission": false
+        }
+      ],
+      "spoilerFields": [
+        {
+          "field": "displayName.Cutter",
+          "gateType": "alias",
+          "visibleFromBook": "hoc",
+          "fallback": "Crokus"
+        }
+      ],
+      "fallbacks": {
+        "shortDescription": "A young Daru thief caught in events larger than ordinary city crime."
+      },
+      "auditNotes": [
+        "Audit exact transition framing before later-campaign use."
+      ]
+    }
+  ],
+  "validatorRules": [
+    {
+      "ruleId": "missing_spoiler_metadata",
+      "severity": "error",
+      "description": "Any lore entity without required spoiler fields must fail content validation."
+    },
+    {
+      "ruleId": "later_field_without_fallback",
+      "severity": "error",
+      "description": "Any field gated after gotm must provide a spoiler-safe fallback."
+    },
+    {
+      "ruleId": "mission_era_mismatch",
+      "severity": "warning",
+      "description": "A mission should warn if it loads a portrait, skill, faction state or title not valid for its missionEra."
+    },
+    {
+      "ruleId": "player_visible_key_leak",
+      "severity": "warning",
+      "description": "Player-facing debug labels must not reveal spoiler-heavy internal ids."
+    },
+    {
+      "ruleId": "book_spine_setting_required",
+      "severity": "error",
+      "description": "Lore-heavy screens must not open until readerSpoilerSetting exists, even if it uses the default strict/read-through-gotm value."
+    },
+    {
+      "ruleId": "future_book_surface_leak",
+      "severity": "error",
+      "description": "Any player-visible surface that renders a field from hiddenBookIds without a fallback is a blocking content bug."
+    }
+  ],
+  "nextProductionSteps": [
+    "Add this schema to character_state_registry_seed.json.",
+    "Add this schema to item, faction, place, quest and codex registries.",
+    "Build the book-spine settings UI before any public lore browser.",
+    "Make Strict/read-through-gotm the default for the Darujhistan prototype.",
+    "Add a visible book-spine selector to the options menu and a smaller shortcut in the codex.",
+    "Create a test matrix that opens character sheets, codex, dialogue, inventory and quest UI at every readThroughBook value."
+  ]
+}

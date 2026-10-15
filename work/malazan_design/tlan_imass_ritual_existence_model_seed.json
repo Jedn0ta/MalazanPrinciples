@@ -1,0 +1,427 @@
+{
+  "schemaId": "malazan_tlan_imass_ritual_existence_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Focused T'lan Imass ritual-existence model separating Tool/First Sword, Tellann, the Ritual of Tellann, clans, Bonecasters, bound/unbound exceptions and visual/gameplay handling from generic skeletons, zombies, necromancer minions or ordinary living soldiers.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/non_normal_death_entity_state_model_seed.json",
+      "work/malazan_design/death_afterlife_state_model_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/ritual_ward_object_model_seed.json",
+      "work/malazan_design/magic_warrens_users_canon_bible.md",
+      "work/malazan_design/item_canon_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_tool_tlan_imass_first_sword_scenario_force_gotm",
+      "claim_tlan_imass_ritual_tellann_existence_dhg_dod",
+      "claim_tlan_imass_ritual_object_bundle_dod"
+    ],
+    "nonNormalFamilyId": "tlan_imass_ritual_undead",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "tlan_imass_are_not_generic_undead",
+      "bookLore": "T'lan Imass may be described as undead, ancient or lifeless, but they belong to an Imass/Tellann ritual condition and history.",
+      "gameAdaptation": "Never route them through generic skeleton, zombie, necromancer-minion or common undead faction rules."
+    },
+    {
+      "ruleId": "tellann_context_is_specific",
+      "bookLore": "Tellann, T'lan Imass and the Ritual of Tellann are tied to Elder-warren and Imass collective history, not a normal fire school.",
+      "gameAdaptation": "Tellann effects use ancient heat, dust, deadening pressure and ritual-state rules; do not reskin them as ordinary fireballs."
+    },
+    {
+      "ruleId": "ritual_detail_is_spoiler_gated",
+      "bookLore": "Later books clarify the Ritual of Tellann more explicitly than the first encounters do.",
+      "gameAdaptation": "Early UI may say T'lan Imass or ancient ritual existence; later soul-sealing language unlocks only at its book gate."
+    },
+    {
+      "ruleId": "rank_and_exception_matter",
+      "bookLore": "First Sword, Bonecaster, clan, clanless and broken or reclaimed ritual states are meaningful distinctions.",
+      "gameAdaptation": "Do not make one T'lan Imass stat block for every Imass entity."
+    }
+  ],
+  "existenceLayers": [
+    {
+      "layerId": "gotm_visible_tool_entity",
+      "displayName": "GotM-Visible Tool / T'lan Imass Entity",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_tool_tlan_imass_first_sword_scenario_force_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Tool can be presented as a T'lan Imass ancient warrior and First Sword-scale scenario presence in GotM-safe terms.",
+        "visibleFacts": [
+          "Tool is T'lan Imass.",
+          "Tool is ancient and tied to Lorn's path and the Jaghut Tyrant scenario.",
+          "Tool is not an ordinary living squad recruit."
+        ],
+        "hiddenFacts": [
+          "Later Tool arcs.",
+          "Detailed Ritual of Tellann soul mechanics.",
+          "Later clan and Gathering consequences."
+        ],
+        "doNotContradict": [
+          "Do not balance Tool as a standard skeleton enemy.",
+          "Do not give Tool ordinary morale, recruitment or healer UI.",
+          "Do not expose later identity consequences in GotM scenes."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "scenario ally or pressure entity",
+          "ancient force benchmark",
+          "restricted codex profile"
+        ],
+        "blockedSurface": [
+          "generic_skeleton_enemy",
+          "level_scaled_mob",
+          "ordinary_hireling"
+        ],
+        "uiPolicy": "GotM UI can name Tool as T'lan Imass and ancient, but keeps deeper Ritual of Tellann details hidden."
+      }
+    },
+    {
+      "layerId": "tellann_warren_and_pressure",
+      "displayName": "Tellann Warren / Imass Pressure",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Tellann is linked to T'lan Imass presence and can mark specific Elder-warren pressure rather than generic elemental fire.",
+        "visibleFacts": [
+          "Tellann can indicate T'lan Imass context.",
+          "Tellann is treated as Elder-warren-scale context.",
+          "T'lan Imass presence can change how a scene feels tactically and magically."
+        ],
+        "hiddenFacts": [
+          "Full Ritual of Tellann history.",
+          "Later details about bound souls and failed or broken ritual consequences."
+        ],
+        "doNotContradict": [
+          "Do not make Tellann only a fire damage tag.",
+          "Do not make Tellann a Quick Ben Imperial Warren spell.",
+          "Do not make Tellann safe ambient terrain without Imass context checks."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "residue warning",
+          "ancient pressure zone",
+          "warren-detection clue"
+        ],
+        "blockedSurface": [
+          "tellann_fireball_reskin",
+          "generic_zombie",
+          "early_soul_spoiler"
+        ],
+        "uiPolicy": "Show Tellann as ancient Imass-linked pressure or residue; avoid normal spell-school labels."
+      }
+    },
+    {
+      "layerId": "ritual_of_tellann_soul_condition",
+      "displayName": "Ritual of Tellann Soul Condition",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Later text clarifies the Ritual of Tellann as a condition involving living souls sealed into lifeless bone and flesh.",
+        "visibleFacts": [
+          "The ritual condition is not ordinary death.",
+          "The ritual condition is not necromancer control.",
+          "The body/soul relationship is central."
+        ],
+        "hiddenFacts": [
+          "This phrasing is not first-book-safe.",
+          "Olar Ethil and late Imass origin disputes require their own later audits."
+        ],
+        "doNotContradict": [
+          "Do not describe early T'lan Imass UI with full soul-sealing language.",
+          "Do not offer common resurrection, cure undead or turn undead actions.",
+          "Do not reduce the ritual to immortality buff mechanics."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "late codex layer",
+          "special entity-state rule",
+          "ritual consequence status"
+        ],
+        "blockedSurface": [
+          "common_resurrection",
+          "necromancer_control",
+          "early_soul_spoiler"
+        ],
+        "uiPolicy": "Only DOD-safe or later views may use direct soul-condition language."
+      }
+    },
+    {
+      "layerId": "clan_bonecaster_and_first_sword_structure",
+      "displayName": "Clan / Bonecaster / First Sword Structure",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_tool_tlan_imass_first_sword_scenario_force_gotm",
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "T'lan Imass distinctions such as First Sword, clan, clanless and Bonecaster affect role and context.",
+        "visibleFacts": [
+          "Tool's First Sword scale is GotM-safe.",
+          "Clan and Bonecaster language appears across Imass contexts.",
+          "Role distinctions affect story authority and threat."
+        ],
+        "hiddenFacts": [
+          "Full clan taxonomy.",
+          "Later Tool, Silverfox, Olar Ethil and Gathering consequences."
+        ],
+        "doNotContradict": [
+          "Do not turn First Sword into a common military rank.",
+          "Do not turn Bonecasters into generic mages.",
+          "Do not make clanless a player class without story context."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "scenario rank flag",
+          "AI command role",
+          "codex role tag"
+        ],
+        "blockedSurface": [
+          "first_sword_common_rank",
+          "bonecaster_generic_mage",
+          "clanless_as_class"
+        ],
+        "uiPolicy": "Show role terms only when the current book gate and character record support them."
+      }
+    },
+    {
+      "layerId": "broken_or_reclaimed_ritual_exceptions",
+      "displayName": "Broken / Reclaimed Ritual Exceptions",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Some T'lan Imass-related states involve broken binding, reclaimed soul or exceptional spirit conditions.",
+        "visibleFacts": [
+          "Ritual binding can be discussed as something that may fail, break or be exceptional.",
+          "Not every Imass-linked spirit is a normal T'lan Imass combat unit."
+        ],
+        "hiddenFacts": [
+          "Specific character exceptions and later arc details.",
+          "Exact relationship to Raraku, Onrack and later Imass history."
+        ],
+        "doNotContradict": [
+          "Do not make unbinding a generic dispel spell.",
+          "Do not make reclaimed soul a shop upgrade.",
+          "Do not expose exception cases before their book gates."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedSurface": [
+          "late story state",
+          "exception flag",
+          "restricted codex unlock"
+        ],
+        "blockedSurface": [
+          "portable_banish_button",
+          "common_resurrection",
+          "all_imass_same"
+        ],
+        "uiPolicy": "Use exception states only for named gated story cases."
+      }
+    }
+  ],
+  "statusFamilies": [
+    {
+      "statusId": "tlan_bound_ritual_existence",
+      "safeVisibleFromBook": "dhg",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "A T'lan Imass bound ritual-existence state is specific to Imass/Tellann and is not ordinary life or ordinary death.",
+        "notSameAs": [
+          "living soldier",
+          "ordinary corpse",
+          "generic undead"
+        ],
+        "unknowns": [
+          "Exact mechanical resistances need a dedicated combat-scene audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedEffects": [
+          "morale immunity or extreme resistance",
+          "bleed/poison default resistance pending audit",
+          "Denul healing incompatibility pending audit"
+        ],
+        "blockedEffects": [
+          "standard_medkit_heal",
+          "turn_undead_spell",
+          "necromancer_command"
+        ],
+        "uiPolicy": "Use as a special entity state with conservative mechanics until combat evidence is audited."
+      }
+    },
+    {
+      "statusId": "first_sword_scale",
+      "safeVisibleFromBook": "gotm",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_tool_tlan_imass_first_sword_scenario_force_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "First Sword scale marks Tool as an ancient scenario force, not a normal ranked soldier.",
+        "notSameAs": [
+          "captain",
+          "elite infantry",
+          "generic boss tier"
+        ],
+        "unknowns": [
+          "Full First Sword hierarchy needs later Imass audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedEffects": [
+          "scenario-scale threat rating",
+          "restricted action set",
+          "special duel or restraint logic"
+        ],
+        "blockedEffects": [
+          "ordinary_level_scaling",
+          "recruitable_party_template",
+          "loot_xp_boss"
+        ],
+        "uiPolicy": "Show First Sword as a lore/risk flag, not as a standard level label."
+      }
+    },
+    {
+      "statusId": "tellann_residue_pressure",
+      "safeVisibleFromBook": "dhg",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Tellann residue or pressure can signal T'lan Imass / Elder-warren context.",
+        "notSameAs": [
+          "campfire",
+          "Telas",
+          "Imperial Warren spell"
+        ],
+        "unknowns": [
+          "Exact sensory/visual language needs scene-level residue audit."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedEffects": [
+          "warren detector clue",
+          "ancient-pressure tile tag",
+          "codex unlock hint"
+        ],
+        "blockedEffects": [
+          "fire_dot",
+          "burning_ground_default",
+          "quick_ben_spell_slot"
+        ],
+        "uiPolicy": "Use low-spoiler residue labels before late Ritual details unlock."
+      }
+    },
+    {
+      "statusId": "unbound_or_reclaimed_exception",
+      "safeVisibleFromBook": "hoc",
+      "sourceStatus": "corpus-sampled",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_tellann_existence_dhg_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Some Imass-linked states can be exceptions to ordinary ritual binding.",
+        "notSameAs": [
+          "cured undead",
+          "resurrected unit",
+          "generic freed soul"
+        ],
+        "unknowns": [
+          "Each named exception needs its own character-state record."
+        ]
+      },
+      "gameAdaptation": {
+        "allowedEffects": [
+          "named story exception",
+          "late codex layer",
+          "quest state flag"
+        ],
+        "blockedEffects": [
+          "repeatable_unbind_spell",
+          "shop_soul_restore",
+          "generic_purify_action"
+        ],
+        "uiPolicy": "Never surface as a generic spell outcome; only named story exceptions."
+      }
+    }
+  ],
+  "visualRules": [
+    {
+      "visualRuleId": "not_clean_skeleton",
+      "bookLore": "T'lan Imass can appear desiccated, withered, ancient and nonliving, but are not generic clean skeleton soldiers.",
+      "gameAdaptation": "Use dry flesh, bone, dust, hide, stone/flint and ancient gear cues rather than white skeleton sprites."
+    },
+    {
+      "visualRuleId": "tool_not_standard_enemy_sprite",
+      "bookLore": "Tool is a named First Sword-scale presence.",
+      "gameAdaptation": "Tool's silhouette, restraint and animation timing should read as ancient precision, not shambling undead."
+    },
+    {
+      "visualRuleId": "tellann_not_fire_school",
+      "bookLore": "Tellann may carry heat, ash, dust and ancient pressure, but it is not ordinary fire magic.",
+      "gameAdaptation": "Use dry orange/ochre/ash pressure, low flame memory and dust distortion sparingly; avoid arcade fireball readability."
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_non_normal_family",
+      "bookLore": "T'lan Imass ritual existence is already a non-normal entity-state family.",
+      "gameAdaptation": "Combat, codex and tooltip UI must query `tlan_imass_ritual_undead` before applying death, undead or healing rules."
+    },
+    {
+      "ruleId": "connect_to_character_state_registry",
+      "bookLore": "Tool has character-state and codex records that gate later Imass arcs.",
+      "gameAdaptation": "Named T'lan Imass must get character-state records rather than inheriting a generic mob profile."
+    },
+    {
+      "ruleId": "connect_to_ritual_objects",
+      "bookLore": "T'lan Imass ritual/personal objects exist as culturally specific carried objects.",
+      "gameAdaptation": "Inventory, loot and tooltip systems must not make Imass object bundles random drops."
+    },
+    {
+      "ruleId": "connect_to_spoiler_spine",
+      "bookLore": "Ritual details, exception states and later Imass politics reveal across multiple books.",
+      "gameAdaptation": "Every UI label must declare `safeVisibleFromBook` before exposing soul, unbinding or Gathering details."
+    }
+  ],
+  "auditBacklog": [
+    "Scene-audit Tool's GotM visual and combat implication pages.",
+    "Scene-audit DHG Silanda T'lan Imass encounter for movement, speech, weapons, clanless terms and Bonecaster behavior.",
+    "Scene-audit MoI Gathering and Silverfox/T'lan Imass material before final Gathering mechanics.",
+    "Scene-audit HoC Onrack and broken/reclaimed ritual state.",
+    "Scene-audit DOD Olar Ethil / Ritual of Tellann origin claims before final metaphysical wording.",
+    "Create visual locks for Tool, Bonecasters, ordinary T'lan Imass, clanless entities and Tellann residue."
+  ]
+}

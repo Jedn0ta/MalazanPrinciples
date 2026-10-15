@@ -1,0 +1,344 @@
+{
+  "schemaId": "malazan_ritual_ward_object_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Canon-first model for ritual, ward and small invested objects. Prevents culturally specific objects from becoming generic magic amulets, crafting trinkets or universal spell engines.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_corpus/dhg_pages.jsonl",
+      "work/malazan_corpus/gotm_pages.jsonl",
+      "work/malazan_corpus/hoc_pages.jsonl",
+      "work/malazan_corpus/moi_pages.jsonl",
+      "work/malazan_corpus/dod_pages.jsonl",
+      "work/malazan_design/item_canon_bible.md",
+      "work/malazan_design/item_registry_seed.json",
+      "work/malazan_design/item_visual_bible.md",
+      "work/malazan_design/item_material_system.md",
+      "work/malazan_design/canon_evidence_index_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_tlan_imass_ritual_object_bundle_dod",
+      "claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod",
+      "claim_alchemical_devices_tattersail_mage_kit_gotm",
+      "claim_baruk_high_alchemist_hidden_city_power_gotm",
+      "claim_tattersail_pale_cadre_deck_thyr_gotm",
+      "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Use paraphrase, page ids and search queries only. Do not store long book excerpts."
+  },
+  "bookLoreRules": [
+    "Ritual objects are often context-bound, culturally specific and mysterious.",
+    "A visual object family does not prove a universal activation rule.",
+    "T'lan Imass object bundles support bone/stone/antler/gem material cues, not generic magic jewelry.",
+    "Mage tools and alchemical devices are character/scene kit, not universal spell engines.",
+    "Wards can be active magical structures, but individual ward-stone objects need scene-specific support before final mechanics.",
+    "A Finnest is a unique stored-power object tied to Jaghut/Azath scenario pressure, not ordinary loot."
+  ],
+  "objectFamilies": [
+    {
+      "familyId": "imass_ritual_bundle",
+      "bookLore": {
+        "canonSummary": "T'lan Imass ritual bundles can include holed pebbles, uncut gems, bone tubes, possible whistles/curse-traps and hollowed antler soul-catchers.",
+        "evidenceClaimIds": [
+          "claim_tlan_imass_ritual_object_bundle_dod",
+          "claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod"
+        ],
+        "doNotContradict": [
+          "Do not treat these as common merchant goods.",
+          "Do not give every object a clear universal spell effect.",
+          "Do not make them polished jewels or ornate necromancer props."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "ritual_context_marker",
+          "memory_or_ancestor_hook",
+          "spirit_or_curse_scene_object",
+          "inspection_puzzle"
+        ],
+        "uiPolicy": "Default tooltip should say culturally specific ritual object unless the mission scene unlocks exact function."
+      }
+    },
+    {
+      "familyId": "mage_ward_and_alchemy_kit",
+      "bookLore": {
+        "canonSummary": "Mage spaces can include warding, alchemical devices, written magic and prepared objects, but exact tools depend on character and scene.",
+        "evidenceClaimIds": [
+          "claim_alchemical_devices_tattersail_mage_kit_gotm",
+          "claim_baruk_high_alchemist_hidden_city_power_gotm",
+          "claim_tattersail_pale_cadre_deck_thyr_gotm"
+        ],
+        "doNotContradict": [
+          "Do not make every mage carry the same kit.",
+          "Do not turn alchemical devices into generic spell crafting.",
+          "Do not expose ward mechanics as universal lockpicking puzzles."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "prepare_spell_context",
+          "warded_room_state",
+          "detect_intrusion",
+          "delay_or_warn"
+        ],
+        "uiPolicy": "Show ward/alchemy objects as scene tools with owner/context labels."
+      }
+    },
+    {
+      "familyId": "unique_power_repository",
+      "bookLore": {
+        "canonSummary": "A Finnest can be a self-contained stored-power object and may look deceptively small, but its function is scenario-scale.",
+        "evidenceClaimIds": [
+          "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+        ],
+        "doNotContradict": [
+          "Do not make a Finnest ordinary loot.",
+          "Do not let normal inventory carry rules imply safety.",
+          "Do not replace Azath/scenario resolution with normal item damage."
+        ]
+      },
+      "gameAdaptation": {
+        "primaryUses": [
+          "mission_object",
+          "scenario_pressure",
+          "convergence_pull",
+          "boss_resolution_gate"
+        ],
+        "uiPolicy": "Finnest tooltip must emphasize mission danger and hidden power, not usable item stats."
+      }
+    }
+  ],
+  "objects": [
+    {
+      "objectId": "holed_pebble",
+      "itemId": "holed_pebble",
+      "familyId": "imass_ritual_bundle",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_object_bundle_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Holed pebbles appear among T'lan Imass carried mysterious objects.",
+        "visualBasis": "Small natural stone with hole, carried with other ritual objects.",
+        "unknowns": [
+          "Exact function of any individual pebble is not universalized by the scene."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "ritual_component_or_memory_anchor",
+        "allowedMechanics": [
+          "inspection",
+          "ritual_socket",
+          "ancestor_or_memory_prompt"
+        ],
+        "blockedMechanics": [
+          "generic_magic_amulet",
+          "mana_battery",
+          "merchant_jewelry"
+        ],
+        "defaultVisibility": "contextual"
+      }
+    },
+    {
+      "objectId": "bone_tube_whistle",
+      "itemId": "bone_tube_whistle",
+      "familyId": "imass_ritual_bundle",
+      "safeVisibleFromBook": "dhg",
+      "evidenceClaimIds": [
+        "claim_bone_tube_whistle_multi_contexts_dhg_hoc_moi_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Bone tubes/whistles appear in multiple contexts: uncertain/inert, body-related, summoning-trigger and mysterious ritual bundle.",
+        "visualBasis": "Short hollow bone tube or whistle, often on thong/cord.",
+        "unknowns": [
+          "Exact function depends entirely on scene."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "context_sensitive_bone_object",
+        "allowedMechanics": [
+          "signal",
+          "summoning_trigger_when_scene_gated",
+          "medical_airway_or_body_object",
+          "ritual_inspection"
+        ],
+        "blockedMechanics": [
+          "universal_summon_button",
+          "bard_instrument",
+          "common_shop_whistle"
+        ],
+        "defaultVisibility": "visible_as_object_function_locked"
+      }
+    },
+    {
+      "objectId": "soul_catcher_antler",
+      "itemId": "soul_catcher_antler",
+      "familyId": "imass_ritual_bundle",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_object_bundle_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "Soul-catchers of hollowed antler appear among T'lan Imass carried objects.",
+        "visualBasis": "Hollowed antler segment with dry cord/binding.",
+        "unknowns": [
+          "Exact capture/release rules are not a universal system yet."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "spirit_or_haunting_object",
+        "allowedMechanics": [
+          "spirit_trace",
+          "haunting_objective",
+          "rare_ritual_gate"
+        ],
+        "blockedMechanics": [
+          "generic_magic_amulet",
+          "portable_soul_jar_loot",
+          "necromancer_consumable",
+          "generic_capture_spell"
+        ],
+        "defaultVisibility": "contextual"
+      }
+    },
+    {
+      "objectId": "curse_trap_whistle",
+      "itemId": "curse_trap_whistle",
+      "familyId": "imass_ritual_bundle",
+      "safeVisibleFromBook": "dod",
+      "evidenceClaimIds": [
+        "claim_tlan_imass_ritual_object_bundle_dod"
+      ],
+      "bookLore": {
+        "canonSummary": "The curse-trap reading is possible in the DOD object-bundle wording, but not a standardized device rule.",
+        "visualBasis": "Bone tube family with subtle bindings, knots or wax only after scene gate.",
+        "unknowns": [
+          "Whether a given object is a whistle, trap or inert tube requires mission context."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "rare_contextual_trap_object",
+        "allowedMechanics": [
+          "anti_looter_warning",
+          "ritual_disarm",
+          "fear_or_silence_trigger_when_scene_gated"
+        ],
+        "blockedMechanics": [
+          "standard_trap_kit",
+          "cartoon_curse_item",
+          "always_active_debuff"
+        ],
+        "defaultVisibility": "hidden_exact_function"
+      }
+    },
+    {
+      "objectId": "alchemical_devices",
+      "itemId": "alchemical_devices",
+      "familyId": "mage_ward_and_alchemy_kit",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_alchemical_devices_tattersail_mage_kit_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Tattersail's GotM mage space includes alchemical devices near her Thyr book and Deck.",
+        "visualBasis": "Small scattered mage/alchemical devices; exact forms remain unaudited.",
+        "unknowns": [
+          "Individual device recipes and functions are not locked."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "mage_workspace_prop",
+        "allowedMechanics": [
+          "prepare_powder",
+          "ward_ink",
+          "sleeping_draught_when_scene_gated"
+        ],
+        "blockedMechanics": [
+          "universal_spell_crafting",
+          "generic_consumable_factory",
+          "lootable_recipe_spam"
+        ],
+        "defaultVisibility": "owner_context_required"
+      }
+    },
+    {
+      "objectId": "ward_stone_inscribed_object",
+      "itemId": "ward_stone_inscribed_object",
+      "familyId": "mage_ward_and_alchemy_kit",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_baruk_high_alchemist_hidden_city_power_gotm",
+        "claim_tattersail_pale_cadre_deck_thyr_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "GotM supports active wards and mage warding contexts; the ward-stone/inscribed-object item is a conservative game abstraction for warded props.",
+        "visualBasis": "Inscribed stone, seal, tablet or object only where a warded scene supports it.",
+        "unknowns": [
+          "Exact ward-object form needs scene-level audit before final art lock."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "warded_prop_or_trap_anchor",
+        "allowedMechanics": [
+          "block_entry",
+          "detect_intrusion",
+          "delay_demon_or_spirit",
+          "show_warren_residue"
+        ],
+        "blockedMechanics": [
+          "universal_lockpick_puzzle",
+          "generic_rune_stone_loot",
+          "portable_forcefield"
+        ],
+        "defaultVisibility": "abstract_until_scene_locked"
+      }
+    },
+    {
+      "objectId": "finnest",
+      "itemId": "finnest",
+      "familyId": "unique_power_repository",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+      ],
+      "bookLore": {
+        "canonSummary": "Raest's Finnest is a stored-power object tied to Jaghut/Azath scenario stakes and can appear deceptively small.",
+        "visualBasis": "Small acorn/seed-like object in the GotM Raest context; form may vary by Finnest.",
+        "unknowns": [
+          "Each Finnest form and rule must be audited per scene."
+        ]
+      },
+      "gameAdaptation": {
+        "role": "unique_mission_object",
+        "allowedMechanics": [
+          "mission_carry_danger",
+          "convergence_pull",
+          "azath_resolution_gate",
+          "stored_power_pressure"
+        ],
+        "blockedMechanics": [
+          "normal_loot",
+          "equipable_stat_item",
+          "crafting_component",
+          "safe_inventory_storage"
+        ],
+        "defaultVisibility": "mission_object_warning"
+      }
+    }
+  ],
+  "integrationRules": [
+    "Every object must keep bookLore and gameAdaptation separate.",
+    "Exact function must stay hidden or contextual unless a scene gate supports it.",
+    "Visual design must prefer dry bone, stone, antler, cord, wax, old wood and small practical mage devices over bright fantasy jewelry.",
+    "Unique objects such as Finnest must never enter normal loot or shop systems.",
+    "Ward-object mechanics must interact with warren residue/detection systems rather than bypassing them."
+  ],
+  "auditBacklog": [
+    "Add exact scene-neighborhood audit for DOD T'lan Imass object bundle.",
+    "Separate bone tube variants: inert, body/airway, summoning trigger and possible curse-trap.",
+    "Add ward object scene table for Baruk, Tattersail and tomb/temple ward contexts.",
+    "Create icon/spec manifest after visual locks are promoted.",
+    "Add object tooltip render rules for hidden exact functions."
+  ]
+}

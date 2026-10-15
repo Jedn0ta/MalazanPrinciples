@@ -1,0 +1,136 @@
+{
+  "topic": "Jegura / Jegurra alias audit",
+  "status": "pending-parent-review",
+  "searchedBooks": ["gotm", "dhg", "moi", "hoc", "mt", "bh", "rg", "tth", "dod", "tcg"],
+  "method": {
+    "queries": [
+      "jegura jegurra",
+      "cactus cacti"
+    ],
+    "basis": "Literalni hledani v dodanem korpusu, potom cteni zdrojovych stran. Cilem je rozlisit pravopisne/taxonomicke aliasy, ne dotvaret anatomii.",
+    "limits": "Presne tvary jegura/jegurra maji jen dva nalezy v DHG a BH. Genericke cactus/cacti nalezy jsou pouzity jen jako negativni kontext nebo odlisne kaktusy."
+  },
+  "findings": [
+    {
+      "id": "jegura-001",
+      "candidate": "jegura cactus",
+      "claim": "DHG doklada 'jegura cactus' jako nesenou cepel/blade, jejiz stava se vytlaci na rany a rychle znecitlivuje.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 83,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0083.txt",
+      "evidenceType": "pozorovani vypravece + prime jednani postavy",
+      "evidenceSummary": "Mappo po pronasledovani a zraneni pouzije blade of jegura cactus na septic/puncture wounds; ucinek je numbness.",
+      "paraphrase": "Mappo vytahuje z vaku kaktusovou cepel, vytlaci stavu na rany a muze se pak hybat bez predchozi bolesti.",
+      "unresolvedQuestions": [
+        "Neni popsano cele telo rostliny ani prirozene stanoviste.",
+        "Neni jiste, zda 'jegura' je lokalni druh, pripravek, nebo obecny nazev pro medicinal cactus.",
+        "Neni jiste, zda pozdejsi 'Jegurra' je stejny taxon."
+      ]
+    },
+    {
+      "id": "jegura-002",
+      "candidate": "jegura cactus juice",
+      "claim": "DHG pripojuje bezpecnostni limit: stava z jegura kaktusu je tak silna, ze pouziti casteji nez jednou denne muze rozsirit znecitliveni na srdce a plice.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 83,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0083.txt",
+      "evidenceType": "vypravecsky fyziologicky limit",
+      "evidenceSummary": "Po aplikaci stavy vypravec vysvetli denni limit a riziko ucinku na vitalni organy; zaroven zmini, ze to rany nezbavi much.",
+      "paraphrase": "Nejde jen o mierne mazani; text dava silne riziko nadmerneho pouziti.",
+      "unresolvedQuestions": [
+        "Neni jasne, zda limit plati pro vsechny postavy nebo pro Mappovu/Trell fyziologii.",
+        "Neni popsana davka ani priprava pred aplikaci."
+      ]
+    },
+    {
+      "id": "jegura-003",
+      "candidate": "Weeping Jegurra cactus",
+      "claim": "BH doklada kapitalizovany tvar 'Weeping Jegurra cactus' se zdvojenym 'r'; pripravuje se pres beads na prickly blade a souvisi s Trell elders a shamanistickou smesi.",
+      "bookId": "bh",
+      "safeFromBook": "bh",
+      "pdfPage": 887,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0887.txt",
+      "evidenceType": "vypravecsky retrospektivni popis udalosti",
+      "evidenceSummary": "Tri elders partook five nights before of Weeping Jegurra cactus; kazdy bead byl vypocen z prickly blade po saturaci vodou a Eight Spices.",
+      "paraphrase": "Trell elders uzili ritualne/pripravovanou formu kaktusu; text resi nasledny kolaps veleni, ne botanickou anatomii.",
+      "unresolvedQuestions": [
+        "Neni potvrzeno, zda 'Jegurra' je pravopisna varianta 'jegura' nebo jiny druh/pripravek.",
+        "Neni jasne, co presne znamena 'Weeping' taxonomicky: druh, stav rostliny, nebo metoda ziskani bead.",
+        "Neni popsano, zda tato forma take znecitlivuje jako DHG jegura."
+      ]
+    },
+    {
+      "id": "jegura-004",
+      "candidate": "Weeping Jegurra cactus contamination",
+      "claim": "BH vysvetluje fatalni vysledek ne jako inherentni normalni efekt Jegurra, ale jako zkazeny brew kontaminovany jedem pavouka zachyceneho v trench kolem cactus bole.",
+      "bookId": "bh",
+      "safeFromBook": "bh",
+      "pdfPage": 887,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0887.txt",
+      "evidenceType": "vypravecsky kauzalni popis",
+      "evidenceSummary": "Brew went foul, protoze trench kolem cactus bole utopil venomous spider known as the Antelope; toxiny uvrhly elders do komatu.",
+      "paraphrase": "Smrt/komatu nelze bezpecne pripisovat samotnemu Jegurra kaktusu; text explicitne viní kontaminaci.",
+      "unresolvedQuestions": [
+        "Neni jasne, jaky efekt by spravne pripravena Weeping Jegurra mela bez pavouci kontaminace.",
+        "Neni popsano, zda Antelope spider patri k obvykle ekologii teto rostliny."
+      ]
+    },
+    {
+      "id": "jegura-005",
+      "candidate": "emrag cactus - negative alias control",
+      "claim": "DHG obsahuje jiny pojmenovany kaktus, 'emrag cactus'; dostupna scena jej nedoklada jako alias jegura/jegurra, proto jej nelze sloucit.",
+      "bookId": "dhg",
+      "safeFromBook": "dhg",
+      "pdfPage": 19,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0019.txt",
+      "evidenceType": "pozorovani vypravece",
+      "evidenceSummary": "Mappo drzi wedge of emrag cactus, ignoruje envenomed spikes, kouse do nej a stava mu barvi bradu modre.",
+      "paraphrase": "Emrag je samostatne jmenovany kaktus s jedovatymi trny a modrici stavou; text jej nenapojuje na jegura.",
+      "unresolvedQuestions": [
+        "Neni jasne, zda emrag ma medicinal, food nebo jiny pouzitelny vztah k jegura; soucasny doklad podporuje oddeleni.",
+        "Neni popsano, zda modre barveni je stava, dye efekt nebo reakce."
+      ]
+    },
+    {
+      "id": "jegura-006",
+      "candidate": "certain cactus / Emulor poison - negative alias control",
+      "claim": "HoC zminuje poison Emulor rendered from a certain cactus; scena nedava jmeno jegura/jegurra, proto jej nelze brat jako alias bez dalsiho dukazu.",
+      "bookId": "hoc",
+      "safeFromBook": "hoc",
+      "pdfPage": 342,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0342.txt",
+      "evidenceType": "vypravecsky/reportovany vyrok 'they were said'",
+      "evidenceSummary": "Febryl ma zlate fangs, ktere mely obsahovat Emulor, jed z urciteho kaktusu zpusobujici permanent dementia.",
+      "paraphrase": "Jde o nejmenovany kaktusovy jed, ne o dolozenou variantu jegura.",
+      "unresolvedQuestions": [
+        "Neni znamo, ktery kaktus je zdrojem Emuloru.",
+        "Formulace 'they were said' ma miru zprostredkovane informace, ne prime pozorovani."
+      ]
+    },
+    {
+      "id": "jegura-007",
+      "candidate": "generic cactus/cacti occurrences",
+      "claim": "Napric knihami existuji obecne zminky o cactus/cacti jako biome, jidlo, caj, nadavka nebo problem pro kone; samy o sobe nejsou aliasy jegura/jegurra.",
+      "bookId": "dod",
+      "safeFromBook": "dod",
+      "pdfPage": 1270,
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1270.txt",
+      "evidenceType": "negativni korpusovy kontext + pozorovani Setoc",
+      "evidenceSummary": "DoD scena ukazuje kone, ktery jedl cactus a ma spines v muzzle; jde o obecny cactus bez jmena.",
+      "paraphrase": "Obecne kaktusy jsou v korpusu beznejsi, ale nejsou automaticky spojitelne s jegura nebo Jegurra.",
+      "unresolvedQuestions": [
+        "Neni udelany botanicky audit vsech obecnych cactus/cacti scen.",
+        "Pro alias audit je potreba drzet presne pojmenovane formy oddelene od obecnych kaktusu."
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Je 'jegura' vs 'Jegurra' pravopisna varianta, dialekt, nebo ruzny taxon/pripravek?",
+    "Co znamena 'Weeping' u Weeping Jegurra: rostlinny druh, zpusob sberu, nebo stav rostliny?",
+    "Ma DHG jegura stejny physiologicky ucinek jako BH Weeping Jegurra bez kontaminace?",
+    "Je emrag cactus nebo Emulor-source cactus nekdy jinde propojen s jegura/jegurra? V teto davce ne.",
+    "Jestli ma vzniknout atlasovy vizual, je potreba dalsi scene audit cele rostliny; soucasne doklady popisuji hlavne cepel/blade, beads, bole a ucinky."
+  ]
+}

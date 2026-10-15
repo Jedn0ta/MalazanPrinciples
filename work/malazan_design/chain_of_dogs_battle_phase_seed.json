@@ -1,0 +1,1738 @@
+{
+  "contentId": "malazan_chain_of_dogs_battle_phase_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "First phase-level tactical layer below the Chain of Dogs battle-order seed. This file models one DHG battle as ordered tactical phases without replacing book lore with game rules.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "chain_of_dogs_route_sequence_seed.json",
+      "chain_of_dogs_battle_order_seed.json",
+      "canon_evidence_index_seed.json",
+      "character_state_registry_seed.json",
+      "work/malazan_corpus/dhg_pages.jsonl"
+    ],
+    "rule": "Each phase must keep bookLore separate from gameAdaptation, reference an existing battleId and use only spoiler-safe DHG phase gates.",
+    "copyrightNote": "Phase notes are paraphrased summaries tied to page refs and short search anchors."
+  },
+  "bookId": "dhg",
+  "routeSequenceId": "malazan_chain_of_dogs_route_sequence_seed",
+  "battleOrderId": "malazan_chain_of_dogs_battle_order_seed",
+  "auditStatus": "corpus-sampled",
+  "phaseModelRules": [
+    "A phase is not a new canon event; it is a tactical decomposition of an existing battle beat.",
+    "Phase order must follow reader-visible DHG pressure: command/logistics, enemy/magic pressure, resource commitment, aftermath.",
+    "Phase objectives can create gameplay failure states, but cannot rewrite the book outcome.",
+    "Civilian/refugee pressure is a primary battle system, not a side objective.",
+    "Later Chain legacy, cult, propaganda and Wickan persecution material remain outside this DHG-first phase file."
+  ],
+  "phaseStoryBeatGates": [
+    {
+      "phaseStoryBeatGate": "dhg_phase_sekala_refugee_priority_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sekala_refugee_priority",
+      "meaning": "The crossing is framed as refugee/livestock management as much as combat."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sekala_semk_sorcery_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sekala_semk_sorcery_pressure",
+      "meaning": "Semk wizard-priest pressure becomes a visible phase threat."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sekala_munitions_commitment_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sekala_moranth_munitions_commitment",
+      "meaning": "Stored Moranth munitions become a costly decisive resource."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sekala_crossing_aftermath_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sekala_after_crossing_column_order",
+      "meaning": "Aftermath returns the scenario to column order, refugees and exhausted movement."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_patha_forced_engagement_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_patha_forced_engagement_choice",
+      "meaning": "Coltaine's command chooses the dangerous direct battle rather than a simple bypass."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_patha_basin_geography_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_patha_basin_geography",
+      "meaning": "River P'atha battlefield geography becomes the set-piece constraint."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_patha_constricted_exit_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_patha_constricted_exit",
+      "meaning": "Reloe's prepared position creates an exit constraint, not an open battle plain."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_patha_elite_line_break_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_patha_elite_line_break",
+      "meaning": "The decisive break comes through munition and charge pressure against elite troops."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_vathar_refugee_surge_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_vathar_refugee_surge",
+      "meaning": "Vathar begins as a catastrophic loss of refugee control, not a chosen duel."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_vathar_packed_ford_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_vathar_packed_ford",
+      "meaning": "The ford is packed with vulnerable refugees and becomes the central danger space."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_vathar_blocked_crossing_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_vathar_blocked_crossing",
+      "meaning": "The crossing becomes blocked, collapsing tactical control."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_vathar_aftermath_losses_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_vathar_aftermath_losses",
+      "meaning": "The aftermath is framed by catastrophic refugee losses and witness-state consequence."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sanimon_khundryl_arrival_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sanimon_khundryl_arrival",
+      "meaning": "Khundryl forces arrive around the Sanimon battle space."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sanimon_hammer_anvil_trap_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sanimon_hammer_anvil_trap",
+      "meaning": "The Chain is caught between Korbolo Dom's hammer and another converging threat."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sanimon_costly_intervention_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sanimon_costly_intervention",
+      "meaning": "Khundryl intervention changes the battle but is not a clean rescue."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_sanimon_after_intervention_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_sanimon_after_intervention",
+      "meaning": "After the intervention, the Chain carries forward survival pressure and witness consequence."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_running_battle_continuity_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_running_battle_continuity",
+      "meaning": "The late Chain pressure is a continuous running battle, not isolated encounters."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_running_battle_rear_pressure_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_running_battle_rear_pressure",
+      "meaning": "The Chain is struck from behind and cannot treat its rear as safe."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_running_battle_no_recovery_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_running_battle_no_recovery",
+      "meaning": "Late-route fights carry state forward without clean camp recovery."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_running_battle_endurance_state_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_running_battle_endurance_state",
+      "meaning": "The running battle becomes an endurance state affecting attrition, refugees and pursuit."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_aren_wall_witness_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_aren_wall_witness",
+      "meaning": "Aren's soldiers witness the Chain's catastrophe from the walls."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_aren_command_crime_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_aren_command_crime",
+      "meaning": "The final scene is framed as catastrophic command failure and betrayal, not battlefield defeat alone."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_aren_squint_mercy_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_aren_squint_mercy",
+      "meaning": "Squint's mercy shot becomes the charged witness moment of Coltaine's end."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_aren_aftermath_nonvictory_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_aren_aftermath_nonvictory",
+      "meaning": "The aftermath closes as witness trauma and consequence, not a tidy victory screen."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_tithansi_ambush_contact_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_tithansi_ambush_contact",
+      "meaning": "The Tithansi are caught by a Wickan ambush action."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_tithansi_column_keeps_moving_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_tithansi_column_keeps_moving",
+      "meaning": "The column keeps moving while Wickan horsewarriors conduct the ambush."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_tithansi_wickan_mobility_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_tithansi_wickan_mobility",
+      "meaning": "Wickan mobility and misdirection become visible early Chain tactical principles."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_tithansi_ambush_route_gain_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_tithansi_ambush_route_gain",
+      "meaning": "The ambush buys movement time, not battlefield consolidation."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_warleader_raid_pressure_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_warleader_raid_pressure",
+      "meaning": "Reloe's raiding parties create the need for a targeted operation."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_warleader_target_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_warleader_target",
+      "meaning": "The mission is framed around the warleader as a targeted decapitation."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_warleader_sapper_support_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_warleader_sapper_support",
+      "meaning": "Sappers and munitions support the special operation."
+    },
+    {
+      "phaseStoryBeatGate": "dhg_phase_warleader_extraction_breach_revealed",
+      "firstSupportedByPhaseId": "dhg_phase_warleader_extraction_breach",
+      "meaning": "The extraction relies on sapper breach action rather than clean stealth exit."
+    }
+  ],
+  "battlePhaseSets": [
+    {
+      "phaseSetId": "dhg_phase_set_sekala_ford_crossing",
+      "battleId": "dhg_battle_sekala_ford_crossing",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_sekala_ford_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_crossing_priority_and_noble_friction"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        370,
+        375,
+        388,
+        391
+      ],
+      "bookLore": {
+        "summary": "The Sekala Ford battle combines command responsibility for refugees, Semk magical pressure, battlefield resource commitment and renewed column movement after the crossing.",
+        "canonBoundary": "The phase split is a game-facing model of an existing DHG battle beat; it does not assert exact unit-by-unit orders or complete casualty accounting."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as the first prototype Chain tactical battle with linked objectives across civilians, magic pressure, munitions and retreat order.",
+        "forbiddenUse": "Do not turn the battle into a clean arena fight where civilians, livestock and route pressure are cosmetic."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_sekala_refugee_priority",
+          "phaseOrder": 1,
+          "phaseType": "command_logistics_setup",
+          "pageRefs": [
+            370
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 370,
+              "anchorQuery": "Who is in charge of the refugees",
+              "supports": "The battle begins from a command and refugee-management problem, not only a combat deployment."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "nethpara"
+          ],
+          "bookLore": {
+            "summary": "The crossing pressure is tied to who controls the refugees and how the column moves under military stress.",
+            "canonBoundary": "This supports refugee-priority pressure; exact route lanes, unit counts and noble roster need deeper scene audit."
+          },
+          "gameAdaptation": {
+            "objective": "Assign lanes and guard priorities so refugees and livestock do not block the ford.",
+            "failurePressure": "Poor lane control increases panic, slows the column and exposes rear/flank tiles.",
+            "forbiddenUse": "Do not make refugee bodies disappear once combat starts."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "supply_and_water",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "refugee_lanes",
+            "command_priority",
+            "civilian_pressure"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sekala_refugee_priority_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sekala_semk_sorcery_pressure",
+          "phaseOrder": 2,
+          "phaseType": "enemy_magic_pressure",
+          "pageRefs": [
+            375
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 375,
+              "anchorQuery": "Sorcery. The Semk wizard-priests.",
+              "supports": "The crossing includes Semk magical pressure that changes the tactical problem."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "Semk wizard-priest sorcery applies pressure during the crossing and prevents the battle from being treated as mundane infantry contact only.",
+            "canonBoundary": "This supports a magic-pressure phase; exact spell taxonomy, warren equivalence and counter-magic remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Keep crossing lanes intact while magical threat zones force repositioning.",
+            "failurePressure": "Unanswered magical pressure disrupts civilians and increases attrition before the munition phase.",
+            "forbiddenUse": "Do not assign Test Ben's Imperial Warren spell list to Semk wizard-priests."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "semk_sorcery",
+            "threat_zones",
+            "forced_reposition"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sekala_semk_sorcery_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sekala_moranth_munitions_commitment",
+          "phaseOrder": 3,
+          "phaseType": "decisive_resource_commitment",
+          "pageRefs": [
+            388
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 388,
+              "anchorQuery": "Fifty",
+              "supports": "Moranth cussers are committed at the ford as a decisive limited resource."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine"
+          ],
+          "bookLore": {
+            "summary": "Moranth munitions are committed as a limited, decisive resource under battle pressure.",
+            "canonBoundary": "This supports a resource-commitment phase; exact munition subtype modeling and blast values belong in the Moranth munitions audit."
+          },
+          "gameAdaptation": {
+            "objective": "Spend limited munitions to break enemy pressure without overexposing civilians or friendly troops.",
+            "failurePressure": "Holding munitions too long increases losses; reckless use damages protected lanes and supply value.",
+            "forbiddenUse": "Do not make munitions an endlessly restocking combat spell."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "supply_and_water",
+            "pursuit_pressure"
+          ],
+          "tacticalTags": [
+            "moranth_munitions",
+            "limited_resource",
+            "blast_risk"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sekala_munitions_commitment_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sekala_after_crossing_column_order",
+          "phaseOrder": 4,
+          "phaseType": "aftermath_column_reform",
+          "pageRefs": [
+            391
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 391,
+              "anchorQuery": "refugees were led out",
+              "supports": "After the fighting pressure, the crossing outcome returns to refugee movement and camp order."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The aftermath returns attention to refugees being led out and the column re-forming after the crossing pressure.",
+            "canonBoundary": "This supports an aftermath/reform phase, not a full recovery or clean victory reset."
+          },
+          "gameAdaptation": {
+            "objective": "Re-form the column, move surviving refugees and carry battle damage into the route state.",
+            "failurePressure": "Disorder after the crossing increases pursuit pressure and reduces future rest quality.",
+            "forbiddenUse": "Do not grant a full heal, full resource reset or celebratory victory screen."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "aftermath",
+            "column_reform",
+            "persistent_attrition"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sekala_crossing_aftermath_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_river_patha_reloe_basin",
+      "battleId": "dhg_battle_river_patha_reloe_basin",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_patha_reloe_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_vathar_strategy_locked"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        506,
+        516,
+        517,
+        526
+      ],
+      "bookLore": {
+        "summary": "The River P'atha / Kamist Reloe battle is a prepared set-piece where Coltaine commits to forcing a blocking army through constrained terrain and elite enemy pressure.",
+        "canonBoundary": "The phase split models visible battle pressures but does not claim complete unit choreography, exact casualties or final tactical balance."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a major set-piece with forced engagement, basin geography, restricted exit and decisive resource/charge timing.",
+        "forbiddenUse": "Do not make bypassing Reloe's prepared position the canonical success route."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_patha_forced_engagement_choice",
+          "phaseOrder": 1,
+          "phaseType": "command_decision",
+          "pageRefs": [
+            506
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 506,
+              "anchorQuery": "go around him",
+              "supports": "The set-piece begins with the refusal of a simple bypass around Reloe's blocking position."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "bult"
+          ],
+          "bookLore": {
+            "summary": "The command problem is framed as whether to go around Reloe or force the prepared position.",
+            "canonBoundary": "This supports a forced-engagement command phase, not a player-authored alternate campaign route."
+          },
+          "gameAdaptation": {
+            "objective": "Commit units and column timing to a direct battle plan under pursuit and route pressure.",
+            "failurePressure": "Indecision increases pursuit pressure and reduces later crossing/route readiness.",
+            "forbiddenUse": "Do not allow a clean non-combat bypass as the canonical branch."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "supply_and_water"
+          ],
+          "tacticalTags": [
+            "command_choice",
+            "forced_engagement",
+            "route_pressure"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_patha_forced_engagement_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_patha_basin_geography",
+          "phaseOrder": 2,
+          "phaseType": "terrain_reveal",
+          "pageRefs": [
+            516
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 516,
+              "anchorQuery": "River P'atha bisected",
+              "supports": "The battle space is defined by river/basin geography."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The River P'atha battlefield is defined by geography rather than a neutral open field.",
+            "canonBoundary": "This supports terrain constraints; exact tile geometry remains a level-design audit."
+          },
+          "gameAdaptation": {
+            "objective": "Reveal basin lanes, ford/river pressure and restricted movement before full enemy contact.",
+            "failurePressure": "Poor terrain reading exposes the column to concentrated enemy pressure.",
+            "forbiddenUse": "Do not flatten the battlefield into a symmetrical skirmish map."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "basin",
+            "river_geometry",
+            "terrain_constraint"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_patha_basin_geography_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_patha_constricted_exit",
+          "phaseOrder": 3,
+          "phaseType": "prepared_position_pressure",
+          "pageRefs": [
+            517
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 517,
+              "anchorQuery": "only one point of exit",
+              "supports": "Reloe's prepared battle space constrains the Chain's exit options."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "Reloe's prepared position creates a constricted exit problem for Coltaine's force.",
+            "canonBoundary": "This supports bottleneck pressure; exact unit placement and reserve timing remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Hold the restricted exit path while managing enemy pressure and column exposure.",
+            "failurePressure": "If the exit collapses, attrition rises and later route pressure worsens.",
+            "forbiddenUse": "Do not make all edges of the map equally safe exits."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "restricted_exit",
+            "prepared_position",
+            "bottleneck"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_patha_constricted_exit_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_patha_elite_line_break",
+          "phaseOrder": 4,
+          "phaseType": "decisive_line_break",
+          "pageRefs": [
+            526
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 526,
+              "anchorQuery": "elite soldiers disintegrated",
+              "supports": "The elite enemy line breaks under the decisive battle pressure."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The elite line breaks under decisive pressure, supporting a costly breakthrough rather than a tidy route victory.",
+            "canonBoundary": "This supports elite-line collapse; exact munitions, cavalry timing and casualty math need deeper battle audit."
+          },
+          "gameAdaptation": {
+            "objective": "Time limited munitions and charge pressure to break the elite line and reopen movement.",
+            "failurePressure": "Mistimed commitment causes heavy losses and weakens future route-state values.",
+            "forbiddenUse": "Do not turn elite troops into ordinary low-threat enemies."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "elite_infantry",
+            "line_break",
+            "moranth_munitions",
+            "wickan_charge"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_patha_elite_line_break_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_vathar_crossing_massacre",
+      "battleId": "dhg_battle_vathar_crossing_massacre",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_vathar_crossing_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_vathar_crossing_slaughter"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        654,
+        656,
+        657,
+        712
+      ],
+      "bookLore": {
+        "summary": "Vathar Crossing is a catastrophic civilian-loss event where refugee surge, a packed ford, blocked movement and aftermath casualties define the scene.",
+        "canonBoundary": "The phase split preserves massacre/witness framing; it does not turn Vathar into a fair tactical challenge or a preventable perfect-save puzzle."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a constrained survival and witness-state sequence that damages route state even when the player acts well.",
+        "forbiddenUse": "Do not provide a clean victory condition, full rescue path or celebratory objective-clear reward."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_vathar_refugee_surge",
+          "phaseOrder": 1,
+          "phaseType": "civilian_panic_surge",
+          "pageRefs": [
+            654
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 654,
+              "anchorQuery": "mass of refugees surged forward",
+              "supports": "Refugee movement overwhelms control at the crossing."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "nethpara"
+          ],
+          "bookLore": {
+            "summary": "A mass of refugees surges forward, beginning the disaster as control breaks under crowd pressure.",
+            "canonBoundary": "This supports panic/surge pressure; exact individual triggers and blame assignment need deeper scene audit."
+          },
+          "gameAdaptation": {
+            "objective": "Slow panic and preserve as many lanes as possible without promising total control.",
+            "failurePressure": "Panic immediately reduces refugee safety and overloads crossing capacity.",
+            "forbiddenUse": "Do not let perfect player micro erase the surge as if it never happened."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "refugee_panic",
+            "crowd_surge",
+            "control_loss"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_vathar_refugee_surge_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_vathar_packed_ford",
+          "phaseOrder": 2,
+          "phaseType": "civilian_choke_point",
+          "pageRefs": [
+            656
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 656,
+              "anchorQuery": "entire ford was packed with refugees",
+              "supports": "The ford itself is packed with vulnerable civilians."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The entire ford becomes packed with refugees, turning the crossing point into a vulnerable choke point.",
+            "canonBoundary": "This supports choke-point and civilian-loss pressure; exact tile geometry remains level-design audit work."
+          },
+          "gameAdaptation": {
+            "objective": "Protect limited crossing lanes while the ford remains overloaded.",
+            "failurePressure": "Crowding increases casualty conversion and blocks military response options.",
+            "forbiddenUse": "Do not represent refugees as harmless background decoration."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "military_attrition",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "packed_ford",
+            "civilian_choke_point",
+            "blocked_lanes"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_vathar_packed_ford_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_vathar_blocked_crossing",
+          "phaseOrder": 3,
+          "phaseType": "blocked_ford_collapse",
+          "pageRefs": [
+            657
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 657,
+              "anchorQuery": "The ford was blocked",
+              "supports": "The crossing becomes physically and tactically blocked."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The ford becomes blocked, collapsing the crossing into a catastrophic trap.",
+            "canonBoundary": "This supports collapse of movement; it is not a standard objective where the player can simply clear all lanes."
+          },
+          "gameAdaptation": {
+            "objective": "Shift from rescue optimization to damage containment and witness-state survival.",
+            "failurePressure": "Blocked movement converts crowding into irreversible refugee losses.",
+            "forbiddenUse": "Do not make the blocked ford a temporary status effect cleared by one skill."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "blocked_ford",
+            "collapse",
+            "damage_containment"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_vathar_blocked_crossing_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_vathar_aftermath_losses",
+          "phaseOrder": 4,
+          "phaseType": "catastrophic_aftermath",
+          "pageRefs": [
+            712
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 712,
+              "anchorQuery": "Over twenty thousand refugees",
+              "supports": "The aftermath emphasizes catastrophic refugee losses."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "lull"
+          ],
+          "bookLore": {
+            "summary": "The aftermath is framed by catastrophic refugee losses and the moral wound of the crossing.",
+            "canonBoundary": "This supports large-scale loss and witness consequence; exact casualty arithmetic and all named reactions need deeper audit."
+          },
+          "gameAdaptation": {
+            "objective": "Commit the irreversible route-state loss, update witness text and prevent victory-screen framing.",
+            "failurePressure": "Losses carry forward into morale, capacity and later narration.",
+            "forbiddenUse": "Do not score the player with medals, loot or triumph language."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "military_attrition",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "catastrophic_losses",
+            "witness_trauma",
+            "no_victory_screen"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_vathar_aftermath_losses_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_sanimon_khundryl_intervention",
+      "battleId": "dhg_battle_sanimon_khundryl_intervention",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_sanimon_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_sanimon_hammer_anvil_khundryl"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        749,
+        751,
+        752
+      ],
+      "bookLore": {
+        "summary": "Sanimon is a late Chain near-trap where Khundryl intervention changes a multi-front battle at heavy cost.",
+        "canonBoundary": "The phase split models visible Sanimon pressures but does not lock exact Khundryl troop choreography, casualty numbers or full battlefield geometry."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a late-chain set-piece where intervention changes objectives from holding a trap to survival passage.",
+        "forbiddenUse": "Do not make the Khundryl a generic ally button, permanent army or consequence-free rescue."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_sanimon_khundryl_arrival",
+          "phaseOrder": 1,
+          "phaseType": "outside_force_reveal",
+          "pageRefs": [
+            749
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 749,
+              "anchorQuery": "The Khundryl",
+              "supports": "Khundryl forces appear in numbers during the Sanimon approach."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "korbolo_dom"
+          ],
+          "bookLore": {
+            "summary": "Khundryl forces appear around Sanimon as the battle space takes shape.",
+            "canonBoundary": "This supports outside-force reveal; exact alliance understanding and troop composition remain future audit."
+          },
+          "gameAdaptation": {
+            "objective": "Reveal a third-force pressure layer without giving the player direct permanent control of it.",
+            "failurePressure": "Misreading the arrival worsens deployment and exposes the column to multi-front pressure.",
+            "forbiddenUse": "Do not let players summon Khundryl support before this story gate."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "khundryl_arrival",
+            "third_force",
+            "battlefield_reveal"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sanimon_khundryl_arrival_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sanimon_hammer_anvil_trap",
+          "phaseOrder": 2,
+          "phaseType": "multi_front_trap",
+          "pageRefs": [
+            751
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 751,
+              "anchorQuery": "hammer of Korbolo Dom and the anvil",
+              "supports": "The Chain is framed as trapped between converging forces."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "korbolo_dom"
+          ],
+          "bookLore": {
+            "summary": "The Chain is caught between converging threats, with Korbolo Dom's hammer and the opposing anvil shaping the danger.",
+            "canonBoundary": "This supports trap framing; exact tactical frontage and command timing remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Survive converging fronts while preserving a passage for the exhausted column.",
+            "failurePressure": "If either front collapses too quickly, route attrition and pursuit pressure spike.",
+            "forbiddenUse": "Do not make this a single-front duel against Korbolo Dom."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "hammer_anvil",
+            "multi_front",
+            "near_trap"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sanimon_hammer_anvil_trap_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sanimon_costly_intervention",
+          "phaseOrder": 3,
+          "phaseType": "costly_intervention",
+          "pageRefs": [
+            752
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 752,
+              "anchorQuery": "drove back the Khundryl",
+              "supports": "The Khundryl intervention is costly and contested, not a simple triumph."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "korbolo_dom"
+          ],
+          "bookLore": {
+            "summary": "The Khundryl intervention changes the battle's shape but is contested and costly.",
+            "canonBoundary": "This supports costly intervention, not a guaranteed allied rescue that erases the Chain's damage."
+          },
+          "gameAdaptation": {
+            "objective": "Exploit the intervention window to move the column through without treating allies as disposable reinforcements.",
+            "failurePressure": "Missing the intervention window causes avoidable attrition and worsens late-chain exhaustion.",
+            "forbiddenUse": "Do not convert Khundryl losses into player loot, score or spectacle rewards."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "khundryl_intervention",
+            "costly_allies",
+            "survival_window"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sanimon_costly_intervention_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_sanimon_after_intervention",
+          "phaseOrder": 4,
+          "phaseType": "post_intervention_route_pressure",
+          "pageRefs": [
+            752
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 752,
+              "anchorQuery": "We have it, Blackwing.",
+              "supports": "Khundryl intervention receives its answer after the battle."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "After the intervention, the Chain's survival continues under witness and attrition pressure.",
+            "canonBoundary": "This supports aftermath consequence, not a full recovery or stable alliance reset."
+          },
+          "gameAdaptation": {
+            "objective": "Carry battle consequences into route state and prepare the transition into the late running battle.",
+            "failurePressure": "Poor post-intervention order increases pressure in the following running battle.",
+            "forbiddenUse": "Do not grant full rest, full heal or permanent Khundryl command after this sequence."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "post_intervention",
+            "route_continuity",
+            "no_full_recovery"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_sanimon_after_intervention_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_post_sanimon_running_battle",
+      "battleId": "dhg_battle_post_sanimon_running_battle",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_post_sanimon_running_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_running_battle_after_sanimon"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        767
+      ],
+      "bookLore": {
+        "summary": "After Sanimon, the Chain is caught in a long running battle with repeated pressure rather than cleanly separated fights.",
+        "canonBoundary": "The phase split is an endurance model of a continuous pressure state; it does not invent separate named battles or exact sub-engagement order."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as linked endurance encounters with persistent injuries, ammunition pressure, refugee disruption and pursuit escalation.",
+        "forbiddenUse": "Do not split the running battle into isolated arenas with full recovery, fresh deployment and clean loot loops."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_running_battle_continuity",
+          "phaseOrder": 1,
+          "phaseType": "continuous_pressure_state",
+          "pageRefs": [
+            767
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 767,
+              "anchorQuery": "running battle over forty hours long",
+              "supports": "The late battle pressure is continuous over a long period."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "lull"
+          ],
+          "bookLore": {
+            "summary": "The late battle is described as a running battle over many hours, establishing endurance rather than a single contained engagement.",
+            "canonBoundary": "This supports continuous pressure only; exact hourly sequence and all attacks remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Start a linked encounter chain where time, fatigue and carried wounds matter.",
+            "failurePressure": "Every delay worsens pursuit pressure and reduces future tactical recovery.",
+            "forbiddenUse": "Do not reset units, ammunition and morale after each micro-fight."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "running_battle",
+            "endurance",
+            "linked_encounters"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_running_battle_continuity_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_running_battle_rear_pressure",
+          "phaseOrder": 2,
+          "phaseType": "rear_flank_pressure",
+          "pageRefs": [
+            767
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 767,
+              "anchorQuery": "from behind",
+              "supports": "The Chain is struck repeatedly from multiple directions."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The Chain is struck from behind and from multiple directions, making the rear and flank unsafe.",
+            "canonBoundary": "This supports rear/flank threat logic, not exact enemy spawn timing."
+          },
+          "gameAdaptation": {
+            "objective": "Protect rear and flank lanes while keeping the column moving.",
+            "failurePressure": "Unsafe rear lanes convert refugee disruption into military attrition.",
+            "forbiddenUse": "Do not let the player turtle around a single safe front."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "rear_attacks",
+            "flank_pressure",
+            "moving_column"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_running_battle_rear_pressure_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_running_battle_no_recovery",
+          "phaseOrder": 3,
+          "phaseType": "no_full_recovery_link",
+          "pageRefs": [
+            767
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 767,
+              "anchorQuery": "running battle over forty hours long",
+              "supports": "The long duration implies no clean recovery between pressure beats."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "lull"
+          ],
+          "bookLore": {
+            "summary": "The duration and continuity of the running battle make full recovery between attacks inappropriate.",
+            "canonBoundary": "This supports no-clean-reset pacing; exact rest moments and medical details require deeper audit."
+          },
+          "gameAdaptation": {
+            "objective": "Carry wounds, morale, ammunition and refugee disorder forward into the next linked pressure beat.",
+            "failurePressure": "Resource mismanagement compounds across the chain rather than being cleared.",
+            "forbiddenUse": "Do not offer camp reset, full heal or inventory restock between these phases."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "no_full_recovery",
+            "persistent_wounds",
+            "resource_carryover"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_running_battle_no_recovery_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_running_battle_endurance_state",
+          "phaseOrder": 4,
+          "phaseType": "route_endurance_state",
+          "pageRefs": [
+            767
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 767,
+              "anchorQuery": "running battle over forty hours long",
+              "supports": "The running battle is long enough to become a route-state endurance condition."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The running battle becomes a route-state endurance condition for the late Chain.",
+            "canonBoundary": "This supports endurance-state consequences; exact casualty numbers and all named responses remain future audit."
+          },
+          "gameAdaptation": {
+            "objective": "Close the running battle by committing accumulated attrition, pursuit and refugee-state effects.",
+            "failurePressure": "Bad endurance state worsens the approach to Aren and final witness gates.",
+            "forbiddenUse": "Do not conclude with a normal loot/victory celebration."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "refugee_load",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "endurance_state",
+            "late_chain_pressure",
+            "approach_to_aren"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_running_battle_endurance_state_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_aren_final_witness",
+      "battleId": "dhg_battle_aren_final_witness",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_aren_final_witness_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_fall_outside_aren"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        804,
+        809,
+        830
+      ],
+      "bookLore": {
+        "summary": "Outside Aren, the Chain's final witnessed catastrophe, command failure and Squint's mercy shot close the DHG Chain as trauma and moral record.",
+        "canonBoundary": "The phase split models final witness surfaces; it does not create a normal final battle, rescue branch or later legacy interpretation."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as an ending-state and witness sequence with constrained agency, codex consequence and no false canonical rescue.",
+        "forbiddenUse": "Do not present this as a boss fight, loot victory, tactical success screen or alternate rescue unless explicitly non-canon."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_aren_wall_witness",
+          "phaseOrder": 1,
+          "phaseType": "wall_witness_state",
+          "pageRefs": [
+            804
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 804,
+              "anchorQuery": "army, ten thousand fellow soldiers",
+              "supports": "Aren's soldiers witness the catastrophe from the walls."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "pormqual",
+            "mallick_rel"
+          ],
+          "bookLore": {
+            "summary": "The final sequence is witnessed by Aren's soldiers from the walls, turning the event into public moral record.",
+            "canonBoundary": "This supports witness-state framing; exact crowd composition and individual reactions remain future audit."
+          },
+          "gameAdaptation": {
+            "objective": "Shift the player-facing state from tactical control to witness framing.",
+            "failurePressure": "Any remaining route-state values become testimony and consequence rather than recoverable tactical resources.",
+            "forbiddenUse": "Do not give the player fresh tactical deployment or a rescue objective at this point."
+          },
+          "routeStateEffects": [
+            "witness_and_legacy",
+            "military_attrition",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "aren",
+            "wall_witness",
+            "public_record"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_aren_wall_witness_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_aren_command_crime",
+          "phaseOrder": 2,
+          "phaseType": "command_betrayal_state",
+          "pageRefs": [
+            804
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 804,
+              "anchorQuery": "greatest crime ever committed by a Malazan High Fist",
+              "supports": "Duiker frames the final scene as a catastrophic command crime."
+            }
+          ],
+          "namedCharacterRefs": [
+            "duiker",
+            "pormqual",
+            "mallick_rel",
+            "coltaine"
+          ],
+          "bookLore": {
+            "summary": "The final catastrophe is framed as a command crime and betrayal rather than merely a lost fight.",
+            "canonBoundary": "This supports command-failure framing; later political reinterpretations remain separate later-book gates."
+          },
+          "gameAdaptation": {
+            "objective": "Lock the ending state as betrayal/command failure and update codex consequence labels.",
+            "failurePressure": "The player cannot convert institutional failure into personal tactical victory.",
+            "forbiddenUse": "Do not blame the outcome on player combat performance alone."
+          },
+          "routeStateEffects": [
+            "witness_and_legacy",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "command_crime",
+            "betrayal",
+            "institutional_failure"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_aren_command_crime_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_aren_squint_mercy",
+          "phaseOrder": 3,
+          "phaseType": "mercy_shot_witness",
+          "pageRefs": [
+            809
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 809,
+              "anchorQuery": "like a Hood-damned prayer",
+              "supports": "Squint's act and name become a charged witness moment."
+            }
+          ],
+          "namedCharacterRefs": [
+            "squint",
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "Squint's mercy shot becomes the charged witness moment of Coltaine's end.",
+            "canonBoundary": "This supports the mercy-shot witness gate; exact emotional reactions and later guilt context need deeper audit."
+          },
+          "gameAdaptation": {
+            "objective": "Resolve Coltaine's final witness gate through Squint's constrained action.",
+            "failurePressure": "This is a canon-locked mercy moment, not a player-choice combat branch.",
+            "forbiddenUse": "Do not turn Squint's act into a ranged attack minigame with score rewards."
+          },
+          "routeStateEffects": [
+            "witness_and_legacy",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "squint",
+            "mercy_shot",
+            "coltaine"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_aren_squint_mercy_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_aren_aftermath_nonvictory",
+          "phaseOrder": 4,
+          "phaseType": "ending_nonvictory_state",
+          "pageRefs": [
+            830
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 830,
+              "anchorQuery": "panicked",
+              "supports": "The aftermath shows Korbolo Dom's army in flight rather than a tidy battlefield resolution."
+            }
+          ],
+          "namedCharacterRefs": [
+            "duiker",
+            "korbolo_dom",
+            "mallick_rel"
+          ],
+          "bookLore": {
+            "summary": "The aftermath is unresolved, panicked and morally catastrophic rather than a tidy battlefield result.",
+            "canonBoundary": "This supports non-victory aftermath framing; later legacy, cult, propaganda and Wickan persecution remain later-gated."
+          },
+          "gameAdaptation": {
+            "objective": "Close the DHG Chain phase with witness-state consequences and later-gate hooks.",
+            "failurePressure": "Outcome language must preserve trauma, betrayal and unresolved consequence.",
+            "forbiddenUse": "Do not display victory fireworks, loot payout, heroic rescue stats or conquest language."
+          },
+          "routeStateEffects": [
+            "witness_and_legacy",
+            "military_attrition",
+            "refugee_load"
+          ],
+          "tacticalTags": [
+            "nonvictory_ending",
+            "panic_aftermath",
+            "later_legacy_gate"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_aren_aftermath_nonvictory_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_tithansi_oasis_ambush",
+      "battleId": "dhg_battle_tithansi_oasis_ambush",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_tithansi_oasis_ambush_battle_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_mobile_city_scale"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        274,
+        275
+      ],
+      "bookLore": {
+        "summary": "The Tithansi oasis ambush shows Wickan mobility and misdirection while the refugee column continues moving.",
+        "canonBoundary": "The phase split models visible ambush pressures; it does not claim full troop counts, exact cavalry paths or loot/recovery aftermath."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as an early mobile ambush scenario where buying movement time matters more than holding ground.",
+        "forbiddenUse": "Do not let the player stop the refugee train, loot the battlefield and reset as if this were a normal encounter."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_tithansi_ambush_contact",
+          "phaseOrder": 1,
+          "phaseType": "ambush_contact",
+          "pageRefs": [
+            274
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 274,
+              "anchorQuery": "Tithansi tribesmen",
+              "supports": "The Tithansi are caught by a Wickan ambush action."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "bult"
+          ],
+          "bookLore": {
+            "summary": "The Tithansi contact is framed through a Wickan ambush action.",
+            "canonBoundary": "This supports ambush contact; exact Tithansi numbers and Wickan unit paths remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Open with sudden contact and force the player to protect movement tempo.",
+            "failurePressure": "Slow response increases pursuit pressure and column disruption.",
+            "forbiddenUse": "Do not present the Tithansi as a stationary arena spawn."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "ambush_contact",
+            "tithansi",
+            "wickan_cavalry"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_tithansi_ambush_contact_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_tithansi_column_keeps_moving",
+          "phaseOrder": 2,
+          "phaseType": "moving_column_constraint",
+          "pageRefs": [
+            275
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 275,
+              "anchorQuery": "ambush the Tithansi",
+              "supports": "The route moves while Wickan horsewarriors conduct the ambush."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The ambush happens while the route continues, keeping the refugee/army mass in motion.",
+            "canonBoundary": "This supports moving-column pressure; exact wagon positions and civilians visible in the combat space need level audit."
+          },
+          "gameAdaptation": {
+            "objective": "Keep column lanes moving while the ambush plays out.",
+            "failurePressure": "Stopping the column worsens refugee load and pursuit pressure.",
+            "forbiddenUse": "Do not freeze the campaign route while combat happens off to the side."
+          },
+          "routeStateEffects": [
+            "refugee_load",
+            "pursuit_pressure",
+            "supply_and_water"
+          ],
+          "tacticalTags": [
+            "column_keeps_moving",
+            "moving_lanes",
+            "route_pressure"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_tithansi_column_keeps_moving_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_tithansi_wickan_mobility",
+          "phaseOrder": 3,
+          "phaseType": "mobility_misdirection",
+          "pageRefs": [
+            275
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 275,
+              "anchorQuery": "ambush the Tithansi",
+              "supports": "Wickan horsewarriors conduct the ambush while the column moves."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "bult"
+          ],
+          "bookLore": {
+            "summary": "Wickan horsewarrior mobility and misdirection are visible in the ambush action.",
+            "canonBoundary": "This supports Wickan mobility, not generic cavalry superiority in all contexts."
+          },
+          "gameAdaptation": {
+            "objective": "Use mobility, hidden approach and timing to break pressure without occupying the battlefield.",
+            "failurePressure": "Poor timing turns the ambush into ordinary attrition.",
+            "forbiddenUse": "Do not give all Malazan cavalry identical Wickan ambush behavior."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "wickan_mobility",
+            "misdirection",
+            "cavalry_timing"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_tithansi_wickan_mobility_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_tithansi_ambush_route_gain",
+          "phaseOrder": 4,
+          "phaseType": "route_time_gain",
+          "pageRefs": [
+            275
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 275,
+              "anchorQuery": "ambush the Tithansi",
+              "supports": "The ambush is tied to movement of the route rather than battlefield consolidation."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The ambush buys movement time for the Chain rather than producing a clean battlefield pause.",
+            "canonBoundary": "This supports a route-state gain; exact enemy casualties and tactical accounting remain unaudited."
+          },
+          "gameAdaptation": {
+            "objective": "Convert ambush success into reduced pursuit pressure and preserved route tempo.",
+            "failurePressure": "Partial success still carries attrition into later route beats.",
+            "forbiddenUse": "Do not reward the player with a full rest, loot loop or conquered battlefield state."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "refugee_load",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "route_time_gain",
+            "no_loot_loop",
+            "campaign_tempo"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_tithansi_ambush_route_gain_revealed"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseSetId": "dhg_phase_set_tithansi_warleader_night_raid",
+      "battleId": "dhg_battle_tithansi_warleader_night_raid",
+      "bookId": "dhg",
+      "battleStoryBeatGate": "dhg_chain_tithansi_warleader_raid_revealed",
+      "associatedRouteBeatIds": [
+        "dhg_chain_aren_distance_named"
+      ],
+      "linkedClaimIds": [
+        "claim_dhg_seven_cities_whirlwind_chain_campaign_window"
+      ],
+      "pageRefs": [
+        445,
+        451,
+        455,
+        461
+      ],
+      "bookLore": {
+        "summary": "The Tithansi warleader night raid is a targeted special operation against harassment pressure, supported by sappers and extraction breach action.",
+        "canonBoundary": "The phase split models mission pressure, target and extraction; exact stealth route, sapper team composition and casualty numbers remain unaudited."
+      },
+      "gameAdaptation": {
+        "allowedUse": "Use as a night raid with limited visibility, target pressure, sapper support and dangerous extraction.",
+        "forbiddenUse": "Do not make it a clean rogue-only assassination disconnected from the Chain's survival pressure."
+      },
+      "phases": [
+        {
+          "phaseId": "dhg_phase_warleader_raid_pressure",
+          "phaseOrder": 1,
+          "phaseType": "harassment_pressure_setup",
+          "pageRefs": [
+            445
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 445,
+              "anchorQuery": "Reloe's raiding parties",
+              "supports": "The warleader's harassment creates the operational need."
+            }
+          ],
+          "namedCharacterRefs": [
+            "coltaine",
+            "duiker",
+            "lull"
+          ],
+          "bookLore": {
+            "summary": "Raiding pressure creates the need for a targeted night operation.",
+            "canonBoundary": "This supports harassment-counter setup; exact raid frequency and losses remain future audit."
+          },
+          "gameAdaptation": {
+            "objective": "Establish why a risky night raid is necessary for the route state.",
+            "failurePressure": "Ignoring the pressure keeps pursuit and attrition rising.",
+            "forbiddenUse": "Do not treat the raid as optional treasure content."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "harassment_counter",
+            "night_raid_setup",
+            "operational_need"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_warleader_raid_pressure_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_warleader_target",
+          "phaseOrder": 2,
+          "phaseType": "targeted_decapitation",
+          "pageRefs": [
+            451
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 451,
+              "anchorQuery": "warleader's head",
+              "supports": "Lull frames the mission as a targeted decapitation."
+            }
+          ],
+          "namedCharacterRefs": [
+            "lull",
+            "coltaine",
+            "duiker"
+          ],
+          "bookLore": {
+            "summary": "The mission target is framed as the warleader, making the operation focused rather than a general battle.",
+            "canonBoundary": "This supports target focus; it is not a universal assassination template."
+          },
+          "gameAdaptation": {
+            "objective": "Identify and reach the warleader under night visibility constraints.",
+            "failurePressure": "Delay increases alarm and extraction difficulty.",
+            "forbiddenUse": "Do not let the player solve the mission by clearing every enemy on the map."
+          },
+          "routeStateEffects": [
+            "pursuit_pressure",
+            "military_attrition"
+          ],
+          "tacticalTags": [
+            "targeted_kill",
+            "warleader",
+            "limited_visibility"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_warleader_target_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_warleader_sapper_support",
+          "phaseOrder": 3,
+          "phaseType": "sapper_munition_support",
+          "pageRefs": [
+            455
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 455,
+              "anchorQuery": "sharpers and thumping",
+              "supports": "Sappers and munitions support the operation."
+            }
+          ],
+          "namedCharacterRefs": [
+            "lull",
+            "coltaine"
+          ],
+          "bookLore": {
+            "summary": "Sapper munitions support the night raid and keep it from being a quiet blade-only mission.",
+            "canonBoundary": "This supports sapper/munition presence; exact munition subtype and blast values remain Moranth audit work."
+          },
+          "gameAdaptation": {
+            "objective": "Use limited sapper support to create an opening without collapsing extraction options.",
+            "failurePressure": "Bad munition timing raises alarm and increases friendly-risk pressure.",
+            "forbiddenUse": "Do not make munitions unlimited spell-like tools."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "sappers",
+            "munitions",
+            "limited_resource"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_warleader_sapper_support_revealed"
+          ]
+        },
+        {
+          "phaseId": "dhg_phase_warleader_extraction_breach",
+          "phaseOrder": 4,
+          "phaseType": "sapper_breach_extraction",
+          "pageRefs": [
+            461
+          ],
+          "excerptNeighborhoodAnchors": [
+            {
+              "page": 461,
+              "anchorQuery": "Malazan sappers were blasting a hole",
+              "supports": "The extraction/breach is achieved by sapper action."
+            }
+          ],
+          "namedCharacterRefs": [
+            "lull",
+            "coltaine"
+          ],
+          "bookLore": {
+            "summary": "Extraction depends on a sapper breach rather than a clean stealth retreat.",
+            "canonBoundary": "This supports breach/extraction pressure; exact route and all survivors remain future audit."
+          },
+          "gameAdaptation": {
+            "objective": "Escape through the breach while carrying alarm, wounds and munition consequences forward.",
+            "failurePressure": "Failed extraction increases attrition and weakens later route-state values.",
+            "forbiddenUse": "Do not end with clean stealth fadeout, full reset or loot sweep."
+          },
+          "routeStateEffects": [
+            "military_attrition",
+            "pursuit_pressure",
+            "witness_and_legacy"
+          ],
+          "tacticalTags": [
+            "extraction",
+            "breach",
+            "no_clean_exit"
+          ],
+          "unlocksPhaseStoryBeatGates": [
+            "dhg_phase_warleader_extraction_breach_revealed"
+          ]
+        }
+      ]
+    }
+  ],
+  "nextProductionSteps": [
+    "Audit remaining early Chain one-off details and exact casualty/unit-position windows before tactical prototype lock.",
+    "Add a dedicated Moranth munitions subtype audit before assigning blast radii or damage numbers.",
+    "Add exact Chain casualty and unit-position audits before locking scenario balance."
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "schemaId": "malazan_bridgeburner_hedge_death_ghost_route_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Named Hedge death/ghost route model, separating GotM living sapper state, MoI cusser death, HoC Raraku/ghost intercession context and BH dead Bridgeburner intervention.",
+  "sourcePolicy": {
+    "sourceStatus": "scene-audited",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/bridgeburner_named_route_table_seed.json",
+      "work/malazan_design/bridgeburner_dead_ghost_state_model_seed.json",
+      "work/malazan_design/bridgeburner_dead_roster_scene_seed.json",
+      "work/malazan_design/bridgeburner_moi_coral_route_reconciliation_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/character_canon_bible_bridgeburners.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_hedge_moi_death_bh_ghost_route",
+      "claim_bh_dead_bridgeburner_roster_paran_summons",
+      "claim_bridgeburner_tanno_song_company_death_hoc"
+    ],
+    "routeTableRef": "bridgeburner_named_route_table_seed.json",
+    "stateModelRef": "bridgeburner_dead_ghost_state_model_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only; do not store long direct book passages."
+  },
+  "firstAppearsBook": "gotm",
+  "safeVisibleFromBook": "gotm",
+  "routeId": "route_hedge",
+  "characterId": "hedge",
+  "sceneScope": {
+    "bookLore": "Hedge is a living Bridgeburner sapper in GotM, dies at Coral in MoI by using a cusser against a K'Chain Che'Malle, is treated among the fallen Bridgeburners, and later appears in HoC/BH ghost/dead Bridgeburner contexts without becoming a generic undead unit.",
+    "gameAdaptation": "Use Hedge as a normal living sapper in GotM/MoI pre-Coral contexts, then only use dead/ghost Hedge after the proper MoI/BH gates in scripted story spaces."
+  },
+  "sceneBeats": [
+    {
+      "beatId": "moi_hedge_alive_at_coral_breach",
+      "sourceBookId": "moi",
+      "pageRefs": [1059],
+      "excerptNeighborhoodAnchors": [
+        "Hedge, Bluepearl",
+        "holding a cusser",
+        "Held one back"
+      ],
+      "bookLore": "MoI places Hedge alive with Bluepearl and other Bridgeburners at the breach, holding back a cusser.",
+      "gameAdaptation": "Hedge can be living in MoI pre-death tactical scenes before the breach story gate resolves."
+    },
+    {
+      "beatId": "moi_hedge_cusser_death",
+      "sourceBookId": "moi",
+      "pageRefs": [1059],
+      "excerptNeighborhoodAnchors": [
+        "K'Chain Che'Malle",
+        "Hedge looked up",
+        "threw the cusser straight down",
+        "explosion beat them clean"
+      ],
+      "bookLore": "Hedge uses a cusser at extreme close range against the K'Chain Che'Malle; the blast resolves his death route.",
+      "gameAdaptation": "This is a named sacrificial scene beat, not a repeatable self-detonation skill or ordinary sapper attack."
+    },
+    {
+      "beatId": "moi_dead_wagon_names_hedge",
+      "sourceBookId": "moi",
+      "pageRefs": [1128],
+      "excerptNeighborhoodAnchors": [
+        "Hedge, Trotts, Detoran",
+        "wagon carrying the dead Bridgeburners",
+        "First in",
+        "Last out"
+      ],
+      "bookLore": "Post-battle MoI context names Hedge with Trotts and Detoran among the dead Bridgeburners and the dead wagon.",
+      "gameAdaptation": "Use as MoI-gated fallen confirmation only; do not apply a global all-dead state to survivors."
+    },
+    {
+      "beatId": "moi_moon_spawn_sarcophagus_hedge",
+      "sourceBookId": "moi",
+      "pageRefs": [1143],
+      "excerptNeighborhoodAnchors": [
+        "The Bridgeburners are within",
+        "what was left of Hedge",
+        "blew himself up with a cusser",
+        "crouching at the base of Hood's Gate"
+      ],
+      "bookLore": "Quick Ben and Paran encounter Hedge's sarcophagus in Moon's Spawn, and Quick Ben explicitly links Hedge's remains to the cusser blast.",
+      "gameAdaptation": "Moon's Spawn Hedge is a burial/ward/codex context, not loot, inventory, ghost spawn or skill unlock."
+    },
+    {
+      "beatId": "hoc_fiddler_hedge_rescue_ghost_context",
+      "sourceBookId": "hoc",
+      "pageRefs": [974, 975],
+      "excerptNeighborhoodAnchors": [
+        "Can't leave you on your own",
+        "Say hello to Kalam",
+        "Hedge!",
+        "If not for the damned ghosts"
+      ],
+      "bookLore": "HoC gives Fiddler a Hedge/ghost intervention context around Raraku and munitions, before BH explains the dead route more explicitly.",
+      "gameAdaptation": "Treat as late story intercession and foreshadowing, not a normal summon button."
+    },
+    {
+      "beatId": "bh_hedge_warns_fiddler",
+      "sourceBookId": "bh",
+      "pageRefs": [541],
+      "excerptNeighborhoodAnchors": [
+        "where the Bridgeburners never die",
+        "You ain",
+        "You got to keep going",
+        "You're a ghost, Hedge"
+      ],
+      "bookLore": "BH has Hedge appear to Fiddler as a ghostly Bridgeburner presence while stressing that Fiddler is not dead.",
+      "gameAdaptation": "This supports a BH-gated warning/guide appearance, not a Fiddler ghost state or GotM spectral portrait."
+    },
+    {
+      "beatId": "bh_paran_dead_bridgeburner_tasking",
+      "sourceBookId": "bh",
+      "pageRefs": [603, 605],
+      "excerptNeighborhoodAnchors": [
+        "Hedge, Mulch, Toes",
+        "More Bridgeburners were forming",
+        "I need your help",
+        "You, here"
+      ],
+      "bookLore": "Paran calls Hedge among named dead Bridgeburners and then uses the dead Bridgeburner context for a specific crisis involving entities beyond the gate.",
+      "gameAdaptation": "Use as one scripted BH story route; do not make Hedge or the dead Bridgeburners repeatable summons."
+    },
+    {
+      "beatId": "bh_hedge_retains_sapper_identity",
+      "sourceBookId": "bh",
+      "pageRefs": [713, 717, 725],
+      "excerptNeighborhoodAnchors": [
+        "Moranth munitions over gold",
+        "Out with it, sapper",
+        "The ghost left the wreckage",
+        "As bowlegged as he had been in life"
+      ],
+      "bookLore": "BH keeps Hedge recognizable as Hedge: sapper, munitions-minded, bowlegged, and not absolved or generic in death.",
+      "gameAdaptation": "Late Hedge can preserve sapper flavor in scripted scenes, but should not become an ordinary undead bomber class."
+    }
+  ],
+  "routeReconciliation": {
+    "routeId": "route_hedge",
+    "characterId": "hedge",
+    "registryCharacterId": "hedge",
+    "sourceStatus": "scene-audited",
+    "firstAppearsBook": "gotm",
+    "safeVisibleFromBook": "gotm",
+    "evidenceClaimIds": [
+      "claim_hedge_moi_death_bh_ghost_route",
+      "claim_bh_dead_bridgeburner_roster_paran_summons",
+      "claim_bridgeburner_tanno_song_company_death_hoc"
+    ],
+    "bookLore": {
+      "routeSummary": "Hedge is a living GotM sapper, dies at Coral in MoI by using a cusser against a K'Chain Che'Malle, is buried among the fallen Bridgeburners, and later appears as a named ghost/dead Bridgeburner presence in HoC/BH contexts.",
+      "stateSequence": [
+        "living_gotm_party",
+        "living_moi_campaign",
+        "dead_or_fallen_late"
+      ],
+      "certainty": "explicit_moi_death_with_bh_ghost_route",
+      "notSameAs": [
+        "generic ghost sapper",
+        "repeatable summon",
+        "ordinary undead bomber",
+        "free Moranth inventory source"
+      ]
+    },
+    "gameAdaptation": {
+      "allowedUses": [
+        "GotM living sapper",
+        "MoI living sapper before Coral breach gate",
+        "MoI-gated fallen state after cusser death",
+        "BH-gated scripted ghost intervention",
+        "late codex explanation after reader spine reaches BH"
+      ],
+      "blockedUses": [
+        "generic_ghost_sapper",
+        "repeatable_summon_hedge",
+        "hedge_ghost_in_gotm",
+        "free_moranth_inventory",
+        "combat_song_button"
+      ],
+      "uiPolicy": "Hedge is living in GotM and pre-Coral MoI UI; ghost/dead Hedge requires MoI/BH gates and must stay named, scripted and non-repeatable."
+    }
+  },
+  "misuseBlocks": [
+    {
+      "blockId": "no_gotm_ghost_hedge",
+      "bookLore": "GotM Hedge is a living Bridgeburner sapper.",
+      "gameAdaptation": "Do not show ghost portraits, spectral outlines or late ghost barks in GotM."
+    },
+    {
+      "blockId": "no_repeatable_summon_hedge",
+      "bookLore": "BH Hedge appears in specific story/dead Bridgeburner contexts.",
+      "gameAdaptation": "Do not make Hedge a repeatable summon, pet, cooldown ability or generic support unit."
+    },
+    {
+      "blockId": "no_free_moranth_inventory",
+      "bookLore": "Hedge retains sapper identity and munitions associations, but the death route is not a loot source.",
+      "gameAdaptation": "Do not grant free cussers, crackers or sapper inventory from ghost Hedge."
+    },
+    {
+      "blockId": "no_generic_ghost_enemy",
+      "bookLore": "Hedge remains a named Bridgeburner with personality, history and voice.",
+      "gameAdaptation": "Do not render him as an anonymous undead enemy or spooky bomber archetype."
+    },
+    {
+      "blockId": "no_tanno_song_button",
+      "bookLore": "HoC/BH song/dead Bridgeburner consequences are story-sorcery and company fate context.",
+      "gameAdaptation": "Do not expose a combat song button, bard buff or universal morale aura from Hedge's route."
+    }
+  ],
+  "auditBacklog": [
+    "Audit any later TCG/DOD Hedge appearances before final endgame route lock.",
+    "Add visual rules for ghost Hedge that keep him recognizable and non-monster-like.",
+    "Promote Shank, Toes, Aimless, Runter and Mulch only after first-appearance route audits."
+  ]
+}

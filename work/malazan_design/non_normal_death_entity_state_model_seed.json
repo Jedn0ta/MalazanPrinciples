@@ -1,0 +1,244 @@
+{
+  "schemaId": "malazan_non_normal_death_entity_state_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Separate special non-normal death and entity states such as Dragnipur soul-chain, Azath containment, T'lan Imass existence, Pale altered death states, Bridgeburner late ghost implications and late Hood-realm dead armies.",
+  "sourcePolicy": {
+    "sourceStatus": "corpus-sampled",
+    "canonAuthority": [
+      "work/malazan_design/canon_evidence_index_seed.json",
+      "work/malazan_design/death_afterlife_state_model_seed.json",
+      "work/malazan_design/character_state_registry_seed.json",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md"
+    ],
+    "evidenceClaimIds": [
+      "claim_dragnipur_soul_chain_warren_gotm_dod",
+      "claim_azath_containment_not_death_route_gotm_bh",
+      "claim_tool_tlan_imass_first_sword_scenario_force_gotm",
+      "claim_bridgeburner_late_ghost_ascended_context_is_spoiler",
+      "claim_pale_mage_casualty_names_and_apparent_deaths_gotm",
+      "claim_hood_realm_closed_dead_march_tth_dod"
+    ],
+    "deathAfterlifeModelRef": "death_afterlife_state_model_seed.json",
+    "quotePolicy": "Use paraphrase plus page/search anchors only."
+  },
+  "bookLoreRules": [
+    {
+      "ruleId": "non_normal_states_are_not_synonyms",
+      "bookLore": "Dragnipur, Azath, T'lan Imass, ghosts, undead and altered death states are distinct metaphysical or story systems.",
+      "gameAdaptation": "Every special entity/death state must declare its family before receiving mechanics or UI language."
+    },
+    {
+      "ruleId": "not_every_nonliving_entity_is_undead",
+      "bookLore": "T'lan Imass, ghosts, soul-chain victims and Azath-contained entities have different origins and rules.",
+      "gameAdaptation": "Do not use one generic undead faction, weakness table or necromancer-control rule."
+    },
+    {
+      "ruleId": "containment_is_not_death",
+      "bookLore": "Azath containment can hold or take powers/entities without being Hood's Gate or ordinary death.",
+      "gameAdaptation": "Azath states should be scenario containment/lock rules, not corpse or resurrection rules."
+    },
+    {
+      "ruleId": "late_ghost_context_is_spoiler_gated",
+      "bookLore": "Late Bridgeburner ghost/ascended implications are not early GotM mission knowledge.",
+      "gameAdaptation": "Hide late ghost labels before their book gates."
+    }
+  ],
+  "entityStateFamilies": [
+    {
+      "familyId": "dragnipur_soul_chain",
+      "displayName": "Dragnipur Soul-Chain",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_dragnipur_soul_chain_warren_gotm_dod",
+        "claim_anomander_rake_son_darkness_dragnipur_moon_spawn_gotm"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": [],
+        "excludedDeathAxisIds": ["ordinary_hood_gate_death"],
+        "routeStateHint": "special_soul_chain_not_hood_gate"
+      },
+      "bookLore": {
+        "canonSummary": "Dragnipur creates a soul-chain/warren consequence tied to the sword, wheels, chains and swallowed souls.",
+        "stateKind": "soul_chain_warren",
+        "notSameAs": ["ordinary_hood_gate_death", "generic_soul_trap", "loot_weapon_kill"],
+        "limits": ["Rake/Dragnipur specific", "scenario-scale consequence", "not ordinary loot"],
+        "unknowns": ["Full TTH/DOD Dragnipur sequence needs later scene audit before final mechanics."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "scenario_soul_consequence",
+        "allowedUses": ["boss_pressure", "special_kill_route", "late_codex_layer"],
+        "blockedMechanics": ["ordinary_weapon_damage", "lootable_respawn_marker", "generic_soul_trap_spell"],
+        "uiPolicy": "Show as Dragnipur-specific soul threat; never as ordinary death or loot."
+      }
+    },
+    {
+      "familyId": "azath_containment",
+      "displayName": "Azath Containment",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_azath_containment_not_death_route_gotm_bh",
+        "claim_raest_jaghut_tyrant_finnest_azath_scenario_boss_gotm"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": [],
+        "excludedDeathAxisIds": ["ordinary_hood_gate_death", "soul_vessel_renewal"],
+        "routeStateHint": "containment_not_death"
+      },
+      "bookLore": {
+        "canonSummary": "Azath Houses can take, contain or hold powers/entities and are also portal/power systems, distinct from death passage.",
+        "stateKind": "containment_or_power_lock",
+        "notSameAs": ["death", "ordinary_prison", "banishment_spell", "loot_chest"],
+        "limits": ["scenario force", "House/grounds context", "not normal combat damage"],
+        "unknowns": ["Each Azath House and Guardian context needs later individual audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "scenario_containment",
+        "allowedUses": ["boss_resolution_gate", "power_lock", "map_objective"],
+        "blockedMechanics": ["generic_prison", "death_reskin", "portable_banish_spell"],
+        "uiPolicy": "Show as Azath containment/House logic, not Hood or ordinary jail."
+      }
+    },
+    {
+      "familyId": "tlan_imass_ritual_undead",
+      "displayName": "T'lan Imass Ritual Existence",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_tool_tlan_imass_first_sword_scenario_force_gotm"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": [],
+        "excludedDeathAxisIds": ["ordinary_hood_gate_death"],
+        "routeStateHint": "ritual_ancient_nonliving_entity"
+      },
+      "bookLore": {
+        "canonSummary": "Tool and T'lan Imass are ancient ritual nonliving entities with First Empire history and scenario-scale force, not ordinary skeleton enemies.",
+        "stateKind": "ritual_undead_or_nonliving",
+        "notSameAs": ["generic_skeleton", "necromancer_minion", "ordinary_dead_soldier"],
+        "limits": ["Imass-specific history", "Tellann and ritual context", "scenario-scale rules"],
+        "unknowns": ["Ritual of Tellann, clans and later Imass arcs need deeper all-book audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "ancient_entity_state",
+        "allowedUses": ["scenario_force", "special_resistance_profile", "ancient_lore_codex"],
+        "blockedMechanics": ["generic_undead_state", "necromancer_control", "skeleton_unit_balance"],
+        "uiPolicy": "Label as T'lan Imass/Imass-specific, not undead trash mob."
+      }
+    },
+    {
+      "familyId": "pale_apparent_death_altered_state",
+      "displayName": "Pale Apparent Death / Altered State",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "evidenceClaimIds": [
+        "claim_pale_mage_casualty_names_and_apparent_deaths_gotm"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": ["apparent_death_altered_state"],
+        "excludedDeathAxisIds": ["ordinary_hood_gate_death"],
+        "routeStateHint": "first_read_apparent_death_later_reinterpretation"
+      },
+      "bookLore": {
+        "canonSummary": "Pale mage casualties include apparent death and altered-state cases that later require careful reinterpretation.",
+        "stateKind": "apparent_death_or_altered_state",
+        "notSameAs": ["generic_resurrection", "common_mage_survival", "ordinary_undead"],
+        "limits": ["character-specific", "book-gated", "scene-gated"],
+        "unknowns": ["Each Pale state label still needs full scene-level final wording."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "spoiler_safe_state_label",
+        "allowedUses": ["apparent_death_tooltip", "future_reinterpretation_gate", "special_state_codex"],
+        "blockedMechanics": ["common_mage_resurrection", "automatic_survival_reveal", "generic_undead_state"],
+        "uiPolicy": "Use first-read-safe labels until later gates unlock reinterpretation."
+      }
+    },
+    {
+      "familyId": "bridgeburner_late_ghost_context",
+      "displayName": "Bridgeburner Late Ghost Context",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "evidenceClaimIds": [
+        "claim_bridgeburner_late_ghost_ascended_context_is_spoiler"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": ["late_hood_realm_disruption"],
+        "excludedDeathAxisIds": ["ordinary_hood_gate_death"],
+        "routeStateHint": "late_spoiler_ghost_context"
+      },
+      "bookLore": {
+        "canonSummary": "Late Bridgeburner ghost/ascended implications are later-book spoiler material and must not define GotM-era squad UI.",
+        "stateKind": "late_spoiler_ghost_or_ascended_context",
+        "notSameAs": ["early_bridgeburner_status", "generic_ghost_enemy", "ordinary_dead_soldier"],
+        "limits": ["BH/later gate", "mission text forbidden before gate", "requires exact later audit"],
+        "unknowns": ["Exact Bridgeburner dead/ghost/ascended route needs later all-scene audit."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "spoiler_locked_future_state",
+        "allowedUses": ["late_codex_layer", "future_state_unlock", "forbidden_label_check"],
+        "blockedMechanics": ["early_ui_leak", "generic_ghost_enemy", "free_late_status_hint"],
+        "uiPolicy": "Hide before BH; never use in GotM prototype labels."
+      }
+    },
+    {
+      "familyId": "late_dead_army_hood_realm",
+      "displayName": "Late Dead Army / Hood-Realm Disruption",
+      "sourceStatus": "corpus-sampled",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "evidenceClaimIds": [
+        "claim_hood_realm_closed_dead_march_tth_dod"
+      ],
+      "deathBoundary": {
+        "relatedDeathAxisIds": ["late_hood_realm_disruption"],
+        "excludedDeathAxisIds": [],
+        "routeStateHint": "late_dead_army_story_state"
+      },
+      "bookLore": {
+        "canonSummary": "Late books show Hood-realm disruption and dead marching like an army, a specific late metaphysical state.",
+        "stateKind": "late_dead_army_or_realm_disruption",
+        "notSameAs": ["ordinary_undead_army", "necromancer_minion_wave", "early_death_ui"],
+        "limits": ["TTH/DOD gate", "Hood/Rake/Dragnipur context", "not early UI"],
+        "unknowns": ["Needs full TTH/DOD/TCG scene audit before final mission or faction mechanics."]
+      },
+      "gameAdaptation": {
+        "mechanicFamily": "late_death_realm_story_state",
+        "allowedUses": ["late_story_army_state", "codex_layer", "realm_disruption_flag"],
+        "blockedMechanics": ["ordinary_necromancer_army", "all_dead_are_recruitable", "early_ui_leak"],
+        "uiPolicy": "Hide before TTH; do not treat as common undead faction."
+      }
+    }
+  ],
+  "integrationRules": [
+    {
+      "ruleId": "connect_to_death_afterlife_model",
+      "bookLore": "Special states sit beside or outside ordinary Hood's Gate death routes.",
+      "gameAdaptation": "Death-route UI must query this model before showing undead, ghost, contained, chained or apparent-death labels."
+    },
+    {
+      "ruleId": "connect_to_character_state_registry",
+      "bookLore": "Named characters and special entities already have spoiler-safe state records.",
+      "gameAdaptation": "Character sheets must not expose family ids before safeVisibleFromBook and story gates."
+    },
+    {
+      "ruleId": "connect_to_visual_rules",
+      "bookLore": "Special states have distinct visual identities.",
+      "gameAdaptation": "Never reuse one generic skull/ghost icon for Dragnipur, Azath, T'lan Imass and Bridgeburner ghosts."
+    }
+  ],
+  "auditBacklog": [
+    "Create focused Dragnipur model for TTH/DOD/TCG once Rake/Hood/Draconus scenes are audited.",
+    "Create focused Azath House model for Deadhouse, Tremorlor and Darujhistan Azath separately.",
+    "Create T'lan Imass ritual/entity bible with Tellann, clans, Bonecasters and later Tool states.",
+    "Scene-audit Bridgeburner ghost/ascended implications before any production codex entry.",
+    "Add production visual locks for each special state family."
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "batchId": "batch-10-illness-injury-bodily-states",
+  "status": "pending-parent-review",
+  "scope": "Canon-only illness, fever, hunger, thirst, exhaustion, infection risk, poisoning or drug-like bodily effects, injuries without treating Denul or warrens as a healing system, care for sick or injured people, and body-damaging environments.",
+  "findingCount": 10,
+  "findings": [
+    {
+      "id": "bodily-states-001",
+      "claim": "Felisin's desert-travel condition combines dehydration, probable nutritional deficiency, joint pain, and ration-driven thirst rather than a single dramatic wound.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0249.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0249.txt",
+      "pdfPage": 249,
+      "paraphrase": "Felisin wakes groggy with a rust-tasting dry mouth, gritty air, and aching joints. Heboric frames her condition as likely nutritional deficiency. Their rations include dried fruit, smoked mule, and hard salty Dosii bread that worsens thirst, with advice to eat the bread before dehydration becomes too severe.",
+      "bodilyStateType": "dehydration, hunger, nutritional deficiency, joint pain",
+      "placeOrEnvironment": "Dry overland travel in Seven Cities, inside or near a canvas shelter with limited rations.",
+      "physicalSensorySymptoms": [
+        "Parched mouth with metallic taste.",
+        "Grogginess on waking.",
+        "Every joint hurting.",
+        "Salt-heavy food increasing thirst."
+      ],
+      "careOrSocialResponse": "Heboric diagnoses the likely deficiency and gives practical ration advice focused on managing water scarcity.",
+      "observerOrSufferer": "Felisin as sufferer; Heboric as observer and caretaker.",
+      "uncertainty": "The page gives Heboric's practical assessment, not a formal medical diagnosis.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "Which specific nutrients are lacking?",
+        "How long has Felisin been underfed and dehydrated before this page?"
+      ]
+    },
+    {
+      "id": "bodily-states-002",
+      "claim": "The Chain of Dogs wounded are kept in wagon-dense, blood-soaked, insect- and bird-filled conditions that make the camp itself a bodily hazard.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0358.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0358.txt",
+      "pdfPage": 358,
+      "paraphrase": "Hundreds of wagons carry wounded people while their wheels sink in blood-soaked mud. Birds circle in torchlight with a taste for blood, cattle mass nearby, and rhizan feed on fly swarms above red swamp pools.",
+      "bodilyStateType": "mass wounds, contamination exposure, battlefield camp morbidity",
+      "placeOrEnvironment": "Chain of Dogs encampment near marsh, cattle, wagons, refugees, and swamp pools.",
+      "physicalSensorySymptoms": [
+        "Blood-saturated mud around the wagons.",
+        "Crowding of wounded into transport wagons.",
+        "Flies, rhizan, birds, cattle, and swamp water concentrated together."
+      ],
+      "careOrSocialResponse": "The wounded are moved and contained by the marching column, but the scale of suffering overwhelms any clean separation from animals, mud, and carrion-feeding wildlife.",
+      "observerOrSufferer": "Duiker observes the camp and its wounded.",
+      "uncertainty": "The passage implies infection and sanitation risk through setting details, but does not diagnose specific infections.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "What proportion of the wounded survive the march?",
+        "How much organized medical care is available inside the wagon train?"
+      ]
+    },
+    {
+      "id": "bodily-states-003",
+      "claim": "Duiker's forced ride shows cumulative exhaustion as thirst, hunger, wind-burn, torn clothing, dependence on gifts, and a horse wearing down under survival pressure.",
+      "bookId": "dhg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0354.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0354.txt",
+      "pdfPage": 354,
+      "paraphrase": "Duiker travels through the day parched, hungry, wind-burned, and ragged. Occasional Tithansi gifts of food, water, and horse feed are explicitly what keep both rider and mount alive, while the horse deteriorates enough that Duiker increasingly leads it by the reins.",
+      "bodilyStateType": "exhaustion, dehydration, hunger, exposure",
+      "placeOrEnvironment": "Sekala River approach during military pursuit and mass displacement.",
+      "physicalSensorySymptoms": [
+        "Parched and hungry body.",
+        "Wind-burned skin.",
+        "Clothes reduced to rags.",
+        "Horse too worn down to be ridden continuously."
+      ],
+      "careOrSocialResponse": "Passing riders provide basic survival supplies while also treating Duiker as a symbolic figure, creating social meaning around bodily endurance.",
+      "observerOrSufferer": "Duiker and his horse; Tithansi riders as observers and providers.",
+      "uncertainty": "The source describes symptoms of exposure and deprivation but does not separate fatigue, malnutrition, and dehydration clinically.",
+      "safeFromBook": "dhg",
+      "unresolvedQuestions": [
+        "How many days of intermittent rationing precede this state?",
+        "How much recovery is possible before the next forced ride?"
+      ]
+    },
+    {
+      "id": "bodily-states-004",
+      "claim": "Tattersail's fever is severe enough to produce screaming, raving, and protective bedside care, though the surrounding plot includes magical causes and threats.",
+      "bookId": "gotm",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0258.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0258.txt",
+      "pdfPage": 258,
+      "paraphrase": "Tattersail's fever has crested after a night of screaming and confused speech about a coin. A captain remains close, tends her, and protects her from Hairlock while she is weak.",
+      "bodilyStateType": "fever with delirium-like raving",
+      "placeOrEnvironment": "Military quarters or camp conditions after magical and political danger.",
+      "physicalSensorySymptoms": [
+        "High fever reaching a crest.",
+        "Screaming during the night.",
+        "Raving or confused speech.",
+        "Weakness requiring protection."
+      ],
+      "careOrSocialResponse": "Paran acts as caretaker and guard, making illness a social vulnerability as well as a bodily crisis.",
+      "observerOrSufferer": "Tattersail as sufferer; Paran as caretaker and observer.",
+      "uncertainty": "Magical context is present, so the finding is limited to the physical fever-state and care response rather than cause or healing system.",
+      "safeFromBook": "gotm",
+      "unresolvedQuestions": [
+        "What exact cause produces the fever?",
+        "What non-magical remedies, if any, are used off-page?"
+      ]
+    },
+    {
+      "id": "bodily-states-005",
+      "claim": "Lorn treats a shoulder puncture as an infection risk by cleaning it herself and preparing an herbal poultice when magical aid is absent.",
+      "bookId": "gotm",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0480.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0480.txt",
+      "pdfPage": 480,
+      "paraphrase": "Lorn has a puncture wound in her left shoulder that is not deep but remains dangerous because infection is possible without magical aid. She retrieves herbs, cleans the injury as well as she can, and makes a poultice.",
+      "bodilyStateType": "puncture wound and infection prevention",
+      "placeOrEnvironment": "Darujhistan-region field conditions with limited access to formal care.",
+      "physicalSensorySymptoms": [
+        "Puncture wound in the left shoulder.",
+        "Open wound requiring cleaning.",
+        "Risk framed around infection rather than blood loss."
+      ],
+      "careOrSocialResponse": "Self-care through cleaning and herbal poultice preparation; no Denul or warrens are treated as an available system here.",
+      "observerOrSufferer": "Lorn as both sufferer and caretaker.",
+      "uncertainty": "The passage does not identify the herbs or show whether the poultice succeeds.",
+      "safeFromBook": "gotm",
+      "unresolvedQuestions": [
+        "Which herbs are used in the poultice?",
+        "Does the wound later show infection or healing?"
+      ]
+    },
+    {
+      "id": "bodily-states-006",
+      "claim": "Coll's wound demonstrates how misapplied herbal treatment can become contamination: rot smell, deep probing, and herbs driven into damaged bone marrow.",
+      "bookId": "gotm",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0538.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0538.txt",
+      "pdfPage": 538,
+      "paraphrase": "Coll's crusted bandages are removed from a wound that smells rotten. The injury is probed, herbs are found packed into it, and the cut is described as reaching far enough into bone that the herbs have poisoned the marrow.",
+      "bodilyStateType": "infected or contaminated wound, bone-deep injury, botched treatment",
+      "placeOrEnvironment": "Darujhistan medical crisis around Coll.",
+      "physicalSensorySymptoms": [
+        "Crusted bandages.",
+        "Rotten smell.",
+        "Deep wound reaching toward or into bone.",
+        "Moaning and bodily jerking during treatment."
+      ],
+      "careOrSocialResponse": "Mallet intervenes by removing bandages and probing the wound; the page includes healing context, but the useful evidence is the failed prior physical care and contamination.",
+      "observerOrSufferer": "Coll as sufferer; Mallet and nearby companions as caretakers/observers.",
+      "uncertainty": "The text uses Malazan healing context nearby, so this finding avoids extrapolating a general healing system and focuses on the physical state of the wound.",
+      "safeFromBook": "gotm",
+      "unresolvedQuestions": [
+        "Who originally packed the wound with herbs?",
+        "Which herbs caused or worsened the poisoning?"
+      ]
+    },
+    {
+      "id": "bodily-states-007",
+      "claim": "Rustleaf tea is described as a bodily stimulant and emetic, with effects strong enough to double heart rate and empty the stomach.",
+      "bookId": "mt",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0334.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0334.txt",
+      "pdfPage": 334,
+      "paraphrase": "A character praises rustleaf tea as intensely stimulating, saying it can sharply raise the heart rate and provoke vomiting until the drinker becomes used to it; the same substance is also joked about as useful against insects.",
+      "bodilyStateType": "stimulant, nausea, vomiting, possible toxic exposure",
+      "placeOrEnvironment": "Letherii urban food-and-drink setting.",
+      "physicalSensorySymptoms": [
+        "Rapid heart rate.",
+        "Heaving or vomiting.",
+        "Tolerance implied after repeated exposure."
+      ],
+      "careOrSocialResponse": "The exchange treats the risky bodily effects with comic familiarity, suggesting rustleaf has both recreational and practical household associations.",
+      "observerOrSufferer": "Bugg describes effects to Tehol.",
+      "uncertainty": "The description is conversational and humorous, so intensity may be exaggerated; still, the named symptoms are concrete.",
+      "safeFromBook": "mt",
+      "unresolvedQuestions": [
+        "What dose separates ordinary stimulation from poisoning?",
+        "How common is tea use compared with smoking rustleaf?"
+      ]
+    },
+    {
+      "id": "bodily-states-008",
+      "claim": "D'bayang poppy addiction is legible on the body through complexion, eyes, tremor, hands, and mouth staining.",
+      "bookId": "bh",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt",
+      "pdfPage": 261,
+      "paraphrase": "Corabb reads Vedor's appearance as that of a d'bayang poppy addict: drawn and unhealthy face, unclear eyes, trembling vein-marked hands, and a stained mouth.",
+      "bodilyStateType": "drug addiction or chronic drug exposure",
+      "placeOrEnvironment": "Y'Ghatan political-military reception after Leoman's flight.",
+      "physicalSensorySymptoms": [
+        "Sallow, sunken facial appearance.",
+        "Murky eyes.",
+        "Trembling hands with prominent veins.",
+        "Stained mouth."
+      ],
+      "careOrSocialResponse": "The symptoms function socially as visible evidence; Corabb identifies the addiction while assessing Vedor's authority and reliability.",
+      "observerOrSufferer": "Vedor as sufferer; Corabb as observer.",
+      "uncertainty": "The passage gives Corabb's recognition rather than a direct confession or medical history.",
+      "safeFromBook": "bh",
+      "unresolvedQuestions": [
+        "What withdrawal symptoms does d'bayang poppy cause?",
+        "Is Vedor currently intoxicated, chronically ill from use, or both?"
+      ]
+    },
+    {
+      "id": "bodily-states-009",
+      "claim": "Feather Witch's gangrene is represented through rotting-flesh smell and damage at the feet, making bodily decay central to the temple scene.",
+      "bookId": "rg",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1612.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1612.txt",
+      "pdfPage": 1612,
+      "paraphrase": "Feather Witch has gangrene affecting her feet, and the Errant notices the temple's reek of decaying flesh. She asks to be healed, but the useful canon detail here is the sensory sign of advanced tissue death.",
+      "bodilyStateType": "gangrene, tissue death, advanced infection/necrosis",
+      "placeOrEnvironment": "Temple setting involving Feather Witch and the Errant.",
+      "physicalSensorySymptoms": [
+        "Gangrene at the feet.",
+        "Strong smell of rotting flesh.",
+        "Implied immobility or severe bodily decline."
+      ],
+      "careOrSocialResponse": "Feather Witch seeks healing from a powerful figure; this finding does not treat that request as evidence for a systematic magical medical method.",
+      "observerOrSufferer": "Feather Witch as sufferer; the Errant as observer.",
+      "uncertainty": "Supernatural context surrounds the scene, so the finding is limited to physical symptoms and social plea for help.",
+      "safeFromBook": "rg",
+      "unresolvedQuestions": [
+        "What wound or illness originally causes the gangrene?",
+        "How long has the condition progressed before this scene?"
+      ]
+    },
+    {
+      "id": "bodily-states-010",
+      "claim": "Bedek and Myrla's injuries show blunt-force asphyxia, broken-hip immobility, pain, and gangrene as everyday urban violence becomes fatal bodily collapse.",
+      "bookId": "tth",
+      "sourcePath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1050.txt",
+      "pageTextPath": "C:/Users/morib/.codex/.chatgpt-projects/g-p-6ab6d03553988191a6cb00591cefa30f/work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1050.txt",
+      "pdfPage": 1050,
+      "paraphrase": "Bedek's throat is crushed under a boot until he cannot breathe and his face changes colour as awareness fades. Myrla crawls with a broken hip, spreading gangrene on her forehead, foul smell, and pain described through throbbing and dead weight.",
+      "bodilyStateType": "crush injury, asphyxia, broken hip, gangrene, traumatic decline",
+      "placeOrEnvironment": "Darujhistan street or domestic-urban violence context.",
+      "physicalSensorySymptoms": [
+        "Unable to breathe after throat crushing.",
+        "Bulging eyes and face changing colour.",
+        "Broken hip limiting movement to crawling.",
+        "Spreading gangrene with foul smell.",
+        "Throbbing pain and dead-weight bodily sensation."
+      ],
+      "careOrSocialResponse": "The scene emphasizes helplessness and vulnerability more than organized care; bodily damage isolates the victims and narrows action to survival attempts.",
+      "observerOrSufferer": "Bedek and Myrla as sufferers.",
+      "uncertainty": "The paraphrase combines two closely adjacent injury states on the same page; exact medical labels beyond crush injury and gangrene remain interpretive.",
+      "safeFromBook": "tth",
+      "unresolvedQuestions": [
+        "What prior events caused Myrla's gangrene and hip injury?",
+        "Is any practical care available after this scene?"
+      ]
+    }
+  ]
+}

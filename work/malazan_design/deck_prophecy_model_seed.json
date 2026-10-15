@@ -1,0 +1,306 @@
+{
+  "schemaId": "malazan_deck_prophecy_model_seed",
+  "status": "seed",
+  "version": "0.1.0",
+  "purpose": "Structured game-facing model for Deck, Tiles/Holds/Cedance, dreams, omens and spoiler-safe prophecy.",
+  "sourcePolicy": {
+    "canonAuthority": [
+      "work/malazan_design/deck_tiles_prophecy_dreams_bible.md",
+      "work/malazan_design/gods_ascendants_deck_canon_bible.md",
+      "work/malazan_design/spoiler_era_policy_bible.md",
+      "work/malazan_design/spoiler_schema_seed.json"
+    ],
+    "evidenceClaimIds": [
+      "claim_deck_of_dragons_active_cosmic_system",
+      "claim_master_of_deck_not_generic_reader",
+      "claim_tiles_holds_cedance_distinct_from_deck"
+    ],
+    "sourceStatus": "corpus-sampled",
+    "quotePolicy": "Paraphrase only; do not store long quoted book text."
+  },
+  "bookLore": {
+    "canonBoundaries": [
+      "The Deck of Dragons is not a simple fortune-telling prop.",
+      "Master of the Deck is not a normal mage or generic diviner role.",
+      "Tiles, Holds and Cedance are not a reskinned Deck.",
+      "Dreams and omens are partial and symbolic unless a specific scene proves otherwise.",
+      "Later explanations of early symbols remain spoiler-gated."
+    ],
+    "unsafeClaims": [
+      "Every dream is prophetic.",
+      "Deck readings are exact objective lists.",
+      "Tiles and Holds can use the same rules and art as the Deck without context.",
+      "A card can reveal a future death or alias in early UI.",
+      "Any party member can safely interpret a Deck reading."
+    ]
+  },
+  "gameAdaptation": {
+    "divinationChannels": [
+      {
+        "channelId": "deck",
+        "displayName": "Deck",
+        "canonStatus": "corpus-sampled",
+        "safeVisibleFromBook": "gotm",
+        "allowedOutputs": [
+          "symbolic_card",
+          "house_pressure",
+          "role_shadow",
+          "omen",
+          "forbidden_spoiler_hidden"
+        ],
+        "forbiddenOutputs": [
+          "exact_future_death",
+          "late_alias_name",
+          "unlocked_final_role"
+        ],
+        "auditNotes": [
+          "Needs GotM Tattersail/Oponn and later Paran scene tables."
+        ]
+      },
+      {
+        "channelId": "master_of_deck",
+        "displayName": "Master of the Deck",
+        "canonStatus": "corpus-sampled",
+        "safeVisibleFromBook": "moi",
+        "allowedOutputs": [
+          "role_pressure",
+          "sanction_pressure",
+          "house_disruption",
+          "divine_attention"
+        ],
+        "forbiddenOutputs": [
+          "generic_hint_button",
+          "early_gotm_party_power"
+        ],
+        "auditNotes": [
+          "Paran-specific and not for generic readers."
+        ]
+      },
+      {
+        "channelId": "tiles_holds_cedance",
+        "displayName": "Tiles/Holds/Cedance",
+        "canonStatus": "corpus-sampled",
+        "safeVisibleFromBook": "mt",
+        "allowedOutputs": [
+          "hold_relation",
+          "tile_position",
+          "errant_pressure",
+          "archaic_fate_shift"
+        ],
+        "forbiddenOutputs": [
+          "deck_house_substitute",
+          "gotm_mission_ui_without_commentary_gate"
+        ],
+        "auditNotes": [
+          "Requires Letherii and Errant deep audit."
+        ]
+      },
+      {
+        "channelId": "dream_or_vision",
+        "displayName": "Dream/Vision",
+        "canonStatus": "doc-crosschecked",
+        "safeVisibleFromBook": "gotm",
+        "allowedOutputs": [
+          "symbol",
+          "atmosphere",
+          "partial_warning",
+          "unreliable_interpretation"
+        ],
+        "forbiddenOutputs": [
+          "literal_future_confirmation",
+          "spoiler_identity_reveal"
+        ],
+        "auditNotes": [
+          "Needs Kruppe and other dream-scene audit."
+        ]
+      }
+    ],
+    "displayLevels": [
+      {
+        "levelId": "symbol",
+        "meaning": "Safe image or card without explicit explanation.",
+        "defaultSurface": "mission_ui"
+      },
+      {
+        "levelId": "omen",
+        "meaning": "Vague pressure statement allowed in mission text.",
+        "defaultSurface": "mission_ui"
+      },
+      {
+        "levelId": "interpretation",
+        "meaning": "What a character in the mission era can plausibly infer.",
+        "defaultSurface": "dialogue_or_codex"
+      },
+      {
+        "levelId": "commentary",
+        "meaning": "Unlocked later-reader codex explanation.",
+        "defaultSurface": "codex"
+      },
+      {
+        "levelId": "fullSpoiler",
+        "meaning": "Only for full read-through or developer tools.",
+        "defaultSurface": "dev_or_full_lore"
+      }
+    ],
+    "interpreterTypes": [
+      {
+        "interpreterId": "ordinary_witness",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen"
+        ],
+        "riskTags": [
+          "misread",
+          "rumor",
+          "fear"
+        ]
+      },
+      {
+        "interpreterId": "local_seer",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen",
+          "interpretation"
+        ],
+        "riskTags": [
+          "bias",
+          "local_superstition",
+          "partial_truth"
+        ]
+      },
+      {
+        "interpreterId": "deck_reader",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen",
+          "interpretation"
+        ],
+        "riskTags": [
+          "divine_attention",
+          "misread_role",
+          "house_pressure"
+        ]
+      },
+      {
+        "interpreterId": "master_of_deck",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen",
+          "interpretation",
+          "commentary"
+        ],
+        "riskTags": [
+          "convergence",
+          "divine_attention",
+          "system_disruption"
+        ]
+      },
+      {
+        "interpreterId": "tile_reader",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen",
+          "interpretation"
+        ],
+        "riskTags": [
+          "errant_pressure",
+          "hold_bias",
+          "archaic_logic"
+        ]
+      },
+      {
+        "interpreterId": "dreamer",
+        "allowedDisplayLevels": [
+          "symbol",
+          "omen"
+        ],
+        "riskTags": [
+          "unreliable_memory",
+          "manipulated_contact",
+          "symbolic_not_literal"
+        ]
+      }
+    ],
+    "dreamReliabilityTypes": [
+      "ordinary",
+      "memory",
+      "symbolic",
+      "contact",
+      "prophetic",
+      "manipulated",
+      "spoiler_locked"
+    ],
+    "prototypeOmenSeeds": [
+      {
+        "omenId": "coin_edge_turns",
+        "channelId": "deck",
+        "safeVisibleFromBook": "gotm",
+        "displayLevel": "symbol",
+        "surfaceText": "A coin turns on edge.",
+        "gameMeaning": "Luck pressure; one future reroll may invert.",
+        "hiddenFields": [
+          {
+            "field": "fullOponnInterpretation",
+            "visibleFromBook": "gotm",
+            "fallback": "Luck turns both ways."
+          }
+        ]
+      },
+      {
+        "omenId": "closed_card_shadow",
+        "channelId": "deck",
+        "safeVisibleFromBook": "gotm",
+        "displayLevel": "omen",
+        "surfaceText": "A card lies face-down in shadow.",
+        "gameMeaning": "Unknown hidden power; do not name future role.",
+        "hiddenFields": [
+          {
+            "field": "exactHouseOrRole",
+            "visibleFromBook": "later-audit-required",
+            "fallback": "A hidden power is near."
+          }
+        ]
+      },
+      {
+        "omenId": "dream_room_too_large",
+        "channelId": "dream_or_vision",
+        "safeVisibleFromBook": "gotm",
+        "displayLevel": "symbol",
+        "surfaceText": "The room in the dream has too many doors.",
+        "gameMeaning": "Multiple factions or exits; no explicit spoiler.",
+        "hiddenFields": [
+          {
+            "field": "laterDreamNetworkMeaning",
+            "visibleFromBook": "later-audit-required",
+            "fallback": "The dream knows more than it explains."
+          }
+        ]
+      }
+    ],
+    "forbiddenPlayerFacingPatterns": [
+      {
+        "patternId": "future_death_confirmation",
+        "description": "Do not reveal a future death or post-death state through omen text."
+      },
+      {
+        "patternId": "future_alias_confirmation",
+        "description": "Do not reveal later aliases such as later identities before the book gate."
+      },
+      {
+        "patternId": "future_deck_role_confirmation",
+        "description": "Do not reveal a role before it is book-safe."
+      },
+      {
+        "patternId": "tiles_in_gotm_ui",
+        "description": "Do not use Tiles/Holds/Cedance in GotM mission UI unless it is locked commentary."
+      }
+    ]
+  },
+  "nextProductionSteps": [
+    "Create GotM-safe omen registry entries only after scene audits.",
+    "Connect codex schema to displayLevel filtering.",
+    "Add mission text validation for forbidden prophecy patterns.",
+    "Create full Deck role registry with book gates.",
+    "Create Tiles/Holds/Cedance Letherii audit table."
+  ]
+}

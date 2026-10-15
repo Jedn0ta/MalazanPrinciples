@@ -1,0 +1,96 @@
+{
+  "status": "search-candidates-not-canon",
+  "queries": [
+    "denaeth",
+    "rusen"
+  ],
+  "normalization": "NFKC, apostrophes, soft hyphens, whitespace, case; includes cross-page matches",
+  "limitations": "Literal aliases only. Unnamed references, other spellings and OCR errors may be missed. Contexts are normalized excerpts, at most three per hit page; read source pages before accepting a claim.",
+  "books": [
+    {
+      "bookId": "gotm",
+      "pagesScanned": 687,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/gotm_pages.jsonl"
+    },
+    {
+      "bookId": "dhg",
+      "pagesScanned": 881,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/dhg_pages.jsonl"
+    },
+    {
+      "bookId": "moi",
+      "pagesScanned": 1164,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/moi_pages.jsonl"
+    },
+    {
+      "bookId": "hoc",
+      "pagesScanned": 989,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/hoc_pages.jsonl"
+    },
+    {
+      "bookId": "mt",
+      "pagesScanned": 1280,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/mt_pages.jsonl"
+    },
+    {
+      "bookId": "bh",
+      "pagesScanned": 1535,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/bh_pages.jsonl"
+    },
+    {
+      "bookId": "rg",
+      "pagesScanned": 1732,
+      "matchedPages": 1,
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl"
+    },
+    {
+      "bookId": "tth",
+      "pagesScanned": 1502,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/tth_pages.jsonl"
+    },
+    {
+      "bookId": "dod",
+      "pagesScanned": 1597,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/dod_pages.jsonl"
+    },
+    {
+      "bookId": "tcg",
+      "pagesScanned": 1306,
+      "matchedPages": 0,
+      "sourcePath": "work/malazan_corpus/tcg_pages.jsonl"
+    }
+  ],
+  "hits": [
+    {
+      "page": 914,
+      "endPage": 914,
+      "matchedQueries": [
+        "denaeth",
+        "rusen"
+      ],
+      "occurrences": 2,
+      "contexts": [
+        "dal pool motionless under the hot sun, his blood had grown ... heated. and the smallest pool was filled with the promise of an ocean, a score of oceans - all their power could be held in a single drop of water. such was denaeth rusen, such was ruse, the warren where life was first born. and there, in that promise of life itself, will i find what i need. of empathy. of warmth. the power, when it came, was a true current. angry, yes, yet true. w",
+        " motionless under the hot sun, his blood had grown ... heated. and the smallest pool was filled with the promise of an ocean, a score of oceans - all their power could be held in a single drop of water. such was denaeth rusen, such was ruse, the warren where life was first born. and there, in that promise of life itself, will i find what i need. of empathy. of warmth. the power, when it came, was a true current. angry, yes, yet true. water h"
+      ],
+      "bookId": "rg",
+      "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0914.txt"
+      ],
+      "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0914.txt"
+    }
+  ],
+  "matchedPages": 1,
+  "shownPages": 1,
+  "omittedPages": 0,
+  "elapsedSeconds": 1.572
+}
