@@ -1806,3 +1806,7 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Deliverable: minimum source-bounded profile card for every accepted identity, with type, first direct anchor, safe-from gate, aliases, evidence, relations, canonical unknowns and adaptation separation.
 - Existing tier-1 through tier-4 dossiers and the named-character information catalog are inputs, not a claim that every identity already has a full reader-facing page.
 - Execution: continue in numbered batches, reconcile against the census, and mark rejected/mentioned-only records separately.
+## Character breadth expansion-B01 — closed (2026-10-15)
+- Added eight minimum source-bounded profile cards: Abrastal, Antsy, Aranict, Badalle, Banaschar, Bidithal, Bivatt and Blind.
+- Reconciled names, offices, roles and states against the census; no speculative merges promoted.
+- Next: Character breadth expansion-B02.
