@@ -1800,3 +1800,9 @@ Zdrojove soubory jsou pouze ke cteni. Pomocne chaty neprepisuji hlavni bibli ani
 - Added six additional source-bounded pages for Lorn, Hairlock, Kulp, Pannion Seer, Bauchelain and Korbal Broach.
 - Preserved office, construct-state, title, novella-gate and partnership boundaries in `ULT-12_encyclopedia_expansion_batch_10.md`.
 - Next: continue breadth expansion with B11.
+
+## Character breadth expansion — full census pass opened (2026-10-15)
+- Scope: 1,275 locally verified named-character identities in `named_character_census.json`; 1,590 discovery targets remain distinct from verified canon.
+- Deliverable: minimum source-bounded profile card for every accepted identity, with type, first direct anchor, safe-from gate, aliases, evidence, relations, canonical unknowns and adaptation separation.
+- Existing tier-1 through tier-4 dossiers and the named-character information catalog are inputs, not a claim that every identity already has a full reader-facing page.
+- Execution: continue in numbered batches, reconcile against the census, and mark rejected/mentioned-only records separately.
