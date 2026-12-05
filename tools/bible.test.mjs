@@ -44,11 +44,30 @@ test('generated browser data executes without HTML injection and preserves count
 test('source files are unchanged since briefing and existing cards validate',()=>{
  for(const b of briefs)assert.deepEqual(validateBrief(b),[]);assert.ok(impact(root,briefs).every(x=>x.status!=='requires-review'));
 });
+test('reviewed B73 corrections override stale longer summaries',()=>{
+ const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
+ const {cards}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
+ const card=id=>cards.find(c=>c.id===id);
+ for(const id of ['character-t-iam','character-t-morol','character-tak','character-talo-krafar','character-tanal-yathvanar'])assert.equal(card(id).bodySource,'work/malazan_design/character_tier3_profile_batch_73.md');
+ assert.match(card('character-talo-krafar').body,/narration explicitly states his death/);
+ assert.doesNotMatch(card('character-t-morol').body,/within the Teblor-related group/);
+ assert.match(card('character-tak').body,/explicitly untested/);
+ assert.match(card('character-tanal-yathvanar').body,/Janath kills Tanal/);
+ assert.match(card('character-t-iam').body,/forming manifestation tears apart/);
+});
 test('browser loader decompresses offline data and loads the application',async()=>{
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
  assert.equal(context.window.BIBLE_DATA.cards.length,1298);assert.equal(nodes[0].src,'app.js');
+});
+test('B74 preserves identity conflict and distinguishes physical ageing from age',()=>{
+ const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
+ const {cards}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));const card=id=>cards.find(c=>c.id===id);
+ assert.match(card('character-the-mhybe').body,/young, unmarried woman less than a season earlier/);
+ assert.match(card('character-the-seer').body,/earlier death claim based on GotM 366 is invalid/);
+ assert.ok(card('character-the-seer').issues.some(i=>i.status==='open'));assert.ok(card('character-pannion-seer').issues.some(i=>i.status==='open'));
+ assert.doesNotMatch(card('character-temper').body,/Temper remains alive and active in late TCG conversations/);
 });
 test('browser interaction opens gated view, searches and routes a card',()=>{
  class Element {constructor(){this.children=[];this.hidden=false;this.value='';this.textContent='';}append(...n){this.children.push(...n);}replaceChildren(...n){this.children=n;}}

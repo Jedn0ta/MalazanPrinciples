@@ -1,5 +1,19 @@
 # Malaz Prehled Ukolu
 
+## Kritický nález z B74 — 5. prosince 2026
+
+[Kontrola B74](character_tier3_profile_batch_74.md) opravila nepodložené údaje o Temperovi, rozlišila skutečný věk a proměněné tělo Mhybe a odstranila chybný doklad smrti Pannionského věštce z jiné knihy a jiného kontextu. Záznamy The Seer a Pannion Seer vyžadují sloučení či jiné doložené vypořádání v autoritativním census; **ULT-03 se pro tento konkrétní problém znovu otevírá**. [Kritická fronta](production/semantic-review-queue.json) popisuje důkaz a další postup.
+
+Údaj 1 275 nyní znamená počet řádků stávajícího katalogu; nelze jej bez vyřešení tohoto nálezu vydávat za nový ověřený počet odlišných identit. B74 zůstává otevřená pro širší životopisy. Katalog výrazně označuje oba dotčené záznamy.
+
+
+## B73: přímá obsahová revize — 5. prosince 2026
+
+[Opravená dávka 73](character_tier3_profile_batch_73.md) nyní rozlišuje celé dočtené scény a pozdější knižní stavy. Opraveny jsou Talo Krafar (doložený konec scény), T’morol (odstraněná nepodložená klasifikace), Tak (svědectví o minulosti a neotestovaný výkon), T’iam (pozdější manifestace) a Tanal Yathvanar (pozdější děj a jednání). Katalog používá výslovnou prioritu revidovaného zdroje, nikoli délku starého shrnutí.
+
+Kontrola souborů eviduje 82 tier-3 dávek: 72 označených closed, 9 open a jednu nyní přímo opravenou; dohromady 409 nadpisů profilů. **Tyto počty nejsou počtem nezávisle znovu ověřených postav.** Starý údaj 360/414 je historický checkpoint, který byl v rozporu s označením samotné B73 jako closed. Nová měření jsou v [registru průběhu](production/tier3-progress.json); další otevřená dávka je [B74](character_tier3_profile_batch_74.md). Žádné procento dokončenosti se automaticky nezvyšuje.
+
+
 ## Integrace šesti zlepšení — 5. prosince 2026
 
 Implementována jednotná katalogová karta, vyplněné podklady před tvorbou, profily médií, doložený přehled stavu, rozlišení neznámých a praktické kontroly. [Návod a mapa implementace](production/README.md) obsahuje příkazy a hranice; [scénový audit](production/DARUJHISTAN_SCENE_REVIEW.md) přímo ověřuje omezený soubor scén. Přesná mapa má otevřený produkční požadavek; není skrytě vydávána za hotovou rekonstrukci.
