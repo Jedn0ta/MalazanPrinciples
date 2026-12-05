@@ -13,5 +13,7 @@ Založeno 5. prosince 2026. Žádná položka tohoto deníku není důkazem pro 
 | GAME-007 | OTEVŘENO | Zvolit dějové období a scénový limit hry. | Mapa TtH nemá automaticky platnost pro dobu GotM. |
 | GAME-008 | NÁVRH | Pro noční test modelu použít zelenomodré plynové světlo, teplé akcenty z interiérů a ohňů. | Rozšíření dřívějšího směru pro pohlednice na herní model; toto rozšíření ještě není uživatelsky schválené ani univerzální knižní pravidlo. |
 | GAME-009 | OTEVŘENO | Engine, měřítko v metrech, rozpočet detailů a finální kamera. | Nejsou zvolené; neblokují přípravu mapových podkladů. |
+| GAME-010 | SCHVÁLENO PRO HRU | Vlastní vysoké budovy v přibližném výtvarném směru Neverwinter Nights 2. Arkádový pohyb využívá střechy, římsy, stěny, žebříky a ručkování po lanech. | Přímé zadání uživatele 5. 12. 2026. Volba enginu a přesné městské měřítko jsou nadále otevřené. |
+| GAME-011 | NÁVRH | První sada má sedm budov se čtyřmi až šesti podlažími, devět GLB a propojovací trasy v ukázkovém bloku. | Implementační rozsah revize 1.0. Rozmístění budov v ukázce vychází z návaznosti střešních tras. |
 
 Historické profily: [VISUAL_PROFILES.md](../work/malazan_design/VISUAL_PROFILES.md). Slouží jako záznam uživatelských preferencí, nikoli jako zdroj knižních faktů. Další rozhodnutí přidávat sem; původní záznam nepřepisovat tak, aby zmizel důvod změny.

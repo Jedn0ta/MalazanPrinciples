@@ -2,7 +2,7 @@
 
 **HRA / ADAPTACE · pracovní zadání 0.1**
 
-Stav: připravené zadání a první mapové orientační body. Model zatím nevznikl. Podklad: [MAP-TTH-DARU-01](MAPS.md). Dějové období, finální měřítko, engine a výškový model zůstávají otevřené.
+Stav: připravené zadání a první mapové orientační body. [První sada modulárních budov](assets/rooftops/README.md) je připravená jako ukázkový blok. Podklad: [MAP-TTH-DARU-01](MAPS.md). Dějové období, finální měřítko, engine a výškový model zůstávají otevřené.
 
 ## Pořadí stavby
 
