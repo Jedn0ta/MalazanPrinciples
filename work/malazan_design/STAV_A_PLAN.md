@@ -1,5 +1,11 @@
 # Stav a plan bible Malazu
 
+## Provedené zlepšení použitelnosti
+
+Viz [aktuální přehled](CURRENT_STATUS.md) a [integrované nástroje](production/README.md). Nové počty katalogových karet popisují dostupnost informací, nikoli novou úplnost knižního výzkumu.
+
+> Kontrola dokumentace 5. prosince 2026: pro poslední shodně hlášené počty a rozlišení historických uzavírek použijte [aktuální přehled](CURRENT_STATUS.md). Historické počty, procenta a výsledky níže nejsou novým měřením. Tento průchod upravuje použitelnost dokumentace, nikoli kanonické záznamy.
+
 Aktualizace: 9. rijna 2026. Knizni bible vsech deseti dodanych knih ma uplnou technickou kostru a fanouskovsky pouzitelnou ohranicenou obsahovou vrstvu. Rozsireny cil [Ultimate Malazan Bible](ULTIMATE_BIBLE_ROADMAP.md) znovu otevrel kontextovou adjudikaci, entitni typovani a aliasovou konsolidaci. Prvnich petactyricet davek proverilo 1 320 rizikovych labelu a opravilo pracovni pocet z 1 450 na 1 285 prijatych identit; tento pocet se muze pri dalsim cisteni dale menit. Samostatna vrstva puvodnich anglickych literarnich popisu zustava otevrena a herni navrh oddeleny.
 
 Aktualni rozdeleni prace, vlastnici a stavy konkretnich davek: [Prehled ukolu](TASKS.md). Tento soubor drzi rozsah a celkovy plan; operativni stav se vede v prehledu ukolu.

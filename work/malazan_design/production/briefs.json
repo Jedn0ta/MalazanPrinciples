@@ -1,0 +1,244 @@
+[
+  {
+    "version": 1,
+    "readerBook": "gotm",
+    "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
+    "assets": [],
+    "revisionNotes": [
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+    ],
+    "id": "street-repairs",
+    "title": "Whiskeyjack: oprava ulice před Barukovým domem",
+    "entity": "character-whiskeyjack",
+    "scene": "GotM p0356, po odchodu Sorry; denní slunce",
+    "profile": "postcard-photoreal",
+    "status": "ready",
+    "facts": [
+      {
+        "id": "street-face",
+        "text": "Vrásčitá, vyčerpaná tvář a tmavě šedé oči jsou doložené v úvodní scéně.",
+        "book": "gotm",
+        "source": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "locator": "p0053; Tattersail po bitvě",
+        "evidenceType": "observed-description",
+        "perspective": "Tattersail",
+        "verification": "direct-scene-review"
+      },
+      {
+        "id": "street-whiskeyjack",
+        "text": "Whiskeyjack si v jasném slunci otírá čelo zjizveným předloktím; mapa na voze je zatížena kameny.",
+        "book": "gotm",
+        "source": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "locator": "p0355; před Barukovým domem",
+        "evidenceType": "observed-scene",
+        "perspective": "vyprávění u Whiskeyjacka",
+        "verification": "direct-scene-review"
+      },
+      {
+        "id": "street-crew",
+        "text": "Po odchodu Sorry: Whiskeyjack u vozu, Trotts s krumpáčem, Hedge a Fiddler za kolečkem, Mallet odklání chodce.",
+        "book": "gotm",
+        "source": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "locator": "p0355–p0356",
+        "evidenceType": "observed-scene",
+        "perspective": "Whiskeyjack",
+        "verification": "direct-scene-review"
+      }
+    ],
+    "unknowns": [
+      {
+        "text": "Přesný střih dělnického oblečení, výška a barva vlasů.",
+        "status": "not-found-in-reviewed-scenes",
+        "scope": "GotM p0053, p0243–245, p0354–357",
+        "blocking": false
+      }
+    ],
+    "choices": [
+      {
+        "text": "Fotorealistické zpracování jako výchozí podklad pro obraz; není schválenou hotovou ilustrací.",
+        "status": "production-proposal"
+      },
+      {
+        "text": "Pracovní oděv bez slavnostních insignií; konkrétní střih je výtvarný návrh.",
+        "status": "production-proposal"
+      }
+    ],
+    "requiredElements": [
+      "Whiskeyjack",
+      "Trotts",
+      "Hedge",
+      "Fiddler",
+      "Mallet",
+      "vůz s mapou zatíženou kameny",
+      "kolečko",
+      "krumpáč a rozbitá dlažba",
+      "denní světlo a prach"
+    ],
+    "forbidden": [
+      "Sorry přítomná po svém odchodu",
+      "noční plynové osvětlení jako hlavní světlo této denní scény",
+      "pozdější zranění přenesené bez opory",
+      "hotový oděv označený za explicitní knižní popis"
+    ],
+    "dependencies": [
+      {
+        "path": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "claimId": "street-crew",
+        "sha256": "661e4cf1cce1a944f2f52a14859ed57a07827f8b5f09d7a79d2bd09e4daa887b"
+      },
+      {
+        "path": "work/malazan_design/VISUAL_PROFILES.md",
+        "sha256": "09b70780d33a1e2577373a763f4bdad5b8eeb20529b7867cff9c03d72420462c"
+      },
+      {
+        "path": "work/malazan_design/PRODUCTION_BRIEF.md",
+        "sha256": "28aca0ecec6bde99d3526f74f116b3e5f9c72cfadc6d3474c9bc60ffbed8374b"
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "readerBook": "gotm",
+    "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
+    "assets": [],
+    "revisionNotes": [
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+    ],
+    "id": "darujhistan-postcard",
+    "title": "Darujhistan: noční pohlednice",
+    "entity": "place-darujhistan",
+    "scene": "Obecný noční pohled v období GotM; nejde o rekonstrukci konkrétní denní scény",
+    "profile": "postcard-photoreal",
+    "status": "ready",
+    "facts": [
+      {
+        "id": "gas-image",
+        "text": "Modré a zelené plynové plameny a hradby jsou součástí Tattersailina obrazu Darujhistanu.",
+        "book": "gotm",
+        "source": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "locator": "p0108; výklad Balíčku draků",
+        "evidenceType": "divinatory-image",
+        "perspective": "Tattersail",
+        "verification": "direct-scene-review"
+      }
+    ],
+    "unknowns": [
+      {
+        "text": "Přesná panoramatická geometrie a typ všech pouličních svítidel.",
+        "status": "not-reviewed",
+        "scope": "Knižní mapa nebyla v tomto průchodu obrazově ověřena.",
+        "blocking": false
+      }
+    ],
+    "choices": [
+      {
+        "text": "Dominantní zelenomodré světlo; teplé akcenty z ohňů, domů a pecí.",
+        "status": "user-approved-direction"
+      },
+      {
+        "text": "Fotorealistické ostré provedení.",
+        "status": "user-approved-direction"
+      },
+      {
+        "text": "Žádné pojmenované postavy nejsou povinné v této obecné variantě; požadavek na Rakea či K'rula vyžaduje novou scénovou kartu.",
+        "status": "scope-definition"
+      }
+    ],
+    "requiredElements": [
+      "čitelné městské prostředí",
+      "dominantní zelenomodré světlo",
+      "oddělené teplé zdroje",
+      "uvedení navržené geometrie"
+    ],
+    "forbidden": [
+      "tvrzení o přesné mapové rekonstrukci",
+      "odvození všech vlastností svítidel z věšteckého obrazu"
+    ],
+    "dependencies": [
+      {
+        "path": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "claimId": "gas-image",
+        "sha256": "661e4cf1cce1a944f2f52a14859ed57a07827f8b5f09d7a79d2bd09e4daa887b"
+      },
+      {
+        "path": "work/malazan_design/VISUAL_PROFILES.md",
+        "sha256": "09b70780d33a1e2577373a763f4bdad5b8eeb20529b7867cff9c03d72420462c"
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "readerBook": "gotm",
+    "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
+    "assets": [],
+    "revisionNotes": [
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+    ],
+    "id": "darujhistan-block",
+    "title": "Darujhistan: podklad pro městský blok podle mapy",
+    "entity": "place-darujhistan",
+    "scene": "Mapově věrný blok v období GotM; před modelováním ověřit konkrétní mapový výřez",
+    "profile": "darujhistan-detailed-3d",
+    "status": "blocked",
+    "facts": [
+      {
+        "id": "street-work",
+        "text": "Konkrétní ulice před Barukovým domem má dlažbu, provoz a práce s vozem; popis neurčuje rozměry celého bloku.",
+        "book": "gotm",
+        "source": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "locator": "p0244 a p0355–p0356",
+        "evidenceType": "observed-scene",
+        "perspective": "Baruk a Whiskeyjack",
+        "verification": "direct-scene-review"
+      }
+    ],
+    "unknowns": [
+      {
+        "text": "Ověřený mapový výřez, orientace a vazby ulic, parcelace a měřítko.",
+        "status": "not-reviewed",
+        "scope": "V tomto průchodu nebyla zkontrolována obrazová knižní mapa.",
+        "blocking": true
+      },
+      {
+        "text": "Výšky a počty podlaží konkrétních domů.",
+        "status": "not-found-in-reviewed-scenes",
+        "scope": "GotM p0243–245, p0355–356",
+        "blocking": false
+      }
+    ],
+    "choices": [
+      {
+        "text": "Detailní obdélníkové domy různých velikostí a s různým počtem podlaží.",
+        "status": "user-approved-direction"
+      },
+      {
+        "text": "Lze použít jako obecnou stavebnici adaptace, ale mapově věrnou rekonstrukci uvolnit až po doložení vztahů.",
+        "status": "production-proposal"
+      }
+    ],
+    "requiredElements": [
+      "mapový doklad pro každý přebíraný prostorový vztah",
+      "oddělená navržená geometrie",
+      "uvedený původ rozměrů a počtů podlaží"
+    ],
+    "forbidden": [
+      "syntetické souřadnice vydávané za knižní údaj",
+      "záměna obrázku mapy na voze za skutečný mapový podklad"
+    ],
+    "dependencies": [
+      {
+        "path": "work/malazan_design/production/DARUJHISTAN_SCENE_REVIEW.md",
+        "claimId": "street-work",
+        "sha256": "661e4cf1cce1a944f2f52a14859ed57a07827f8b5f09d7a79d2bd09e4daa887b"
+      },
+      {
+        "path": "work/malazan_design/VISUAL_PROFILES.md",
+        "sha256": "09b70780d33a1e2577373a763f4bdad5b8eeb20529b7867cff9c03d72420462c"
+      },
+      {
+        "path": "work/malazan_design/geography_settlements_routes_canon_closure.md",
+        "sha256": "a9d1c917505a99c187538f53b0c634ed5d8a1603a8bbd291452ce62efbcf0ce7"
+      }
+    ]
+  }
+]

@@ -1,5 +1,13 @@
 # Malaz Prehled Ukolu
 
+## Integrace šesti zlepšení — 5. prosince 2026
+
+Implementována jednotná katalogová karta, vyplněné podklady před tvorbou, profily médií, doložený přehled stavu, rozlišení neznámých a praktické kontroly. [Návod a mapa implementace](production/README.md) obsahuje příkazy a hranice; [scénový audit](production/DARUJHISTAN_SCENE_REVIEW.md) přímo ověřuje omezený soubor scén. Přesná mapa má otevřený produkční požadavek; není skrytě vydávána za hotovou rekonstrukci.
+
+## Dokumentační zlepšení — 5. prosince 2026
+
+Dokončena revize vstupní navigace, rozsahu historického předání a pravidel použití bible. Přidán [aktuální přehled](CURRENT_STATUS.md), [podklad pro tvorbu](PRODUCTION_BRIEF.md) a [vizuální profily](VISUAL_PROFILES.md); kořenový README a Principles nyní zpřístupňují tuto vrstvu. Toto je dokumentační úprava, nikoli uzavření další dávky ULT-05 nebo nové ověření knižních tvrzení. Následující auditní backlog zůstává otevřený.
+
 Aktualizace: 10. rijna 2026, Europe/Prague. Knizni bible z deseti dodanych knih ma uzavrenou technickou kostru, ale po fan-level kontrole znovu probihaji obsahove audity hloubky. Herni produkce zustava oddelena a odlozena.
 
 ## Ultimate Bible expansion

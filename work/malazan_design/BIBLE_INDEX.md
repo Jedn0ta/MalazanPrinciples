@@ -1,6 +1,16 @@
 # Malazan RPG Bible Index
 
+## Unified working catalog
+
+The [entity catalog](../../catalog/INDEX.md) provides one stable internal card per information-catalog character and location-inventory entry. [Production integration](production/README.md) documents concrete briefs, scoped scene review, dependency fingerprints and executable checks. The browser catalog is an all-book editorial surface, not a spoiler-safe reader edition.
+
 Working index for the canon and game-design bible set.
+
+## Start here
+
+[Current documented status](CURRENT_STATUS.md) distinguishes historical closure from the open expansion backlog. For derived art, models and scenes, use the [production brief](PRODUCTION_BRIEF.md) and select a [visual profile](VISUAL_PROFILES.md). The [Principles](../../MALAZAN_PRINCIPLES.md) govern interpretation and traceability.
+
+This is an internal, spoiler-bearing index. The Markdown book-gate labels do not hide later revelations. Local corpus/tool paths below describe the original workspace and may not resolve in this repository; historical validation results have not been rerun by this documentation update.
 
 ## Active Scope
 

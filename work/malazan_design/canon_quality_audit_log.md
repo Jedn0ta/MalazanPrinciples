@@ -1,5 +1,9 @@
 # Canon Quality Audit Log
 
+## 2026-12-05 — production integration and bounded Darujhistan review
+
+Added an internal unified catalog, scene briefs and dependency checks. Directly reviewed GotM cache pages 53, 108, 243–245 and 354–357; paraphrased findings and limitations are in [the scoped review](production/DARUJHISTAN_SCENE_REVIEW.md). No source text was uploaded. Catalog import is not semantic re-audit; inherited quality/completion labels remain attributed to their original sources. Historical validators were not rerun. New checks are documented in [production README](production/README.md).
+
 Working log for adversarial canon/style review.
 
 Rule:
