@@ -1,5 +1,9 @@
 # Historické předání knižní bible Malazanu
 
+## Současný pracovní vstup
+
+Pro nové úkoly použijte [katalog](../../catalog/INDEX.md), [produkční karty](production/briefs.json) a [návod k ověření a promítání oprav](production/README.md). Následující historická uzavírka nenahrazuje tento pracovní postup ani aktuální backlog.
+
 > Oprava rozsahu, 5. prosince 2026: tento dokument zaznamenává uzavírku z 9. října 2026. **Není aktuálním stavem celé bible.** Novější index a úkoly vedou otevřené ULT-05: 360/414 profilů, dávka B73. Pro pokračování použijte [aktuální přehled](CURRENT_STATUS.md), [úkoly](TASKS.md) a [roadmapu](ULTIMATE_BIBLE_ROADMAP.md). Nulová fronta a výsledky validace níže patří pouze k historickému rozsahu; nejde o novou kontrolu.
 
 ## Stav

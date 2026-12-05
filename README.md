@@ -1,5 +1,9 @@
 # Malazan Principles
 
+## Nově integrovaná pracovní vrstva
+
+[Jednotný katalog postav a míst](catalog/INDEX.md) propojuje všechny položky stávajícího informačního katalogu s podklady. Pro offline prohlížeč stáhněte repozitář a otevřete `catalog/index.html`. Obsahuje spoilery všech knih. [Návod, testy a kontrola dopadu oprav](work/malazan_design/production/README.md) vysvětluje aktualizaci a hranice pokrytí.
+
 Zdrojově ukotvená bible Malazu a pravidla pro její použití při psaní, tvorbě obrazů, modelů a hry.
 
 ## Kde začít

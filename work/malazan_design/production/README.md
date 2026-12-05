@@ -1,0 +1,42 @@
+# Použitelná bible: katalog, produkce a opravy
+
+Tato vrstva implementuje šest dohodnutých zlepšení. Stávající autority zůstávají zdrojem pravdy; generované karty nejsou novým nezávislým kanonickým registrem.
+
+| Zlepšení | Implementace | Jak ověřit |
+| --- | --- | --- |
+| Jedna výsledná karta | [Katalog](../../../catalog/INDEX.md), stabilní ID a jeden pohled pro každou postavu v informačním katalogu a každou položku inventáře míst | Generátor odmítne kolize ID; souhrnný manifest uvádí počet karet i počet skutečně převzatých souvislých profilů. |
+| Podklad před generováním | [Tři konkrétní karty](briefs.json) a [scénový audit](DARUJHISTAN_SCENE_REVIEW.md) | Povinné prvky, čas, důkazy a produkční volby jsou oddělené; chybějící podstatný údaj brání stavu ready. |
+| Oddělené styly | [Vizuální profily](../VISUAL_PROFILES.md) | Karta musí zvolit existující profil; starý pixelart se neaplikuje globálně. |
+| Skutečný stav | [Aktuální přehled](../CURRENT_STATUS.md) a [generovaný manifest](catalog-manifest.json) | Odlišuje počet karet od hlubokého auditu a dokončené produkce. |
+| Typy neznámých | Každá položka unknowns má status, rozsah a blocking | Testy odmítnou nespecifikovanou mezeru nebo její skryté označení jako ready. |
+| Praktické ověřování | Tři produkční případy a automatické testy | Kontrola zdrojové změny, falešné připravenosti, pozdější knihy a duplicitních identit. |
+
+## Otevření a aktualizace
+
+Stáhněte repozitář a otevřete `catalog/index.html` v prohlížeči. Funguje bez serveru a bez externích knihoven; GitHub stránka souboru zobrazuje zdrojový HTML text. Markdown [index](../../../catalog/INDEX.md) je použitelný přímo na GitHubu. Katalog je **interní a obsahuje spoilery**; žádný filtr knih není předstírán. Brána před zobrazením je upozornění pro editora, nikoli bezpečnostní ochrana dat.
+
+Příkazy z kořene repozitáře, Node.js 20 nebo novější:
+
+```sh
+node tools/build-bible.mjs
+node --test tools/bible.test.mjs
+node tools/check-bible.mjs
+```
+
+Generování obnoví katalog a kontrolu závislostí. Hodnoty z importovaných profilů se tím znovu neověřují v knihách. Starší dossier bez přesně odpovídajícího nadpisu zůstává dostupný přes svůj katalogový odkaz; generátor nevymýšlí obsah chybějících polí ani neslučuje aliasy podle podobnosti jména. ID se odvozují z názvů; při jejich přejmenování je třeba explicitně migrovat odkazy a entity v produkčních kartách.
+
+## Oprava tvrzení nebo zdroje
+
+Upravte autoritativní dokument a spusťte generátor. Každá produkční karta uchovává otisk zdrojů. Neshoda označí kartu a všechny její evidované assety v `impact-report.json` jako requires-review. Dokud opravu neprohlédnete, **neobnovujte otisky** jen proto, aby kontrola prošla.
+
+Pro předběžnou analýzu dopadu konkrétního claimId nebo cesty:
+
+```sh
+node tools/build-bible.mjs street-crew
+```
+
+Výsledky zůstanou v reportu i katalogu. Po provedení obsahové revize zvyšte verzi dotčené karty, popište změnu v revisionNotes a teprve poté aktualizujte sha256 příslušného zdroje. Spusťte generátor bez argumentů. Kontrola odhalí i odstraněný zdroj. Samotné obrázky/modely tato vrstva neopravuje; vytvořené assety je nutné zaregistrovat v poli assets. Aktuálně jsou tato pole prázdná, protože v tomto průchodu nevznikly nové obrazy ani modely.
+
+## Hranice dokončení
+
+Dokončena je integrace pravidel, katalogu, konkrétních karet a kontrol. Nevydáváme ji za dokončení ULT-05, plný audit všech knih, vytvoření modelu města ani vyřešenou přesnou mapovou geometrii. Mapová rekonstrukce má v kartě vlastní blokující požadavek; dostupný obecný blok je adaptace.

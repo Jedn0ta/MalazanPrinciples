@@ -1,5 +1,11 @@
 # Aktuální přehled bible
 
+## Integrované zlepšení použitelnosti — 5. prosince 2026
+
+Generátor z GitHub verze informačního katalogu načetl **1 275 postav a 23 položek inventáře míst**. U **641 postav** převzal dostupný souvislý oddíl; tento počet neznačí 641 nových nebo úplných auditů. Zbylé karty zpřístupňují dosavadní metadata a odkazy, bez dopisování neověřených detailů. [Manifest](production/catalog-manifest.json) obsahuje otisky podkladů.
+
+Doplněny jsou tři konkrétní [produkční karty](production/briefs.json), úzce vymezená [kontrola scén Darujhistanu](production/DARUJHISTAN_SCENE_REVIEW.md) a automatická kontrola dopadu změn. Dvě karty jsou připravené v deklarovaném rozsahu; přesná mapová rekonstrukce má blokující požadavek na ověření mapy. Nevznikl nový obrázek ani 3D model. ULT-05 ani další knižní backlog tím není uzavřen.
+
 Kontrola dokumentace: **5. prosince 2026**. Výchozí revize: `4a7182a6591bbc16f3141f8f6edf3d3a0b718c84`. Níže je porovnání stávajících záznamů, nikoli nový audit deseti knih ani nově spuštěná regrese.
 
 | Oblast | Poslední shodně hlášený stav | Doklad a omezení |

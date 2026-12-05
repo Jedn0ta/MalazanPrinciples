@@ -1,5 +1,9 @@
 # Malazan RPG Bible Index
 
+## Unified working catalog
+
+The [entity catalog](../../catalog/INDEX.md) provides one stable internal card per information-catalog character and location-inventory entry. [Production integration](production/README.md) documents concrete briefs, scoped scene review, dependency fingerprints and executable checks. The browser catalog is an all-book editorial surface, not a spoiler-safe reader edition.
+
 Working index for the canon and game-design bible set.
 
 ## Start here
