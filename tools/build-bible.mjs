@@ -13,6 +13,9 @@ const cards=[...characters,...places];
 if(new Set(cards.map(c=>c.id)).size!==cards.length)throw Error('Duplicate canonical card IDs');
 const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier|canon).*\.md$/.test(n)).sort();
 const inputs=new Map();
+const overridePath=dir+'production/reviewed-profile-overrides.json';
+const overrides=JSON.parse(read(overridePath));inputs.set(overridePath,hash(read(overridePath)));
+const queuePath=dir+'production/semantic-review-queue.json';const queue=JSON.parse(read(queuePath));inputs.set(queuePath,hash(read(queuePath)));
 for(const p of [dir+'named_character_information_catalog.md',dir+'places_geography_canon_bible.md'])inputs.set(p,hash(read(p)));
 for(const c of characters){
  c.routes=[];
@@ -26,18 +29,24 @@ for(const n of docs){
   if(!c)continue;
   c.routes.push({label:n.replace('.md',''),path:p,heading:m[1]});
   // Only substantial dossier sections become the readable consolidated view.
-  if(/\*\*(identity|identity_and_belonging|first_read):\*\*/.test(m[2])&&(!c.body||m[2].length>c.body.length))c.body=m[2].trim();
+  if(/\*\*(identity|identity_and_belonging|first_read):\*\*/.test(m[2])&&
+    (overrides[c.id]===p||(!overrides[c.id]&&(!c.body||m[2].length>c.body.length)))){c.body=m[2].trim();c.bodySource=p;}
  }
 }
 const briefs=JSON.parse(read(dir+'production/briefs.json'));
+for(const [id,p] of Object.entries(overrides)){const c=cards.find(c=>c.id===id);if(!c||c.bodySource!==p)throw Error('Reviewed profile override not resolved: '+id);}
 for(const b of briefs){const errors=validateBrief(b);if(errors.length)throw Error(b.id+': '+errors.join('; '));}
 const results=impact(root,briefs,process.argv.slice(2));
 for(const b of briefs){
  const c=cards.find(c=>c.id===b.entity);if(!c)throw Error('Unknown brief entity '+b.entity);
  (c.briefs??=[]).push(b);
 }
-for(const c of cards){c.routes??=[];c.body??='';c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
+for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>q.status==='open'&&q.entities.includes(c.id));c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
 const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),briefs:results};
+const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
+ const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
+});
+write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document declarations, not new independent semantic verification. Names may require explicit alias reconciliation; do not treat heading count as unique completed characters.',batchCount:batches.length,declaredClosed:batches.filter(b=>b.status.startsWith('closed')).length,declaredOpen:batches.filter(b=>b.status.startsWith('open')).length,directlyCorrected:batches.filter(b=>b.status.startsWith('corrected')).length,profileHeadings:batches.reduce((n,b)=>n+b.profiles.length,0),batches},null,2)+'\n');
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');

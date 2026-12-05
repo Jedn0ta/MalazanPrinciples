@@ -1,0 +1,12 @@
+[
+  {
+    "id": "seer-title-identity-conflict",
+    "priority": "critical",
+    "status": "open",
+    "entities": ["character-the-seer", "character-pannion-seer"],
+    "finding": "MoI 1117–1120 identifies the Seer as the Jaghut Pannion; the catalog has both The Seer and Pannion Seer. GotM 366 is an unrelated title context and cannot establish the Pannion ruler's death.",
+    "source": "work/malazan_design/character_tier3_profile_batch_74.md",
+    "requiredResolution": "Inspect both records and alias references in the authoritative census, distinguish title senses by scene, then consolidate the duplicate route without losing provenance or leaking later identity. Recompute counts only after reconciliation.",
+    "impact": "1,275 currently counts catalog rows, not a fresh guarantee of distinct identities. ULT-03 is reopened for this specific finding."
+  }
+]

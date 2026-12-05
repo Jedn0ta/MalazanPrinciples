@@ -1,5 +1,13 @@
 # Canon Quality Audit Log
 
+## 2026-12-05 — B74 context and identity corrections
+
+Reviewed DoD 154/522, HoC 280, RG 1330/1352, BH 1046–1047, MoI 80–81/481–482/1117–1120 and GotM 366. Removed an unrelated death anchor, corrected premature ageing and unanchored biography, and reopened the duplicate-title identity route. [Profile audit](character_tier3_profile_batch_74.md); [critical queue](production/semantic-review-queue.json). B74 remains open; 13 targeted regression tests and 3,050 catalog routes/links pass. These are not whole-corpus completeness metrics.
+
+## 2026-12-05 — B73 semantic corrections
+
+Direct scene continuation disproved the unresolved fate in Talo Krafar’s profile; checked context removed T’morol’s unsupported Teblor linkage, qualified Tak’s range estimate and apprenticeship inference, and supplied later T’iam/Tanal states. [Corrected profiles and exact review boundary](character_tier3_profile_batch_73.md). Added an explicit catalog source override and a regression fixture for these five corrected profiles. Full-series completeness remains unclaimed.
+
 ## 2026-12-05 — production integration and bounded Darujhistan review
 
 Added an internal unified catalog, scene briefs and dependency checks. Directly reviewed GotM cache pages 53, 108, 243–245 and 354–357; paraphrased findings and limitations are in [the scoped review](production/DARUJHISTAN_SCENE_REVIEW.md). No source text was uploaded. Catalog import is not semantic re-audit; inherited quality/completion labels remain attributed to their original sources. Historical validators were not rerun. New checks are documented in [production README](production/README.md).

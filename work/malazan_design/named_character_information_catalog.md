@@ -1,5 +1,7 @@
 # Named Character Information Catalog
 
+> 2026-12-05: this catalog contains 1,275 registry rows, not a newly verified distinct-identity count. The Seer / Pannion Seer is an open identity conflict; see [review queue](production/semantic-review-queue.json). Preserve both source rows until the authoritative census is reconciled.
+
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
 ## Depth policy

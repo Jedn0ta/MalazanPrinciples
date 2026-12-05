@@ -1,58 +1,57 @@
-# ULT-05 Tier-3 Compact Profiles — Batch 74
+# ULT-05 Tier-3 Compact Profiles - Batch 74
 
-Internal spoiler-bearing file. Status: open; first direct contexts read with evidence guardrails.
+Internal spoiler-bearing file. Status: open; sampled-scene corrections applied 2026-12-05, identity reconciliation and broader biographies remain open. Prior unsupported detail is removed rather than retained behind a high-confidence label.
 
 ## Tarkulf
-- **first_read:** King Tarkulf is named as Felash's father in the Bolkando royal genealogy. [DoD 522-524](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0522.txt)
-- **guardrail:** Royal identity and fatherhood are direct; appearance, reign, policies, battlefield route and fate require review.
-- **identity_and_belonging:** Tarkulf is king of Bolkando and father of Princess Felash, represented in the parley by Chancellor Rava.
-- **recognition:** No direct bodily portrait or speaking scene is supplied; his identity is carried by royal title and diplomatic references. [DoD 154](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0154.txt)
-- **role_and_actions:** He governs the Bolkando kingdom and authorizes or stands behind the diplomatic and military delegation dealing with the Grey Helms.
-- **state_change_or_outcome:** Tarkulf is last directly referenced as reigning king; no witnessed death, abdication or later condition is given.
-- **sources_and_gate:** DoD gates title, kingdom, fatherhood and delegated authority only. Confidence: high for identity, low for personal biography and fate.
-- **canonical_unknowns:** Age, appearance, mother of Felash, succession, policies, military decisions, relation to Abrastal beyond family context, later reign and final fate are unknown.
-- **game_adaptation_separate:** Adaptation may use Tarkulf as a Bolkando sovereign and diplomatic pressure point; battlefield presence, personality and guaranteed survival are design-only.
+
+- **identity_and_belonging:** King of Bolkando; Chancellor Rava explicitly speaks for him in the parley and identifies Avalt as commander of the King's Army. Queen Janath introduces Felash as Tarkulf's fourteenth daughter. These are diplomatic statements, not scenes of the king personally ruling. [DoD 154](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0154.txt), [522](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0522.txt)
+- **recognition:** Neither reviewed page portrays Tarkulf's body or voice. Rava's scars and Avalt's equipment belong to those men, not to the king.
+- **role_and_actions:** He is represented in the parley; the precise content of his orders and his personal involvement in military decisions are not established here.
+- **state_change_or_outcome:** Referred to as king in these scenes. No inference about his final fate follows.
+- **sources_and_gate:** DoD diplomatic testimony. Wider family relationships, including those addressed in Abrastal's dossier, require their own sources; they are not declared unknowable.
+- **canonical_unknowns:** Appearance and personal history are not established in DoD 154 and 522. This is a sample limit.
+- **game_adaptation_separate:** A battlefield appearance or invented royal dialogue needs an adaptation label.
 
 ## Tavos Pond
-- **first_read:** Tavos Pond is a tall, dark, quiet Malazan soldier identified by Gesler among the Fourteenth Army. [HoC 280](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt)
-- **guardrail:** Sex, army identity, height, complexion and quiet manner are direct; mage training, relationships, later service and fate require review.
-- **identity_and_belonging:** Tavos Pond is a male Malazan marine in Gesler's squad of the Fourteenth Army, probably Korelri by Strings's impression.
-- **recognition:** He is tall, dark and moustached, and speaks quietly when asking about equipment. [HoC 280](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt)
-- **role_and_actions:** He serves with Gesler, Stormy, Truth and Sands, maintains squad equipment and later manifests Meanas talent while serving as a mage.
-- **state_change_or_outcome:** Tavos survives earlier campaigns but is later cut to pieces holding an alley flank with Lutes; squad testimony confirms both deaths. [RG 1330](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1330.txt) [RG 1352](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt)
-- **sources_and_gate:** HoC gates appearance and squad belonging; BH/RG gate mage role, campaigns and explicit death. Confidence: high.
-- **canonical_unknowns:** Birthplace, age, family, enlistment, precise warren training, individual kills, killer identities and burial are unknown.
-- **game_adaptation_separate:** Adaptation may combine marine teamwork with Meanas utility; survival, resurrection and expanded spell lists are design-only.
+
+- **identity_and_belonging:** Gesler names him in his squad alongside Truth, Sands and Pella. Strings perceives a tall, dark, moustached man and thinks he is probably Korelri; that ethnicity remains the observer's inference. [HoC 280](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt)
+- **recognition:** Tall, dark and moustached. The reviewed line asks whether equipment should be polished; it does not independently establish a permanently quiet personality.
+- **role_and_actions:** HoC places him with Gesler; late RG places him among Hellian's squad losses. Preserve the time-dependent assignment rather than treating one squad as permanent. [HoC 280](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt), [RG 1352](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt)
+- **state_change_or_outcome:** Hellian's sequence reports that Lutes and Tavos were cut down holding an alley flank. Fiddler's subsequent accounting explicitly confirms their deaths. [RG 1330](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1330.txt), [1352](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt)
+- **sources_and_gate:** HoC appearance and initial squad; late RG changed squad and death. Same-person continuity does not remove chronological gates.
+- **canonical_unknowns:** Mage role, warren and training were asserted without a supporting anchor in the previous profile; they remain unaudited here, not disproved. Birthplace is not established by Strings's guess.
+- **game_adaptation_separate:** Do not derive a Meanas loadout from the unanchored earlier sentence.
 
 ## Temper
-- **first_read:** Temper is a veteran soldier and former companion of Withal, later encountered in retirement and still carrying huge swords. [BH 1046](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt)
-- **guardrail:** Veteran status and companionship are direct; age, former unit, sword history, ascension and fate require review.
-- **identity_and_belonging:** Temper is a male veteran warrior, formerly associated with Withal and later living in retirement near Coop's.
-- **recognition:** He is old yet formidable, huge and scarred, with a hairless, liver-spotted pate and two enormous swords. [BH 1046](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt)
-- **role_and_actions:** He drinks with Banaschar and Withal, accepts renewed contact with old companions and later advises Kalam during the Crippled God crisis.
-- **state_change_or_outcome:** Temper remains alive and active in late TCG conversations; no terminal event is shown.
-- **sources_and_gate:** BH gates retirement portrait and Withal connection; TCG gates continued combat capability and later counsel. Confidence: high.
-- **canonical_unknowns:** Birth name, age, former unit, sword provenance, family, exact nature of old service, later residence and final fate are unknown.
-- **game_adaptation_separate:** Adaptation may use him as a retired heavy-blade veteran and mentor; supernatural rank, guaranteed immortality and full backstory are design-only.
+
+- **identity_and_belonging:** Banaschar recognizes and calls to Temper in the tavern, inviting him to sit. His veteran status is strongly suggested by Banaschar's observation; the page does not establish a formal previous unit or a longstanding partnership with the foreigner at the table. [BH 1046](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt)
+- **recognition:** Huge, shorter than the foreigner but equally broad; hairless pate with liver spots and extensive scars, old yet formidable. The previously asserted two huge swords are not supported by this page. [BH 1046](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt)
+- **role_and_actions:** Collects a tankard of Coop's Old Malazan Dark and approaches after Banaschar calls. Do not turn the invitation into invented counselling or a military episode.
+- **state_change_or_outcome:** Alive in this BH scene. The former claim of late-TCG advice to Kalam had no source and is withdrawn pending evidence.
+- **sources_and_gate:** BH tavern encounter only. Other novels and broader history are not silently imported into this ten-book profile.
+- **canonical_unknowns:** Prior service, weapon history and later fate are outside BH 1046–1047; no whole-series absence claim is made.
+- **game_adaptation_separate:** Mentor role, supernatural status and guaranteed survival remain unverified.
 
 ## The Mhybe
-- **first_read:** The Mhybe is a Rhivi elder and Silverfox's mother, introduced watching the gathering around her daughter's making. [MoI 80](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt)
-- **guardrail:** Title, people, kinship and viewpoint are direct; exact age, ritual history, bodily transformation and final state require review.
-- **identity_and_belonging:** The Mhybe is a female Rhivi elder, mother of Silverfox and a ritual life-source whose body is consumed by the daughter's unnatural creation.
-- **recognition:** She is old, thin and bony, with dark eyes in wrinkled sockets; the child visibly draws life and youth from her. [MoI 80](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt)
-- **role_and_actions:** She watches and protects Silverfox, recalls Rhivi lineage and resists resentment while enduring the physical cost of the ritual.
-- **state_change_or_outcome:** Her body withers drastically, but later scenes preserve her consciousness and relationship; exact final biological state is not reducible to a simple death claim.
-- **sources_and_gate:** MoI gates kinship, Rhivi history, physical decline and moral stance across the creation and Coral sequences. Confidence: high, with bounded transformation uncertainty.
-- **canonical_unknowns:** Birth name, exact age, marriage history, complete ritual mechanism, duration of later life, bodily restoration and afterlife are unknown.
-- **game_adaptation_separate:** Adaptation may portray her as a sacrificial elder and memory-bearer; fixed healing, resurrection or combat abilities are design-only.
+
+- **identity_and_belonging:** Rhivi mother of Silverfox, prematurely aged by the cost of the child's existence. She was a young, unmarried woman less than a season earlier. Calling her simply a Rhivi elder misleadingly turns accelerated ageing into a lifetime of age and authority. [MoI 80–81](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt)
+- **recognition:** Thin, bony shoulders drawn beneath an antelope hide; dark eyes amid wrinkles and increasing pain. These describe her altered current body, not her original age. [MoI 80](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt)
+- **role_and_actions:** Her internal account combines love, resistance to hatred and the strain that physical withering puts upon those feelings. Her mother held ancestral memories; her father bore the Spear of War. Those parental roles must not be assigned to her. [MoI 80–81](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt)
+- **state_change_or_outcome:** The reviewed opening establishes accelerated ageing and the child's demands. Her fear that weaning will mean death is her thought in this scene, not proof of her eventual biological outcome.
+- **sources_and_gate:** Early MoI viewpoint and recollection. Later dream/world and end-state material requires its own direct scene pass.
+- **canonical_unknowns:** Exact age, original name and final state are outside this review. A lifelong marriage history cannot be invented from her maternal role.
+- **game_adaptation_separate:** Avoid an interchangeable wise-old-woman archetype; preserve the distinction between young identity and imposed physical ageing.
 
 ## The Seer
-- **first_read:** The Seer is the Pannion Domin's prophetic figure, directly associated with the Apocalypse and feared by those approaching Coral. [MoI 481-482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt)
-- **guardrail:** Title, faction and prophetic office are direct; species, identity, powers, political control and death require review.
-- **identity_and_belonging:** The Seer is the Pannion Domin's prophetic and religious authority, addressing Toe and embodying the regime's “holy will.”
-- **recognition:** The supplied scenes provide voice, title and ideological presence rather than a stable bodily portrait. [MoI 481-482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt)
-- **role_and_actions:** The Seer questions Toe, frames cannibalistic obedience as sacred purpose and functions as a central interpreter of the Apocalypse.
-- **state_change_or_outcome:** The Seer is later reported dead during the fall of Coral; the individual death scene and exact mechanism are not consistently isolated in the reviewed excerpts. [GotM 366](../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0366.txt)
-- **sources_and_gate:** MoI gates office, voice and ideology; GotM gates the later death report. Confidence: high for role and reported death, medium for identity details.
-- **canonical_unknowns:** Name, sex, species, age, appearance, origin, exact prophetic mechanism, relation to Pannion and afterlife are unknown.
-- **game_adaptation_separate:** Adaptation may use the Seer as a prophetic antagonist voice; species, spell kit, boss encounter and resurrection are design-only.
+
+- **identity_and_belonging:** **Identity review required.** In MoI 481–482 this title addresses the Pannion ruler confronting Toc. Later Paran explicitly names that Seer Pannion and the narration identifies him as Jaghut. The catalog also has a separate Pannion Seer record, so this is a likely duplicate title route requiring authoritative census reconciliation, not a proven second individual. [MoI 481–482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt), [1117–1120](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1117.txt)
+- **recognition:** Toc perceives a living entity concealed behind a dead body; the withered outer form and cold sorcery are part of that scene. Do not flatten this into one ordinary body or transfer it to every person called a seer. [MoI 481–482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt)
+- **role_and_actions:** The Seer manipulates Toc through hunger, power and claims of kindness. His claims of mercy remain his speech, not neutral moral evaluation.
+- **state_change_or_outcome:** The earlier death claim based on GotM 366 is invalid: that page concerns Sorry/Cotillion's inner conflict, not a report of Coral's fall. In late MoI the Jaghut is released, speaks with Paran and Kilava, and reunites with his sister; he is alive in those scenes. [GotM 366](../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0366.txt), [MoI 1117–1120](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1117.txt)
+- **sources_and_gate:** MoI early encounter and late identity/reunion must be separated. The unrelated GotM title occurrence is a negative example of unsafe string matching, not positive evidence for this identity.
+- **canonical_unknowns:** Full identity-ledger and alias reconciliation remains open. Do not claim that Pannion's name or species are unknown after the late-MoI passage.
+- **game_adaptation_separate:** No second Pannion-like boss or canonical death may be invented from the duplicate catalog row.
+
+## Review boundary
+
+Directly checked in this pass: DoD 154 and 522; HoC 280; RG 1330 and 1352; BH 1046–1047; MoI 80–81, 481–482 and 1117–1120; GotM 366. This batch stays open for wider biography and the Seer identity conflict. Source availability and sample limits are not promoted to canonical silence.

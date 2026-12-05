@@ -40,3 +40,7 @@ Výsledky zůstanou v reportu i katalogu. Po provedení obsahové revize zvyšte
 ## Hranice dokončení
 
 Dokončena je integrace pravidel, katalogu, konkrétních karet a kontrol. Nevydáváme ji za dokončení ULT-05, plný audit všech knih, vytvoření modelu města ani vyřešenou přesnou mapovou geometrii. Mapová rekonstrukce má v kartě vlastní blokující požadavek; dostupný obecný blok je adaptace.
+
+## Výslovné opravy autority
+
+[Revidované priority profilů](reviewed-profile-overrides.json) zajišťují, že přímo opravené dávky B73/B74 nemůže přebít delší starší shrnutí. [Kritická fronta](semantic-review-queue.json) označuje nevyřešenou identitu přímo na dotčených kartách. Přítomnost profilu ani uzavírací štítek neopravňují k odstranění těchto nálezů bez zdrojového vypořádání.
