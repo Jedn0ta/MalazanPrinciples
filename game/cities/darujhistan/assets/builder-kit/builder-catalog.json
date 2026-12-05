@@ -1,0 +1,5135 @@
+{
+  "schema": 1,
+  "status": "NÁVRH",
+  "unit": "prototype_metre",
+  "up": "+Z",
+  "outside": "-Y",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "grid": {
+    "bayWidth": 2.4,
+    "floorHeight": 2.8,
+    "streetTile": 2.4
+  },
+  "sources": {
+    "gotm_estates": {
+      "book": "Gardens of the Moon",
+      "pdfPages": [
+        176,
+        177,
+        178,
+        179,
+        191
+      ],
+      "scope": "Modrý plyn, dlažba, balkony D’Arlů, ploché střechy se šňůrami na prádlo, obloukové štíty, věže, výškové terasy a tmavé úzké uličky."
+    },
+    "tth_facades": {
+      "book": "Toll the Hounds",
+      "pdfPages": [
+        108,
+        205
+      ],
+      "scope": "Tesané zdivo, tvrdá omítka, trámy, římsy, ploty zahrad, kašny, ozdobné metopy, pletené falešné sloupy a okenice."
+    },
+    "tth_streets": {
+      "book": "Toll the Hounds",
+      "pdfPages": [
+        238
+      ],
+      "scope": "Modré plynové lampy hlavních ulic v popsané čtvrti a dlažba v přilehlých uličkách."
+    }
+  },
+  "assets": {
+    "wall_stone_closed": {
+      "name": "Pískovcové pole bez otvoru",
+      "category": "bay",
+      "mesh": "models/wall_stone_closed.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.4,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "wall": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            2.4,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        }
+      }
+    },
+    "wall_plaster_closed": {
+      "name": "Vápenná omítka bez otvoru",
+      "category": "bay",
+      "mesh": "models/wall_plaster_closed.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.4,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "wall": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            2.4,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        }
+      }
+    },
+    "wall_plaster_window": {
+      "name": "Vápenná omítka s okenním otvorem",
+      "category": "bay",
+      "mesh": "models/wall_plaster_window.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.4,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "left": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            0.72,
+            0.36,
+            2.8
+          ]
+        },
+        "right": {
+          "min": [
+            1.6800000000000002,
+            0.0,
+            0
+          ],
+          "max": [
+            2.4,
+            0.36,
+            2.8
+          ]
+        },
+        "sill": {
+          "min": [
+            0.72,
+            0.0,
+            0
+          ],
+          "max": [
+            1.68,
+            0.36,
+            0.78
+          ]
+        },
+        "head": {
+          "min": [
+            0.72,
+            0.0,
+            2.3
+          ],
+          "max": [
+            1.68,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        },
+        "window": {
+          "position": [
+            1.2,
+            0,
+            0.78
+          ],
+          "category": "window",
+          "opening": [
+            0.96,
+            1.52
+          ]
+        }
+      }
+    },
+    "wall_stone_window": {
+      "name": "Pískovcové pole s okenním otvorem",
+      "category": "bay",
+      "mesh": "models/wall_stone_window.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.4,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "left": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            0.72,
+            0.36,
+            2.8
+          ]
+        },
+        "right": {
+          "min": [
+            1.6800000000000002,
+            0.0,
+            0
+          ],
+          "max": [
+            2.4,
+            0.36,
+            2.8
+          ]
+        },
+        "sill": {
+          "min": [
+            0.72,
+            0.0,
+            0
+          ],
+          "max": [
+            1.68,
+            0.36,
+            0.78
+          ]
+        },
+        "head": {
+          "min": [
+            0.72,
+            0.0,
+            2.3
+          ],
+          "max": [
+            1.68,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        },
+        "window": {
+          "position": [
+            1.2,
+            0,
+            0.78
+          ],
+          "category": "window",
+          "opening": [
+            0.96,
+            1.52
+          ]
+        }
+      }
+    },
+    "wall_plaster_door": {
+      "name": "Vápenná omítka s dveřním otvorem",
+      "category": "bay",
+      "mesh": "models/wall_plaster_door.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.3999999999999995,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "left": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            0.6,
+            0.36,
+            2.8
+          ]
+        },
+        "right": {
+          "min": [
+            1.7999999999999996,
+            0.0,
+            0
+          ],
+          "max": [
+            2.3999999999999995,
+            0.36,
+            2.8
+          ]
+        },
+        "head": {
+          "min": [
+            0.6000000000000001,
+            0.0,
+            2.24
+          ],
+          "max": [
+            1.7999999999999998,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        },
+        "door": {
+          "position": [
+            1.2,
+            0,
+            0
+          ],
+          "category": "door",
+          "opening": [
+            1.2,
+            2.24
+          ]
+        },
+        "balcony": {
+          "position": [
+            1.2,
+            0,
+            0
+          ],
+          "category": "balcony"
+        }
+      }
+    },
+    "wall_stone_door": {
+      "name": "Pískovcové pole s dveřním otvorem",
+      "category": "bay",
+      "mesh": "models/wall_stone_door.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "levý dolní roh líce",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0
+        ],
+        "max": [
+          2.3999999999999995,
+          0.36,
+          2.8
+        ]
+      },
+      "colliders": {
+        "left": {
+          "min": [
+            0.0,
+            0.0,
+            0
+          ],
+          "max": [
+            0.6,
+            0.36,
+            2.8
+          ]
+        },
+        "right": {
+          "min": [
+            1.7999999999999996,
+            0.0,
+            0
+          ],
+          "max": [
+            2.3999999999999995,
+            0.36,
+            2.8
+          ]
+        },
+        "head": {
+          "min": [
+            0.6000000000000001,
+            0.0,
+            2.24
+          ],
+          "max": [
+            1.7999999999999998,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "bay"
+      ],
+      "sockets": {
+        "next_bay": {
+          "position": [
+            2.4,
+            0,
+            0
+          ],
+          "category": "bay"
+        },
+        "next_floor": {
+          "position": [
+            0,
+            0,
+            2.8
+          ],
+          "category": "bay"
+        },
+        "cornice": {
+          "position": [
+            1.2,
+            0,
+            2.61
+          ],
+          "category": "cornice"
+        },
+        "pilaster": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "pilaster"
+        },
+        "ceramic_band": {
+          "position": [
+            1.2,
+            0,
+            0.62
+          ],
+          "category": "ceramic_band"
+        },
+        "door": {
+          "position": [
+            1.2,
+            0,
+            0
+          ],
+          "category": "door",
+          "opening": [
+            1.2,
+            2.24
+          ]
+        },
+        "balcony": {
+          "position": [
+            1.2,
+            0,
+            0
+          ],
+          "category": "balcony"
+        }
+      }
+    },
+    "window_arch_shutters": {
+      "name": "Obloukové okno s okenicemi",
+      "category": "window",
+      "mesh": "models/window_arch_shutters.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed dolní hrany otvoru",
+      "triangles": 352,
+      "bounds": {
+        "min": [
+          -0.7525499999999999,
+          -0.265,
+          -0.010000000000000002
+        ],
+        "max": [
+          0.7525499999999999,
+          0.185,
+          1.6457906320492617
+        ]
+      },
+      "colliders": {
+        "infill": {
+          "min": [
+            -0.48,
+            -0.01999999999999999,
+            0
+          ],
+          "max": [
+            0.48,
+            0.16,
+            1.52
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "window"
+      ],
+      "sockets": {}
+    },
+    "window_arch_grille": {
+      "name": "Obloukové okno s kovovou mříží",
+      "category": "window",
+      "mesh": "models/window_arch_grille.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed dolní hrany otvoru",
+      "triangles": 384,
+      "bounds": {
+        "min": [
+          -0.655,
+          -0.28500000000000003,
+          0
+        ],
+        "max": [
+          0.655,
+          0.19,
+          1.6957906320492615
+        ]
+      },
+      "colliders": {
+        "infill": {
+          "min": [
+            -0.48,
+            -0.01999999999999999,
+            0
+          ],
+          "max": [
+            0.48,
+            0.16,
+            1.52
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "window"
+      ],
+      "sockets": {}
+    },
+    "door_arch_glazed": {
+      "name": "Dvoukřídlé prosklené dveře",
+      "category": "door",
+      "mesh": "models/door_arch_glazed.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed prahu",
+      "triangles": 864,
+      "bounds": {
+        "min": [
+          -0.725,
+          -0.27,
+          0
+        ],
+        "max": [
+          0.725,
+          0.18,
+          2.504642622608151
+        ]
+      },
+      "colliders": {
+        "closed_door": {
+          "min": [
+            -0.6,
+            0.0,
+            0
+          ],
+          "max": [
+            0.6,
+            0.18,
+            2.24
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "door"
+      ],
+      "sockets": {
+        "sign": {
+          "position": [
+            0.88,
+            0,
+            2.27
+          ],
+          "category": "sign"
+        }
+      }
+    },
+    "door_arch_plank": {
+      "name": "Dvoukřídlé pobíjené dveře",
+      "category": "door",
+      "mesh": "models/door_arch_plank.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed prahu",
+      "triangles": 816,
+      "bounds": {
+        "min": [
+          -0.725,
+          -0.27,
+          0
+        ],
+        "max": [
+          0.725,
+          0.18,
+          2.504642622608151
+        ]
+      },
+      "colliders": {
+        "closed_door": {
+          "min": [
+            -0.6,
+            0.0,
+            0
+          ],
+          "max": [
+            0.6,
+            0.18,
+            2.24
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "door"
+      ],
+      "sockets": {
+        "sign": {
+          "position": [
+            0.88,
+            0,
+            2.27
+          ],
+          "category": "sign"
+        }
+      }
+    },
+    "balcony_wrought": {
+      "name": "Balkon s kovaným zábradlím",
+      "category": "balcony",
+      "mesh": "models/balcony_wrought.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed zadní hrany podlahy",
+      "triangles": 2928,
+      "bounds": {
+        "min": [
+          -1.065,
+          -1.09,
+          -0.83
+        ],
+        "max": [
+          1.065,
+          0.059,
+          0.82
+        ]
+      },
+      "colliders": {
+        "deck": {
+          "min": [
+            -1.03,
+            -1.06,
+            -0.2
+          ],
+          "max": [
+            1.03,
+            0.0,
+            0.0
+          ]
+        },
+        "front_rail": {
+          "min": [
+            -1.03,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            1.03,
+            -0.96,
+            0.82
+          ]
+        },
+        "side_-0.9650000000000001": {
+          "min": [
+            -1.0150000000000001,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            -0.915,
+            0.0,
+            0.82
+          ]
+        },
+        "side_0.9650000000000001": {
+          "min": [
+            0.915,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            1.0150000000000001,
+            0.0,
+            0.82
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -1.03,
+            -1.06,
+            1.03,
+            0.0
+          ]
+        }
+      },
+      "traversal": {},
+      "compatibleSockets": [
+        "balcony"
+      ],
+      "sockets": {
+        "frame": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "balcony_frame"
+        }
+      }
+    },
+    "balcony_balusters": {
+      "name": "Balkon s kamennou balustrádou",
+      "category": "balcony",
+      "mesh": "models/balcony_balusters.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed zadní hrany podlahy",
+      "triangles": 1164,
+      "bounds": {
+        "min": [
+          -1.065,
+          -1.1134047508239746,
+          -0.83
+        ],
+        "max": [
+          1.065,
+          0.059,
+          0.82
+        ]
+      },
+      "colliders": {
+        "deck": {
+          "min": [
+            -1.03,
+            -1.06,
+            -0.2
+          ],
+          "max": [
+            1.03,
+            0.0,
+            0.0
+          ]
+        },
+        "front_rail": {
+          "min": [
+            -1.03,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            1.03,
+            -0.96,
+            0.82
+          ]
+        },
+        "side_-0.9650000000000001": {
+          "min": [
+            -1.0150000000000001,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            -0.915,
+            0.0,
+            0.82
+          ]
+        },
+        "side_0.9650000000000001": {
+          "min": [
+            0.915,
+            -1.06,
+            0.72
+          ],
+          "max": [
+            1.0150000000000001,
+            0.0,
+            0.82
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -1.03,
+            -1.06,
+            1.03,
+            0.0
+          ]
+        }
+      },
+      "traversal": {},
+      "compatibleSockets": [
+        "balcony"
+      ],
+      "sockets": {
+        "frame": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "category": "balcony_frame"
+        }
+      }
+    },
+    "cornice_stepped": {
+      "name": "Článkovaná pochozí římsa",
+      "category": "cornice",
+      "mesh": "models/cornice_stepped.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed líce na úrovni římsy",
+      "triangles": 144,
+      "bounds": {
+        "min": [
+          -1.2,
+          -0.5349999999999999,
+          -0.255
+        ],
+        "max": [
+          1.2,
+          0.039999999999999994,
+          0.139
+        ]
+      },
+      "colliders": {
+        "projecting_cap": {
+          "min": [
+            -1.2,
+            -0.535,
+            -0.2
+          ],
+          "max": [
+            1.2,
+            0.035,
+            0.139
+          ]
+        }
+      },
+      "walkable": {
+        "cap": {
+          "height": 0.139,
+          "bounds": [
+            -1.2,
+            -0.505,
+            1.2,
+            0.0050000000000000044
+          ]
+        }
+      },
+      "traversal": {
+        "edge": {
+          "action": "ledge",
+          "points": [
+            [
+              -1.16,
+              -0.39,
+              0.139
+            ],
+            [
+              1.16,
+              -0.39,
+              0.139
+            ]
+          ],
+          "facing": [
+            0,
+            1,
+            0
+          ],
+          "clearWidth": 0.52
+        }
+      },
+      "compatibleSockets": [
+        "cornice"
+      ],
+      "sockets": {}
+    },
+    "cornice_carved": {
+      "name": "Pochozí římsa s tesanými metopami",
+      "category": "cornice",
+      "mesh": "models/cornice_carved.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed líce na úrovni římsy",
+      "triangles": 3216,
+      "bounds": {
+        "min": [
+          -1.2,
+          -0.5349999999999999,
+          -0.467
+        ],
+        "max": [
+          1.2,
+          0.039999999999999994,
+          0.139
+        ]
+      },
+      "colliders": {
+        "projecting_cap": {
+          "min": [
+            -1.2,
+            -0.535,
+            -0.2
+          ],
+          "max": [
+            1.2,
+            0.035,
+            0.139
+          ]
+        }
+      },
+      "walkable": {
+        "cap": {
+          "height": 0.139,
+          "bounds": [
+            -1.2,
+            -0.505,
+            1.2,
+            0.0050000000000000044
+          ]
+        }
+      },
+      "traversal": {
+        "edge": {
+          "action": "ledge",
+          "points": [
+            [
+              -1.16,
+              -0.39,
+              0.139
+            ],
+            [
+              1.16,
+              -0.39,
+              0.139
+            ]
+          ],
+          "facing": [
+            0,
+            1,
+            0
+          ],
+          "clearWidth": 0.52
+        }
+      },
+      "compatibleSockets": [
+        "cornice"
+      ],
+      "sockets": {}
+    },
+    "pilaster_braided": {
+      "name": "Pletený falešný sloup s chyty",
+      "category": "pilaster",
+      "mesh": "models/pilaster_braided.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed patky na fasádě",
+      "triangles": 3588,
+      "bounds": {
+        "min": [
+          -0.28,
+          -0.305,
+          0
+        ],
+        "max": [
+          0.28,
+          0.09500000000000001,
+          2.8
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {
+        "ornament": {
+          "action": "wall_climb",
+          "points": [
+            [
+              0,
+              -0.4,
+              0
+            ],
+            [
+              0,
+              -0.4,
+              2.8
+            ]
+          ],
+          "facing": [
+            0,
+            1,
+            0
+          ],
+          "clearWidth": 0.62,
+          "requiresExitSocket": true
+        }
+      },
+      "compatibleSockets": [
+        "pilaster"
+      ],
+      "sockets": {}
+    },
+    "lamp_gas_wall": {
+      "name": "Nástěnná plynová lucerna",
+      "category": "wall_prop",
+      "mesh": "models/lamp_gas_wall.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates",
+        "tth_streets"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "bod montáže na líci",
+      "triangles": 204,
+      "bounds": {
+        "min": [
+          -0.13899999856948853,
+          -0.44037753343582153,
+          -0.41999998688697815
+        ],
+        "max": [
+          0.13899999856948853,
+          0.024999999999999994,
+          0.28
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "lighting"
+      ],
+      "sockets": {}
+    },
+    "lamp_gas_street": {
+      "name": "Modrá plynová lampa na sloupku",
+      "category": "street_prop",
+      "mesh": "models/lamp_gas_street.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates",
+        "tth_streets"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed patky u země",
+      "triangles": 464,
+      "bounds": {
+        "min": [
+          -0.27000001072883606,
+          -0.27000001072883606,
+          0.0
+        ],
+        "max": [
+          0.27000001072883606,
+          0.27000001072883606,
+          3.0999999046325684
+        ]
+      },
+      "colliders": {
+        "post": {
+          "min": [
+            -0.17,
+            -0.17,
+            0
+          ],
+          "max": [
+            0.17,
+            0.17,
+            3.1
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "fountain_octagonal": {
+      "name": "Osmiboká kamenná kašna",
+      "category": "street_prop",
+      "mesh": "models/fountain_octagonal.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "tth_facades"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed podstavce u země",
+      "triangles": 884,
+      "bounds": {
+        "min": [
+          -1.2699999809265137,
+          -1.2699999809265137,
+          0.0
+        ],
+        "max": [
+          1.2699999809265137,
+          1.2699999809265137,
+          1.102
+        ]
+      },
+      "colliders": {
+        "basin": {
+          "min": [
+            -1.17,
+            -1.17,
+            0
+          ],
+          "max": [
+            1.17,
+            1.17,
+            0.59
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "barrel_hooped": {
+      "name": "Sud s dřevěnými dužinami a obručemi",
+      "category": "street_prop",
+      "mesh": "models/barrel_hooped.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed dna u země",
+      "triangles": 1680,
+      "bounds": {
+        "min": [
+          -0.3349916309187398,
+          -0.3375,
+          0.03
+        ],
+        "max": [
+          0.3349916309187398,
+          0.3349916309187398,
+          0.94
+        ]
+      },
+      "colliders": {
+        "barrel": {
+          "min": [
+            -0.31,
+            -0.31,
+            0
+          ],
+          "max": [
+            0.31,
+            0.31,
+            0.94
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "crate_braced": {
+      "name": "Bedna s přiznanými prkny a vzpěrami",
+      "category": "street_prop",
+      "mesh": "models/crate_braced.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed dna u země",
+      "triangles": 384,
+      "bounds": {
+        "min": [
+          -0.41,
+          -0.3700000047683716,
+          0
+        ],
+        "max": [
+          0.41,
+          0.3700000047683716,
+          0.565
+        ]
+      },
+      "colliders": {
+        "crate": {
+          "min": [
+            -0.41,
+            -0.32,
+            0
+          ],
+          "max": [
+            0.41,
+            0.32,
+            0.566
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "sign_trade_hanging": {
+      "name": "Kovaný závěs s obchodním štítem",
+      "category": "wall_prop",
+      "mesh": "models/sign_trade_hanging.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "patka závěsu na líci",
+      "triangles": 228,
+      "bounds": {
+        "min": [
+          -0.07400000095367432,
+          -0.7050000000000001,
+          -0.66
+        ],
+        "max": [
+          0.07400000095367432,
+          0.013402569107711315,
+          0.04600000008940697
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "sign"
+      ],
+      "sockets": {}
+    },
+    "stall_market_canopy": {
+      "name": "Tržní stánek s pruhovanou plachtou",
+      "category": "street_prop",
+      "mesh": "models/stall_market_canopy.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed podlahy",
+      "triangles": 644,
+      "bounds": {
+        "min": [
+          -1.2425000000000002,
+          -0.78,
+          0.0
+        ],
+        "max": [
+          1.2349999999999999,
+          0.73,
+          2.4490000000000003
+        ]
+      },
+      "colliders": {
+        "counter": {
+          "min": [
+            -1.04,
+            -0.615,
+            0.43
+          ],
+          "max": [
+            1.04,
+            0.05499999999999999,
+            0.97
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "paving_cobbles_240": {
+      "name": "Kamenná dlažba 2,4 × 2,4 m",
+      "category": "ground",
+      "mesh": "models/paving_cobbles_240.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates",
+        "tth_streets"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "jihozápadní roh horní plochy",
+      "triangles": 540,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -0.12
+        ],
+        "max": [
+          2.4,
+          2.4,
+          -0.004641393985505813
+        ]
+      },
+      "colliders": {
+        "floor": {
+          "min": [
+            0.0,
+            0.0,
+            -0.12
+          ],
+          "max": [
+            2.4,
+            2.4,
+            -0.03
+          ]
+        }
+      },
+      "walkable": {
+        "paving": {
+          "height": 0,
+          "bounds": [
+            0.0,
+            0.0,
+            2.4,
+            2.4
+          ]
+        }
+      },
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "balcony_painted_arch": {
+      "name": "Malovaný dřevěný oblouk k balkonu",
+      "category": "balcony_frame",
+      "mesh": "models/balcony_painted_arch.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed podlahy na líci",
+      "triangles": 528,
+      "bounds": {
+        "min": [
+          -1.0375,
+          -0.33,
+          0
+        ],
+        "max": [
+          1.0375,
+          -0.07,
+          2.54
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "balcony_frame"
+      ],
+      "sockets": {}
+    },
+    "roof_clothesline": {
+      "name": "Střešní šňůra s prádlem",
+      "category": "roof_prop",
+      "mesh": "models/roof_clothesline.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed podstavců v úrovni střechy",
+      "triangles": 556,
+      "bounds": {
+        "min": [
+          -1.37,
+          -0.115,
+          0
+        ],
+        "max": [
+          1.37,
+          0.17792847840399328,
+          1.7300000190734863
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "alley_arch_180": {
+      "name": "Průchozí kamenný oblouk do uličky",
+      "category": "passage",
+      "mesh": "models/alley_arch_180.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed průchodu u země",
+      "triangles": 396,
+      "bounds": {
+        "min": [
+          -0.9600000000000001,
+          -0.6649999999999999,
+          0
+        ],
+        "max": [
+          0.9600000000000001,
+          0.6649999999999999,
+          3.0
+        ]
+      },
+      "colliders": {
+        "pier_-1": {
+          "min": [
+            -0.9349999999999999,
+            -0.585,
+            0
+          ],
+          "max": [
+            -0.695,
+            0.585,
+            2.84
+          ]
+        },
+        "pier_1": {
+          "min": [
+            0.695,
+            -0.585,
+            0
+          ],
+          "max": [
+            0.9349999999999999,
+            0.585,
+            2.84
+          ]
+        },
+        "lintel": {
+          "min": [
+            -0.9600000000000001,
+            -0.6649999999999999,
+            2.83
+          ],
+          "max": [
+            0.9600000000000001,
+            0.6649999999999999,
+            3.0
+          ]
+        }
+      },
+      "walkable": {},
+      "traversal": {
+        "passage": {
+          "action": "walk",
+          "points": [
+            [
+              0,
+              -0.8,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0.8,
+              0
+            ]
+          ],
+          "clearWidth": 1.38,
+          "clearHeight": 2.06
+        }
+      },
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "alley_steps_155": {
+      "name": "Čtyři kamenné stupně do dvora",
+      "category": "ground",
+      "mesh": "models/alley_steps_155.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed nástupní hrany",
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -0.79,
+          -0.04199999999999998,
+          0
+        ],
+        "max": [
+          0.79,
+          1.6,
+          0.48
+        ]
+      },
+      "colliders": {
+        "step_0": {
+          "min": [
+            -0.775,
+            0.0,
+            0
+          ],
+          "max": [
+            0.775,
+            0.4,
+            0.075
+          ]
+        },
+        "step_1": {
+          "min": [
+            -0.775,
+            0.4000000000000001,
+            0
+          ],
+          "max": [
+            0.775,
+            0.8,
+            0.195
+          ]
+        },
+        "step_2": {
+          "min": [
+            -0.775,
+            0.8,
+            0
+          ],
+          "max": [
+            0.775,
+            1.2,
+            0.315
+          ]
+        },
+        "step_3": {
+          "min": [
+            -0.775,
+            1.2000000000000002,
+            0
+          ],
+          "max": [
+            0.775,
+            1.6,
+            0.435
+          ]
+        },
+        "walk_ramp_hint": {
+          "min": [
+            -0.775,
+            0,
+            0
+          ],
+          "max": [
+            0.775,
+            1.6,
+            0.48
+          ],
+          "kind": "stairEnvelope"
+        }
+      },
+      "walkable": {},
+      "traversal": {
+        "stair": {
+          "action": "stairs",
+          "points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0.4,
+              0.12
+            ],
+            [
+              0,
+              0.8,
+              0.24
+            ],
+            [
+              0,
+              1.2,
+              0.36
+            ],
+            [
+              0,
+              1.6,
+              0.48
+            ]
+          ],
+          "clearWidth": 1.55
+        }
+      },
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "roof_curved_gable": {
+      "name": "Nízká přístavba s obloukovým štítem",
+      "category": "roof_prop",
+      "mesh": "models/roof_curved_gable.glb",
+      "status": "NÁVRH",
+      "source_ids": [
+        "gotm_estates"
+      ],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed základny na střeše",
+      "triangles": 1476,
+      "bounds": {
+        "min": [
+          -1.2332682609558105,
+          -1.4949999999999999,
+          0
+        ],
+        "max": [
+          1.2332682609558105,
+          1.2069999999999999,
+          1.135
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    },
+    "tile_band_glazed": {
+      "name": "Glazovaný keramický pás s geometrickým vzorem",
+      "category": "ornament",
+      "mesh": "models/tile_band_glazed.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed pásu na líci",
+      "triangles": 468,
+      "bounds": {
+        "min": [
+          -1.2,
+          -0.08049999999999999,
+          -0.119
+        ],
+        "max": [
+          1.2,
+          0.0019999999999999983,
+          0.11699999999999999
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [
+        "ceramic_band"
+      ],
+      "sockets": {}
+    },
+    "planter_courtyard_palm": {
+      "name": "Dvorní palma v hliněném květináči",
+      "category": "street_prop",
+      "mesh": "models/planter_courtyard_palm.glb",
+      "status": "NÁVRH",
+      "source_ids": [],
+      "decision_ids": [
+        "GAME-012"
+      ],
+      "pivot": "střed základny",
+      "triangles": 414,
+      "bounds": {
+        "min": [
+          -0.8195847009436943,
+          -0.7494957813552797,
+          0.0
+        ],
+        "max": [
+          0.6703153911716299,
+          0.8578246341866226,
+          2.23
+        ]
+      },
+      "colliders": {},
+      "walkable": {},
+      "traversal": {},
+      "compatibleSockets": [],
+      "sockets": {}
+    }
+  },
+  "examples": {
+    "facade_and_street": {
+      "placements": {
+        "townhouse_0_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -8.4,
+            0,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_0_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -7.2,
+            0.0,
+            0.78
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_0_0_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            -7.2,
+            0.0,
+            0.62
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "townhouse_0_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            -8.4,
+            0.0,
+            0.0
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_0",
+            "socket": "pilaster"
+          }
+        },
+        "townhouse_0_1": {
+          "asset": "wall_plaster_door",
+          "position": [
+            -6.0,
+            0,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_0_1_door": {
+          "asset": "door_arch_plank",
+          "position": [
+            -4.8,
+            0.0,
+            0.0
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_1",
+            "socket": "door"
+          }
+        },
+        "townhouse_0_2": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -3.6000000000000005,
+            0,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_0_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            0.78
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_2",
+            "socket": "window"
+          }
+        },
+        "townhouse_0_2_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            0.62
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_0_2",
+            "socket": "ceramic_band"
+          }
+        },
+        "townhouse_return_0_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -1.200000000000001,
+            0.0,
+            0.0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_return_0_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -1.200000000000001,
+            1.2,
+            0.78
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_0_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_return_0_1": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            -1.200000000000001,
+            2.4,
+            0.0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_1_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -8.4,
+            0,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_1_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -7.2,
+            0.0,
+            3.58
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_1_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            -8.4,
+            0.0,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_0",
+            "socket": "pilaster"
+          }
+        },
+        "townhouse_1_1": {
+          "asset": "wall_plaster_door",
+          "position": [
+            -6.0,
+            0,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_1_1_door": {
+          "asset": "door_arch_glazed",
+          "position": [
+            -4.8,
+            0.0,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_1",
+            "socket": "door"
+          }
+        },
+        "townhouse_1_1_balcony": {
+          "asset": "balcony_wrought",
+          "position": [
+            -4.8,
+            0.0,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_1",
+            "socket": "balcony"
+          }
+        },
+        "townhouse_1_1_frame": {
+          "asset": "balcony_painted_arch",
+          "position": [
+            -4.8,
+            0.0,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_1_balcony",
+            "socket": "frame"
+          }
+        },
+        "townhouse_1_2": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -3.6000000000000005,
+            0,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_1_2_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            3.58
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_1_2",
+            "socket": "window"
+          }
+        },
+        "townhouse_return_1_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -1.200000000000001,
+            0.0,
+            2.8
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_return_1_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -1.200000000000001,
+            1.2,
+            3.58
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_1_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_return_1_1": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            -1.200000000000001,
+            2.4,
+            2.8
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_2_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -8.4,
+            0,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_2_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -7.2,
+            0.0,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_2_0_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            -7.2,
+            0.0,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "townhouse_2_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            -8.4,
+            0.0,
+            5.6
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_0",
+            "socket": "pilaster"
+          }
+        },
+        "townhouse_2_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -6.0,
+            0,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_2_1_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -4.8,
+            0.0,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_1",
+            "socket": "window"
+          }
+        },
+        "townhouse_2_1_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            -4.8,
+            0.0,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_1",
+            "socket": "ceramic_band"
+          }
+        },
+        "townhouse_2_2": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -3.6000000000000005,
+            0,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_2_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_2",
+            "socket": "window"
+          }
+        },
+        "townhouse_2_2_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_2_2",
+            "socket": "ceramic_band"
+          }
+        },
+        "townhouse_return_2_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -1.200000000000001,
+            0.0,
+            5.6
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_return_2_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -1.200000000000001,
+            1.2,
+            6.38
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_2_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_return_2_1": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            -1.200000000000001,
+            2.4,
+            5.6
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_3_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -8.4,
+            0,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_3_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -7.2,
+            0.0,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_3_0_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            -7.2,
+            0.0,
+            11.009999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_0",
+            "socket": "cornice"
+          }
+        },
+        "townhouse_3_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            -8.4,
+            0.0,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_0",
+            "socket": "pilaster"
+          }
+        },
+        "townhouse_3_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -6.0,
+            0,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_3_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -4.8,
+            0.0,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_1",
+            "socket": "window"
+          }
+        },
+        "townhouse_3_1_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            -4.8,
+            0.0,
+            11.009999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_1",
+            "socket": "cornice"
+          }
+        },
+        "townhouse_3_2": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -3.6000000000000005,
+            0,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_3_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_2",
+            "socket": "window"
+          }
+        },
+        "townhouse_3_2_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            -2.4000000000000004,
+            0.0,
+            11.009999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "townhouse_3_2",
+            "socket": "cornice"
+          }
+        },
+        "townhouse_return_3_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            -1.200000000000001,
+            0.0,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_return_3_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            -1.200000000000001,
+            1.2,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_3_0",
+            "socket": "window"
+          }
+        },
+        "townhouse_return_3_0_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            -1.200000000000001,
+            1.2,
+            11.009999999999998
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_3_0",
+            "socket": "cornice"
+          }
+        },
+        "townhouse_return_3_1": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            -1.200000000000001,
+            2.4,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 1
+        },
+        "townhouse_return_3_1_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            -1.200000000000001,
+            3.5999999999999996,
+            11.009999999999998
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "townhouse_return_3_1",
+            "socket": "cornice"
+          }
+        },
+        "townhouse_roof_0_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -8.4,
+            -0.012,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_roof_0_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -8.4,
+            2.388,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_roof_1_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -6.0,
+            -0.012,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_roof_1_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -6.0,
+            2.388,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_roof_2_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -3.6000000000000005,
+            -0.012,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "townhouse_roof_2_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -3.6000000000000005,
+            2.388,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_0_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_0_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            0.78
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_0_0_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            0.62
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "stone_house_0_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            0.6,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_0",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_0_1": {
+          "asset": "wall_stone_door",
+          "position": [
+            3.0,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_0_1_door": {
+          "asset": "door_arch_plank",
+          "position": [
+            4.2,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_1",
+            "socket": "door"
+          }
+        },
+        "stone_house_0_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_0_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            0.45,
+            0.78
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_2",
+            "socket": "window"
+          }
+        },
+        "stone_house_0_2_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            6.6,
+            0.45,
+            0.62
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_2",
+            "socket": "ceramic_band"
+          }
+        },
+        "stone_house_0_2_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_2",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_return_0_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.799999999999999,
+            0.45,
+            0.0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_0_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.799999999999999,
+            1.65,
+            0.78
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_0_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_return_0_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.799999999999999,
+            2.85,
+            0.0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_1_0": {
+          "asset": "wall_stone_door",
+          "position": [
+            0.6,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_1_0_door": {
+          "asset": "door_arch_glazed",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_0",
+            "socket": "door"
+          }
+        },
+        "stone_house_1_0_balcony": {
+          "asset": "balcony_balusters",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_0",
+            "socket": "balcony"
+          }
+        },
+        "stone_house_1_0_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            5.41
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_0",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_1_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            0.6,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_0",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_1_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_1_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            0.45,
+            3.58
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_1_1_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            4.2,
+            0.45,
+            5.41
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_1",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_1_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_1_2_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            6.6,
+            0.45,
+            3.58
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_2",
+            "socket": "window"
+          }
+        },
+        "stone_house_1_2_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            6.6,
+            0.45,
+            5.41
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_2",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_1_2_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_1_2",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_return_1_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.799999999999999,
+            0.45,
+            2.8
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_1_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.799999999999999,
+            1.65,
+            3.58
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_1_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_return_1_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.799999999999999,
+            2.85,
+            2.8
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_2_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_2_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_2_0_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "stone_house_2_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            0.6,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_0",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_2_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_2_1_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            4.2,
+            0.45,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_2_1_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            4.2,
+            0.45,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_1",
+            "socket": "ceramic_band"
+          }
+        },
+        "stone_house_2_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_2_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            0.45,
+            6.38
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_2",
+            "socket": "window"
+          }
+        },
+        "stone_house_2_2_tiles": {
+          "asset": "tile_band_glazed",
+          "position": [
+            6.6,
+            0.45,
+            6.22
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_2",
+            "socket": "ceramic_band"
+          }
+        },
+        "stone_house_2_2_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_2_2",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_return_2_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.799999999999999,
+            0.45,
+            5.6
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_2_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.799999999999999,
+            1.65,
+            6.38
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_2_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_return_2_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.799999999999999,
+            2.85,
+            5.6
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_3_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_3_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_3_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_3_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            0.6,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_3_0",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_3_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_3_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            0.45,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_3_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_3_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_3_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            0.45,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_3_2",
+            "socket": "window"
+          }
+        },
+        "stone_house_3_2_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_3_2",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_return_3_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.799999999999999,
+            0.45,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_3_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.799999999999999,
+            1.65,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_3_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_return_3_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.799999999999999,
+            2.85,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_4_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_4_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_4_0_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            1.7999999999999998,
+            0.45,
+            13.809999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_0",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_4_0_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            0.6,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_0",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_4_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_4_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            0.45,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_4_1_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            4.2,
+            0.45,
+            13.809999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_1",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_4_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_4_2_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            6.6,
+            0.45,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_2",
+            "socket": "window"
+          }
+        },
+        "stone_house_4_2_cornice": {
+          "asset": "cornice_carved",
+          "position": [
+            6.6,
+            0.45,
+            13.809999999999999
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_2",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_4_2_pilaster": {
+          "asset": "pilaster_braided",
+          "position": [
+            5.3999999999999995,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_4_2",
+            "socket": "pilaster"
+          }
+        },
+        "stone_house_return_4_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.799999999999999,
+            0.45,
+            11.2
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_4_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.799999999999999,
+            1.65,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_4_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_return_4_0_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            7.799999999999999,
+            1.65,
+            13.809999999999999
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_4_0",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_return_4_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.799999999999999,
+            2.85,
+            11.2
+          ],
+          "quarterTurnsZ": 1
+        },
+        "stone_house_return_4_1_cornice": {
+          "asset": "cornice_stepped",
+          "position": [
+            7.799999999999999,
+            4.05,
+            13.809999999999999
+          ],
+          "quarterTurnsZ": 1,
+          "anchor": {
+            "parent": "stone_house_return_4_1",
+            "socket": "cornice"
+          }
+        },
+        "stone_house_roof_0_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.6,
+            0.438,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_roof_0_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.6,
+            2.838,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_roof_1_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            3.0,
+            0.438,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_roof_1_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            3.0,
+            2.838,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_roof_2_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            5.3999999999999995,
+            0.438,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_house_roof_2_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            5.3999999999999995,
+            2.838,
+            14.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "alley_east_0_0": {
+          "asset": "wall_stone_closed",
+          "position": [
+            0.6,
+            5.25,
+            0.0
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_0_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            0.6,
+            2.85,
+            0.0
+          ],
+          "quarterTurnsZ": -1
+        },
+        "stone_house_back_0_0": {
+          "asset": "wall_stone_closed",
+          "position": [
+            7.8,
+            5.25,
+            0.0
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_0_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            5.4,
+            5.25,
+            0.0
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_0_2": {
+          "asset": "wall_stone_closed",
+          "position": [
+            3.0,
+            5.25,
+            0.0
+          ],
+          "quarterTurnsZ": 2
+        },
+        "alley_east_1_0": {
+          "asset": "wall_stone_closed",
+          "position": [
+            0.6,
+            5.25,
+            2.8
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_1_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            0.6,
+            2.85,
+            2.8
+          ],
+          "quarterTurnsZ": -1
+        },
+        "stone_house_back_1_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.8,
+            5.25,
+            2.8
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_1_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            5.25,
+            3.58
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_1_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_1_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.4,
+            5.25,
+            2.8
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_1_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            5.25,
+            3.58
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_1_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_1_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            5.25,
+            2.8
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_1_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.8,
+            5.25,
+            3.58
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_1_2",
+            "socket": "window"
+          }
+        },
+        "alley_east_2_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            5.25,
+            5.6
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_2_0_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            4.05,
+            6.38
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_2_0",
+            "socket": "window"
+          }
+        },
+        "alley_east_2_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            2.85,
+            5.6
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_2_1_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            1.6500000000000001,
+            6.38
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_2_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_2_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.8,
+            5.25,
+            5.6
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_2_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            5.25,
+            6.38
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_2_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_2_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.4,
+            5.25,
+            5.6
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_2_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            5.25,
+            6.38
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_2_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_2_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            5.25,
+            5.6
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_2_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.8,
+            5.25,
+            6.38
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_2_2",
+            "socket": "window"
+          }
+        },
+        "alley_east_3_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            5.25,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_3_0_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            4.05,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_3_0",
+            "socket": "window"
+          }
+        },
+        "alley_east_3_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            2.85,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_3_1_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            1.6500000000000001,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_3_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_3_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.8,
+            5.25,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_3_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            5.25,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_3_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_3_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.4,
+            5.25,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_3_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            5.25,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_3_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_3_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            5.25,
+            8.399999999999999
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_3_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.8,
+            5.25,
+            9.179999999999998
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_3_2",
+            "socket": "window"
+          }
+        },
+        "alley_east_4_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            5.25,
+            11.2
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_4_0_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            4.05,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_4_0",
+            "socket": "window"
+          }
+        },
+        "alley_east_4_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            0.6,
+            2.85,
+            11.2
+          ],
+          "quarterTurnsZ": -1
+        },
+        "alley_east_4_1_grille": {
+          "asset": "window_arch_grille",
+          "position": [
+            0.6000000000000001,
+            1.6500000000000001,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "alley_east_4_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_4_0": {
+          "asset": "wall_stone_window",
+          "position": [
+            7.8,
+            5.25,
+            11.2
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_4_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.6,
+            5.25,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_4_0",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_4_1": {
+          "asset": "wall_stone_window",
+          "position": [
+            5.4,
+            5.25,
+            11.2
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_4_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            4.2,
+            5.25,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_4_1",
+            "socket": "window"
+          }
+        },
+        "stone_house_back_4_2": {
+          "asset": "wall_stone_window",
+          "position": [
+            3.0,
+            5.25,
+            11.2
+          ],
+          "quarterTurnsZ": 2
+        },
+        "stone_house_back_4_2_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            1.8,
+            5.25,
+            11.979999999999999
+          ],
+          "quarterTurnsZ": 2,
+          "anchor": {
+            "parent": "stone_house_back_4_2",
+            "socket": "window"
+          }
+        },
+        "dogleg_return_0": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            4.8,
+            0.0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "dogleg_end_0": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            6.91,
+            0.0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_0_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            2.7,
+            10.05,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_0_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            3.9000000000000004,
+            10.05,
+            1.26
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_0_0",
+            "socket": "window"
+          }
+        },
+        "yard_back_0_0_ceramics": {
+          "asset": "tile_band_glazed",
+          "position": [
+            3.9000000000000004,
+            10.05,
+            1.1
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_0_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "yard_east_0_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            10.05,
+            0.48
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_0_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            8.850000000000001,
+            1.26
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_0_0",
+            "socket": "window"
+          }
+        },
+        "yard_east_0_0_ceramics": {
+          "asset": "tile_band_glazed",
+          "position": [
+            7.5,
+            8.850000000000001,
+            1.1
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_0_0",
+            "socket": "ceramic_band"
+          }
+        },
+        "yard_back_0_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            5.1,
+            10.05,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_0_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.3,
+            10.05,
+            1.26
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_0_1",
+            "socket": "window"
+          }
+        },
+        "yard_back_0_1_ceramics": {
+          "asset": "tile_band_glazed",
+          "position": [
+            6.3,
+            10.05,
+            1.1
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_0_1",
+            "socket": "ceramic_band"
+          }
+        },
+        "yard_east_0_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            7.65,
+            0.48
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_0_1_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            6.45,
+            1.26
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_0_1",
+            "socket": "window"
+          }
+        },
+        "yard_east_0_1_ceramics": {
+          "asset": "tile_band_glazed",
+          "position": [
+            7.5,
+            6.45,
+            1.1
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_0_1",
+            "socket": "ceramic_band"
+          }
+        },
+        "yard_west_0": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            2.7,
+            7.23,
+            0.48
+          ],
+          "quarterTurnsZ": 1
+        },
+        "dogleg_return_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            4.8,
+            2.8
+          ],
+          "quarterTurnsZ": 1
+        },
+        "dogleg_end_1": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            6.91,
+            2.8
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_1_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            2.7,
+            10.05,
+            3.28
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_1_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            3.9000000000000004,
+            10.05,
+            4.06
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_1_0",
+            "socket": "window"
+          }
+        },
+        "yard_east_1_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            10.05,
+            3.28
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_1_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            8.850000000000001,
+            4.06
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_1_0",
+            "socket": "window"
+          }
+        },
+        "yard_back_1_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            5.1,
+            10.05,
+            3.28
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_1_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.3,
+            10.05,
+            4.06
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_1_1",
+            "socket": "window"
+          }
+        },
+        "yard_east_1_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            7.65,
+            3.28
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_1_1_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            6.45,
+            4.06
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_1_1",
+            "socket": "window"
+          }
+        },
+        "yard_west_1": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            2.7,
+            7.23,
+            3.28
+          ],
+          "quarterTurnsZ": 1
+        },
+        "dogleg_return_2": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            4.8,
+            5.6
+          ],
+          "quarterTurnsZ": 1
+        },
+        "dogleg_end_2": {
+          "asset": "wall_stone_closed",
+          "position": [
+            -1.2,
+            6.91,
+            5.6
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_2_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            2.7,
+            10.05,
+            6.08
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_2_0_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            3.9000000000000004,
+            10.05,
+            6.86
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_2_0",
+            "socket": "window"
+          }
+        },
+        "yard_east_2_0": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            10.05,
+            6.08
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_2_0_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            8.850000000000001,
+            6.86
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_2_0",
+            "socket": "window"
+          }
+        },
+        "yard_back_2_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            5.1,
+            10.05,
+            6.08
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_back_2_1_window": {
+          "asset": "window_arch_shutters",
+          "position": [
+            6.3,
+            10.05,
+            6.86
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "yard_back_2_1",
+            "socket": "window"
+          }
+        },
+        "yard_east_2_1": {
+          "asset": "wall_plaster_window",
+          "position": [
+            7.5,
+            7.65,
+            6.08
+          ],
+          "quarterTurnsZ": -1
+        },
+        "yard_east_2_1_window": {
+          "asset": "window_arch_grille",
+          "position": [
+            7.5,
+            6.45,
+            6.86
+          ],
+          "quarterTurnsZ": -1,
+          "anchor": {
+            "parent": "yard_east_2_1",
+            "socket": "window"
+          }
+        },
+        "yard_west_2": {
+          "asset": "wall_plaster_closed",
+          "position": [
+            2.7,
+            7.23,
+            6.08
+          ],
+          "quarterTurnsZ": 1
+        },
+        "alley_entrance": {
+          "asset": "alley_arch_180",
+          "position": [
+            -0.3,
+            1.5,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_steps": {
+          "asset": "alley_steps_155",
+          "position": [
+            1.1,
+            6.05,
+            0
+          ],
+          "quarterTurnsZ": -1
+        },
+        "gable_addition": {
+          "asset": "roof_curved_gable",
+          "position": [
+            5.84,
+            3.98,
+            14
+          ],
+          "quarterTurnsZ": 0
+        },
+        "courtyard_0_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.7,
+            5.25,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "courtyard_0_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.7,
+            7.65,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "courtyard_1_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            5.1,
+            5.25,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "courtyard_1_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            5.1,
+            7.65,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_barrel": {
+          "asset": "barrel_hooped",
+          "position": [
+            6.3,
+            6.2,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_crate": {
+          "asset": "crate_braced",
+          "position": [
+            5.9,
+            6.4,
+            0.48
+          ],
+          "quarterTurnsZ": 1
+        },
+        "yard_light": {
+          "asset": "lamp_gas_wall",
+          "position": [
+            3.43,
+            10.05,
+            2.64
+          ],
+          "quarterTurnsZ": 0
+        },
+        "lantern_mount": {
+          "asset": "lamp_gas_wall",
+          "position": [
+            -4.41,
+            0,
+            2.52
+          ],
+          "quarterTurnsZ": 0
+        },
+        "stone_lantern_mount": {
+          "asset": "lamp_gas_wall",
+          "position": [
+            4.57,
+            0.45,
+            2.54
+          ],
+          "quarterTurnsZ": 0
+        },
+        "shop_sign": {
+          "asset": "sign_trade_hanging",
+          "position": [
+            5.08,
+            0.45,
+            2.27
+          ],
+          "quarterTurnsZ": 0,
+          "anchor": {
+            "parent": "stone_house_0_1_door",
+            "socket": "sign"
+          }
+        },
+        "rooftop_laundry": {
+          "asset": "roof_clothesline",
+          "position": [
+            -4.18,
+            1.27,
+            11.2
+          ],
+          "quarterTurnsZ": 0
+        },
+        "fountain": {
+          "asset": "fountain_octagonal",
+          "position": [
+            3.3,
+            -3.56,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_fountain": {
+          "asset": "fountain_octagonal",
+          "position": [
+            5.98,
+            8.48,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "yard_palm": {
+          "asset": "planter_courtyard_palm",
+          "position": [
+            3.42,
+            8.8,
+            0.48
+          ],
+          "quarterTurnsZ": 0
+        },
+        "market_palm": {
+          "asset": "planter_courtyard_palm",
+          "position": [
+            -6.48,
+            -1.34,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "market": {
+          "asset": "stall_market_canopy",
+          "position": [
+            -3.68,
+            -2.36,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "barrel_by_door": {
+          "asset": "barrel_hooped",
+          "position": [
+            1.27,
+            -0.63,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "barrel_by_stall": {
+          "asset": "barrel_hooped",
+          "position": [
+            -4.98,
+            -1.69,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "crate_by_stall": {
+          "asset": "crate_braced",
+          "position": [
+            -2.39,
+            -2.76,
+            0
+          ],
+          "quarterTurnsZ": 1
+        },
+        "crate_by_door": {
+          "asset": "crate_braced",
+          "position": [
+            5.67,
+            -0.64,
+            0
+          ],
+          "quarterTurnsZ": 3
+        },
+        "streetlight_left": {
+          "asset": "lamp_gas_street",
+          "position": [
+            -6.1,
+            -3.11,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "streetlight_right": {
+          "asset": "lamp_gas_street",
+          "position": [
+            5.8,
+            -2.36,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-4_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -9.6,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-3_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -7.199999999999999,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-2_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -4.8,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_-1_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            -2.4,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_0_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            0.0,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_1_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            2.4,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_2_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            4.8,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_-3": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            -7.199999999999999,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_-2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            -4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_-1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            -2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_0": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            0.0,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_1": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            2.4,
+            0
+          ],
+          "quarterTurnsZ": 0
+        },
+        "paving_3_2": {
+          "asset": "paving_cobbles_240",
+          "position": [
+            7.199999999999999,
+            4.8,
+            0
+          ],
+          "quarterTurnsZ": 0
+        }
+      },
+      "publicRoute": {
+        "clearWidth": 1.25,
+        "clearHeight": 1.9,
+        "points": [
+          [
+            -0.3,
+            -4.8,
+            0
+          ],
+          [
+            -0.3,
+            1.5,
+            0
+          ],
+          [
+            -0.3,
+            6.05,
+            0
+          ],
+          [
+            1.1,
+            6.05,
+            0
+          ],
+          [
+            2.7,
+            6.05,
+            0.48
+          ],
+          [
+            4.15,
+            7.35,
+            0.48
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -506,186 +506,189 @@ def courtyard(asset, spec):
     asset.route("gate_passage","walk",[[0,-5,0],[0,-1.5,0],[0,1.65,0]],clearWidth=2.75,clearHeight=3.12)
 
 
-def export(asset, *, write_glb=True):
+def export(asset, *, write_glb=True, model_dir=MODELS):
     obj = asset.finish()
     obj["asset_id"] = asset.ident
     obj["source_status"] = "NÁVRH"
     obj["revision"] = "1.0"
     if not write_glb:
-        return
+        return obj
     bpy.ops.object.select_all(action="DESELECT")
     obj.select_set(True)
     bpy.context.view_layer.objects.active = obj
     obj.location = (0,0,0)
-    bpy.ops.export_scene.gltf(filepath=str(MODELS/(asset.ident+".glb")), use_selection=True,
+    bpy.ops.export_scene.gltf(filepath=str(model_dir/(asset.ident+".glb")), use_selection=True,
                               export_format="GLB",export_extras=True,
                               export_image_format="JPEG",export_image_quality=83)
     obj.location = asset.origin
+    return obj
 
 
-buildings = {}
-for spec in SPECS:
-    asset = Asset(spec["id"], (*spec["xy"],0))
-    if spec["style"] == "court":
-        courtyard(asset,spec)
-    else:
-        standard_building(asset,spec)
-    export(asset)
-    buildings[asset.ident] = asset
+
+if __name__ == "__main__":
+    buildings = {}
+    for spec in SPECS:
+        asset = Asset(spec["id"], (*spec["xy"],0))
+        if spec["style"] == "court":
+            courtyard(asset,spec)
+        else:
+            standard_building(asset,spec)
+        export(asset)
+        buildings[asset.ident] = asset
 
 
-def rope(ident, a, b):
-    # The origin sits at the center of the span and at the lower roof height.
-    ox,oy,oz = (a[0]+b[0])/2,a[1],min(a[2],b[2])
-    asset = Asset(ident,(ox,oy,oz))
-    anchors = [[x-ox,y-oy,z-oz] for x,y,z in (a,b)]
-    for x,y,z in anchors:
-        asset.box(x,y+.22,z,.23,.26,.12,"iron")
-        asset.beam((x,y+.22,z+.1),(x,y+.22,z+1.94),.085,"wood",8)
-        asset.beam((x,y+.22,z+1.88),(x,y,z+1.88),.035,"iron",8)
-        asset.beam((x,y+.74,z+.025),(x,y+.22,z+1),.065,"wood",6)
-    points = []
-    for i in range(19):
-        t = i/18
-        x,y,z = [p+(q-p)*t for p,q in zip(*anchors)]
-        points.append([x,y,z+1.88-.32*4*t*(1-t)])
-    for p,q in zip(points,points[1:]):
-        asset.beam(p,q,.038,"hemp",8)
-    asset.route("rope","hand_over_hand",points, entry=anchors, handHeight=1.88)
-    export(asset)
-    return asset
+    def rope(ident, a, b):
+        # The origin sits at the center of the span and at the lower roof height.
+        ox,oy,oz = (a[0]+b[0])/2,a[1],min(a[2],b[2])
+        asset = Asset(ident,(ox,oy,oz))
+        anchors = [[x-ox,y-oy,z-oz] for x,y,z in (a,b)]
+        for x,y,z in anchors:
+            asset.box(x,y+.22,z,.23,.26,.12,"iron")
+            asset.beam((x,y+.22,z+.1),(x,y+.22,z+1.94),.085,"wood",8)
+            asset.beam((x,y+.22,z+1.88),(x,y,z+1.88),.035,"iron",8)
+            asset.beam((x,y+.74,z+.025),(x,y+.22,z+1),.065,"wood",6)
+        points = []
+        for i in range(19):
+            t = i/18
+            x,y,z = [p+(q-p)*t for p,q in zip(*anchors)]
+            points.append([x,y,z+1.88-.32*4*t*(1-t)])
+        for p,q in zip(points,points[1:]):
+            asset.beam(p,q,.038,"hemp",8)
+        asset.route("rope","hand_over_hand",points, entry=anchors, handHeight=1.88)
+        export(asset)
+        return asset
 
 
-ropes = [
-    rope("daru_rope_house_shop",(-4.84,0,10.2),(-2.39,0,11.15)),
-    rope("daru_rope_court_corner",(16.81,0,12.2),(18.79,0,13.05)),
-]
+    ropes = [
+        rope("daru_rope_house_shop",(-4.84,0,10.2),(-2.39,0,11.15)),
+        rope("daru_rope_court_corner",(16.81,0,12.2),(18.79,0,13.05)),
+    ]
 
-ASSET_INFO = {
-    item["id"]: {"asset_id":item["id"], "name":item["name"], "layer":"buildings_proposed",
-                 "position_status":"unassigned_book_parcel", "shape_status":"proposed",
-                 "height_status":"proposed", "period":"open", "revision":"1.0",
-                 "source_ids":["GotM-PDF-p179","DESIGN.md","MODEL_BRIEF.md"],
-                 "decision_ids":["GAME-003","GAME-010","GAME-011"],
-                 "floors":item["floors"], "width":item["width"],"depth":item["depth"],
-                 "height":15.5 if item["style"]=="corner" else item["height"]}
-    for item in SPECS
-}
-for asset in ropes:
-    ASSET_INFO[asset.ident] = {"asset_id":asset.ident,"layer":"gameplay",
-                             "position_status":"proposed", "shape_status":"proposed",
-                             "height_status":"proposed","period":"open","revision":"1.0",
-                             "source_ids":["MODEL_BRIEF.md"],"decision_ids":["GAME-010","GAME-011"]}
-
-connections = [
-    dict(action="hand_over_hand", origin="daru_narrow_house/roof", target="daru_shop_house/roof",
-         asset=ropes[0].ident, route="rope"),
-    dict(action="jump", origin="daru_shop_house/roof", target="daru_courtyard_house/west",
-         points=[[4.64,0,11.15],[6.12,0,11.43]]),
-    dict(action="hand_over_hand", origin="daru_courtyard_house/east", target="daru_corner_house/roof",
-         asset=ropes[1].ident, route="rope"),
-    dict(action="jump", origin="daru_narrow_house/roof", target="daru_workshop/roof",
-         points=[[-7.27,3.04,10.2],[-7.27,6.18,9.7]]),
-    dict(action="jump", origin="daru_shop_house/roof", target="daru_inn/roof",
-         points=[[.9,3.24,11.15],[.9,5.57,11.5]]),
-    dict(action="jump", origin="daru_courtyard_house/high_roof", target="daru_row_house/roof",
-         points=[[11.65,4.35,13.55],[11.65,7.53,13.32]]),
-]
-
-manifest = {
-    "schema": 1, "status": "NÁVRH", "unit": "prototype_metre", "up": "+Z",
-    "sampleController": {"radius": .26, "height": 1.75, "jumpSpan": 3.25,
-                         "jumpRise": .55, "jumpDrop": .62, "mantleRise": .8},
-    "gltfPositionFromAuthoring": ["x","z","-y"], "origin": "ground_center",
-    "assets": {
-        asset.ident: dict(ASSET_INFO[asset.ident], mesh="models/"+asset.ident+".glb",
-                         triangles=asset.triangles, colliders=asset.colliders,
-                         walkable=asset.surfaces, traversal=asset.traversal)
-        for asset in [*buildings.values(),*ropes]
-    },
-    "sampleBlock": {
-        "placements": {asset.ident: list(asset.origin) for asset in [*buildings.values(),*ropes]},
-        "connections": connections
+    ASSET_INFO = {
+        item["id"]: {"asset_id":item["id"], "name":item["name"], "layer":"buildings_proposed",
+                     "position_status":"unassigned_book_parcel", "shape_status":"proposed",
+                     "height_status":"proposed", "period":"open", "revision":"1.0",
+                     "source_ids":["GotM-PDF-p179","DESIGN.md","MODEL_BRIEF.md"],
+                     "decision_ids":["GAME-003","GAME-010","GAME-011"],
+                     "floors":item["floors"], "width":item["width"],"depth":item["depth"],
+                     "height":15.5 if item["style"]=="corner" else item["height"]}
+        for item in SPECS
     }
-}
-(OUT/"traversal.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n", encoding="utf-8")
+    for asset in ropes:
+        ASSET_INFO[asset.ident] = {"asset_id":asset.ident,"layer":"gameplay",
+                                 "position_status":"proposed", "shape_status":"proposed",
+                                 "height_status":"proposed","period":"open","revision":"1.0",
+                                 "source_ids":["MODEL_BRIEF.md"],"decision_ids":["GAME-010","GAME-011"]}
+
+    connections = [
+        dict(action="hand_over_hand", origin="daru_narrow_house/roof", target="daru_shop_house/roof",
+             asset=ropes[0].ident, route="rope"),
+        dict(action="jump", origin="daru_shop_house/roof", target="daru_courtyard_house/west",
+             points=[[4.64,0,11.15],[6.12,0,11.43]]),
+        dict(action="hand_over_hand", origin="daru_courtyard_house/east", target="daru_corner_house/roof",
+             asset=ropes[1].ident, route="rope"),
+        dict(action="jump", origin="daru_narrow_house/roof", target="daru_workshop/roof",
+             points=[[-7.27,3.04,10.2],[-7.27,6.18,9.7]]),
+        dict(action="jump", origin="daru_shop_house/roof", target="daru_inn/roof",
+             points=[[.9,3.24,11.15],[.9,5.57,11.5]]),
+        dict(action="jump", origin="daru_courtyard_house/high_roof", target="daru_row_house/roof",
+             points=[[11.65,4.35,13.55],[11.65,7.53,13.32]]),
+    ]
+
+    manifest = {
+        "schema": 1, "status": "NÁVRH", "unit": "prototype_metre", "up": "+Z",
+        "sampleController": {"radius": .26, "height": 1.75, "jumpSpan": 3.25,
+                             "jumpRise": .55, "jumpDrop": .62, "mantleRise": .8},
+        "gltfPositionFromAuthoring": ["x","z","-y"], "origin": "ground_center",
+        "assets": {
+            asset.ident: dict(ASSET_INFO[asset.ident], mesh="models/"+asset.ident+".glb",
+                             triangles=asset.triangles, colliders=asset.colliders,
+                             walkable=asset.surfaces, traversal=asset.traversal)
+            for asset in [*buildings.values(),*ropes]
+        },
+        "sampleBlock": {
+            "placements": {asset.ident: list(asset.origin) for asset in [*buildings.values(),*ropes]},
+            "connections": connections
+        }
+    }
+    (OUT/"traversal.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n", encoding="utf-8")
 
 
-def assemble_site():
-    site = Asset("presentation_paving")
-    rng = random.Random(12)
-    site.box(7.5,4.7,-.44,42,23,.32,"basalt")
-    for row in range(32):
-        y = -6.42 + row*.696
-        for col in range(54):
-            x = -13.1 + col*.77 + (.383 if row%2 else 0)
-            material = rng.choices(["slab","ashlar","basalt","sandstone"],[.56,.25,.15,.04])[0]
-            site.box(x,y,-.132,.749,.678,.1+rng.uniform(-.015,.009),material)
-    for x,y in ((-10,-5.7),(-1.3,-5.7),(7.7,-5.7),(18.6,-5.7),(-10,4.65)):
-        site.beam((x,y,-.02),(x,y,2.52),.068,"iron",8)
-        site.beam((x,y,-.02),(x,y,.39),.156,"basalt",8)
-        lamp(site,x,y,2.54)
-        data = bpy.data.lights.new("gas_lantern","POINT")
-        data.color = (.13,.92,.79)
-        data.energy = 32
-        data.shadow_soft_size = .32
-        obj = bpy.data.objects.new("gas_lantern",data)
+    def assemble_site():
+        site = Asset("presentation_paving")
+        rng = random.Random(12)
+        site.box(7.5,4.7,-.44,42,23,.32,"basalt")
+        for row in range(32):
+            y = -6.42 + row*.696
+            for col in range(54):
+                x = -13.1 + col*.77 + (.383 if row%2 else 0)
+                material = rng.choices(["slab","ashlar","basalt","sandstone"],[.56,.25,.15,.04])[0]
+                site.box(x,y,-.132,.749,.678,.1+rng.uniform(-.015,.009),material)
+        for x,y in ((-10,-5.7),(-1.3,-5.7),(7.7,-5.7),(18.6,-5.7),(-10,4.65)):
+            site.beam((x,y,-.02),(x,y,2.52),.068,"iron",8)
+            site.beam((x,y,-.02),(x,y,.39),.156,"basalt",8)
+            lamp(site,x,y,2.54)
+            data = bpy.data.lights.new("gas_lantern","POINT")
+            data.color = (.13,.92,.79)
+            data.energy = 32
+            data.shadow_soft_size = .32
+            obj = bpy.data.objects.new("gas_lantern",data)
+            scene.collection.objects.link(obj)
+            obj.location = (x,y-.45,2.45)
+        export(site,write_glb=False)
+
+
+    def area(name, location, look, power, color, size):
+        data = bpy.data.lights.new(name,"AREA")
+        data.energy = power
+        data.color = color
+        data.shape = "DISK"
+        data.size = size
+        obj = bpy.data.objects.new(name,data)
         scene.collection.objects.link(obj)
-        obj.location = (x,y-.45,2.45)
-    export(site,write_glb=False)
+        obj.location = location
+        obj.rotation_euler = (Vector(look)-obj.location).to_track_quat("-Z","Y").to_euler()
 
 
-def area(name, location, look, power, color, size):
-    data = bpy.data.lights.new(name,"AREA")
-    data.energy = power
-    data.color = color
-    data.shape = "DISK"
-    data.size = size
-    obj = bpy.data.objects.new(name,data)
-    scene.collection.objects.link(obj)
-    obj.location = location
-    obj.rotation_euler = (Vector(look)-obj.location).to_track_quat("-Z","Y").to_euler()
-
-
-assemble_site()
-world = bpy.data.worlds.new("Darujhistan_Clear_Sky")
-scene.world = world
-world.use_nodes = True
-world.node_tree.nodes["Background"].inputs[0].default_value = (.20,.26,.36,1)
-world.node_tree.nodes["Background"].inputs[1].default_value = .37
-sun_data = bpy.data.lights.new("Low sun","SUN")
-sun_data.energy = 1.65
-sun_data.angle = .14
-sun_data.color = (1,.86,.70)
-sun = bpy.data.objects.new("Low sun",sun_data)
-scene.collection.objects.link(sun)
-sun.rotation_euler = (Vector((1,1,-1.7))).to_track_quat("-Z","Y").to_euler()
-area("Sky fill",(7,-1,22),(7,6,0),1650,(.58,.78,1),20)
-area("Gas bounce",(-8,-8,4),(1,0,5),430,(.26,1,.83),7)
-camera = bpy.data.objects.new("Isometric overview",bpy.data.cameras.new("Isometric overview"))
-scene.collection.objects.link(camera)
-scene.camera = camera
-camera.data.type = "ORTHO"
-camera.data.ortho_scale = 44
-camera.location = (32,-49,36)
-camera.rotation_euler = (Vector((6.95,3.95,6.0))-camera.location).to_track_quat("-Z","Y").to_euler()
-scene.render.engine = "CYCLES"
-scene.render.resolution_x = 1430
-scene.render.resolution_y = 960
-scene.render.resolution_percentage = 100
-scene.cycles.samples = 28
-scene.cycles.use_denoising = False
-scene.render.image_settings.file_format = "JPEG"
-scene.render.image_settings.quality = 91
-scene.render.filepath = str(OUT/"rooftops-overview.jpg")
-bpy.context.preferences.filepaths.save_version = 0
-bpy.ops.wm.save_as_mainfile(filepath=str(OUT/"darujhistan-rooftops.blend"),compress=True)
-if ARGS.render:
-    bpy.ops.render.render(write_still=True)
-    camera.data.ortho_scale = 18.5
-    camera.location = (-12,-15,21)
-    camera.rotation_euler = (Vector((.4,-.55,8.0))-camera.location).to_track_quat("-Z","Y").to_euler()
-    scene.render.resolution_x = 1260
-    scene.render.resolution_y = 900
-    scene.render.filepath = str(OUT/"rooftops-detail.jpg")
-    bpy.ops.render.render(write_still=True)
+    assemble_site()
+    world = bpy.data.worlds.new("Darujhistan_Clear_Sky")
+    scene.world = world
+    world.use_nodes = True
+    world.node_tree.nodes["Background"].inputs[0].default_value = (.20,.26,.36,1)
+    world.node_tree.nodes["Background"].inputs[1].default_value = .37
+    sun_data = bpy.data.lights.new("Low sun","SUN")
+    sun_data.energy = 1.65
+    sun_data.angle = .14
+    sun_data.color = (1,.86,.70)
+    sun = bpy.data.objects.new("Low sun",sun_data)
+    scene.collection.objects.link(sun)
+    sun.rotation_euler = (Vector((1,1,-1.7))).to_track_quat("-Z","Y").to_euler()
+    area("Sky fill",(7,-1,22),(7,6,0),1650,(.58,.78,1),20)
+    area("Gas bounce",(-8,-8,4),(1,0,5),430,(.26,1,.83),7)
+    camera = bpy.data.objects.new("Isometric overview",bpy.data.cameras.new("Isometric overview"))
+    scene.collection.objects.link(camera)
+    scene.camera = camera
+    camera.data.type = "ORTHO"
+    camera.data.ortho_scale = 44
+    camera.location = (32,-49,36)
+    camera.rotation_euler = (Vector((6.95,3.95,6.0))-camera.location).to_track_quat("-Z","Y").to_euler()
+    scene.render.engine = "CYCLES"
+    scene.render.resolution_x = 1430
+    scene.render.resolution_y = 960
+    scene.render.resolution_percentage = 100
+    scene.cycles.samples = 28
+    scene.cycles.use_denoising = False
+    scene.render.image_settings.file_format = "JPEG"
+    scene.render.image_settings.quality = 91
+    scene.render.filepath = str(OUT/"rooftops-overview.jpg")
+    bpy.context.preferences.filepaths.save_version = 0
+    bpy.ops.wm.save_as_mainfile(filepath=str(OUT/"darujhistan-rooftops.blend"),compress=True)
+    if ARGS.render:
+        bpy.ops.render.render(write_still=True)
+        camera.data.ortho_scale = 18.5
+        camera.location = (-12,-15,21)
+        camera.rotation_euler = (Vector((.4,-.55,8.0))-camera.location).to_track_quat("-Z","Y").to_euler()
+        scene.render.resolution_x = 1260
+        scene.render.resolution_y = 900
+        scene.render.filepath = str(OUT/"rooftops-detail.jpg")
+        bpy.ops.render.render(write_still=True)

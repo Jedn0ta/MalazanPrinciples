@@ -10,6 +10,7 @@ Tady budeme vymýšlet a domýšlet herní svět: podobu města, modely, běžn�
 - [Knižní mapy](cities/darujhistan/MAPS.md): skutečně prohlédnutý podklad, čitelnost, severka, měřítko a mezery.
 - [Zadání modelu](cities/darujhistan/MODEL_BRIEF.md): cesta od mapy přes objemový model k detailním budovám.
 - [Střešní blok a 3D assety](cities/darujhistan/assets/rooftops/README.md) pro arkádový pohyb.
+- [Stavebnice fasád a ulic](cities/darujhistan/assets/builder-kit/README.md) s tržní ulicí, průchodem, úzkou uličkou a dvorem.
 - [První mapové body](cities/darujhistan/maps/control-points.json): přibližné pozice šesti čitelných značek; nejsou půdorysy budov.
 - [Rozhodovací deník](DECISIONS.md): co vychází ze zadání a co je zatím návrh.
 - [Fronta práce](BACKLOG.md): konkrétní další kroky a podmínky dokončení.
