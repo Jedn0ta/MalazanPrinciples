@@ -1,10 +1,12 @@
-# Předání dokončené knižní bible Malazanu
+# Historické předání knižní bible Malazanu
+
+> Oprava rozsahu, 5. prosince 2026: tento dokument zaznamenává uzavírku z 9. října 2026. **Není aktuálním stavem celé bible.** Novější index a úkoly vedou otevřené ULT-05: 360/414 profilů, dávka B73. Pro pokračování použijte [aktuální přehled](CURRENT_STATUS.md), [úkoly](TASKS.md) a [roadmapu](ULTIMATE_BIBLE_ROADMAP.md). Nulová fronta a výsledky validace níže patří pouze k historickému rozsahu; nejde o novou kontrolu.
 
 ## Stav
 
 Knižní bible je k 9. říjnu 2026 uzavřena v definovaném, zdrojově ukotveném rozsahu deseti dodaných knih. Nejde o tvrzení, že lze doplnit fakta, která knihy neuvádějí: canonical unknowns zůstávají explicitně neznámé.
 
-Otevřená knižní auditní fronta: **0**.
+Otevřená knižní auditní fronta v tehdejším uzavíraném rozsahu: **0**. Pozdější Ultimate rozšíření tím není uzavřeno.
 
 ## Zdroje a neměnná pravidla
 
@@ -49,8 +51,8 @@ Spoilery: 64 strukturovaných registrů, 2 440 knižních bran, všech 16 povinn
 
 Závěrečná regrese: 67 validatorů, 0 selhání, 0 varování. Kontrola 62 hlavních Markdown souborů prošla přes 2 012 lokálních odkazů bez chybějícího cíle. Zdrojový cache obsahuje 10 knih a 12 673 stran.
 
-## Další krok
+## Tehdejší další krok (historické doporučení)
 
-Další práce už není pokračováním knižního auditu. Je to samostatná herní produkce: výběr první kampaně, mise a levely, souboj, magie v pravidlech hry, atributy, damage, postup, AI, UI, art a lokalizace. Herní návrh musí bibli pouze konzumovat a nesmí zpětně měnit kanonická fakta nebo odemykat pozdější informace.
+Následující odstavec zachovává tehdejší doporučení; novější Ultimate backlog znovu otevřel obsahový audit. V tehdy uzavřeném rozsahu další práce nebyla pokračováním knižního auditu. Je to samostatná herní produkce: výběr první kampaně, mise a levely, souboj, magie v pravidlech hry, atributy, damage, postup, AI, UI, art a lokalizace. Herní návrh musí bibli pouze konzumovat a nesmí zpětně měnit kanonická fakta nebo odemykat pozdější informace.
 
 Historické helper handoffy zůstávají uložené jako nekanonické kandidáty pro případné budoucí opravy. Nejsou aktivním backlogem a jejich existence bibli znovu neotevírá.

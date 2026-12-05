@@ -2,11 +2,15 @@
 
 Canon-facing and production-facing guardrail for character art, battlefield art, object art, UI, portraits and pixel-art direction.
 
+## Scope of production rules — 2026-12-05
+
+Use the [visual profiles](VISUAL_PROFILES.md) to select the output medium and the [production brief](PRODUCTION_BRIEF.md) to record its scene, evidence and production choices. Pixel sizes, sprite palettes, minimal rendering, pixel-art animation and the example styleFamily below belong to the historical legacy-pixelart profile only. They are not global requirements for photorealistic postcards, detailed 3D models or the newer BG2-inspired RPG direction. Existing book-supported traits remain applicable in every medium, subject to their own scene and spoiler gates. Thematic art-direction statements are interpretations, not literal physical facts from the novels.
+
 Purpose:
 
 - stop visual drift between iterations
 - separate book-confirmed visual facts from prototype locks
-- preserve the approved minimalist pixel-art direction
+- preserve the approved minimalist pixel-art direction within the legacy-pixelart prototype
 - prevent AI-looking overrendering, manga/anime drift, chibi proportions, bad crops and UI artifacts
 - provide rules before creating more sprites, busts, icons or level-editor assets
 

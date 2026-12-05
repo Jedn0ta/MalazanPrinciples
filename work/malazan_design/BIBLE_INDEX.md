@@ -2,6 +2,12 @@
 
 Working index for the canon and game-design bible set.
 
+## Start here
+
+[Current documented status](CURRENT_STATUS.md) distinguishes historical closure from the open expansion backlog. For derived art, models and scenes, use the [production brief](PRODUCTION_BRIEF.md) and select a [visual profile](VISUAL_PROFILES.md). The [Principles](../../MALAZAN_PRINCIPLES.md) govern interpretation and traceability.
+
+This is an internal, spoiler-bearing index. The Markdown book-gate labels do not hide later revelations. Local corpus/tool paths below describe the original workspace and may not resolve in this repository; historical validation results have not been rerun by this documentation update.
+
 ## Active Scope
 
 User decision, 2026-10-06: complete the book-derived reference material before designing the game systems. Current work is limited to canon facts, physical and sensory descriptions, source-linked context, uncertainty, chronology and contradictions across the ten supplied books.
