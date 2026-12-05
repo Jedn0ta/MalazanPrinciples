@@ -18,8 +18,13 @@ export function parsePlaces(text) {
  return [...text.matchAll(/^### (.+)\r?\n([\s\S]*?)(?=^#{1,3} |$(?![\s\S]))/gm)].map(m=>({id:'place-'+slug(m[1]),name:m[1],kind:'place',tier:'first-pass-location',type:'place-or-grouped-location',attestedBooks:'See source; not a spoiler gate',anchor:'See source',depth:'First-pass inventory; use geography closure and scene catalog for claims.',source:'work/malazan_design/places_geography_canon_bible.md',body:m[2].trim()}));
 }
 export function sourcePath(root, relative) {
+ assertBibleSource(relative);
  const resolved=path.resolve(root,relative); const rel=path.relative(root,resolved);
- if(rel.startsWith('..')||path.isAbsolute(rel))throw Error('Source outside repository');return resolved;
+ if(rel.startsWith('..')||path.isAbsolute(rel))throw Error('Source outside repository');assertBibleSource(rel);return resolved;
+}
+export function assertBibleSource(relative) {
+ const normalized=path.posix.normalize(relative.replaceAll('\\','/')).toLowerCase();
+ if(normalized==='game'||normalized.startsWith('game/'))throw Error('Game adaptation cannot be a bible source: '+relative);
 }
 export function impact(root, briefs, changed=[]) {
  return briefs.map(b=>{

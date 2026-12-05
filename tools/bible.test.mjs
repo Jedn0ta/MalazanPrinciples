@@ -32,6 +32,15 @@ test('source change marks dependent card and preserves asset references',()=>{
  }finally{fs.rmSync(tmp,{recursive:true});}
 });
 test('source traversal outside repository rejected',()=>assert.throws(()=>sourcePath(root,'../secret')));
+
+test('game adaptation cannot enter bible through source paths or dependencies',()=>{
+ for(const p of ['game/cities/darujhistan/DESIGN.md','./game/README.md','work/../game/README.md','GAME/README.md','game\\README.md',path.join(root,'game/README.md')]){
+  assert.throws(()=>sourcePath(root,p),/Game adaptation/);
+  const b={id:'blocked-import',status:'ready',assets:[],dependencies:[{path:p,sha256:'0'.repeat(64)}]};
+  assert.throws(()=>impact(root,[b]),/Game adaptation/);
+ }
+ assert.equal(sourcePath(root,'work/malazan_design/BIBLE_INDEX.md'),path.join(root,'work/malazan_design/BIBLE_INDEX.md'));
+});
 test('all imported identities have unique IDs and places remain separate cards',()=>{
  const c=parseCharacters(fs.readFileSync(path.join(root,'work/malazan_design/named_character_information_catalog.md'),'utf8'));
  assert.equal(c.length,1275);assert.equal(new Set(c.map(x=>x.id)).size,c.length);

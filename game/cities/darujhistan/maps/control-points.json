@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "layer": "game-map-reference",
+  "authority": "adaptation-working-data-not-bible",
+  "sourceId": "MAP-TTH-DARU-01",
+  "sourceBook": "Toll the Hounds",
+  "sourcePdfPageOneBased": 6,
+  "sourcePdfSha256": "df3fddd395dea74da27f0c37aa57273f1f633ad6c80f1da21f21d2d92d1d7876",
+  "reviewedOn": "2026-12-05",
+  "coordinateSystem": {
+    "type": "full-page-render-pixels",
+    "width": 1623,
+    "height": 2100,
+    "origin": "top-left",
+    "xDirection": "right",
+    "yDirection": "down",
+    "north": "upper-right-on-page; exact-angle-unmeasured",
+    "estimatedReadingTolerancePx": 8,
+    "toleranceMeaning": "Manual estimate only; excludes map accuracy and scan distortion."
+  },
+  "scale": {
+    "visibleLabels": ["0", "1/2", "1m"],
+    "unit": null,
+    "metresPerPixel": null,
+    "status": "unit-and-calibration-unverified"
+  },
+  "modelTransform": null,
+  "periodCompatibility": "unreviewed",
+  "points": [
+    {"id":"map-poi-04","mapNumber":4,"label":"Phoenix Inn","x":919,"y":838,"status":"approximate-symbol-centre"},
+    {"id":"map-poi-06","mapNumber":6,"label":"Majesty Hill","x":1075,"y":613,"status":"approximate-symbol-centre"},
+    {"id":"map-poi-08","mapNumber":8,"label":"K'rul's Hill","x":1086,"y":742,"status":"approximate-symbol-centre"},
+    {"id":"map-poi-10","mapNumber":10,"label":"High Gallows Hill","x":1061,"y":776,"status":"approximate-symbol-centre"},
+    {"id":"map-poi-11","mapNumber":11,"label":"Baruk's Estate","x":1019,"y":771,"status":"approximate-symbol-centre"},
+    {"id":"map-poi-13","mapNumber":13,"label":"Hinter's Tower","x":990,"y":830,"status":"approximate-symbol-centre"}
+  ],
+  "unresolved": [
+    "Centre of map obscured by binding; no reconstructed segments supplied.",
+    "Remaining numbered labels not transcribed in this pass.",
+    "No coastline, wall, street or building footprint geometry traced yet.",
+    "No model heights, period selection or metric dimensions inferred."
+  ]
+}
