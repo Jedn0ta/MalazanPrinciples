@@ -1,0 +1,17 @@
+# Rozhodovací deník hry
+
+Založeno 5. prosince 2026. Žádná položka tohoto deníku není důkazem pro bibli.
+
+| ID | Stav | Rozhodnutí | Původ a hranice |
+| --- | --- | --- | --- |
+| GAME-001 | SCHVÁLENO PRO HRU | Samostatná herní část; domyšlený obsah se nesmí míchat s biblí a Principles. | Přímé zadání uživatele 5. 12. 2026. |
+| GAME-002 | SCHVÁLENO PRO HRU | Model města má vycházet z map v knihách. | Přímé zadání 5. 12. 2026; mapa neřeší všechny výšky ani interiéry. |
+| GAME-003 | SCHVÁLENO PRO HRU | Detailní městské budovy; první sada obdélníkových půdorysů různých velikostí a počtu podlaží. | Dřívější zadání zaznamenané v historickém profilu `darujhistan-detailed-3d`; nejde o mapový důkaz. |
+| GAME-004 | SCHVÁLENO PRO HRU | Výtvarný směr RPG inspirovaný Baldur's Gate 2. | Dřívější zadání v profilu `rpg-bg2-inspired`; engine ani kamerový systém tím nejsou vybrány. |
+| GAME-005 | NÁVRH | Začít Darujhistanem a udržovat dvě měřítka práce: model celého města a detailní hratelný výřez. | Navazuje na rozpracovaný městský model; přesný výřez čeká na mapovou revizi. |
+| GAME-006 | NÁVRH | První výřez spojí vstup do čtvrti, prostor pro vůz, obchodní ulici a dvůr. | Herní návrh, bez tvrzení o existenci nebo poloze konkrétní knižní ulice. |
+| GAME-007 | OTEVŘENO | Zvolit dějové období a scénový limit hry. | Mapa TtH nemá automaticky platnost pro dobu GotM. |
+| GAME-008 | NÁVRH | Pro noční test modelu použít zelenomodré plynové světlo, teplé akcenty z interiérů a ohňů. | Rozšíření dřívějšího směru pro pohlednice na herní model; toto rozšíření ještě není uživatelsky schválené ani univerzální knižní pravidlo. |
+| GAME-009 | OTEVŘENO | Engine, měřítko v metrech, rozpočet detailů a finální kamera. | Nejsou zvolené; neblokují přípravu mapových podkladů. |
+
+Historické profily: [VISUAL_PROFILES.md](../work/malazan_design/VISUAL_PROFILES.md). Slouží jako záznam uživatelských preferencí, nikoli jako zdroj knižních faktů. Další rozhodnutí přidávat sem; původní záznam nepřepisovat tak, aby zmizel důvod změny.

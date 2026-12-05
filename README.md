@@ -1,5 +1,12 @@
 # Malazan Principles
 
+## Dvě oddělené části projektu
+
+- **Bible a Principles:** doložené knižní podklady, interpretační pravidla a jejich audity. Začněte [indexem bible](work/malazan_design/BIBLE_INDEX.md).
+- **[Hra a vlastní tvorba](game/README.md):** samostatný prostor pro návrhy, domyšlený obsah a modely. První oblast je [Darujhistan](game/cities/darujhistan/DESIGN.md) podle [knižních map](game/cities/darujhistan/MAPS.md).
+
+Hra může čerpat z bible; herní návrhy se do bible nepřebírají jako fakta. Nový herní obsah patří do `game/`, i když navazuje na starší produkční dokumenty.
+
 ## Nově integrovaná pracovní vrstva
 
 [Jednotný katalog postav a míst](catalog/INDEX.md) propojuje všechny položky stávajícího informačního katalogu s podklady. Pro offline prohlížeč stáhněte repozitář a otevřete `catalog/index.html`. Obsahuje spoilery všech knih. [Návod, testy a kontrola dopadu oprav](work/malazan_design/production/README.md) vysvětluje aktualizaci a hranice pokrytí.

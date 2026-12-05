@@ -11,6 +11,10 @@ Tato vrstva implementuje šest dohodnutých zlepšení. Stávající autority z�
 | Typy neznámých | Každá položka unknowns má status, rozsah a blocking | Testy odmítnou nespecifikovanou mezeru nebo její skryté označení jako ready. |
 | Praktické ověřování | Tři produkční případy a automatické testy | Kontrola zdrojové změny, falešné připravenosti, pozdější knihy a duplicitních identit. |
 
+## Oddělený vývoj hry
+
+Nový design města, vlastní obsah a modely patří do [herní části](../../../game/README.md). Zdejší produkční karty zůstávají záznamem dřívějšího ověření; jejich označené tvůrčí volby nejsou knižní fakta. Nové návrhy do této vrstvy nepřidávejte. Nový mapový registr a zadání Darujhistanu jsou v `game/cities/darujhistan/`; jejich nálezy nepřepisují starší kanonické audity bez samostatného ověření původních zdrojů.
+
 ## Otevření a aktualizace
 
 Stáhněte repozitář a otevřete `catalog/index.html` v prohlížeči. Funguje bez serveru a bez externích knihoven; GitHub stránka souboru zobrazuje zdrojový HTML text. Markdown [index](../../../catalog/INDEX.md) je použitelný přímo na GitHubu. Katalog je **interní a obsahuje spoilery**; žádný filtr knih není předstírán. Brána před zobrazením je upozornění pro editora, nikoli bezpečnostní ochrana dat.

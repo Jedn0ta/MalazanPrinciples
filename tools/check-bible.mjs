@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import {gunzipSync} from 'node:zlib';
 import {hash,impact,validateBrief,sourcePath} from './bible-core.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
 const errors=[];let links=0;
 for(const [p,h] of Object.entries(manifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale catalog: '+p);
