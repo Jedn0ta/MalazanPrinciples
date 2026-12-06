@@ -14,5 +14,20 @@
     "resolvedOn": "2026-12-06",
     "resolutionSource": "work/malazan_design/character_canon_pannion_reconciliation.md",
     "resolution": "Authoritative census reclassifies the_seer as contextual alias of pannion_seer. Original lexical hits preserved separately; accepted anchors are reviewed scenes. Duplicate card retired with redirect; counts recomputed."
+  },
+  {
+    "id": "tissy-spelling-identity",
+    "priority": "critical",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-thom-tissy",
+      "character-thorn-tissy"
+    ],
+    "finding": "Two census identities for a sergeant whose names alternate in one uninterrupted RG scene.",
+    "source": "work/malazan_design/character_tier3_profile_batch_75.md",
+    "resolutionSource": "work/malazan_design/character_canon_tissy_reconciliation.md",
+    "resolution": "Retained thom_tissy; thorn_tissy is a preserved orthographic alias. PDF comparison confirms variation in the supplied source itself; original cause unestablished.",
+    "impact": "1,273 accepted identities; 89 aliases. Exact-edition spelling and HoC squad-number discrepancy remain editorial limitations."
   }
 ]

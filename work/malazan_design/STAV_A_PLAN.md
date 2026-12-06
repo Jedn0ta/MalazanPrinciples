@@ -1,5 +1,12 @@
 # Stav a plan bible Malazu
 
+## Rozšíření B74/B75 - 6. prosince 2026
+
+Přímo zkontrolováno **92 stran** a vizuálně dvě stránky dodaných PDF. [B75](character_tier3_profile_batch_75.md) rozšiřuje Thenika, Theradase, Tissyho a Thurula; [B74](character_tier3_profile_batch_74.md) Tarkulfa, Tavose, Tempera a Mhybe. Doplněny jsou konkrétní vzhled, pozdější jednání a doložené stavy, včetně odlišení svědectví od vypravěčského děje.
+
+[Thom/Thorn Tissy](character_canon_tissy_reconciliation.md) je jedna kontextově ověřená identita se dvěma podobami jména. Census má **1 273 přijatých identit, 89 aliasů**, tiery 249 / 0 / 412 / 612; všech 1 600 řádků provenience zůstává zachováno. Předchozí datumované počty jsou historické. B74/B75 jsou opravené v deklarovaných scénách, nikoli nově úplné životopisy celé série. [Manifest důkazů](production/b74-b75-evidence-review.json) obsahuje rozsah a otisky. ULT-05 pokračuje, navazující otevřená dávka je B76.
+
+
 ## Ověřená oprava identity — 6. prosince 2026
 
 [Pannionský věštec](character_canon_pannion_reconciliation.md) má nově sjednocený, scénově rozlišený profil: první zmínku, audienci u Toca, pozdní odhalení identity a přesun do Burniny říše. Přímo bylo přečteno 15 stran dodaného korpusu; jejich otisky a rozsah jsou v [manifestu](production/pannion-evidence-review.json).

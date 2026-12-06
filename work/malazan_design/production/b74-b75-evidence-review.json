@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-06",
+  "scope": "Eight bounded profile expansions and one spelling-identity reconciliation",
+  "edition": "Supplied English PDF-derived corpus; print edition not independently authenticated",
+  "pagination": "Cache/PDF page positions, not asserted print pagination",
+  "discovery": "Case-insensitive whole-term search across ten cached books; lexical hits not automatically accepted as claims",
+  "reviewedPageCount": 92,
+  "pages": [
+    {
+      "book": "tcg",
+      "page": 93,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0093.txt",
+      "sha256": "8042063a181a1d4e3ebd6217cb5789aab190b0906c74c2e0fb32a89e707ba916",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 1204,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1204.txt",
+      "sha256": "530710218eb301bd7f92ca14a0988a706e9e85357a5cb758890265dd413eee4c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 1205,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1205.txt",
+      "sha256": "4ae075ab9fb46bd13b483a80b639eb76c4150a7efad2ce1db54a9863bf95831d",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 1206,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1206.txt",
+      "sha256": "1544c9534bfc8d0430ecd0c798021865b422f0fb321e4967303a1669bf85483c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 13,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0013.txt",
+      "sha256": "bebac0eccd111a64ba982b844d8727c49dd229b6c7a4f5f43b6e9285ec8efef4",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 14,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0014.txt",
+      "sha256": "0e5f0abe99f529d93ec2597cc0730f4120eefcf70d8b5c9f93905544362e6aa6",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 15,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt",
+      "sha256": "fcae96fd835f5ef4828641621072e52bf411ab785aa37a8b1eb48ed68b4cd1be",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 601,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0601.txt",
+      "sha256": "ec61ae12a9f3734611ddc4c6d2bee9b9cc8ddfec26ad6c957310c7917a4859ca",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 602,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0602.txt",
+      "sha256": "a79885317253b93d18a361adee76a8016113c28928c84501870530be460f1f70",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 1488,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1488.txt",
+      "sha256": "9657d0fdf452c33ac5dc38375f5b2371e0987cf9b0419c23b9ac92cbeccce09d",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 1489,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1489.txt",
+      "sha256": "c2439398378affa761086e96faa7112cf4de210f305c3d6232c0aa5fb5db633e",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 63,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0063.txt",
+      "sha256": "1c47011c6d8083d2be59093ec8160e6d1e4ac22ff463cfff74da40947ed46ec6",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 272,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0272.txt",
+      "sha256": "7648c30afe3266c139774c56eb90b43c35ef31517d2cf6d91953484a53c02804",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 385,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0385.txt",
+      "sha256": "6cc6622c65d1dc3fbfe08adc4857aa2c03018690393e13cf4efb547dd1483a7c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 386,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0386.txt",
+      "sha256": "74dba267e59d971cddd84f9c6b49403d2bd2c63cf68dd100181ef49e926f24f5",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 411,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0411.txt",
+      "sha256": "b68a8309d788a6dc8d662c25b57ae3c9b6b2df8bf0861338defd70950abf568d",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1195,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1195.txt",
+      "sha256": "a23e4f4776575cfe225d36c1e3c1f3481e44779822275e88d71e7ee1a1b44388",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1196,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1196.txt",
+      "sha256": "5c6aaf56c51dfd1de22b4e975076a9e28161ba56467bad8d62a3c092d4a491c7",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1199,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1199.txt",
+      "sha256": "9a58af637ed94a7f0c5fca3b7d152a42dac4c94d006f986ea4038851d87c5cca",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1207,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1207.txt",
+      "sha256": "03cc37ce3bfb1e87c8044fc398fdabeeeab049b1df570cdc4a370bf13ab883a5",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1208,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1208.txt",
+      "sha256": "27a0010eae913519645daa1ece9072ea833da9ad222c102cb457f5f4c129141f",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 157,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0157.txt",
+      "sha256": "d373baa3f07c09a4b93f492c596cc2cce8f72e49e79aaab0d0178cd062d4e4ce",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 159,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0159.txt",
+      "sha256": "a4f14f0b927a036bb97a84ae99b16e0531ff3c4c27f24b8ba3188df0d4d40f3c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 160,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0160.txt",
+      "sha256": "1f2e3d173e7b9301b6077818fb24dbbb94db4a162264d2745fc6c81122b55387",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 164,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0164.txt",
+      "sha256": "b361a155f1e2f408a25306d2aa4e3c7f2a70740729c035e59b88bdd746ec8faf",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 165,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0165.txt",
+      "sha256": "6a0b055be8baf8bf9ac017a483416d58d2b75d82501ab1fc51baed149af6a5e7",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 166,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0166.txt",
+      "sha256": "0a31d64c662f8a148002d77ca7da87d64b97983c73252b2f351ba58a3816da2c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 167,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0167.txt",
+      "sha256": "313c20bfd2ed08b97fda22cd72ff01acd7b0e3c34afac8eda9d457c05f4bab44",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 909,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0909.txt",
+      "sha256": "0d224516add8815cdd9c5548011ec1b5fdb7a7342caee5ca3651d45d267bedf3",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1153,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1153.txt",
+      "sha256": "17f2bc3177609b60c62c2d05f950bdc744f6f8249a265575246100e678582dd4",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 820,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+      "sha256": "2ede6277c82ca1d5817f4341f831fb5abf183128a6a7c52a9fc1561c5f6167c2",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 821,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+      "sha256": "2e09c522cbf9e377f53ae9eb7590145168d01eefa53e576f717a5fcbd8511714",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 822,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0822.txt",
+      "sha256": "b1bca080d81727d0ec5aa8632d93f9ec40bd0e70f22815481ab67e76f9dad373",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 446,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
+      "sha256": "ba76a556ec62741c90731ca8b531dc2f9e796d0f6ea037e5ee1a7776a69aa85c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 447,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+      "sha256": "1d7486423379b94703c023601cd7d283d807b5c9bf2fcafe052cca277c2f26f3",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 450,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt",
+      "sha256": "9b63fc92fa06b3b78dee58564449f36992d9aad963d71085137b74d6d15895b6",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 468,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0468.txt",
+      "sha256": "d62afb15ffc493e78e736950194da75a05356cea0d1bb166f95930dcc509e438",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 562,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+      "sha256": "0f064ca2b2ed807d33f3597f8dd46040c29263d278d32a3c3c6c4cfc763b5b34",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1033,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1033.txt",
+      "sha256": "53bad0481fd4e3a033d0c3711e62e6de6614f096eaae53a095cb8b4768b2cfe6",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1034,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+      "sha256": "5b1bcf368b4056f17e4d2d1dacd145325eb45e77a53caa6f1f94246c4b30f266",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1038,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+      "sha256": "a43dfe3f122bf774b45bca49ff0c4f191998664cd6d979bab21501b8903bda90",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1647,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1647.txt",
+      "sha256": "649aa69b4c5f8c0891809782185404f84d1a70f29ef60c50aef366e236143229",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 663,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0663.txt",
+      "sha256": "ada2fb6a7b2c141854cf36e14714621c6875aef72fbf37446aff91213484e9ea",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 726,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0726.txt",
+      "sha256": "3bf4a9284a4f2db779a720d82bf3d495a202f2827a5a54174faa424e21488afe",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 727,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0727.txt",
+      "sha256": "15918088356e32904697bdbbe0319f97b819a551db29e15a69592678a22a7094",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 728,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0728.txt",
+      "sha256": "b6ed760baa6afa2e711e5ef2c9b568949c7db34a41c929c6907bff11f792003b",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1046,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt",
+      "sha256": "692733fe4e3fbdd65ef29c28fd9607341e4c6409f8a8f013e5c3c600d94c48aa",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1047,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1047.txt",
+      "sha256": "6384b390b813dca100ade8d940d22e84d1e1176033a74d49742c134d55255159",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1089,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1089.txt",
+      "sha256": "c4f642f7fa136d3ba8d1f1699eb971efe7938e8e4295239df8c30f463b485a1e",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1090,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1090.txt",
+      "sha256": "3953a5fcfb788fde4691293cf82260883788fdf4e3608b4621ee7dafc6ce4036",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1488,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1488.txt",
+      "sha256": "f2ecd0aa30e80313ba31f7873d5e27100c78d3f29f938e18814b9c801179d45e",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1489,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1489.txt",
+      "sha256": "12c1ea4575ca49712af6861ffd9959688b6c166ee27bfa1f02689ee5cf933e97",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 1490,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1490.txt",
+      "sha256": "fddaca7948fa1a26f0602091ada70d277945f66b37fe201b85170a19b1979bf1",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1061,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1061.txt",
+      "sha256": "997b7d6523366ba89b3f6ad8ea616676b3f239d298b70bef9d430eaa788375a5",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 280,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt",
+      "sha256": "9eaf8874c07f3f0c88a0054059a3e3469fe07242ff2ae25d03f3b6a87a2eb05c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 475,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0475.txt",
+      "sha256": "ecf669b27ea1c17ad87976520926d01b8e363b8a906b1e1695513c0ef1c3070a",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 480,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0480.txt",
+      "sha256": "18acc8e87158ee545993bd3de8c2279012d38b9ed54630127cff971481967985",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "hoc",
+      "page": 723,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0723.txt",
+      "sha256": "ba50a61f198773f6b147c7c49ba172d0d1a5b34639951bff15cfa64fa37acefd",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 479,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0479.txt",
+      "sha256": "f3f78907483db4adadf22c2634616248f9a16849f11155ffa1ac1e2dd6d09261",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 480,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0480.txt",
+      "sha256": "02bb2be26954e885ddd39ffa2c5351b6dacf18688d656bcc0ef8dbead17ce7a2",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 653,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0653.txt",
+      "sha256": "c3e741a32023ed47fe1d9fb988e3854dcb2b11566c63f4dab9afd65a3e2f2d4a",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "bh",
+      "page": 655,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0655.txt",
+      "sha256": "d13b5d3fc6c2d72883913cc92d2ce7b18077c96c481dce4b994206a4dd3b9ccd",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1307,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1307.txt",
+      "sha256": "9d8115df167b963a6b5cebbe4e5ef73be4cd597ab5778ba3121417c90844187f",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1330,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1330.txt",
+      "sha256": "f497a26474e8c3ca1d7584dc5e2defbaae149f875314d74c32ffb600489a3ac5",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "rg",
+      "page": 1352,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt",
+      "sha256": "f3919033131b4360cc3ecc10b46549f605a614edf97e79a9c4e3417eeb082eb5",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 154,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0154.txt",
+      "sha256": "0ae93c150398ad0bdc83a1bf9ba8c5f5bd515ff7fd25cf3bf3e24ff423030135",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 157,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0157.txt",
+      "sha256": "51752fd8fa8f7ffe49e933e13d7194d4a3e65e03d6cfbe41cfd5911e2dba6956",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 158,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0158.txt",
+      "sha256": "e8b9c4b56ce6746976f6f5c1eb7dfa6b0491c55160a59f60f5cf8bd6c74356c9",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 348,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0348.txt",
+      "sha256": "860716041054b995fd61fbea1cff36c3aaad119885a065213104cdaaf966276e",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 1371,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1371.txt",
+      "sha256": "6bbd137c0c108df93a06de4d1154621bae3c86fd591f8ef031dd271cb125d8fe",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 80,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt",
+      "sha256": "298206135db802ecb751dcc3d60b198bcbb8721bce85a2945652e70bf1a30487",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 81,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0081.txt",
+      "sha256": "692969a3aa91f25502a689acec6b61b164ea74f47ac7c14060747e61f07b2905",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 878,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0878.txt",
+      "sha256": "daf9d3ed9dfedc7c8df28758f73baf5eec9350764d535548a5a27fa25873dc0b",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1045,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1045.txt",
+      "sha256": "1cbb1f45602fd8b93d21c1fb9f389e2c894c1241339e8a8122d4ee22139fb91b",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1046,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1046.txt",
+      "sha256": "0613c1f114f58bf11d11a120ae75410431058170bf9380172c9a68467c4f0d01",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1047,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1047.txt",
+      "sha256": "5823f17cbf4083c9143f0c4e3c1df9805e8aedc1f7da9f8b87319b11713514ba",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1048,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1048.txt",
+      "sha256": "63c28a343076f4cc4377ca2bdc7aa0c1747f7b3eaeb458fea3e1c2a560d4c54b",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1104,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1104.txt",
+      "sha256": "dc012dc2293a13719b64119e59af08e4328039a9e4afe11955b3d9fd3bd491cf",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1105,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1105.txt",
+      "sha256": "025af6e54df8111ffe2e5d5a04fb46ba1d09f3ed2441b02af9e12a6f9998651c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1106,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1106.txt",
+      "sha256": "23c80d0263bb08569bc196a7147f66ded6a422b69997acd6dcf716114ad945dc",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1107,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1107.txt",
+      "sha256": "77e77f1000dbf4007150850cc58a44d7922e554d796ac8e8262f290cfba90f31",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1111,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1111.txt",
+      "sha256": "604886476cc988dca8b957f4c6abf35a83aa4426cf543fd74e4d956ddcddc805",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1112,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1112.txt",
+      "sha256": "2575791c22628dbbf3d36f6d4fedfd00776882ed61ace10dfd149560427a9a51",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 3,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0003.txt",
+      "sha256": "d71ceaece0155b5d85289e22b8192b60602a20f659560b50c38d486d8e3b7d12",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1126,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1126.txt",
+      "sha256": "3e1016b34a586a02d9fa7c134e715bd93a49b3ce86a1fc56a5fbd952553fdd17",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1127,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1127.txt",
+      "sha256": "bb3d811565765534fd7ff70292828e499e406f18330fa3f4438a8af463f53ff2",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1181,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1181.txt",
+      "sha256": "373a4fc1900cd7112a06974d223c9c257a2f9562c06f49733b46f3e8521049c1",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "mt",
+      "page": 1206,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1206.txt",
+      "sha256": "75827ff5acdcf74ae5ca229671f92c89feaa7283c3a4760966b81391450cae0c",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 1152,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1152.txt",
+      "sha256": "d1171b64036b7cf24b4ab7160201244810f518941e653842a8335bdd90426427",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "dod",
+      "page": 522,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0522.txt",
+      "sha256": "e2a6e00c3bb4dc1586947056f67b1a17b1bfda5eb99168fd73faf75dd01dfccb",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "tcg",
+      "page": 1203,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1203.txt",
+      "sha256": "32bfa3c4adaf9297adb6d0cab2cf2f3d8f737ef0437dd0fef0515bd43875f8ad",
+      "verification": "complete-cache-page-read"
+    },
+    {
+      "book": "moi",
+      "page": 163,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0163.txt",
+      "sha256": "a8c03602f128b72af1da96afdf891af650c1c88e6ff3ad9c6fe52048af17eb2a",
+      "verification": "complete-cache-page-read"
+    }
+  ],
+  "pdfInspections": [
+    {
+      "file": "work/source_cache/malazan_10_pdfs/Malazan 7 - Reaper's Gale.pdf",
+      "pages": [
+        1034
+      ],
+      "sha256": "235969ba95926f5f9e3296aa1ccd897b8f0f0e6eb1c1aae72651c3e73a1c0834",
+      "verification": "rendered-with-pdftoppm-and-visually-inspected",
+      "publicImageIncluded": false
+    },
+    {
+      "file": "work/source_cache/malazan_10_pdfs/Malazan 4 - House of Chains.pdf",
+      "pages": [
+        821
+      ],
+      "sha256": "32fa88e21da60cb72363a456bb279910fb1c2d270dd37f185539f4c40a05d4e8",
+      "verification": "rendered-with-pdftoppm-and-visually-inspected",
+      "publicImageIncluded": false
+    }
+  ],
+  "claimSourceMap": [
+    {
+      "character": "Thenik the Shattered",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0013.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0014.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0601.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0602.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1488.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1489.txt"
+      ]
+    },
+    {
+      "character": "Thenik the Shattered",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1488.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1489.txt"
+      ]
+    },
+    {
+      "character": "Thenik the Shattered",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1488.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1489.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0093.txt"
+      ]
+    },
+    {
+      "character": "Thenik the Shattered",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1204.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1205.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1206.txt"
+      ]
+    },
+    {
+      "character": "Theradas Buhn",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0003.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0063.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1207.txt"
+      ]
+    },
+    {
+      "character": "Theradas Buhn",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0385.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0386.txt"
+      ]
+    },
+    {
+      "character": "Theradas Buhn",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0272.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0411.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1126.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1127.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1181.txt"
+      ]
+    },
+    {
+      "character": "Theradas Buhn",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1195.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1196.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1199.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1206.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1207.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1208.txt"
+      ]
+    },
+    {
+      "character": "Thom Tissy",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1033.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt"
+      ]
+    },
+    {
+      "character": "Thom Tissy",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt"
+      ]
+    },
+    {
+      "character": "Thom Tissy",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1033.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1647.txt"
+      ]
+    },
+    {
+      "character": "Thom Tissy",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1647.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0663.txt"
+      ]
+    },
+    {
+      "character": "Thurule",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0157.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0159.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0160.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0166.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0909.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1152.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1153.txt"
+      ]
+    },
+    {
+      "character": "Thurule",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0164.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0165.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0166.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1153.txt"
+      ]
+    },
+    {
+      "character": "Thurule",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0164.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0165.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0166.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0167.txt"
+      ]
+    },
+    {
+      "character": "Thurule",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0166.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0167.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0909.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1152.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1153.txt"
+      ]
+    },
+    {
+      "character": "Tarkulf",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0154.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0522.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1371.txt"
+      ]
+    },
+    {
+      "character": "Tarkulf",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0157.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0158.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0348.txt"
+      ]
+    },
+    {
+      "character": "Tarkulf",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0158.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0522.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1371.txt"
+      ]
+    },
+    {
+      "character": "Tavos Pond",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt"
+      ]
+    },
+    {
+      "character": "Tavos Pond",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0280.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0479.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0480.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0655.txt"
+      ]
+    },
+    {
+      "character": "Tavos Pond",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0475.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0480.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0480.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0653.txt"
+      ]
+    },
+    {
+      "character": "Tavos Pond",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1307.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1330.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1352.txt"
+      ]
+    },
+    {
+      "character": "Temper",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1047.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1089.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1090.txt"
+      ]
+    },
+    {
+      "character": "Temper",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1046.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1488.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1489.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1490.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0726.txt"
+      ]
+    },
+    {
+      "character": "Temper",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1061.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0726.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0727.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0728.txt"
+      ]
+    },
+    {
+      "character": "Temper",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0727.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0728.txt"
+      ]
+    },
+    {
+      "character": "The Mhybe",
+      "field": "identity_and_belonging",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0081.txt"
+      ]
+    },
+    {
+      "character": "The Mhybe",
+      "field": "recognition",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1104.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1106.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1111.txt"
+      ]
+    },
+    {
+      "character": "The Mhybe",
+      "field": "role_and_actions",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0080.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0081.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0878.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1045.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1046.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1047.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1048.txt"
+      ]
+    },
+    {
+      "character": "The Mhybe",
+      "field": "state_change_or_outcome",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1104.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1105.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1106.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1107.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1111.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1112.txt"
+      ]
+    }
+  ],
+  "publicFullTextIncluded": false
+}

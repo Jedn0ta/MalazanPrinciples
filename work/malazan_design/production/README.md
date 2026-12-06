@@ -1,5 +1,11 @@
 # Použitelná bible: katalog, produkce a opravy
 
+## Rozšíření B74/B75 - 6. prosince 2026
+
+Osm profilů je rozšířeno na základě [92 stran a dvou vizuálních kontrol dodaných PDF](b74-b75-evidence-review.json). [Thom/Thorn Tissy](../character_canon_tissy_reconciliation.md) je sjednocen v census i katalogu; starší adresa funguje přes přesměrování. Katalog nyní obsahuje 1 273 postav a 23 míst; dřívější počty níže patří předchozím průchodům.
+
+[Screening dalších profilů](PROFILE_REVIEW_SCREEN.md) označuje kandidáty k přímé četbě. Jeho nálezy nejsou automaticky potvrzenými chybami ani novou kanonickou evidencí. Spuštění: `node tools/audit-profile-review-candidates.mjs`. Změny podkladů promítněte pomocí `node tools/build-bible.mjs` a ověřte stávajícími testy a kontrolou katalogu.
+
 ## Kontextové aliasy — 6. prosince 2026
 
 Katalog kontroluje shodu přijatých identit s autoritativním `named_character_census.json`. [Pannionův audit](../character_canon_pannion_reconciliation.md) sloučil dvě karty; [přesměrování](identity-redirects.json) zachovává původní adresu i vyhledání názvu The Seer. Přesměrování je určeno internímu katalogu se spoilery, nikoli automatickému odhalování identity ve čtenářském zobrazení.

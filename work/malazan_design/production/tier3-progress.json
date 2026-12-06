@@ -2,9 +2,9 @@
   "meaning": "Document declarations, not new independent semantic verification. Names may require explicit alias reconciliation; do not treat heading count as unique completed characters.",
   "batchCount": 82,
   "declaredClosed": 72,
-  "declaredOpen": 9,
-  "directlyCorrected": 1,
-  "profileHeadings": 410,
+  "declaredOpen": 7,
+  "directlyCorrected": 3,
+  "profileHeadings": 409,
   "batches": [
     {
       "file": "work/malazan_design/character_tier3_profile_batch_01.md",
@@ -811,19 +811,18 @@
     },
     {
       "file": "work/malazan_design/character_tier3_profile_batch_74.md",
-      "status": "open; sampled-scene corrections applied 2026-12-05, broader biographies remain open; the Seer identity conflict was resolved on 2026-12-06",
+      "status": "corrected; bounded biographies extended 2026-12-06",
       "profiles": [
         "Tarkulf",
         "Tavos Pond",
         "Temper",
         "The Mhybe",
-        "The Seer",
-        "Review boundary"
+        "The Seer"
       ]
     },
     {
       "file": "work/malazan_design/character_tier3_profile_batch_75.md",
-      "status": "open; first direct contexts read with evidence guardrails",
+      "status": "corrected; bounded scene review 2026-12-06",
       "profiles": [
         "Thenik the Shattered",
         "Theradas Buhn",

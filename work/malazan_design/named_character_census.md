@@ -12,14 +12,16 @@ A discovery-list occurrence is never treated as canon proof. `verified-local-sou
 
 - External unique discovery targets classified: **1590**
 - Direct local residual supplements: **10**
-- Locally verified named-character identities: **1274**
+- Locally verified named-character identities: **1273**
 - Named collectives tracked separately: **24**
 - Non-characters or unnamed roles rejected: **214**
 - Alias/orthography cases still unresolved: **0**
 - Historical curated queue: **121** (not exhaustive)
 
-- Linked aliases: **88**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
+- Linked aliases: **89**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
 - [Reconciliation evidence and boundaries](character_canon_pannion_reconciliation.md).
+
+- [Thom/Thorn Tissy reconciliation](character_canon_tissy_reconciliation.md) additionally retires one duplicate spelling; old counts are historical.
 
 ## Completion meaning
 

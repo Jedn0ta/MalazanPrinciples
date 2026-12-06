@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06: 1,274 accepted identity rows after the contextual The Seer → Pannion Seer merge; 88 aliases remain in the census. [Decision and limits](character_canon_pannion_reconciliation.md). This is a registry recount, not a fresh audit of every identity.
+> 2026-12-06, B74/B75 revision: 1,273 accepted identity rows and 89 aliases after the Thom/Thorn Tissy reconciliation. [Decision](character_canon_tissy_reconciliation.md). The earlier Pannion reconciliation is preserved; these are registry counts, not a full new corpus audit.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -270,7 +270,7 @@
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
 
-## tier_3_supporting_recurring (413)
+## tier_3_supporting_recurring (412)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -640,15 +640,14 @@
 | Tak | named-person-artisan-and-shopkeeper | bh | bh p.1356 | [ULT-05-B73 compact profile](character_tier3_profile_batch_73.md) |
 | Talo Krafar | named-person-darujhistan-assassin | gotm | gotm p.179 | [ULT-05-B73 compact profile](character_tier3_profile_batch_73.md) |
 | Tanal Yathvanar | named-person-patriotist-investigator | rg | rg p.43 | [ULT-05-B73 compact profile](character_tier3_profile_batch_73.md) |
-| Tarkulf | named-person-king-of-bolkando | dod | dod p.154 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
-| Tavos Pond | named-person-malazan-soldier | hoc | hoc p.280 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
-| Temper | named-person-veteran-soldier | bh | bh p.1046 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
-| The Mhybe | named-titled-rhivi-mother | moi | moi p.80 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
-| Thenik the Shattered | named-tlan-imass-unbound | hoc | hoc p.13 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
-| Theradas Buhn | named-person-tiste-edur-raider | mt | mt p.272 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
-| Thom Tissy | named-person-malazan-sergeant | bh | bh p.446 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
-| Thorn Tissy | named-person-soldier | hoc, rg | hoc p.820 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
-| Thurule | named-person-seguleh-warrior | moi | moi p.164 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
+| Tarkulf | named-person-king-of-bolkando | dod | dod p.154 | [Expanded scene-reviewed profile](character_tier3_profile_batch_74.md) |
+| Tavos Pond | named-person-malazan-soldier | hoc | hoc p.280 | [Expanded scene-reviewed profile](character_tier3_profile_batch_74.md) |
+| Temper | named-person-veteran-soldier | bh | bh p.1046 | [Expanded scene-reviewed profile](character_tier3_profile_batch_74.md) |
+| The Mhybe | named-titled-rhivi-mother | moi | moi p.80 | [Expanded scene-reviewed profile](character_tier3_profile_batch_74.md) |
+| Thenik the Shattered | named-tlan-imass-unbound | hoc | hoc p.13 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
+| Theradas Buhn | named-person-tiste-edur-raider | mt | mt p.272 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
+| Thom Tissy | named-person-malazan-sergeant | hoc, bh, rg, dod (scene-gated) | hoc p.820 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
+| Thurule | named-person-seguleh-warrior | moi | moi p.164 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
 | Tiserra | named-person-potter-and-witch | tth | tth p.275 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
 | Toc the Elder | named-person-imperial-veteran | gotm | gotm p.302 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
 | Toes | named-person-malazan-soldier | moi | moi p.992 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |

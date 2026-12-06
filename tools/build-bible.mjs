@@ -19,6 +19,7 @@ const queuePath=dir+'production/semantic-review-queue.json';const queue=JSON.par
 const redirectsPath=dir+'production/identity-redirects.json';const redirects=JSON.parse(read(redirectsPath));inputs.set(redirectsPath,hash(read(redirectsPath)));
 const censusPath=dir+'named_character_census.json';const census=JSON.parse(read(censusPath));inputs.set(censusPath,hash(read(censusPath)));
 const evidencePath=dir+'production/pannion-evidence-review.json';inputs.set(evidencePath,hash(read(evidencePath)));
+const expansionEvidencePath=dir+'production/b74-b75-evidence-review.json';inputs.set(expansionEvidencePath,hash(read(expansionEvidencePath)));
 const accepted=census.records.filter(r=>r.disposition==='named-character');
 if(accepted.length!==characters.length||accepted.some(r=>!characters.some(c=>c.id==='character-'+slug(r.displayName))))throw Error('Census and catalog identity mismatch');
 for(const r of redirects){

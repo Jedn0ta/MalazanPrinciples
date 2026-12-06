@@ -8,25 +8,25 @@
     "externalUniqueTargets": 1590,
     "localResidualSupplements": 10,
     "totalLedgerRecords": 1600,
-    "verifiedNamedCharacters": 1274,
+    "verifiedNamedCharacters": 1273,
     "namedCollectivesSeparate": 24,
     "rejectedNonCharactersOrUnnamedRoles": 214,
-    "identityAliasesLinked": 88,
+    "identityAliasesLinked": 89,
     "unresolvedAliasOrOrthography": 0,
     "historicalQueueSize": 121,
     "historicalQueueMeaning": "Earlier declared-priority audit, not an exhaustive census.",
     "importanceTierCounts": {
       "tier_1_deep_audited": 249,
-      "tier_3_supporting_recurring": 413,
+      "tier_3_supporting_recurring": 412,
       "tier_4_incidental_or_mentioned": 612
     },
     "statusCounts": {
-      "classified-alias-linked": 88,
+      "classified-alias-linked": 89,
       "classified-rejected-no-local-evidence": 23,
       "classified-rejected-non-character": 71,
       "classified-rejected-unnamed-role": 120,
       "classified-separate-collective": 24,
-      "verified-local-residual-supplement": 8,
+      "verified-local-residual-supplement": 7,
       "verified-local-source": 1258,
       "verified-shared-name-local-source": 8
     }
@@ -161484,10 +161484,12 @@
       "confidence": "high",
       "searchAliases": [
         "Thom Tissy",
-        "Sergeant Thom Tissy"
+        "Sergeant Thom Tissy",
+        "Thorn Tissy"
       ],
       "locallyMatchedAliases": [
-        "Thom Tissy"
+        "Thom Tissy",
+        "Thorn Tissy"
       ],
       "discoveredInBooks": [
         "hoc",
@@ -161498,6 +161500,18 @@
       "mentionedOnlyMarkerInAtLeastOneBook": false,
       "sourceAnchors": [
         {
+          "bookId": "hoc",
+          "page": 820,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "hoc",
+          "page": 821,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
           "bookId": "bh",
           "page": 446,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
@@ -161505,14 +161519,14 @@
         },
         {
           "bookId": "bh",
-          "page": 447,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+          "page": 450,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt",
           "matchedAlias": "Thom Tissy"
         },
         {
           "bookId": "bh",
-          "page": 448,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0448.txt",
+          "page": 562,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
           "matchedAlias": "Thom Tissy"
         },
         {
@@ -161525,7 +161539,19 @@
           "bookId": "rg",
           "page": 1034,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
-          "matchedAlias": "Thom Tissy"
+          "matchedAlias": "Thom Tissy / Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1038,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1647,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1647.txt",
+          "matchedAlias": "Thorn Tissy"
         },
         {
           "bookId": "dod",
@@ -161536,6 +161562,18 @@
       ],
       "directContextAnchors": [
         {
+          "bookId": "hoc",
+          "page": 820,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "hoc",
+          "page": 821,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
           "bookId": "bh",
           "page": 446,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
@@ -161543,13 +161581,52 @@
         },
         {
           "bookId": "bh",
-          "page": 447,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+          "page": 450,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt",
+          "matchedAlias": "Thom Tissy"
+        },
+        {
+          "bookId": "bh",
+          "page": 562,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+          "matchedAlias": "Thom Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1033,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1033.txt",
+          "matchedAlias": "Thom Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1034,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+          "matchedAlias": "Thom Tissy / Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1038,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1647,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1647.txt",
+          "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "dod",
+          "page": 663,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0663.txt",
           "matchedAlias": "Thom Tissy"
         }
       ],
       "locallyAttestedBooks": [
-        "bh"
+        "hoc",
+        "bh",
+        "rg",
+        "dod"
       ],
       "characterContextEvidence": {
         "strongReasonCount": 4,
@@ -161560,40 +161637,137 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "bounded-source-reviewed-profile",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
       },
       "manualAdjudication": {
-        "batchId": "ULT-01-B49",
+        "batchId": "ULT-03-TISSY-2026-12-06",
         "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
+        "rule": "RG 1034 alternates Thom/Thorn in one uninterrupted report; HoC portrait and BH squad continuity corroborate identity.",
+        "source": "work/malazan_design/character_canon_tissy_reconciliation.md"
       },
       "importanceTier": "tier_3_supporting_recurring",
       "importanceBasis": [
-        "attested in 1 book(s)",
-        "4 local character-context signals",
-        "7 discovery-list occurrence(s), used only for prioritization"
+        "Retains existing tier-3 priority after contextual spelling reconciliation."
       ],
       "minimumInformation": {
         "identity": "Thom Tissy",
         "entityType": "named-person-malazan-sergeant",
         "attestedBooks": [
-          "bh"
+          "hoc",
+          "bh",
+          "rg",
+          "dod"
         ],
         "appearanceStatus": "local character-context signals present",
         "firstDirectSourceAnchor": {
-          "bookId": "bh",
-          "page": 446,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
-          "matchedAlias": "Thom Tissy"
+          "bookId": "hoc",
+          "page": 820,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+          "matchedAlias": "Thorn Tissy"
         },
-        "selectedDirectAnchorCount": 2,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "selectedDirectAnchorCount": 10,
+        "visualInformationStatus": "HoC 821 and RG 1034 directly reviewed",
+        "speechProfileStatus": "RG report and conversation with Keneb reviewed",
+        "knowledgeAndStateRouteStatus": "HoC / BH / RG / DoD states separated; see B75",
         "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "previousAdjudication": {
+        "reviewedOn": "2026-12-06",
+        "disposition": "named-character",
+        "entityType": "named-person-malazan-sergeant",
+        "status": "verified-local-source",
+        "manualAdjudication": {
+          "batchId": "ULT-01-B49",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "4 local character-context signals",
+          "7 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Thom Tissy",
+          "entityType": "named-person-malazan-sergeant",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 446,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "sourceAnchors": [
+          {
+            "bookId": "bh",
+            "page": 446,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "bh",
+            "page": 447,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "bh",
+            "page": 448,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0448.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "rg",
+            "page": 1033,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1033.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "rg",
+            "page": 1034,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "dod",
+            "page": 663,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0663.txt",
+            "matchedAlias": "Thom Tissy"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "bh",
+            "page": 446,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt",
+            "matchedAlias": "Thom Tissy"
+          },
+          {
+            "bookId": "bh",
+            "page": 447,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt",
+            "matchedAlias": "Thom Tissy"
+          }
+        ]
+      },
+      "aliasScope": {
+        "rule": "Only the documented Thom Tissy / Thorn Tissy variants; not a general fuzzy-name match",
+        "reviewSource": "work/malazan_design/character_canon_tissy_reconciliation.md",
+        "identityRevealBook": "rg",
+        "identityRevealLocator": "RG cache 1033-1034",
+        "sourceVariantOrigin": "Already visible in supplied PDF; earlier OCR/transcription/editorial cause unestablished"
       }
     },
     {
@@ -178709,9 +178883,9 @@
     {
       "characterId": "thorn_tissy",
       "displayName": "Thorn Tissy",
-      "disposition": "named-character",
-      "entityType": "named-person-soldier",
-      "status": "verified-local-residual-supplement",
+      "disposition": "alias",
+      "entityType": "identity-alias",
+      "status": "classified-alias-linked",
       "confidence": "high",
       "searchAliases": [
         "Thorn Tissy"
@@ -178742,6 +178916,12 @@
           "page": 1038,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
           "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1034,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+          "matchedAlias": "Thom Tissy / Thorn Tissy"
         }
       ],
       "directContextAnchors": [
@@ -178762,6 +178942,12 @@
           "page": 1038,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
           "matchedAlias": "Thorn Tissy"
+        },
+        {
+          "bookId": "rg",
+          "page": 1034,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1034.txt",
+          "matchedAlias": "Thom Tissy / Thorn Tissy"
         }
       ],
       "locallyAttestedBooks": [
@@ -178774,40 +178960,101 @@
         "note": "Added by direct residual page-neighbourhood review, not external discovery."
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "historical-audit-record",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
       },
       "manualAdjudication": {
-        "batchId": "ULT-01-B18",
-        "status": "confirmed-named-identity",
-        "rule": "Curated local-supplement context has been manually reviewed."
+        "batchId": "ULT-03-TISSY-2026-12-06",
+        "status": "alias-linked-after-context-review",
+        "rule": "RG 1034 alternates Thom/Thorn in one uninterrupted report; HoC portrait and BH squad continuity corroborate identity.",
+        "source": "work/malazan_design/character_canon_tissy_reconciliation.md"
       },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 2 book(s)"
-      ],
-      "minimumInformation": {
-        "identity": "Thorn Tissy",
+      "previousAdjudication": {
+        "reviewedOn": "2026-12-06",
+        "disposition": "named-character",
         "entityType": "named-person-soldier",
-        "attestedBooks": [
-          "hoc",
-          "rg"
-        ],
-        "appearanceStatus": "name locally attested; scene function not yet deeply audited",
-        "firstDirectSourceAnchor": {
-          "bookId": "hoc",
-          "page": 820,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
-          "matchedAlias": "Thorn Tissy"
+        "status": "verified-local-residual-supplement",
+        "manualAdjudication": {
+          "batchId": "ULT-01-B18",
+          "status": "confirmed-named-identity",
+          "rule": "Curated local-supplement context has been manually reviewed."
         },
-        "selectedDirectAnchorCount": 3,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
-      }
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 2 book(s)"
+        ],
+        "minimumInformation": {
+          "identity": "Thorn Tissy",
+          "entityType": "named-person-soldier",
+          "attestedBooks": [
+            "hoc",
+            "rg"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "hoc",
+            "page": 820,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+            "matchedAlias": "Thorn Tissy"
+          },
+          "selectedDirectAnchorCount": 3,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "sourceAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 820,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+            "matchedAlias": "Thorn Tissy"
+          },
+          {
+            "bookId": "hoc",
+            "page": 821,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+            "matchedAlias": "Thorn Tissy"
+          },
+          {
+            "bookId": "rg",
+            "page": 1038,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+            "matchedAlias": "Thorn Tissy"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 820,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0820.txt",
+            "matchedAlias": "Thorn Tissy"
+          },
+          {
+            "bookId": "hoc",
+            "page": 821,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0821.txt",
+            "matchedAlias": "Thorn Tissy"
+          },
+          {
+            "bookId": "rg",
+            "page": 1038,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1038.txt",
+            "matchedAlias": "Thorn Tissy"
+          }
+        ]
+      },
+      "aliasScope": {
+        "rule": "Only the documented Thom Tissy / Thorn Tissy variants; not a general fuzzy-name match",
+        "reviewSource": "work/malazan_design/character_canon_tissy_reconciliation.md",
+        "identityRevealBook": "rg",
+        "identityRevealLocator": "RG cache 1033-1034",
+        "sourceVariantOrigin": "Already visible in supplied PDF; earlier OCR/transcription/editorial cause unestablished"
+      },
+      "canonicalCharacterId": "thom_tissy",
+      "canonicalDisplayName": "Thom Tissy"
     },
     {
       "characterId": "twit",
@@ -178912,7 +179159,14 @@
   ],
   "lastReconciledOn": "2026-12-06",
   "lastReconciliation": {
-    "scope": "The Seer / Pannion Seer only; other records unchanged",
-    "source": "work/malazan_design/character_canon_pannion_reconciliation.md"
-  }
+    "scope": "Thom Tissy / Thorn Tissy only; other census records unchanged",
+    "source": "work/malazan_design/character_canon_tissy_reconciliation.md"
+  },
+  "reconciliationHistory": [
+    {
+      "date": "2026-12-06",
+      "scope": "The Seer / Pannion Seer only; other records unchanged",
+      "source": "work/malazan_design/character_canon_pannion_reconciliation.md"
+    }
+  ]
 }
