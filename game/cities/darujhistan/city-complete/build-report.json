@@ -1,0 +1,174 @@
+{
+  "status": "BUILT",
+  "ordinaryBuildings": 2845,
+  "harbourWarehouses": 34,
+  "landmarkExteriors": [
+    "krul_temple",
+    "phoenix_inn",
+    "hinter_tower",
+    "baruk_estate",
+    "simtal_estate",
+    "orr_estate",
+    "despot_barbican",
+    "majesty_hall",
+    "quips_bar"
+  ],
+  "transferOptimization": {
+    "visual": {
+      "originalBytes": 29556296,
+      "optimizedBytes": 18175532,
+      "preservedVertexTriangleSha256": "b09747e3f4e198eb563e83d93d0360f3208705da872ba0d685ac23882ef93cb6",
+      "removedShadingAttributes": 253,
+      "positionsQuantized": false,
+      "requiresCompressionDecoder": false
+    },
+    "collision": {
+      "originalBytes": 22623716,
+      "optimizedBytes": 5763016,
+      "preservedVertexTriangleSha256": "fab2ff96ed62a39b3c690e8561393cfa2d88f71d76c611405acd8548e0e85bfa",
+      "removedShadingAttributes": 559,
+      "positionsQuantized": false,
+      "requiresCompressionDecoder": false
+    }
+  },
+  "architecture": {
+    "medina_needle_house": {
+      "sourceTriangles": 39932,
+      "cityLodTriangles": 7940,
+      "source": "../assets/medina/models/medina_needle_house.glb",
+      "sourceModel": "medina_needle_house",
+      "floors": 7,
+      "uniformScaleOnly": true
+    },
+    "medina_merchant_house": {
+      "sourceTriangles": 150308,
+      "cityLodTriangles": 24008,
+      "source": "../assets/medina/models/medina_merchant_house.glb",
+      "sourceModel": "medina_merchant_house",
+      "floors": 5,
+      "uniformScaleOnly": true
+    },
+    "medina_terrace_house": {
+      "sourceTriangles": 52304,
+      "cityLodTriangles": 10134,
+      "source": "../assets/medina/models/medina_terrace_house.glb",
+      "sourceModel": "medina_terrace_house",
+      "floors": 6,
+      "uniformScaleOnly": true
+    },
+    "medina_arcade_house": {
+      "sourceTriangles": 39716,
+      "cityLodTriangles": 8415,
+      "source": "../assets/medina/models/medina_arcade_house.glb",
+      "sourceModel": "medina_arcade_house",
+      "floors": 4,
+      "uniformScaleOnly": true
+    },
+    "medina_corner_house": {
+      "sourceTriangles": 61828,
+      "cityLodTriangles": 11511,
+      "source": "../assets/medina/models/medina_corner_house.glb",
+      "sourceModel": "medina_corner_house",
+      "floors": 6,
+      "uniformScaleOnly": true
+    },
+    "medina_storehouse": {
+      "sourceTriangles": 38784,
+      "cityLodTriangles": 8284,
+      "source": "../assets/medina/models/medina_storehouse.glb",
+      "sourceModel": "medina_storehouse",
+      "floors": 4,
+      "uniformScaleOnly": true
+    },
+    "medina_storehouse_low1": {
+      "sourceTriangles": 12640,
+      "cityLodTriangles": 5032,
+      "source": "../city-complete/house-models/medina_storehouse_low1.glb",
+      "sourceModel": "medina_storehouse",
+      "floors": 1,
+      "uniformScaleOnly": true
+    },
+    "medina_storehouse_low2": {
+      "sourceTriangles": 17772,
+      "cityLodTriangles": 5756,
+      "source": "../city-complete/house-models/medina_storehouse_low2.glb",
+      "sourceModel": "medina_storehouse",
+      "floors": 2,
+      "uniformScaleOnly": true
+    },
+    "medina_arcade_house_low2": {
+      "sourceTriangles": 18704,
+      "cityLodTriangles": 5886,
+      "source": "../city-complete/house-models/medina_arcade_house_low2.glb",
+      "sourceModel": "medina_arcade_house",
+      "floors": 2,
+      "uniformScaleOnly": true
+    },
+    "medina_merchant_house_low2": {
+      "sourceTriangles": 69248,
+      "cityLodTriangles": 13430,
+      "source": "../city-complete/house-models/medina_merchant_house_low2.glb",
+      "sourceModel": "medina_merchant_house",
+      "floors": 2,
+      "uniformScaleOnly": true
+    },
+    "medina_merchant_house_low3": {
+      "sourceTriangles": 86360,
+      "cityLodTriangles": 15582,
+      "source": "../city-complete/house-models/medina_merchant_house_low3.glb",
+      "sourceModel": "medina_merchant_house",
+      "floors": 3,
+      "uniformScaleOnly": true
+    },
+    "medina_corner_house_low3": {
+      "sourceTriangles": 38116,
+      "cityLodTriangles": 8648,
+      "source": "../city-complete/house-models/medina_corner_house_low3.glb",
+      "sourceModel": "medina_corner_house",
+      "floors": 3,
+      "uniformScaleOnly": true
+    }
+  },
+  "refinement": {
+    "status": "USER_DIRECTION_2026_12_06",
+    "architecture": "Tunisian medina / existing authored assets",
+    "models": {
+      "medina_corner_house_low3": 296,
+      "medina_merchant_house_low2": 515,
+      "medina_storehouse_low1": 378,
+      "medina_arcade_house_low2": 518,
+      "medina_merchant_house_low3": 626,
+      "medina_storehouse_low2": 400,
+      "medina_storehouse": 53,
+      "medina_arcade_house": 59
+    },
+    "uniformScaleOnly": true,
+    "outline": "Rounded offset hull of city, harbour and island; proposed cutout, not a map claim",
+    "terrain": "Four rising districts with rolling ground and distinct inner hills; proposed elevations"
+  },
+  "totalBuildingObjects": 3024,
+  "slumShacks": 136,
+  "ordinaryFloorHistogram": {
+    "3": 922,
+    "2": 1433,
+    "1": 378,
+    "4": 112
+  },
+  "woodenGates": 12,
+  "ironGates": 12,
+  "tradeRamps": 5,
+  "courtyardAndParkTrees": 679,
+  "islandTrees": 39,
+  "gasLamps": 713,
+  "marketStalls": 141,
+  "roofLaundryInstances": 0,
+  "visibleMeshObjects": 5634,
+  "uniqueVisibleMeshes": 232,
+  "limitations": [
+    "Exterior city model; no furnished interiors or crowd simulation.",
+    "Map coordinates and source anchors retained; metric calibration and story period remain unverified.",
+    "Proposed local streets are not a claim to reconstruct all 20000 book alleys.",
+    "Static triangle colliders supplied; engine capsule traversal and engine navmesh baking remain integration work.",
+    "Tier walls preserve additional mapped street openings. The 24 gate assemblies are not proof of the complete book topology."
+  ]
+}

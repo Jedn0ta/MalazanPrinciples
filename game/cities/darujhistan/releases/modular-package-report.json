@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "instances": 6432,
+  "assetDefinitions": 1008,
+  "modelFiles": 55,
+  "checkedFiles": 78,
+  "checks": [
+    "All model dependencies and SHA-256 hashes",
+    "Embedded GLB buffers and textures",
+    "Unique asset nodes, LOD references and instance IDs",
+    "Exact transforms and metadata match canonical chunks",
+    "CSV placement values and model reuse counts",
+    "No monolithic city model dependency"
+  ],
+  "zipFiles": 98,
+  "zipBytes": 18754669,
+  "sha256": "c8cf5700cce06c4b0f5c2ba46526f7df03bc9fc4129991b18be53b19580f403c",
+  "completeCityFilesPresent": false
+}

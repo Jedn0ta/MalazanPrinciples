@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "layoutRevision": "medina-map-frontage-2",
+  "before": {
+    "ordinaryBuildings": 2925,
+    "headingHistogram10Degrees": {
+      "0": 335,
+      "10": 257,
+      "20": 170,
+      "30": 86,
+      "40": 68,
+      "50": 81,
+      "60": 138,
+      "70": 160,
+      "80": 263,
+      "90": 222,
+      "100": 177,
+      "110": 80,
+      "120": 78,
+      "130": 66,
+      "140": 65,
+      "150": 107,
+      "160": 192,
+      "170": 380
+    },
+    "fourfoldOrientationConcentration": 0.3680390434967838,
+    "observedStreetFrontages": 317
+  },
+  "after": {
+    "ordinaryBuildings": 2845,
+    "headingHistogram10Degrees": {
+      "0": 143,
+      "10": 157,
+      "20": 198,
+      "30": 141,
+      "40": 139,
+      "50": 119,
+      "60": 223,
+      "70": 160,
+      "80": 146,
+      "90": 167,
+      "100": 207,
+      "110": 153,
+      "120": 192,
+      "130": 154,
+      "140": 159,
+      "150": 126,
+      "160": 132,
+      "170": 129
+    },
+    "fourfoldOrientationConcentration": 0.04388242699636152,
+    "observedStreetFrontages": 613
+  },
+  "method": "Poisson-disc court seeds without a world-axis lattice; allocate mapped street frontages before court infill; every house retains its frontage segment.",
+  "mapGeometryPreserved": true,
+  "sourceMapNote": "Map establishes street alignments, not every individual building footprint. Proposed lanes and parcels remain adaptation.",
+  "baselineLayoutSha256": "d98237bc27ce07987100d964bca844b638a02b8863ff9b3025c74dd79aef436c",
+  "finalLayoutSha256": "fac6a82a8599fc82a5269b2970a5190aa0b8fa5bbf89ce680e3111aba6226cea"
+}

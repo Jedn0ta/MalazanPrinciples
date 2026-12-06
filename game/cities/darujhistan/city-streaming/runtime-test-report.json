@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "initialRegion": [
+    [
+      448.175109,
+      -100,
+      -579.517089
+    ],
+    [
+      568.175109,
+      200,
+      -459.51708900000006
+    ]
+  ],
+  "initialLoad": {
+    "loadedChunks": 5,
+    "loadedPacks": 32,
+    "loadedInstances": 2012,
+    "loadedBytes": 19322436
+  },
+  "totalChunks": 20,
+  "packsParsed": 55,
+  "meshesParsed": 2209,
+  "checks": [
+    "Actual Three.js GLTFLoader import of every pack",
+    "Shared geometry and materials across building instances",
+    "World bounds match exported transforms",
+    "Region unload and cache disposal",
+    "Persistent editor transform/visibility patches",
+    "Failed load rollback",
+    "Serialized overlapping camera requests",
+    "Authored close-up mode resolves lower-storey variants and preserves instance metadata"
+  ],
+  "authoredHouses": 793
+}

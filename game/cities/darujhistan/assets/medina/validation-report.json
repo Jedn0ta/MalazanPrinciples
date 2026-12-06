@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "blender": "4.0.2",
+  "glbCount": 17,
+  "streetSamples": 741,
+  "checks": [
+    "GLB round-trip",
+    "finite vertices",
+    "nondegenerate triangles",
+    "UVs",
+    "recipe mesh count",
+    "triangle totals",
+    "prototype scale",
+    "component references",
+    "street corridor",
+    "arcade corridor",
+    "terrace ladder clearance and landing"
+  ],
+  "models": [
+    {
+      "file": "arcade_bay_240.glb",
+      "meshes": 1,
+      "triangles": 396,
+      "bounds": {
+        "min": [
+          -1.2450000047683716,
+          -0.1599999964237213,
+          0.0
+        ],
+        "max": [
+          1.2450000047683716,
+          0.39500001072883606,
+          2.799999952316284
+        ]
+      }
+    },
+    {
+      "file": "ladder_floor_280.glb",
+      "meshes": 1,
+      "triangles": 456,
+      "bounds": {
+        "min": [
+          -0.39500001072883606,
+          -0.4050000011920929,
+          0.03999999910593033
+        ],
+        "max": [
+          0.39500001072883606,
+          0.0,
+          3.4200000762939453
+        ]
+      }
+    },
+    {
+      "file": "medina_arcade_house.glb",
+      "meshes": 87,
+      "triangles": 39716,
+      "bounds": {
+        "min": [
+          -5.335000514984131,
+          -3.2790000438690186,
+          0.0
+        ],
+        "max": [
+          5.679000377655029,
+          2.93500018119812,
+          13.729999542236328
+        ]
+      }
+    },
+    {
+      "file": "medina_arcade_house_shell.glb",
+      "meshes": 1,
+      "triangles": 2880,
+      "bounds": {
+        "min": [
+          -5.0,
+          -2.5999999046325684,
+          0.0
+        ],
+        "max": [
+          5.0,
+          2.5999999046325684,
+          11.920000076293945
+        ]
+      }
+    },
+    {
+      "file": "medina_corner_house.glb",
+      "meshes": 128,
+      "triangles": 61828,
+      "bounds": {
+        "min": [
+          -4.135000228881836,
+          -4.690000057220459,
+          0.0
+        ],
+        "max": [
+          4.479000091552734,
+          4.135000228881836,
+          19.329999923706055
+        ]
+      }
+    },
+    {
+      "file": "medina_corner_house_shell.glb",
+      "meshes": 1,
+      "triangles": 4824,
+      "bounds": {
+        "min": [
+          -3.799999952316284,
+          -3.799999952316284,
+          0.0
+        ],
+        "max": [
+          3.799999952316284,
+          3.799999952316284,
+          17.520000457763672
+        ]
+      }
+    },
+    {
+      "file": "medina_merchant_house.glb",
+      "meshes": 136,
+      "triangles": 150308,
+      "bounds": {
+        "min": [
+          -5.335000514984131,
+          -4.690000057220459,
+          0.0
+        ],
+        "max": [
+          5.679000377655029,
+          4.135000228881836,
+          16.530000686645508
+        ]
+      }
+    },
+    {
+      "file": "medina_merchant_house_shell.glb",
+      "meshes": 1,
+      "triangles": 4488,
+      "bounds": {
+        "min": [
+          -5.0,
+          -3.799999952316284,
+          0.0
+        ],
+        "max": [
+          5.0,
+          3.799999952316284,
+          14.720000267028809
+        ]
+      }
+    },
+    {
+      "file": "medina_needle_house.glb",
+      "meshes": 84,
+      "triangles": 39932,
+      "bounds": {
+        "min": [
+          -2.935000419616699,
+          -3.2790000438690186,
+          0.0
+        ],
+        "max": [
+          3.2790002822875977,
+          2.93500018119812,
+          20.96000099182129
+        ]
+      }
+    },
+    {
+      "file": "medina_needle_house_shell.glb",
+      "meshes": 1,
+      "triangles": 4356,
+      "bounds": {
+        "min": [
+          -2.5999999046325684,
+          -2.5999999046325684,
+          0.0
+        ],
+        "max": [
+          2.5999999046325684,
+          2.5999999046325684,
+          20.31999969482422
+        ]
+      }
+    },
+    {
+      "file": "medina_storehouse.glb",
+      "meshes": 87,
+      "triangles": 38784,
+      "bounds": {
+        "min": [
+          -5.335000514984131,
+          -3.2790000438690186,
+          0.0
+        ],
+        "max": [
+          5.679000377655029,
+          2.93500018119812,
+          13.729999542236328
+        ]
+      }
+    },
+    {
+      "file": "medina_storehouse_shell.glb",
+      "meshes": 1,
+      "triangles": 3216,
+      "bounds": {
+        "min": [
+          -5.0,
+          -2.5999999046325684,
+          0.0
+        ],
+        "max": [
+          5.0,
+          2.5999999046325684,
+          11.920000076293945
+        ]
+      }
+    },
+    {
+      "file": "medina_terrace_house.glb",
+      "meshes": 109,
+      "triangles": 52304,
+      "bounds": {
+        "min": [
+          -4.135000228881836,
+          -4.479000091552734,
+          0.0
+        ],
+        "max": [
+          4.479000091552734,
+          4.135000228881836,
+          19.329999923706055
+        ]
+      }
+    },
+    {
+      "file": "medina_terrace_house_shell.glb",
+      "meshes": 1,
+      "triangles": 4740,
+      "bounds": {
+        "min": [
+          -3.799999952316284,
+          -3.799999952316284,
+          0.0
+        ],
+        "max": [
+          3.799999952316284,
+          3.799999952316284,
+          17.520000457763672
+        ]
+      }
+    },
+    {
+      "file": "roof_pergola_240.glb",
+      "meshes": 1,
+      "triangles": 332,
+      "bounds": {
+        "min": [
+          -1.2599999904632568,
+          -1.2999999523162842,
+          0.0
+        ],
+        "max": [
+          1.2599999904632568,
+          1.2999999523162842,
+          2.5299999713897705
+        ]
+      }
+    },
+    {
+      "file": "roof_water_jar.glb",
+      "meshes": 1,
+      "triangles": 1056,
+      "bounds": {
+        "min": [
+          -0.5037499666213989,
+          -0.49000000953674316,
+          0.0
+        ],
+        "max": [
+          0.5037499666213989,
+          0.49000000953674316,
+          1.3600000143051147
+        ]
+      }
+    },
+    {
+      "file": "window_lattice_oriel.glb",
+      "meshes": 1,
+      "triangles": 1492,
+      "bounds": {
+        "min": [
+          -0.7649999856948853,
+          -0.7590000033378601,
+          -0.5086487531661987
+        ],
+        "max": [
+          0.7649999856948853,
+          0.07000000029802322,
+          1.6799999475479126
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Static geometry checks; no game engine/controller playtest.",
+    "Collision data are simplified AABBs; arch clearance is conservative."
+  ]
+}

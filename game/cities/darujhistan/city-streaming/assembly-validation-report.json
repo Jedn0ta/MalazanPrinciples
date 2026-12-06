@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "instances": 6432,
+  "assetDefinitions": 1008,
+  "modelFiles": 55,
+  "checkedFiles": 78,
+  "checks": [
+    "All model dependencies and SHA-256 hashes",
+    "Embedded GLB buffers and textures",
+    "Unique asset nodes, LOD references and instance IDs",
+    "Exact transforms and metadata match canonical chunks",
+    "CSV placement values and model reuse counts",
+    "No monolithic city model dependency"
+  ]
+}
