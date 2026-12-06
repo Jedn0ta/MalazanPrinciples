@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "scope": "First five books; explicit existing-source reconciliation plus five new world dossiers.",
+  "books": [
+    {
+      "book": "gotm",
+      "title": "Gardens of the Moon",
+      "batch": "B101",
+      "dossierId": "world-darujhistan-invitations",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_101.md",
+      "followups": [
+        {
+          "id": "gotm-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Trace invitations through actual fete entry and the outcome of the scheme; distinguish promised access, delivery and admission."
+        }
+      ]
+    },
+    {
+      "book": "dhg",
+      "title": "Deadhouse Gates",
+      "batch": "B103",
+      "dossierId": "world-ragstopper-command",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_103.md",
+      "followups": [
+        {
+          "id": "dhg-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Extend the voyage dossier to later use of the treasurer's writ and the naval blockade; the reviewed confrontation does not settle the outcome."
+        }
+      ]
+    },
+    {
+      "book": "moi",
+      "title": "Memories of Ice",
+      "batch": "B105",
+      "dossierId": "world-caravan-crossing-disruption",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_105.md",
+      "followups": [
+        {
+          "id": "moi-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Reconcile the early broken bridge with named river crossings only after continuous route evidence; do not identify it with a different old ford by phrase alone."
+        }
+      ]
+    },
+    {
+      "book": "hoc",
+      "title": "House of Chains",
+      "batch": "B107",
+      "dossierId": "world-ibilar-historical-tactics",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_107.md",
+      "followups": [
+        {
+          "id": "hoc-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Give the Ibilar historical engagement its own event and uncertain relative date, distinct from Raraku planning and Tavore's childhood reconstruction."
+        }
+      ]
+    },
+    {
+      "book": "mt",
+      "title": "Midnight Tides",
+      "batch": "B109",
+      "dossierId": "world-letherii-share-acquisition",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_109.md",
+      "followups": [
+        {
+          "id": "mt-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Trace proposed purchases to later reported or observed outcomes, retaining producer, financier and debt-holder roles and the staged 49-percent target."
+        }
+      ]
+    }
+  ]
+}

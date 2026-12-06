@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "91db3bc9f59f00462a8af996a70dc36d810ffd96",
+  "completedPackage": "B101-B110",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 50,
+    "claims": 116,
+    "distinctFullTextPages": 152
+  },
+  "inventory": {
+    "books": 5,
+    "scope": "Explicit existing-source inventory, not exhaustive novel-wide subject discovery.",
+    "booksCovered": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt"
+    ],
+    "newContentFollowups": 5
+  },
+  "current": {
+    "acceptedCensusRecords": 1269,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 368,
+    "readableCharacterViews": 1025,
+    "incidentalSummaryGaps": 244,
+    "places": 36,
+    "worldDossiers": 31,
+    "worldRelationships": 25,
+    "sceneRecords": 611,
+    "catalogEntries": 1947,
+    "centralClaims": 797
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      17,
+      25
+    ],
+    "existingSourceInventoryBatches": 5,
+    "existingTimelineGraphAnchorIntegrationBatches": 4,
+    "knownWorldContinuationBatches": 5,
+    "closureBatches": 2,
+    "totalBatches": [
+      33,
+      41
+    ],
+    "meaning": "Planning estimate at 10-15 summaries per batch plus five concrete world continuations. Exhaustive novel-wide discovery and additional discovered subjects are unestimated; this is not a guaranteed number to complete the whole bible."
+  },
+  "limits": [
+    "Gallimada remains a dramatis-personae-only name; no narrative scene established by the current normalized name searches.",
+    "Knight of Death is a contextual title record with different bearers, not an additional unique person or automatic alias merger.",
+    "Jhess early mentions and glossaries are distinct from the TCG encounter.",
+    "Marble in Hellian's distorted address and lowercase manx in TtH do not extend the priest's or soldier's biography.",
+    "Proposed share purchases, anticipated executions and hypothetical settlement growth are not completed outcomes.",
+    "Five book inventories cover explicit existing sources, not an exhaustive novel-wide subject census."
+  ],
+  "nextPackage": "B111-B120",
+  "queue": "expansion-backlog.json"
+}

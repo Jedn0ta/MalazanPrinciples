@@ -2,6 +2,13 @@
 
 # Použitelná bible: katalog, produkce a opravy
 
+## Dokončeno B101–B110 — 2026-12-06
+
+Pět nových kapitol světa a padesát nových souhrnů: **116 tvrzení ze 152 přečtených textových stran**. Vlastní text má 1 025 přijatých záznamů; zbývá 244 chybějících souhrnů. Prvních pět knih má propojenou inventuru výslovně vybraných podkladů, nikoli prohlášení o úplnosti celého světa.
+
+[Stav po B110](STAV_BIBLE_PO_B110.md). [Nové doklady](b101-b110-evidence-review.json). [Fronta B111–B120](expansion-backlog.json). Starší datované plány níže jsou historie.
+
+
 ## Dokončeno B91–B100 — 2026-12-06
 
 Deset navazujících dávek přidává **pět témat světa, deset souhrnů postav a 33 doložených tvrzení**. Zpřístupňuje 15 existujících profilů, dvě omezené poznámky, 308 existujících souhrnů a 611 oborových scénových záznamů. Tyto jednotky nejsou zaměnitelné ani měřítkem úplnosti. Přímo čitelný text má 975 karet postav; zbývá 294 mezer u drobných postav.

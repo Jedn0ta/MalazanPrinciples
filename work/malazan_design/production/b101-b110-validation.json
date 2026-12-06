@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "validatedOn": "2026-12-06",
+  "baseCommit": "91db3bc9f59f00462a8af996a70dc36d810ffd96",
+  "batches": [
+    "B101",
+    "B102",
+    "B103",
+    "B104",
+    "B105",
+    "B106",
+    "B107",
+    "B108",
+    "B109",
+    "B110"
+  ],
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 57,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "status": "passed",
+    "cards": 1947,
+    "characters": 1269,
+    "places": 36,
+    "linksChecked": 5707,
+    "briefs": 3,
+    "errors": []
+  },
+  "preservation": {
+    "previouslySelectedCharacterBodies": 975,
+    "allPreviousReadableCardBodies": 1648,
+    "unchangedPriorClaims": 681,
+    "unchangedOtherCensusRows": 1550,
+    "unchangedSceneCatalogFiles": 6,
+    "readerPacksAndBookSourcePools": "byte-identical to B100",
+    "newEvidencePageFingerprintsChecked": 152
+  },
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 50,
+    "claims": 116
+  },
+  "inventory": {
+    "books": 5,
+    "domains": 9,
+    "scope": "Explicit registries and sources; existing record membership is not renewed semantic approval.",
+    "adaptationBranches": "excluded by whitelist and tested with injected canaries"
+  },
+  "sourceScope": "New listed text scenes read and corpus-matched. No raw book text is included.",
+  "completionReview": {
+    "recheckedSourceFingerprintsAndCorpusMatches": 152,
+    "rereadExistingPages": 20,
+    "semanticCorrection": {
+      "claimId": "expansion-b108-krin-ne-fant-decision",
+      "reason": "Preserve the distinction between the doll being taken away unfinished and Kallor finding it in Serap's lap at her death; do not assert its returned state as unfinished."
+    }
+  }
+}

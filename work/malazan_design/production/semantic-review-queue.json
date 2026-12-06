@@ -266,5 +266,29 @@
     "source": "work/malazan_design/character_tier3_profile_batch_83.md",
     "finding": "The supplied DoD PDF visibly prints Bern in a discussion of Mael’s daughter; another accepted record is Beru (god). The relationship is not proved by the reviewed sources.",
     "resolution": "Preserve both records and the textual variants; require explicit corroboration before merging. This uncertainty does not block unrelated expansion."
+  },
+  {
+    "id": "knight-of-death-contextual-title",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-knight-of-death"
+    ],
+    "finding": "The accepted row denotes a title borne in different contexts, not one additional unique individual. GotM Dassem, the nameless MoI bearer and the TtH Seguleh Second must not be automatically merged.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_108.md",
+    "requiredResolution": "Keep explicit bearer and scene distinctions; any later census reclassification needs its own identity reconciliation.",
+    "impact": "Accepted-record counts are not a count of unique natural persons."
+  },
+  {
+    "id": "gallimada-narrative-identification",
+    "priority": "low",
+    "status": "open",
+    "entities": [
+      "character-gallimada"
+    ],
+    "finding": "TCG Others dramatis personae supplies the name. Current normalized name and stem search did not establish a narrative scene.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_102.md",
+    "requiredResolution": "Retain the bounded paratext summary and investigate only with new evidence.",
+    "impact": "Summary coverage is resolved; narrative role and fate remain unknown."
   }
 ]
