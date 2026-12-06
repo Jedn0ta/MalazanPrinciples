@@ -1,6 +1,6 @@
 # ULT-05 Tier-3 Compact Profiles - Batch 74
 
-Internal spoiler-bearing file. Status: open; sampled-scene corrections applied 2026-12-05, identity reconciliation and broader biographies remain open. Prior unsupported detail is removed rather than retained behind a high-confidence label.
+Internal spoiler-bearing file. Status: open; sampled-scene corrections applied 2026-12-05, broader biographies remain open; the Seer identity conflict was resolved on 2026-12-06. Prior unsupported detail is removed rather than retained behind a high-confidence label.
 
 ## Tarkulf
 
@@ -44,14 +44,10 @@ Internal spoiler-bearing file. Status: open; sampled-scene corrections applied 2
 
 ## The Seer
 
-- **identity_and_belonging:** **Identity review required.** In MoI 481–482 this title addresses the Pannion ruler confronting Toc. Later Paran explicitly names that Seer Pannion and the narration identifies him as Jaghut. The catalog also has a separate Pannion Seer record, so this is a likely duplicate title route requiring authoritative census reconciliation, not a proven second individual. [MoI 481–482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt), [1117–1120](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1117.txt)
-- **recognition:** Toc perceives a living entity concealed behind a dead body; the withered outer form and cold sorcery are part of that scene. Do not flatten this into one ordinary body or transfer it to every person called a seer. [MoI 481–482](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0481.txt)
-- **role_and_actions:** The Seer manipulates Toc through hunger, power and claims of kindness. His claims of mercy remain his speech, not neutral moral evaluation.
-- **state_change_or_outcome:** The earlier death claim based on GotM 366 is invalid: that page concerns Sorry/Cotillion's inner conflict, not a report of Coral's fall. In late MoI the Jaghut is released, speaks with Paran and Kilava, and reunites with his sister; he is alive in those scenes. [GotM 366](../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0366.txt), [MoI 1117–1120](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1117.txt)
-- **sources_and_gate:** MoI early encounter and late identity/reunion must be separated. The unrelated GotM title occurrence is a negative example of unsafe string matching, not positive evidence for this identity.
-- **canonical_unknowns:** Full identity-ledger and alias reconciliation remains open. Do not claim that Pannion's name or species are unknown after the late-MoI passage.
-- **game_adaptation_separate:** No second Pannion-like boss or canonical death may be invented from the duplicate catalog row.
+- **identity_and_belonging:** This section is superseded by the [reviewed Pannion dossier](character_canon_pannion_reconciliation.md). The Seer in this Pannion audience is a contextual title of Pannion Seer, not a separate person.
+- **sources_and_gate:** GotM 222 names the ruler; MoI 480–482 links both title forms within one audience; late MoI 1114–1121 supplies Jaghut identity, personal name, release and relocation. The earlier death claim based on GotM 366 is invalid. The new dossier separates each scene and its viewpoint.
+- **canonical_unknowns:** The bounded reconciliation does not close wider biography, exact age or final fate. Do not recover superseded assertions from this historical batch.
 
 ## Review boundary
 
-Directly checked in this pass: DoD 154 and 522; HoC 280; RG 1330 and 1352; BH 1046–1047; MoI 80–81, 481–482 and 1117–1120; GotM 366. This batch stays open for wider biography and the Seer identity conflict. Source availability and sample limits are not promoted to canonical silence.
+Directly checked in this pass: DoD 154 and 522; HoC 280; RG 1330 and 1352; BH 1046–1047; MoI 80–81, 481–482 and 1117–1120; GotM 366. This batch stays open for wider biography. The Seer identity conflict is resolved in the linked dossier. Source availability and sample limits are not promoted to canonical silence.

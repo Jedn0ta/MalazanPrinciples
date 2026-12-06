@@ -1,5 +1,13 @@
 # Použitelná bible: katalog, produkce a opravy
 
+## Kontextové aliasy — 6. prosince 2026
+
+Katalog kontroluje shodu přijatých identit s autoritativním `named_character_census.json`. [Pannionův audit](../character_canon_pannion_reconciliation.md) sloučil dvě karty; [přesměrování](identity-redirects.json) zachovává původní adresu i vyhledání názvu The Seer. Přesměrování je určeno internímu katalogu se spoilery, nikoli automatickému odhalování identity ve čtenářském zobrazení.
+
+[Manifest přečtených stran](pannion-evidence-review.json) obsahuje přesné otisky dostupných zdrojů bez zveřejnění knižního textu. Staré lexikální nálezy zůstávají v census oddělené od přijatých kontextových důkazů. Validace aliasových řetězců kontroluje koncový cíl i cykly; samotná shoda slov neprokazuje totožnost.
+
+Ověření tohoto průchodu: 15 regresních testů, 1 297 karet a 3 052 katalogových cest/odkazů bez chyb. Tyto počty měří integraci, nikoli úplnost knih.
+
 Tato vrstva implementuje šest dohodnutých zlepšení. Stávající autority zůstávají zdrojem pravdy; generované karty nejsou novým nezávislým kanonickým registrem.
 
 | Zlepšení | Implementace | Jak ověřit |

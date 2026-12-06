@@ -3,15 +3,10 @@
 Internal spoiler-bearing file. Status: closed; five compact route profiles source-audited.
 
 ## Pannion Seer
-- **first_read:** The Pannion Seer receives Toc the Younger as an ancient corpse animated by a second, powerful presence, interrogating the Malazan about his wolf eye and Lady Envy's party. [MoI 479-481](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0479.txt)
-- **guardrail:** Corpse-husk appearance, hidden duality and immediate rule are direct; origin, Jaghut identity, coercion, campaign outcome and later state require full-route review.
-- **identity_and_belonging:** Pannion is a Jaghut child grown into the ruler called the Pannion Seer, first hidden inside an ancient human corpse and empowered through the Matron's Finnest and the Crippled God's influence. [MoI 479-481](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0479.txt)
-- **recognition:** His first direct presentation is a ghostly Jaghut presence animating a wrinkled corpse with lantern-bright eyes; once separated, he is recognized as a tusked Jaghut scarred by fear and betrayal.
-- **role_and_actions:** He rules the Domin through coercion and mass suffering, captures and destroys Toc, then loses the Matron and Finnest; Quick Ben exposes the manipulation, reunites him with his child sister and secures his Omtose Phellack within Burn's realm. [MoI 1114-1121](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1114.txt)
-- **state_change_or_outcome:** Removed from the continent alive, he enters Burn's realm with his sister and an ancient warren, slowing the Crippled God's infection while beginning a difficult path of repair. [MoI 1137](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1137.txt)
-- **sources_and_gate:** Direct audience gates identity and body; endgame dialogue gates childhood trauma, manipulation, remorse, sibling recovery and last-known relocation. Confidence: high.
-- **canonical_unknowns:** Birth name, exact age, duration of imprisonment, full responsibility under manipulation, later care of his sister, long-term healing and final fate are unknown.
-- **game_adaptation_separate:** Adaptation may use his documented rule, dual presentation and relocation. Boss mechanics, redemption meter, Omtose abilities or later quests are design-only.
+
+- **identity_and_belonging:** This section is superseded by the [reviewed Pannion dossier](character_canon_pannion_reconciliation.md). The Seer in this Pannion audience is a contextual title of Pannion Seer, not a separate person.
+- **sources_and_gate:** GotM 222 names the ruler; MoI 480–482 links both title forms within one audience; late MoI 1114–1121 supplies Jaghut identity, personal name, release and relocation. The earlier death claim based on GotM 366 is invalid. The new dossier separates each scene and its viewpoint.
+- **canonical_unknowns:** The bounded reconciliation does not close wider biography, exact age or final fate. Do not recover superseded assertions from this historical batch.
 
 ## Pella
 - **first_read:** Pella is a young Malazan guard at Skullcup's Twistings Gate who warns Beneth about Dosii indiscipline and rebellion, quotes Kellanved and speaks attentively with Felisin. [DG 94-96](../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0094.txt)

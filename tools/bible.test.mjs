@@ -43,12 +43,12 @@ test('game adaptation cannot enter bible through source paths or dependencies',(
 });
 test('all imported identities have unique IDs and places remain separate cards',()=>{
  const c=parseCharacters(fs.readFileSync(path.join(root,'work/malazan_design/named_character_information_catalog.md'),'utf8'));
- assert.equal(c.length,1275);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
+ assert.equal(c.length,1274);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
  const p=parsePlaces(fs.readFileSync(path.join(root,'work/malazan_design/places_geography_canon_bible.md'),'utf8'));assert.ok(p.some(x=>x.id==='place-darujhistan'));assert.ok(p.length>10);
 });
 test('generated browser data executes without HTML injection and preserves counts',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
- const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1275);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
+ const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1274);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
 });
 test('source files are unchanged since briefing and existing cards validate',()=>{
  for(const b of briefs)assert.deepEqual(validateBrief(b),[]);assert.ok(impact(root,briefs).every(x=>x.status!=='requires-review'));
@@ -68,14 +68,15 @@ test('browser loader decompresses offline data and loads the application',async(
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
- assert.equal(context.window.BIBLE_DATA.cards.length,1298);assert.equal(nodes[0].src,'app.js');
+ assert.equal(context.window.BIBLE_DATA.cards.length,1297);assert.equal(nodes[0].src,'app.js');
 });
-test('B74 preserves identity conflict and distinguishes physical ageing from age',()=>{
+test('B74 correction survives identity reconciliation and preserves physical ageing distinction',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  const {cards}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));const card=id=>cards.find(c=>c.id===id);
  assert.match(card('character-the-mhybe').body,/young, unmarried woman less than a season earlier/);
- assert.match(card('character-the-seer').body,/earlier death claim based on GotM 366 is invalid/);
- assert.ok(card('character-the-seer').issues.some(i=>i.status==='open'));assert.ok(card('character-pannion-seer').issues.some(i=>i.status==='open'));
+ assert.equal(card('character-the-seer'),undefined);
+ assert.equal(card('character-pannion-seer').bodySource,'work/malazan_design/character_canon_pannion_reconciliation.md');
+ assert.equal(card('character-pannion-seer').issues.length,0);
  assert.doesNotMatch(card('character-temper').body,/Temper remains alive and active in late TCG conversations/);
 });
 test('browser interaction opens gated view, searches and routes a card',()=>{
@@ -87,4 +88,24 @@ test('browser interaction opens gated view, searches and routes a card',()=>{
  ids.open.onclick();assert.equal(ids.workspace.hidden,false);assert.equal(ids.detail.children[0].textContent,'Whiskeyjack');
  ids.search.value='Whiskeyjack';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-whiskeyjack');
  ids.kind.value='place';ids.kind.onchange();assert.equal(ids.list.children.length,0);
+ ids.kind.value='';ids.search.value='The Seer';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-pannion-seer');
+ context.location.hash='#character-the-seer';ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Pannion Seer');
+});
+
+test('census merge preserves ledger, resolves alias and excludes lexical noise from accepted anchors',()=>{
+ const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'),'utf8'));
+ const records=census.records, p=records.find(r=>r.characterId==='pannion_seer'), a=records.find(r=>r.characterId==='the_seer');
+ assert.equal(records.length,1600);assert.equal(records.filter(r=>r.disposition==='named-character').length,1274);
+ assert.equal(records.filter(r=>r.disposition==='alias').length,88);assert.equal(a.canonicalCharacterId,p.characterId);assert.equal(a.disposition,'alias');
+ assert.equal(a.previousAdjudication.disposition,'named-character');assert.ok(a.lexicalDiscoveryAnchors.some(x=>x.bookId==='gotm'&&x.page===13));
+ assert.ok(!a.sourceAnchors.some(x=>x.bookId==='gotm'));assert.ok(!p.sourceAnchors.some(x=>x.bookId==='gotm'&&[13,14,366].includes(x.page)));
+ assert.deepEqual(p.locallyAttestedBooks,['gotm','moi']);assert.equal(p.aliasScope.identityRevealBook,'moi');
+ assert.ok(p.directContextAnchors.some(x=>x.bookId==='moi'&&x.page===1119));assert.ok(!p.searchAliases.includes('The Seer'));
+ for(const r of records.filter(r=>r.disposition==='alias')){
+  const seen=new Set();let target=r;
+  while(target?.disposition==='alias'){assert.ok(!seen.has(target.characterId),'Alias cycle '+r.characterId);seen.add(target.characterId);target=records.find(t=>t.characterId===target.canonicalCharacterId);}
+  assert.equal(target?.disposition,'named-character','Dangling alias '+r.characterId);
+ }
+ const counts={};for(const r of records)counts[r.status]=(counts[r.status]||0)+1;assert.deepEqual(census.summary.statusCounts,counts);
+ const tiers={};for(const r of records.filter(r=>r.disposition==='named-character'))tiers[r.importanceTier]=(tiers[r.importanceTier]||0)+1;assert.deepEqual(census.summary.importanceTierCounts,tiers);
 });

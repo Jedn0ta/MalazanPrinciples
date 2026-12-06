@@ -16,9 +16,22 @@ const inputs=new Map();
 const overridePath=dir+'production/reviewed-profile-overrides.json';
 const overrides=JSON.parse(read(overridePath));inputs.set(overridePath,hash(read(overridePath)));
 const queuePath=dir+'production/semantic-review-queue.json';const queue=JSON.parse(read(queuePath));inputs.set(queuePath,hash(read(queuePath)));
+const redirectsPath=dir+'production/identity-redirects.json';const redirects=JSON.parse(read(redirectsPath));inputs.set(redirectsPath,hash(read(redirectsPath)));
+const censusPath=dir+'named_character_census.json';const census=JSON.parse(read(censusPath));inputs.set(censusPath,hash(read(censusPath)));
+const evidencePath=dir+'production/pannion-evidence-review.json';inputs.set(evidencePath,hash(read(evidencePath)));
+const accepted=census.records.filter(r=>r.disposition==='named-character');
+if(accepted.length!==characters.length||accepted.some(r=>!characters.some(c=>c.id==='character-'+slug(r.displayName))))throw Error('Census and catalog identity mismatch');
+for(const r of redirects){
+ const target=characters.find(c=>c.id===r.to);
+ const alias=census.records.find(a=>'character-'+slug(a.displayName)===r.from&&a.disposition==='alias');
+ const canonical=alias&&accepted.find(a=>a.characterId===alias.canonicalCharacterId);
+ if(!target||characters.some(c=>c.id===r.from)||!canonical||'character-'+slug(canonical.displayName)!==r.to)throw Error('Invalid contextual identity redirect: '+r.from);
+ (target.aliases??=[]).push(r.name);(target.retiredCardIds??=[]).push(r.from);
+ (target.routes??=[]).push({label:'Contextual identity reconciliation',path:r.source});
+}
 for(const p of [dir+'named_character_information_catalog.md',dir+'places_geography_canon_bible.md'])inputs.set(p,hash(read(p)));
 for(const c of characters){
- c.routes=[];
+ c.routes??=[];
  for(const m of c.depth.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g))c.routes.push({label:m[1],path:dir+m[2]});
 }
 for(const n of docs){
@@ -47,7 +60,7 @@ const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });
 write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document declarations, not new independent semantic verification. Names may require explicit alias reconciliation; do not treat heading count as unique completed characters.',batchCount:batches.length,declaredClosed:batches.filter(b=>b.status.startsWith('closed')).length,declaredOpen:batches.filter(b=>b.status.startsWith('open')).length,directlyCorrected:batches.filter(b=>b.status.startsWith('corrected')).length,profileHeadings:batches.reduce((n,b)=>n+b.profiles.length,0),batches},null,2)+'\n');
-write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards})).toString('base64'))+';\n');
+write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
 write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/index.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `index.html#ID`.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');

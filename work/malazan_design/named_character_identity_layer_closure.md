@@ -1,5 +1,12 @@
 # Named Character Identity Layer Closure — ULT-01 to ULT-03
 
+## Ověřená oprava identity — 6. prosince 2026
+
+[Pannionský věštec](character_canon_pannion_reconciliation.md) má nově sjednocený, scénově rozlišený profil: první zmínku, audienci u Toca, pozdní odhalení identity a přesun do Burniny říše. Přímo bylo přečteno 15 stran dodaného korpusu; jejich otisky a rozsah jsou v [manifestu](production/pannion-evidence-review.json).
+
+Autoritativní census nyní obsahuje **1 274 přijatých identit a 88 aliasů**, při zachování 1 600 řádků provenience. Tiery jsou 249 / 0 / 413 / 612. `The Seer` je v doložených pannionských scénách alias; obecné výskyty titulu se automaticky nepřiřazují. Konkrétní konflikt ULT-03 je vyřešen, B74 a širší ULT-05 zůstávají otevřené. Starý odkaz na kartu vede na sjednocený profil. Níže uvedené starší stavy jsou historické checkpointy a tento datovaný zápis má přednost. Nejde o nové ověření všech identit ani procento dokončenosti.
+
+
 Status: `closed and validated`, 2026-10-09. Internal ten-book scope.
 
 ULT-01 is complete: fifty reproducible batches contextually adjudicated 1,445 queued labels, and the active semantic review queue is empty. Accepted identities require a direct character-bearing or explicit mentioned-only book anchor; rejected labels retain a reason and source context.

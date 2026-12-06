@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-05: this catalog contains 1,275 registry rows, not a newly verified distinct-identity count. The Seer / Pannion Seer is an open identity conflict; see [review queue](production/semantic-review-queue.json). Preserve both source rows until the authoritative census is reconciled.
+> 2026-12-06: 1,274 accepted identity rows after the contextual The Seer → Pannion Seer merge; 88 aliases remain in the census. [Decision and limits](character_canon_pannion_reconciliation.md). This is a registry recount, not a fresh audit of every identity.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -270,7 +270,7 @@
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
 
-## tier_3_supporting_recurring (414)
+## tier_3_supporting_recurring (413)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -525,7 +525,7 @@
 | Pahlk | named-person-teblor-elder-and-grandfather | hoc | hoc p.10 | [ULT-05-B50 compact profile](character_tier3_profile_batch_50.md) |
 | Palet | named-person-acting-first-mate | dhg, bh | dhg p.795 | [ULT-05-B50 compact profile](character_tier3_profile_batch_50.md) |
 | Panek | named-person-aptorian-adopted-child | dhg | dhg p.788 | [ULT-05-B50 compact profile](character_tier3_profile_batch_50.md) |
-| Pannion Seer | named-jaghut-seer-and-ruler | gotm | gotm p.222 | [ULT-05-B51 compact profile](character_tier3_profile_batch_51.md) |
+| Pannion Seer | named-jaghut-seer-and-ruler | gotm, moi (facts remain scene-gated) | gotm p.222 | [Reviewed identity and state dossier](character_canon_pannion_reconciliation.md); The Seer is a contextual alias |
 | Pella | named-person-malazan-guard | dhg | dhg p.95 | [ULT-05-B51 compact profile](character_tier3_profile_batch_51.md) |
 | Phyrlis | named-jaghut-tree-bound-state | hoc | hoc p.671 | [ULT-05-B51 compact profile](character_tier3_profile_batch_51.md) |
 | Pinosel | named-deity-ancient | mt, rg | mt p.1175 | [ULT-05-B51 compact profile](character_tier3_profile_batch_51.md) |
@@ -644,7 +644,6 @@
 | Tavos Pond | named-person-malazan-soldier | hoc | hoc p.280 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
 | Temper | named-person-veteran-soldier | bh | bh p.1046 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
 | The Mhybe | named-titled-rhivi-mother | moi | moi p.80 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
-| The Seer | named-titled-pannion-seer | moi | moi p.481 | [ULT-05-B74 compact profile](character_tier3_profile_batch_74.md) |
 | Thenik the Shattered | named-tlan-imass-unbound | hoc | hoc p.13 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
 | Theradas Buhn | named-person-tiste-edur-raider | mt | mt p.272 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |
 | Thom Tissy | named-person-malazan-sergeant | bh | bh p.446 | [ULT-05-B75 compact profile](character_tier3_profile_batch_75.md) |

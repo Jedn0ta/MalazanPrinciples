@@ -1,5 +1,12 @@
 # Malaz Prehled Ukolu
 
+## Ověřená oprava identity — 6. prosince 2026
+
+[Pannionský věštec](character_canon_pannion_reconciliation.md) má nově sjednocený, scénově rozlišený profil: první zmínku, audienci u Toca, pozdní odhalení identity a přesun do Burniny říše. Přímo bylo přečteno 15 stran dodaného korpusu; jejich otisky a rozsah jsou v [manifestu](production/pannion-evidence-review.json).
+
+Autoritativní census nyní obsahuje **1 274 přijatých identit a 88 aliasů**, při zachování 1 600 řádků provenience. Tiery jsou 249 / 0 / 413 / 612. `The Seer` je v doložených pannionských scénách alias; obecné výskyty titulu se automaticky nepřiřazují. Konkrétní konflikt ULT-03 je vyřešen, B74 a širší ULT-05 zůstávají otevřené. Starý odkaz na kartu vede na sjednocený profil. Níže uvedené starší stavy jsou historické checkpointy a tento datovaný zápis má přednost. Nejde o nové ověření všech identit ani procento dokončenosti.
+
+
 ## Kritický nález z B74 — 5. prosince 2026
 
 [Kontrola B74](character_tier3_profile_batch_74.md) opravila nepodložené údaje o Temperovi, rozlišila skutečný věk a proměněné tělo Mhybe a odstranila chybný doklad smrti Pannionského věštce z jiné knihy a jiného kontextu. Záznamy The Seer a Pannion Seer vyžadují sloučení či jiné doložené vypořádání v autoritativním census; **ULT-03 se pro tento konkrétní problém znovu otevírá**. [Kritická fronta](production/semantic-review-queue.json) popisuje důkaz a další postup.

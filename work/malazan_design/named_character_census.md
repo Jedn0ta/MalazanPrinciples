@@ -8,15 +8,18 @@ This census covers individually named persons and beings across all ten supplied
 
 A discovery-list occurrence is never treated as canon proof. `verified-local-source` requires a direct page hit in the local corpus. The full machine-readable anchors are in `named_character_census.json`; the tiered per-identity minimum cards are in [Named Character Information Catalog](named_character_information_catalog.md).
 
-## Current counts
+## Current counts — reconciled 2026-12-06
 
 - External unique discovery targets classified: **1590**
 - Direct local residual supplements: **10**
-- Locally verified named-character identities: **1275**
+- Locally verified named-character identities: **1274**
 - Named collectives tracked separately: **24**
 - Non-characters or unnamed roles rejected: **214**
 - Alias/orthography cases still unresolved: **0**
 - Historical curated queue: **121** (not exhaustive)
+
+- Linked aliases: **88**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
+- [Reconciliation evidence and boundaries](character_canon_pannion_reconciliation.md).
 
 ## Completion meaning
 

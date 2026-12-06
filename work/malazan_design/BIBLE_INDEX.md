@@ -1,5 +1,12 @@
 # Malazan RPG Bible Index
 
+## Ověřená oprava identity — 6. prosince 2026
+
+[Pannionský věštec](character_canon_pannion_reconciliation.md) má nově sjednocený, scénově rozlišený profil: první zmínku, audienci u Toca, pozdní odhalení identity a přesun do Burniny říše. Přímo bylo přečteno 15 stran dodaného korpusu; jejich otisky a rozsah jsou v [manifestu](production/pannion-evidence-review.json).
+
+Autoritativní census nyní obsahuje **1 274 přijatých identit a 88 aliasů**, při zachování 1 600 řádků provenience. Tiery jsou 249 / 0 / 413 / 612. `The Seer` je v doložených pannionských scénách alias; obecné výskyty titulu se automaticky nepřiřazují. Konkrétní konflikt ULT-03 je vyřešen, B74 a širší ULT-05 zůstávají otevřené. Starý odkaz na kartu vede na sjednocený profil. Níže uvedené starší stavy jsou historické checkpointy a tento datovaný zápis má přednost. Nejde o nové ověření všech identit ani procento dokončenosti.
+
+
 ## Unified working catalog
 
 The [entity catalog](../../catalog/INDEX.md) provides one stable internal card per information-catalog character and location-inventory entry. [Production integration](production/README.md) documents concrete briefs, scoped scene review, dependency fingerprints and executable checks. The browser catalog is an all-book editorial surface, not a spoiler-safe reader edition.
