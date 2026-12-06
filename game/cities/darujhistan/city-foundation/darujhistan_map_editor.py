@@ -42,6 +42,21 @@ def source_module(context):
     return None
 
 
+
+def set_module_metadata(obj, template):
+    obj["module_id"] = template["module_id"]
+    obj["status"] = "NÁVRH"
+    if "wall_grips" in template:
+        obj["wall_grips"] = template["wall_grips"]
+    elif "wall_grips" in obj:
+        del obj["wall_grips"]
+
+
+def already_in_catalog(obj):
+    ident = obj.get("module_id")
+    return ident and any(item.get("module_id") == ident for item in catalog().objects)
+
+
 def additions(scene):
     group = next((child for child in scene.collection.children if child.get("daru_editor_additions")), None)
     if group is None:
@@ -66,8 +81,7 @@ class DARU_OT_add_module(bpy.types.Operator):
         obj = bpy.data.objects.new(template.name, template.data)
         additions(context.scene).objects.link(obj)
         obj.location = context.scene.cursor.location
-        obj["module_id"] = template["module_id"]
-        obj["status"] = "NÁVRH"
+        set_module_metadata(obj, template)
         for other in context.selected_objects:
             other.select_set(False)
         obj.select_set(True)
@@ -89,8 +103,7 @@ class DARU_OT_replace_module(bpy.types.Operator):
         obj = context.active_object
         template = source_module(context)
         obj.data = template.data
-        obj["module_id"] = template["module_id"]
-        obj["status"] = "NÁVRH"
+        set_module_metadata(obj, template)
         return {"FINISHED"}
 
 
@@ -145,7 +158,7 @@ class DARU_OT_register_module(bpy.types.Operator):
         obj = context.active_object
         return (
             editor_ready(context) and obj is not None and obj.type == "MESH"
-            and obj.library is None and not obj.asset_data and not obj.get("module_id")
+            and obj.library is None and not obj.asset_data and not already_in_catalog(obj)
             and not obj.get("source_status") and len(obj.users_scene) == 1
             and any(group.name.partition(" · ")[0] not in {"01", "02", "03", "07"}
                     for group in obj.users_collection)
@@ -156,10 +169,11 @@ class DARU_OT_register_module(bpy.types.Operator):
         template = bpy.data.objects.new(f"Vlastní · {obj.name}", obj.data.copy())
         catalog().objects.link(template)
         template.asset_mark()
-        template["module_id"] = template.name
+        template["module_id"] = obj.get("module_id", template.name)
         template["status"] = "NÁVRH"
-        obj["module_id"] = template["module_id"]
-        obj["status"] = "NÁVRH"
+        if "wall_grips" in obj:
+            template["wall_grips"] = obj["wall_grips"]
+        set_module_metadata(obj, template)
         context.scene.daru_editor_module = template.name
         return {"FINISHED"}
 
