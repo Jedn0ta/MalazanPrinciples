@@ -7,6 +7,8 @@ import {History,LAYERS,FORMAT,VERSION,transformState,applyTransform,validateDocu
 import {classify,cityObjects,checkGLTF} from './scene.mjs';
 import {createDesktopFileSaver} from './desktop-save.mjs';
 import {AssetPreview} from './asset-preview.mjs';
+import {openZip,describeModels,ZIP_LIMITS} from './zip-reader.mjs';
+import {loadZipModel} from './zip-model.mjs';
 
 const $=id=>document.getElementById(id);
 const viewport=$('viewport');
@@ -153,7 +155,7 @@ renderer.domElement.addEventListener('pointerup',event=>{
 });
 renderer.domElement.addEventListener('dblclick',()=>{if(selected&&!placing)frame(selected);});
 
-function projectDocument(){return {format:FORMAT,version:VERSION,savedAt:new Date().toISOString(),scene:documentRoot.toJSON(),view:{camera:camera===ortho?'top':'perspective',position:camera.position.toArray(),target:orbit.target.toArray(),ortho:{top:ortho.top,bottom:ortho.bottom,left:ortho.left,right:ortho.right,zoom:ortho.zoom}},layers:layerVisible,source:{name:'Darujhistan harbour',units:'design units; not calibrated metres',status:'GAME ADAPTATION'}};}
+function projectDocument(){return {format:FORMAT,version:VERSION,savedAt:new Date().toISOString(),scene:documentRoot.toJSON(),view:{camera:camera===ortho?'top':'perspective',position:camera.position.toArray(),target:orbit.target.toArray(),ortho:{top:ortho.top,bottom:ortho.bottom,left:ortho.left,right:ortho.right,zoom:ortho.zoom}},layers:layerVisible,source:{name:world.userData.importSource?.path||world.userData.importSource?.file||'Darujhistan harbour',import:world.userData.importSource,units:'design units; not calibrated metres',status:'GAME ADAPTATION'}};}
 async function encodeProject(doc){const blob=new Blob([JSON.stringify(doc)],{type:'application/json'});if(typeof CompressionStream==='undefined')return blob;return new Response(blob.stream().pipeThrough(new CompressionStream('gzip'))).blob();}
 async function decodeProject(file){if(file.size>350*1024*1024)throw new Error('Projekt je příliš velký (limit 350 MB).');const signature=new Uint8Array(await file.slice(0,2).arrayBuffer());let input=file;if(signature[0]===31&&signature[1]===139){if(typeof DecompressionStream==='undefined')throw new Error('Pro otevření komprimovaného projektu je potřeba aktuální prohlížeč.');input=await new Response(file.stream().pipeThrough(new DecompressionStream('gzip'))).blob();}if(input.size>750*1024*1024)throw new Error('Rozbalený projekt je příliš velký.');return validateDocument(JSON.parse(await input.text()));}
 function download(blob,name){if(nativeSave)return nativeSave(blob,name);const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;setTimeout(()=>URL.revokeObjectURL(url),60000);a.click();return Promise.resolve(true);}
@@ -174,13 +176,105 @@ $('undo').onclick=()=>history.undo();$('redo').onclick=()=>history.redo();$('vie
 $('grid-toggle').onclick=()=>{grid.visible=!grid.visible;$('grid-toggle').classList.toggle('active',grid.visible);invalidate();};$('focus').onclick=()=>selected&&frame(selected);$('duplicate').onclick=duplicate;$('delete').onclick=remove;$('ground').onclick=ground;$('make-asset').onclick=makeAsset;
 $('asset-search').oninput=renderAssets;$('asset-category').onchange=renderAssets;$('scene-search').oninput=()=>{sceneLimit=100;updateSceneList();};$('scene-more').onclick=()=>{sceneLimit+=100;updateSceneList();};$('cancel-placement').onclick=cancelPlacement;
 $('help').onclick=()=>$('help-dialog').showModal();document.querySelector('.dialog-close').onclick=()=>$('help-dialog').close();
+const zipDialog=$('zip-import-dialog');let zipState=null,zipPreferred='auto';
+function replaceCity(gltf,source){
+ const next=[...cityObjects(gltf).children],previous=[...world.children],previousSource=world.userData.importSource;
+ if(!next.length)throw new Error('Model neobsahuje žádné objekty města.');
+ cancelPlacement();select(null);
+ history.execute({redo:()=>{world.clear();world.add(...next);world.userData.importSource=source;},undo:()=>{world.clear();world.add(...previous);world.userData.importSource=previousSource;}});
+ frame(world,true);
+}
+async function importZipSelection(archive,paths,mode){
+ if(!paths.length||paths.length>200||(mode==='city'&&paths.length!==1))throw new Error('Vyber jeden model města nebo 1 až 200 assetů.');
+ let total=0;for(const path of paths){const e=archive.byName.get(path);if(!e)throw new Error('Vybraný model v ZIPu chybí.');total+=e.size;}
+ if(total>ZIP_LIMITS.selection)throw new Error('Vybrané modely přesahují 500 MB. Vyber menší část.');
+ const prepared=[];
+ try{
+  for(let i=0;i<paths.length;i++){
+   const path=paths[i];$('busy-text').textContent='Načítám '+(i+1)+' / '+paths.length+': '+path.split('/').pop();
+   await new Promise(resolve=>requestAnimationFrame(resolve));
+   const gltf=await loadZipModel(archive,path);
+   let meshes=0;gltf.scene.traverse(o=>{if(o.isMesh)meshes++;});if(!meshes){disposeTree(gltf.scene);throw new Error('Model neobsahuje geometrii: '+path);}
+   prepared.push({gltf,path});
+  }
+ }catch(error){prepared.forEach(item=>disposeTree(item.gltf.scene));throw error;}
+ if(mode==='city'){
+  replaceCity(prepared[0].gltf,{archive:archive.name,path:prepared[0].path});
+  status('Město ze ZIPu načteno: '+world.children.length.toLocaleString('cs')+' objektů. Ctrl+Z vrátí původní scénu.');
+ }else{
+  const templates=[];
+  try{
+   for(const {gltf,path} of prepared){
+    const name=path.split('/').pop().replace(/\.(glb|gltf)$/i,'').replaceAll('_',' ');
+    const template=normalizeTemplate(gltf.scene,name,'ZIP · '+archive.name.replace(/\.zip$/i,''));library.remove(template);
+    template.userData.asset.source={archive:archive.name,path};templates.push(template);thumbnail(template);
+   }
+  }catch(error){prepared.forEach(item=>disposeTree(item.gltf.scene));throw error;}
+  history.execute({redo:()=>{library.add(...templates);rebuildCatalog();},undo:()=>{templates.forEach(t=>library.remove(t));rebuildCatalog();}});
+  status('Ze ZIPu přidáno '+templates.length+' assetů. Celou sadu vrátí Ctrl+Z.');
+ }
+ return {objects:world.children.length,assets:assetEntries.length,imported:paths.length,mode};
+}
+function setZipMode(mode){
+ if(!zipState)return;zipState.mode=mode;
+ const models=zipState.models;
+ zipState.selected=new Set(mode==='city'?[models.find(m=>m.whole)?.name||models.find(m=>!m.auxiliary&&!m.streaming)?.name||models[0].name]:models.filter(m=>m.asset).map(m=>m.name));
+ $('zip-mode-city').checked=mode==='city';$('zip-mode-assets').checked=mode==='assets';
+ renderZipModels();
+}
+function updateZipSelection(){
+ if(!zipState)return;const count=zipState.selected.size;
+ $('zip-selection-count').textContent='Vybráno '+count+' / '+zipState.models.length+' modelů';
+ $('zip-import-confirm').disabled=!count;
+ $('zip-import-confirm').textContent=zipState.mode==='city'?'Načíst město':'Přidat '+count+' assetů';
+}
+function renderZipModels(){
+ if(!zipState)return;const state=zipState,showExtra=$('zip-show-extra').checked;
+ $('zip-asset-actions').hidden=state.mode==='city';
+ $('zip-import-note').textContent=state.mode==='city'?'Vybraný model nahradí město. Knihovna zůstane; celou změnu můžeš vrátit pomocí Ctrl+Z.':'Každý vybraný model bude samostatný asset v knihovně. Město zůstane beze změny.';
+ const visible=state.models.filter(m=>showExtra||(!m.auxiliary&&!m.streaming));
+ const frag=document.createDocumentFragment();
+ for(const model of visible){
+  const row=document.createElement('label');row.className='zip-model-row';
+  const input=document.createElement('input');input.type=state.mode==='city'?'radio':'checkbox';input.name='zip-model';input.value=model.name;input.checked=state.selected.has(model.name);
+  input.onchange=()=>{if(state.mode==='city')state.selected.clear();input.checked?state.selected.add(model.name):state.selected.delete(model.name);updateZipSelection();};
+  const body=document.createElement('span');body.className='zip-model-info';const title=document.createElement('strong');title.textContent=model.name.split('/').pop();
+  const path=document.createElement('small');path.textContent=model.name;
+  const hint=document.createElement('em');hint.textContent=model.hint+(model.whole?' · doporučeno pro město':'');
+  body.append(title,path,hint);const size=document.createElement('span');size.className='zip-model-size';size.textContent=(model.size/1048576).toFixed(1)+' MB';row.append(input,body,size);frag.append(row);
+ }
+ $('zip-model-list').replaceChildren(frag);updateZipSelection();
+}
+async function openZipPicker(file,preferred='auto'){
+ await run(async()=>{
+  const archive=await openZip(file),models=describeModels(archive);
+  if(!models.length)throw new Error('V ZIPu není žádný GLB ani glTF model. Soubor .blend nejdřív exportuj z Blenderu do GLB.');
+  zipState={archive,models,mode:'assets',selected:new Set()};
+  $('zip-import-name').textContent=file.name;
+  $('zip-import-summary').textContent=models.length+' modelů v '+archive.entries.length+' souborech. Načtou se jen vybrané modely a jejich textury.';
+  $('zip-show-extra').checked=false;
+  setZipMode(preferred==='auto'?(models.some(m=>m.whole)?'city':'assets'):preferred);
+  zipDialog.showModal();
+ },'Prohlížím obsah ZIPu…');
+}
+$('import-zip').onclick=()=>{zipPreferred='auto';$('zip-file').click();};
+$('import-zip-assets').onclick=()=>{zipPreferred='assets';$('zip-file').click();};
+$('zip-file').onchange=event=>{const file=event.target.files[0];event.target.value='';if(file)openZipPicker(file,zipPreferred);};
+$('zip-mode-city').onchange=()=>setZipMode('city');$('zip-mode-assets').onchange=()=>setZipMode('assets');
+$('zip-show-extra').onchange=()=>{if(!$('zip-show-extra').checked&&zipState){for(const m of zipState.models)if(m.auxiliary||m.streaming)zipState.selected.delete(m.name);}renderZipModels();};
+$('zip-select-assets').onclick=()=>{zipState.selected=new Set(zipState.models.filter(m=>m.asset).map(m=>m.name));renderZipModels();};
+$('zip-select-none').onclick=()=>{zipState.selected.clear();renderZipModels();};
+$('zip-import-cancel').onclick=()=>zipDialog.close();
+zipDialog.addEventListener('close',()=>{zipState=null;});
+$('zip-import-confirm').onclick=()=>{if(!zipState)return;const {archive,mode,selected}=zipState;const paths=[...selected];zipDialog.close();run(()=>importZipSelection(archive,paths,mode),'Načítám vybrané modely ze ZIPu…');};
+
 $('save').onclick=()=>run(saveProject,'Ukládám úplný projekt…');$('export').onclick=()=>run(exportGLB,'Exportuji viditelnou geometrii do GLB…');$('open').onclick=()=>$('project-file').click();$('restore').onclick=()=>run(restoreBackup,'Obnovuji místní zálohu…');
 $('project-file').onchange=event=>{const file=event.target.files[0];if(!file)return;run(async()=>{if(dirty&&!confirm('Otevřením projektu nahradíš současnou scénu. Pokračovat?'))return;const doc=await decodeProject(file);await loadProject(doc);scheduleAutosave();},'Otevírám projekt…');event.target.value='';};
 $('import-asset').onclick=()=>$('asset-file').click();
 $('asset-file').onchange=event=>{const files=[...event.target.files];run(async()=>{for(const file of files){if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');const gltf=await parseGLB(await file.arrayBuffer());const template=normalizeTemplate(gltf.scene,file.name.replace(/\.glb$/i,''),'Vlastní');library.remove(template);history.execute({redo:()=>{library.add(template);rebuildCatalog();},undo:()=>{library.remove(template);rebuildCatalog();}});}status(`Přidáno ${files.length} vlastních modelů do knihovny.`);},'Importuji assety…');event.target.value='';};
 $('import-city').onclick=()=>$('city-file').click();
-$('city-file').onchange=event=>{const file=event.target.files[0];if(!file)return;run(async()=>{if(!confirm('Nahradit město novým GLB? Knihovna zůstane; scénu můžeš vrátit pomocí Zpět.'))return;if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');const gltf=await parseGLB(await file.arrayBuffer());const next=[...cityObjects(gltf).children],previous=[...world.children];select(null);history.execute({redo:()=>{world.clear();world.add(...next);},undo:()=>{world.clear();world.add(...previous);}});frame(world,true);status('Nový model načten; původní scénu vrátí Ctrl+Z.');},'Načítám model města…');event.target.value='';};
-window.addEventListener('keydown',event=>{if(event.target.closest('input,textarea,select')||$('help-dialog').open||previewDialog.open||busy)return;const key=event.key.toLowerCase(),modifier=event.ctrlKey||event.metaKey;if(modifier&&['s','z','y','d','o'].includes(key)){event.preventDefault();if(key==='s')run(saveProject,'Ukládám úplný projekt…');if(key==='z')event.shiftKey?history.redo():history.undo();if(key==='y')history.redo();if(key==='d')duplicate();if(key==='o')$('project-file').click();return;}if(modifier||event.altKey)return;if(key==='w')setMode('translate');if(key==='e')setMode('rotate');if(key==='r')setMode('scale');if(key==='f'&&selected)frame(selected);if(key==='home'){event.preventDefault();frame(world,true);}if(key==='delete'){event.preventDefault();remove();}if(key==='escape'){if(placing)cancelPlacement();else select(null);}});
+$('city-file').onchange=event=>{const file=event.target.files[0];event.target.value='';if(!file)return;if(/\.zip$/i.test(file.name)){openZipPicker(file,'city');return;}run(async()=>{if(!confirm('Nahradit město novým GLB? Knihovna zůstane; scénu můžeš vrátit pomocí Zpět.'))return;if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');replaceCity(await parseGLB(await file.arrayBuffer()),{file:file.name});status('Nový model načten; původní scénu vrátí Ctrl+Z.');},'Načítám model města…');};
+window.addEventListener('keydown',event=>{if(event.target.closest('input,textarea,select')||$('help-dialog').open||previewDialog.open||zipDialog.open||busy)return;const key=event.key.toLowerCase(),modifier=event.ctrlKey||event.metaKey;if(modifier&&['s','z','y','d','o'].includes(key)){event.preventDefault();if(key==='s')run(saveProject,'Ukládám úplný projekt…');if(key==='z')event.shiftKey?history.redo():history.undo();if(key==='y')history.redo();if(key==='d')duplicate();if(key==='o')$('project-file').click();return;}if(modifier||event.altKey)return;if(key==='w')setMode('translate');if(key==='e')setMode('rotate');if(key==='r')setMode('scale');if(key==='f'&&selected)frame(selected);if(key==='home'){event.preventDefault();frame(world,true);}if(key==='delete'){event.preventDefault();remove();}if(key==='escape'){if(placing)cancelPlacement();else select(null);}});
 window.malazDesktop=Object.freeze({isDirty:()=>dirty});
 window.addEventListener('beforeunload',event=>{if(dirty&&!nativeHost){event.preventDefault();event.returnValue='';}});
 
@@ -204,7 +298,36 @@ async function initialize(){
  startupFinished=true;lockUI(false);invalidate();
  if(nativeHost&&new URLSearchParams(location.search).get('diagnostics')==='1'){
   await new Promise(resolve=>requestAnimationFrame(resolve));
-  try{dirty=true;revision++;const saved=await saveProject();nativeHost.postMessage({type:'editor-io-checked',saved,dirty});}
+  try{
+   if(new URLSearchParams(location.search).get('zip-check')==='1'){
+    const response=await fetch('https://malaz-import-check.local/model.zip');if(!response.ok)throw new Error('ZIP test fixture unavailable.');
+    const archive=await openZip(new File([await response.blob()],'Import-check.zip'));
+    const models=describeModels(archive),main=models.find(m=>m.whole);if(!main)throw new Error('No primary city in ZIP.');
+    const beforeObjects=world.children.length,beforeAssets=assetEntries.length;
+    await importZipSelection(archive,[main.name],'city');
+    const importedObjects=world.children.length;
+    const props=models.filter(m=>m.asset).map(m=>m.name);
+    if(props.length)await importZipSelection(archive,props,'assets');
+    let zipUndoRedo=true;
+    if(props.length)history.undo();history.undo();
+    zipUndoRedo&&=world.children.length===beforeObjects&&assetEntries.length===beforeAssets;
+    history.redo();if(props.length)history.redo();
+    zipUndoRedo&&=world.children.length===importedObjects&&assetEntries.length===beforeAssets+props.length;
+    await new Promise(resolve=>requestAnimationFrame(resolve));render();
+    let textures=0;world.traverse(o=>{if(o.material)for(const m of Array.isArray(o.material)?o.material:[o.material])if(m.map?.image?.width)textures++;});
+    nativeHost.postMessage({type:'editor-zip-checked',zipImported:importedObjects>0,zipUndoRedo,zipObjects:importedObjects,zipAssets:props.length,zipModels:models.length,zipTriangles:renderer.info.render.triangles,zipTexturedMeshes:textures,zipMainModel:main.name});
+   }
+   dirty=true;revision++;const saved=await saveProject();let projectReloaded=false;
+   if(saved&&new URLSearchParams(location.search).get('zip-check')==='1'){
+    const expectedObjects=world.children.length,expectedAssets=assetEntries.length;
+    const response=await fetch('https://malaz-import-check.local/project.malaz');if(!response.ok)throw new Error('Saved project not readable.');
+    await loadProject(await decodeProject(await response.blob()));
+    await new Promise(resolve=>requestAnimationFrame(resolve));render();
+    let loadedMaps=0;world.traverse(o=>{if(o.material)for(const m of Array.isArray(o.material)?o.material:[o.material])if(m.map?.image?.width)loadedMaps++;});
+    projectReloaded=world.children.length===expectedObjects&&assetEntries.length===expectedAssets&&loadedMaps>0;
+   }
+   nativeHost.postMessage({type:'editor-io-checked',saved,dirty,projectReloaded});
+  }
   catch(error){nativeHost.postMessage({type:'editor-error',message:error.message});}
  }
 }

@@ -26,3 +26,13 @@
 .preview-footer small{display:block;color:#8da9b0;font-size:11px;margin-bottom:5px}.preview-footer span{font-size:13px;font-variant-numeric:tabular-nums}
 @media(max-width:900px){.preview-controls{flex-wrap:wrap}.asset-view-hint{font-size:9px;padding:3px 4px}}
 @media(max-width:680px){#asset-preview-dialog{width:calc(100vw - 20px)}.preview-heading,.preview-footer{padding:14px}.preview-heading h2{font-size:18px}.asset-library-tools{flex-wrap:wrap}.asset-library-tools select{width:100%}.preview-controls{padding:10px}.preview-controls>span{display:none}}
+
+#zip-import-dialog{width:min(920px,calc(100vw - 40px));max-width:920px;padding:0;max-height:calc(100dvh - 40px);overflow:auto;background:#182a32}
+.zip-heading{padding:20px 24px 12px}.zip-heading h2{margin:0 0 12px;font-size:23px}.zip-heading .eyebrow{margin-bottom:8px}.zip-heading>strong{font-weight:500;overflow-wrap:anywhere}.zip-heading p{font-size:13px;margin:8px 0;color:#9eb8bc}
+.zip-modes{display:flex;gap:12px;padding:0 24px}.zip-modes label{padding:11px 15px;border:1px solid #45615f;border-radius:6px;cursor:pointer;background:#243b40}.zip-modes input{margin-right:8px}
+#zip-import-note{font-size:13px;line-height:1.55;margin:12px 24px;color:#b1ccca}
+.zip-filters{padding:10px 24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;font-size:12px;border-top:1px solid #354c55}.zip-filters button{font-size:12px;padding:6px 9px}
+#zip-model-list{max-height:42dvh;min-height:110px;overflow:auto;padding:0 16px;scrollbar-gutter:stable}
+.zip-model-row{display:flex;align-items:center;gap:12px;padding:12px 10px;border-bottom:1px solid #304851;cursor:pointer}.zip-model-row:hover{background:#243d44}.zip-model-row:has(input:checked){background:#22433f}.zip-model-row>input{flex:none;accent-color:#7ddbc8}
+.zip-model-info{min-width:0;flex:1}.zip-model-info strong{display:block;font-size:14px;font-weight:550;overflow-wrap:anywhere}.zip-model-info small{display:block;color:#86a8b1;font-size:11px;margin:4px 0;overflow-wrap:anywhere}.zip-model-info em{font-size:11px;font-style:normal;color:#a1c9be}.zip-model-size{white-space:nowrap;font-size:12px;color:#aac0c5}
+.zip-footer{padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #3d575e;background:#13272d}.zip-footer>span{font-size:12px;color:#9db6bb}.zip-footer>div{display:flex;gap:8px}.zip-footer button{font-size:13px}

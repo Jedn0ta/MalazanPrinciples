@@ -12,18 +12,20 @@ using Microsoft.Web.WebView2.WinForms;
 [assembly: AssemblyTitle("Malaz – Editor Darúdžhistánu")]
 [assembly: AssemblyDescription("Desktop map editor with bundled Darujhistan city and assets")]
 [assembly: AssemblyProduct("Malaz Editor")]
-[assembly: AssemblyVersion("0.3.0.0")]
-[assembly: AssemblyFileVersion("0.3.0.0")]
+[assembly: AssemblyVersion("0.4.0.0")]
+[assembly: AssemblyFileVersion("0.4.0.0")]
 
 internal static class Program
 {
     [STAThread]
     private static void Main(string[] args)
     {
-        bool check = Array.IndexOf(args, "--check") >= 0;
+        int zipIndex = Array.IndexOf(args, "--check-zip");
+        string checkZip = zipIndex >= 0 && zipIndex + 1 < args.Length ? Path.GetFullPath(args[zipIndex + 1]) : null;
+        bool check = Array.IndexOf(args, "--check") >= 0 || zipIndex >= 0;
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
-        try { Application.Run(new EditorWindow(check)); }
+        try { Application.Run(new EditorWindow(check, checkZip)); }
         catch (Exception ex)
         {
             if (check) File.WriteAllText(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "native-check.json"),
@@ -39,6 +41,7 @@ internal sealed class EditorWindow : Form
 {
     private readonly WebView2 web = new WebView2();
     private readonly bool check;
+    private readonly string checkZipPath;
     private readonly string root = AppDomain.CurrentDomain.BaseDirectory;
     private readonly JavaScriptSerializer json = new JavaScriptSerializer();
     private readonly Timer watchdog = new Timer();
@@ -47,9 +50,10 @@ internal sealed class EditorWindow : Form
     private NativeSave pendingSave;
     private const string Origin = "https://malaz-editor.local";
 
-    internal EditorWindow(bool isCheck)
+    internal EditorWindow(bool isCheck, string checkZip)
     {
         check = isCheck;
+        checkZipPath = checkZip;
         Text = "Malaz – Editor Darúdžhistánu";
         ClientSize = new Size(1480, 900);
         MinimumSize = new Size(1050, 700);
@@ -62,7 +66,7 @@ internal sealed class EditorWindow : Form
         Shown += async delegate { await StartEditor(); };
         FormClosing += ClosingEditor;
         FormClosed += delegate { watchdog.Dispose(); AbortSave(); web.Dispose(); };
-        watchdog.Interval = 60000;
+        watchdog.Interval = checkZipPath == null ? 60000 : 180000;
         watchdog.Tick += delegate
         {
             if (check) FinishCheck(false, "Editor se v časovém limitu nevykreslil.");
@@ -102,6 +106,21 @@ internal sealed class EditorWindow : Form
                 if (!e.IsSuccess && check) FinishCheck(false, "Navigation: " + e.WebErrorStatus);
             };
             web.CoreWebView2.WebMessageReceived += MessageReceived;
+            if (checkZipPath != null)
+            {
+                if (!File.Exists(checkZipPath)) throw new FileNotFoundException("Testovací ZIP nenalezen.", checkZipPath);
+                // Expose only this explicitly supplied file, never its parent directory.
+                web.CoreWebView2.AddWebResourceRequestedFilter("https://malaz-import-check.local/model.zip", CoreWebView2WebResourceContext.All);
+                web.CoreWebView2.AddWebResourceRequestedFilter("https://malaz-import-check.local/project.malaz", CoreWebView2WebResourceContext.All);
+                web.CoreWebView2.WebResourceRequested += delegate(object sender, CoreWebView2WebResourceRequestedEventArgs e)
+                {
+                    string requested = e.Request.Uri == "https://malaz-import-check.local/model.zip" ? checkZipPath :
+                        e.Request.Uri == "https://malaz-import-check.local/project.malaz" ? Path.Combine(root, "native-check-project.malaz") : null;
+                    if (requested != null)
+                        e.Response = web.CoreWebView2.Environment.CreateWebResourceResponse(
+                            File.Open(requested, FileMode.Open, FileAccess.Read, FileShare.Read), 200, "OK", "Content-Type: application/octet-stream\r\nAccess-Control-Allow-Origin: " + Origin);
+                };
+            }
             
             web.CoreWebView2.ProcessFailed += delegate(object sender, CoreWebView2ProcessFailedEventArgs e)
             {
@@ -111,7 +130,7 @@ internal sealed class EditorWindow : Form
                 window.addEventListener('error', e => window.chrome.webview.postMessage({type:'editor-error',message:e.message||'JavaScript error'}));
                 window.addEventListener('unhandledrejection', e => window.chrome.webview.postMessage({type:'editor-error',message:String(e.reason)}));
             ");
-            web.CoreWebView2.Navigate(Origin + "/index.html" + (check ? "?diagnostics=1" : ""));
+            web.CoreWebView2.Navigate(Origin + "/index.html" + (check ? "?diagnostics=1" + (checkZipPath != null ? "&zip-check=1" : "") : ""));
         }
         catch (WebView2RuntimeNotFoundException)
         {
@@ -142,6 +161,12 @@ internal sealed class EditorWindow : Form
                 if (check && (!navigationSucceeded || Convert.ToInt32(message["objects"]) != 6355 ||
                     Convert.ToInt32(message["triangles"]) <= 0 || Convert.ToInt32(message["assets"]) < 53)) FinishCheck(false, "Neúplně načtená scéna.");
             }
+            else if ((string)type == "editor-zip-checked" && check)
+            {
+                foreach (var item in message) report[item.Key] = item.Value;
+                if (!Convert.ToBoolean(message["zipImported"]) || !Convert.ToBoolean(message["zipUndoRedo"]))
+                    FinishCheck(false, "Import ZIP nebo jeho historie selhaly.");
+            }
             else if ((string)type == "editor-io-checked" && check)
             {
                 string savedPath = Path.Combine(root, "native-check-project.malaz");
@@ -149,7 +174,9 @@ internal sealed class EditorWindow : Form
                 report["projectSaved"] = saved;
                 report["projectBytes"] = saved ? new FileInfo(savedPath).Length : 0;
                 report["unsavedAfterSave"] = message["dirty"];
-                FinishCheck(saved && !Convert.ToBoolean(message["dirty"]) && report.ContainsKey("objects"), saved ? null : "Uložení projektu neproběhlo.");
+                bool zipOK = checkZipPath == null || (report.ContainsKey("zipImported") && Convert.ToBoolean(report["zipImported"]));
+                if (checkZipPath != null) { report["projectReloaded"] = message["projectReloaded"]; zipOK = zipOK && Convert.ToBoolean(message["projectReloaded"]); }
+                FinishCheck(saved && !Convert.ToBoolean(message["dirty"]) && report.ContainsKey("objects") && zipOK, saved ? null : "Uložení projektu neproběhlo.");
             }
             else if ((string)type == "editor-error" && check) FinishCheck(false, Convert.ToString(message["message"]));
         }

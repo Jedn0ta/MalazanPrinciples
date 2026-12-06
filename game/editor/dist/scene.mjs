@@ -1,6 +1,14 @@
 import * as THREE from 'three';
 import {inferLayer,transformState} from './core.mjs';
-export function classify(object){return inferLayer(object.name.replaceAll('_',' '));}
+export function classify(object){
+ const meta=object.userData,name=object.name.replaceAll('_',' ');
+ if(meta.building_id||meta.harbour_warehouse_id||meta.slum_id||/^CITY-M\d+-|^SLUM-/i.test(name))return 'Budovy';
+ if(meta.landmark_id)return 'Dominanty';
+ if(/tree|bush|ivy|vegetation|planter|ground (?:green|dry|moss)/i.test(name))return 'Vegetace';
+ if(/irregular cut sides/i.test(name))return 'Terén a voda';
+ if(/^GATE-|^FORT |^ACCESS |^PARK .*paths/i.test(name))return 'Cesty a zdi';
+ return inferLayer(name);
+}
 // Recenter the editing pivot without changing any source vertex or world position.
 export function wrapObject(object,layer){
  object.updateMatrixWorld(true);

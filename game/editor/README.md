@@ -1,4 +1,4 @@
-# Malaz · Editor Darúdžhistánu 0.3
+# Malaz · Editor Darúdžhistánu 0.4
 
 HRA / ADAPTACE. Editor pracuje se současným modelem města s přístavem. Geometrie, mapové souřadnice a metadata zdrojových modelů se nemění při importu; objekty dostávají samostatný editační pivot. Jednotky jsou návrhové, bez potvrzené metrické kalibrace mapy.
 
@@ -11,6 +11,20 @@ Desktopový profil s místní zálohou se ukládá do `%LOCALAPPDATA%/MalazEdito
 Stáhněte `Malaz_Editor_Darujhistan.html` a otevřete jej v aktuálním Chrome nebo Edge. V souboru je celé město, knihovna i 3D engine. Není potřeba server, instalace ani internet. Soubor vytvoří `node build-standalone.mjs` do `release/`.
 
 Pro vývoj spusťte v tomto adresáři `node server.mjs` a otevřete `http://127.0.0.1:4180`. Node.js 24; instalace balíčků není potřeba. Server poskytuje pouze `dist/` a naslouchá lokálně.
+
+## Import ZIP ve verzi 0.4
+
+Tlačítko **Import ZIP** nabídne modely GLB a glTF včetně podsložek archivu. Režim **Celé město** načte jeden model místo současné scény; režim **Assety do knihovny** přidá vybrané modely jako samostatné položky. Celý import je jeden krok historie. Při chybě během načítání se rozpracovaná scéna nenahrazuje. GLB lze stále importovat samostatně.
+
+U archivu Medina je předvybraný vizuální model `city-complete/darujhistan-city.glb`. Archiv obsahuje 73 modelů a 24 samostatných assetů. Kolize a části streamované scény jsou skryté, dokud uživatel nezaškrtne jejich zobrazení. Jednotlivé části streamovaného balíku se samy neskládají podle world.json; pro kompletní město se používá jeho samostatný GLB.
+
+Import zůstává místní. GLB obsahuje své textury; u glTF editor najde BIN a obrázky podle relativních cest uvnitř ZIPu. Zdrojové Blender scény, skripty a dokumentace se neimportují ani nespouštějí. Model jen ve formátu .blend je třeba nejprve exportovat do GLB. Podporován je běžný ZIP32 s kompresí Store/Deflate a názvy UTF-8, bez hesla; ZIP64 a vícedílné archivy zatím nejsou podporovány. Limity: 512 MB ZIP, 250 MB na rozbalený soubor, 1 GB deklarovaný obsah a 500 MB vybraných modelů.
+
+Reálný archiv Medina byl ověřen: 143 souborů, 73 modelů, 5 634 objektů města, 24 samostatných assetů. V nativním WebView2 prošlo rozbalení, načtení textur, vykreslení, undo/redo města i sady assetů, uložení a následné otevření skutečného uloženého projektu včetně textur. Tato podrobná scéna má při celkovém pohledu přibližně 29,6 milionu trojúhelníků a je náročnější než výchozí město.
+
+Reprodukce kontroly: `node tests/check-zip.mjs cesta.zip` ověří geometrii a zdrojové transformace; obrazový dekodér je v tomto Node testu nahrazen, proto se skutečné textury ověřují v `MalazEditor.exe --check-zip cesta.zip`. Nativní test používá vlastní diagnostický profil, přesnou cestu k dodanému ZIPu a vlastní uložený projekt; nezpřístupňuje složku zdrojového archivu. Testovací soubory ani profily nejsou součástí distribučního ZIPu.
+
+Celkem prošlo 19 automatických testů. Pět testů ZIPu ověřuje Store/Deflate, data descriptory, UTF-8, CRC, poškozené a nepodporované archivy, rozlišení hlavního modelu a pomocných souborů, glTF s externím BIN i relativní cesty textur.
 
 ## Náhledy assetů ve verzi 0.3
 
