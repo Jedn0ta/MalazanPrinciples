@@ -6,6 +6,7 @@ import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
 import {History,LAYERS,FORMAT,VERSION,transformState,applyTransform,validateDocument,numberValue} from './core.mjs';
 import {classify,cityObjects,checkGLTF} from './scene.mjs';
 import {createDesktopFileSaver} from './desktop-save.mjs';
+import {AssetPreview} from './asset-preview.mjs';
 
 const $=id=>document.getElementById(id);
 const viewport=$('viewport');
@@ -92,12 +93,52 @@ function ground(){transformCommand(obj=>{const box=new THREE.Box3().setFromObjec
 function updateSceneList(){if($('scene-panel').hidden)return;const query=$('scene-search').value.toLocaleLowerCase('cs');const objects=world.children.filter(o=>o.name.toLocaleLowerCase('cs').includes(query));const frag=document.createDocumentFragment();for(const obj of objects.slice(0,sceneLimit)){const b=document.createElement('button');b.className='scene-row'+(selected===obj?' active':'')+(!obj.visible?' hidden-object':'');const name=document.createElement('span');name.textContent=obj.name;const note=document.createElement('small');note.textContent=obj.userData.editor.locked?'zámek':!obj.visible?'skrytý':'';b.append(name,note);b.title=obj.name;b.onclick=()=>select(obj);b.ondblclick=()=>{select(obj);frame(obj);};frag.append(b);}$('scene-list').replaceChildren(frag);$('scene-more').hidden=objects.length<=sceneLimit;$('scene-more').textContent=`Dalších 100 (${Math.min(sceneLimit,objects.length)} / ${objects.length})`;}
 
 const labels={quay_straight:'Rovné nábřeží',quay_corner:'Roh nábřeží',quay_end:'Konec nábřeží',quay_parapet:'Kamenný parapet',quay_stairs:'Schody k vodě',quay_slipway:'Skluz k vodě',pier_straight:'Dřevěné molo',pier_corner:'Roh mola',pier_end:'Konec mola',pier_broken:'Poškozené molo',rowboat_open:'Otevřený člun',tree_young:'Mladý strom',tree_umbrella:'Rozložitý strom',tree_wind:'Strom ve větru',tree_pollard:'Ořezaný strom',tree_half_dry:'Proschlý strom',tree_dead:'Suchý strom',tree_twin:'Dvojitý kmen',bush_hedge:'Živý plot',ivy_corner:'Břečťan na rohu',ivy_window:'Břečťan u okna',ivy_patch:'Břečťan',planter_tree:'Strom v květináči',planter_bush:'Keř v květináči',waterfront_rope:'Svinuté lano',waterfront_bollard:'Vyvazovací pachole',waterfront_ring:'Vyvazovací kruh',waterfront_reeds:'Rákosí',waterfront_grass:'Pobřežní tráva'};
-const thumbnailScene=new THREE.Scene();thumbnailScene.add(new THREE.HemisphereLight(0xe4f6ff,0x7d8170,3));const thumbSun=new THREE.DirectionalLight(0xffedd4,4);thumbSun.position.set(3,6,5);thumbnailScene.add(thumbSun);const thumbnailCamera=new THREE.PerspectiveCamera(35,1.6,.01,10000);const thumbRenderer=new THREE.WebGLRenderer({alpha:true,antialias:true});thumbRenderer.setSize(160,100);thumbRenderer.setPixelRatio(1);thumbRenderer.toneMapping=THREE.ACESFilmicToneMapping;thumbRenderer.toneMappingExposure=1.3;
-function thumbnail(template){const preview=template.clone(true);preview.visible=true;thumbnailScene.add(preview);const box=new THREE.Box3().setFromObject(preview),center=box.getCenter(new THREE.Vector3()),radius=Math.max(box.getSize(new THREE.Vector3()).length()/2,.01);thumbnailCamera.position.copy(center).add(new THREE.Vector3(1,.8,1.2).normalize().multiplyScalar(radius*3.6));thumbnailCamera.near=Math.max(radius/100,.001);thumbnailCamera.far=Math.max(radius*20,100);thumbnailCamera.lookAt(center);thumbnailCamera.updateProjectionMatrix();thumbRenderer.render(thumbnailScene,thumbnailCamera);const url=thumbRenderer.domElement.toDataURL();thumbnailScene.remove(preview);return url;}
+Object.assign(labels,{pier_ramp:'Rampa mola',shore_rock:'Skalnatý břeh',shore_gravel:'Štěrkový břeh',shore_sand:'Písčitý břeh',waterfront_piles:'Dřevěné piloty',waterfront_driftwood:'Naplavené dřevo',waterfront_boulder:'Pobřežní balvan',waterfront_breakwater:'Vlnolam',bush_sparse:'Řídký keř',bush_dry:'Suchý keř',ground_green:'Zelený podrost',ground_dry:'Suchý podrost',ground_moss:'Mech'});
+const assetPreview=new AssetPreview();
+const previewDialog=$('asset-preview-dialog');let previewEntry=null;
+function openAssetPreview(entry){
+ previewEntry=entry;
+ $('asset-preview-title').textContent=entry.name;
+ $('asset-preview-category').textContent=entry.category;
+ previewDialog.showModal();
+ assetPreview.open(entry.template,$('asset-preview-stage'));
+ const size=assetPreview.current.size;
+ const n=value=>value.toLocaleString('cs',{maximumFractionDigits:2});
+ $('asset-preview-size').textContent=[size.x,size.y,size.z].map(n).join(' × ')+' · X / Y / Z';
+ document.querySelectorAll('[data-preview-view]').forEach(b=>b.classList.toggle('active',b.dataset.previewView==='iso'));
+}
+$('asset-preview-close').onclick=()=>previewDialog.close();
+previewDialog.addEventListener('close',()=>{assetPreview.close();previewEntry=null;});
+$('asset-preview-place').onclick=()=>{const entry=previewEntry;previewDialog.close();if(entry)beginPlacement(entry);};
+document.querySelectorAll('[data-preview-view]').forEach(button=>button.onclick=()=>{
+ assetPreview.fit(button.dataset.previewView);
+ document.querySelectorAll('[data-preview-view]').forEach(b=>b.classList.toggle('active',b===button));
+});
+new ResizeObserver(()=>{if(previewDialog.open)assetPreview.resize($('asset-preview-stage'));}).observe($('asset-preview-stage'));
+$('asset-card-size').onchange=()=>{$('asset-list').classList.toggle('large-cards',$('asset-card-size').value==='large');};
+function thumbnail(template){return assetPreview.thumbnail(template);}
 function registerTemplate(object,name,category){const template=object.clone(true);template.name=name;template.position.set(0,0,0);template.visible=true;template.userData.asset={name,category};delete template.userData.editor;library.add(template);return template;}
 function normalizeTemplate(object,name,category){const copy=object.clone(true);copy.position.set(0,0,0);copy.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(copy);copy.position.set(-(box.min.x+box.max.x)/2,-box.min.y,-(box.min.z+box.max.z)/2);const group=new THREE.Group();group.add(copy);return registerTemplate(group,name,category);}
 function rebuildCatalog(){assetEntries=library.children.map(template=>({template,name:template.userData.asset?.name||template.name,category:template.userData.asset?.category||'Vlastní',thumbnail:thumbnail(template)}));const categories=[...new Set(assetEntries.map(a=>a.category))];const previous=$('asset-category').value;$('asset-category').replaceChildren(new Option('Všechny kategorie',''),...categories.map(c=>new Option(c,c)));$('asset-category').value=categories.includes(previous)?previous:'';renderAssets();}
-function renderAssets(){const query=$('asset-search').value.toLocaleLowerCase('cs'),category=$('asset-category').value;const filtered=assetEntries.filter(a=>(!category||a.category===category)&&a.name.toLocaleLowerCase('cs').includes(query));const frag=document.createDocumentFragment();for(const entry of filtered){const b=document.createElement('button');b.className='asset-card'+(placing===entry?' active':'');b.title=`Vložit: ${entry.name}`;const img=new Image();img.src=entry.thumbnail;img.alt='';const name=document.createElement('b');name.textContent=entry.name;const cat=document.createElement('small');cat.textContent=entry.category;b.append(img,name,cat);b.onclick=()=>beginPlacement(entry);frag.append(b);}$('asset-list').replaceChildren(frag);}
+function renderAssets(){
+ const query=$('asset-search').value.toLocaleLowerCase('cs'),category=$('asset-category').value;
+ const filtered=assetEntries.filter(a=>(!category||a.category===category)&&a.name.toLocaleLowerCase('cs').includes(query));
+ const frag=document.createDocumentFragment();
+ for(const entry of filtered){
+  const card=document.createElement('article');card.className='asset-card'+(placing===entry?' active':'');
+  const view=document.createElement('button');view.className='asset-image';view.title='Prohlédnout: '+entry.name;view.setAttribute('aria-label','3D náhled: '+entry.name);
+  const img=new Image();img.src=entry.thumbnail;img.alt='';img.width=384;img.height=288;
+  const hint=document.createElement('span');hint.className='asset-view-hint';hint.textContent='⤢ 3D náhled';
+  view.append(img,hint);view.onclick=()=>openAssetPreview(entry);
+  const name=document.createElement('b');name.textContent=entry.name;
+  const cat=document.createElement('small');cat.textContent=entry.category;
+  const add=document.createElement('button');add.className='asset-place';add.textContent='＋ Vložit';add.title='Vložit do mapy: '+entry.name;add.setAttribute('aria-label','Vložit: '+entry.name);add.onclick=()=>beginPlacement(entry);
+  card.append(view,cat,name,add);frag.append(card);
+ }
+ if(!filtered.length){const empty=document.createElement('p');empty.className='asset-empty';empty.textContent='Žádný model neodpovídá hledání.';frag.append(empty);}
+ $('asset-count').textContent=filtered.length+' / '+assetEntries.length;
+ $('asset-list').replaceChildren(frag);
+}
 function makeAsset(){if(!selected)return;const name=selected.name+' · asset';const template=registerTemplate(selected,name,'Vlastní');library.remove(template);history.execute({redo:()=>{library.add(template);rebuildCatalog();},undo:()=>{library.remove(template);rebuildCatalog();}});status('Vybraný model přidán do knihovny.');}
 function beginPlacement(entry){cancelPlacement();placing=entry;ghost=entry.template.clone(true);ghost.traverse(o=>{if(o.material){const mats=Array.isArray(o.material)?o.material:[o.material];const ghostMats=mats.map(m=>{const c=m.clone();c.transparent=true;c.opacity=.55;c.depthWrite=false;return c;});o.material=Array.isArray(o.material)?ghostMats:ghostMats[0];}});ghost.visible=false;scene.add(ghost);gizmo.detach();$('placement-bar').hidden=false;$('placement-name').textContent=entry.name;renderAssets();status(`Vkládání: ${entry.name}. Klikni na povrch; Shift přidá více kopií.`);}
 function cancelPlacement(){if(ghost){scene.remove(ghost);ghost.traverse(o=>{if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());});}ghost=null;placing=null;$('placement-bar').hidden=true;attachGizmo();renderAssets();invalidate();}
@@ -139,7 +180,7 @@ $('import-asset').onclick=()=>$('asset-file').click();
 $('asset-file').onchange=event=>{const files=[...event.target.files];run(async()=>{for(const file of files){if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');const gltf=await parseGLB(await file.arrayBuffer());const template=normalizeTemplate(gltf.scene,file.name.replace(/\.glb$/i,''),'Vlastní');library.remove(template);history.execute({redo:()=>{library.add(template);rebuildCatalog();},undo:()=>{library.remove(template);rebuildCatalog();}});}status(`Přidáno ${files.length} vlastních modelů do knihovny.`);},'Importuji assety…');event.target.value='';};
 $('import-city').onclick=()=>$('city-file').click();
 $('city-file').onchange=event=>{const file=event.target.files[0];if(!file)return;run(async()=>{if(!confirm('Nahradit město novým GLB? Knihovna zůstane; scénu můžeš vrátit pomocí Zpět.'))return;if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');const gltf=await parseGLB(await file.arrayBuffer());const next=[...cityObjects(gltf).children],previous=[...world.children];select(null);history.execute({redo:()=>{world.clear();world.add(...next);},undo:()=>{world.clear();world.add(...previous);}});frame(world,true);status('Nový model načten; původní scénu vrátí Ctrl+Z.');},'Načítám model města…');event.target.value='';};
-window.addEventListener('keydown',event=>{if(event.target.closest('input,textarea,select')||$('help-dialog').open||busy)return;const key=event.key.toLowerCase(),modifier=event.ctrlKey||event.metaKey;if(modifier&&['s','z','y','d','o'].includes(key)){event.preventDefault();if(key==='s')run(saveProject,'Ukládám úplný projekt…');if(key==='z')event.shiftKey?history.redo():history.undo();if(key==='y')history.redo();if(key==='d')duplicate();if(key==='o')$('project-file').click();return;}if(modifier||event.altKey)return;if(key==='w')setMode('translate');if(key==='e')setMode('rotate');if(key==='r')setMode('scale');if(key==='f'&&selected)frame(selected);if(key==='home'){event.preventDefault();frame(world,true);}if(key==='delete'){event.preventDefault();remove();}if(key==='escape'){if(placing)cancelPlacement();else select(null);}});
+window.addEventListener('keydown',event=>{if(event.target.closest('input,textarea,select')||$('help-dialog').open||previewDialog.open||busy)return;const key=event.key.toLowerCase(),modifier=event.ctrlKey||event.metaKey;if(modifier&&['s','z','y','d','o'].includes(key)){event.preventDefault();if(key==='s')run(saveProject,'Ukládám úplný projekt…');if(key==='z')event.shiftKey?history.redo():history.undo();if(key==='y')history.redo();if(key==='d')duplicate();if(key==='o')$('project-file').click();return;}if(modifier||event.altKey)return;if(key==='w')setMode('translate');if(key==='e')setMode('rotate');if(key==='r')setMode('scale');if(key==='f'&&selected)frame(selected);if(key==='home'){event.preventDefault();frame(world,true);}if(key==='delete'){event.preventDefault();remove();}if(key==='escape'){if(placing)cancelPlacement();else select(null);}});
 window.malazDesktop=Object.freeze({isDirty:()=>dirty});
 window.addEventListener('beforeunload',event=>{if(dirty&&!nativeHost){event.preventDefault();event.returnValue='';}});
 

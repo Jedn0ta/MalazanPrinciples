@@ -1,7 +1,7 @@
-param([string]$WebViewPackage = (Join-Path $env:USERPROFILE '.nuget\packages\microsoft.web.webview2\1.0.3719.77'))
+param([string]$OutputName = 'MalazEditor-Windows-x64', [string]$WebViewPackage = (Join-Path $env:USERPROFILE '.nuget\packages\microsoft.web.webview2\1.0.3719.77'))
 $ErrorActionPreference = 'Stop'
 $editorRoot = Split-Path $PSScriptRoot -Parent
-$packageRoot = Join-Path $editorRoot 'release\MalazEditor-Windows-x64'
+$packageRoot = Join-Path $editorRoot (Join-Path 'release' $OutputName)
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 $coreDll = Join-Path $WebViewPackage 'lib\net462\Microsoft.Web.WebView2.Core.dll'
 $formsDll = Join-Path $WebViewPackage 'lib\net462\Microsoft.Web.WebView2.WinForms.dll'

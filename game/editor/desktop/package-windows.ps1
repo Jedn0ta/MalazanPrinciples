@@ -1,6 +1,7 @@
+param([string]$OutputName = 'MalazEditor-Windows-x64')
 $ErrorActionPreference = 'Stop'
 $editorRoot = Split-Path $PSScriptRoot -Parent
-$packageRoot = Join-Path $editorRoot 'release\MalazEditor-Windows-x64'
+$packageRoot = Join-Path $editorRoot (Join-Path 'release' $OutputName)
 $destination = Join-Path $editorRoot 'release\MalazEditor-Windows-x64.zip'
 # Use an explicit allowlist. Never distribute WebView profiles or diagnostic projects.
 $names = @('MalazEditor.exe','MalazEditor.exe.config','Microsoft.Web.WebView2.Core.dll','Microsoft.Web.WebView2.WinForms.dll','WebView2Loader.dll','CTI_ME.txt','app','licenses')

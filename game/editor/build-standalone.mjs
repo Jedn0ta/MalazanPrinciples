@@ -7,12 +7,12 @@ const files={
  'three/addons/loaders/GLTFLoader.js':'vendor/loaders/GLTFLoader.js',
  'three/addons/exporters/GLTFExporter.js':'vendor/exporters/GLTFExporter.js',
  'three/addons/utils/BufferGeometryUtils.js':'vendor/utils/BufferGeometryUtils.js',
- 'editor/core':'core.mjs','editor/scene':'scene.mjs','editor/desktop-save':'desktop-save.mjs','editor/app':'app.js'
+ 'editor/core':'core.mjs','editor/scene':'scene.mjs','editor/desktop-save':'desktop-save.mjs','editor/asset-preview':'asset-preview.mjs','editor/app':'app.js'
 };
 const imports={};
 for(const [id,file] of Object.entries(files)){
  let source=await readFile(new URL(file,root),'utf8');
- source=source.replaceAll('./three.core.min.js','three/core').replaceAll('../utils/BufferGeometryUtils.js','three/addons/utils/BufferGeometryUtils.js').replaceAll("'./core.mjs'","'editor/core'").replaceAll("'./scene.mjs'","'editor/scene'").replaceAll("'./desktop-save.mjs'","'editor/desktop-save'");
+ source=source.replaceAll('./three.core.min.js','three/core').replaceAll('../utils/BufferGeometryUtils.js','three/addons/utils/BufferGeometryUtils.js').replaceAll("'./core.mjs'","'editor/core'").replaceAll("'./scene.mjs'","'editor/scene'").replaceAll("'./desktop-save.mjs'","'editor/desktop-save'").replaceAll("'./asset-preview.mjs'","'editor/asset-preview'");
  imports[id]='data:text/javascript;base64,'+Buffer.from(source).toString('base64');
 }
 const models={};for(const name of ['darujhistan','waterfront','vegetation'])models[name]=(await readFile(new URL('models/'+name+'.glb',root))).toString('base64');

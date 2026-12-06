@@ -1,4 +1,4 @@
-# Malaz · Editor Darúdžhistánu 0.2
+# Malaz · Editor Darúdžhistánu 0.3
 
 HRA / ADAPTACE. Editor pracuje se současným modelem města s přístavem. Geometrie, mapové souřadnice a metadata zdrojových modelů se nemění při importu; objekty dostávají samostatný editační pivot. Jednotky jsou návrhové, bez potvrzené metrické kalibrace mapy.
 
@@ -12,6 +12,12 @@ Stáhněte `Malaz_Editor_Darujhistan.html` a otevřete jej v aktuálním Chrome 
 
 Pro vývoj spusťte v tomto adresáři `node server.mjs` a otevřete `http://127.0.0.1:4180`. Node.js 24; instalace balíčků není potřeba. Server poskytuje pouze `dist/` a naslouchá lokálně.
 
+## Náhledy assetů ve verzi 0.3
+
+Knihovna používá rolovací karty, které se nesmršťují podle počtu modelů. Náhledy mají rozlišení 384 × 288, automatický záběr podle rozměrů modelu, vyvážené osvětlení a stín na podložce. Volba Velké náhledy přepne knihovnu na jeden široký sloupec.
+
+Kliknutí na obrázek otevře samostatný 3D prohlížeč s otáčením myší, přiblížením kolečkem a pohledy zepředu, z boku a shora. Zobrazuje rozměry X/Y/Z v návrhových jednotkách. Pro vložení modelu použijte tlačítko ＋ Vložit na kartě nebo Vložit do mapy v náhledu; samotné prohlížení scénu neupravuje.
+
 ## Ovládání
 
 | Akce | Ovládání |
@@ -21,7 +27,8 @@ Pro vývoj spusťte v tomto adresáři `node server.mjs` a otevřete `http://127
 | Kamera | Levé tažení otáčí, pravé tažení posouvá, kolečko přibližuje |
 | Posun / rotace / velikost | W / E / R; tažení barevných os nebo hodnoty vpravo |
 | Volná orientace | Rotace X/Y/Z; světové nebo lokální osy; přichytávání je vypnuté ve výchozím stavu |
-| Vložení assetu | Výběr v knihovně a kliknutí na povrch; Shift umožní více kopií |
+| Náhled assetu | Obrázek v knihovně; tažením otáčet, kolečkem přiblížit |
+| Vložení assetu | ＋ Vložit na kartě, potom kliknutí na povrch; Shift umožní více kopií |
 | Duplikace / smazání | Ctrl+D / Delete |
 | Zpět / znovu | Ctrl+Z / Ctrl+Shift+Z nebo Ctrl+Y; posledních 100 kroků |
 | Uložení | Ctrl+S nebo Uložit projekt |
@@ -48,7 +55,7 @@ Verze 0.1 upravuje jednotlivé objekty, ne vrcholy jejich sítí. Zatím nemá h
 
 ## Ověření
 
-`node build-standalone.mjs` a `node --test tests/*.test.mjs`: kontrola světových matic, hranic a metadat všech 6 355 objektů; uložení a načtení celého města se změněnou transformací, skrytým objektem a vlastní knihovnou; GLB export a zpětný import; 41 statických assetů; historie a chybové vstupy. Dále se testují vložené moduly, shodné kopie GLB, přítomnost všech ovládacích prvků a přenos dat k nativnímu zápisu včetně zrušení dialogu a chyby disku. Všech 12 testů prošlo.
+`node build-standalone.mjs` a `node --test tests/*.test.mjs`: kontrola světových matic, hranic a metadat všech 6 355 objektů; uložení a načtení celého města se změněnou transformací, skrytým objektem a vlastní knihovnou; GLB export a zpětný import; 41 statických assetů; historie a chybové vstupy. Dále se testují vložené moduly, shodné kopie GLB, přítomnost všech ovládacích prvků a přenos dat k nativnímu zápisu včetně zrušení dialogu a chyby disku. Všech 14 testů prošlo. Dva další testy ověřují záběr všech 41 přibalených rekvizit ve čtyřech pohledech a třech poměrech stran, zachování zdrojových transformací a materiálů a chování velmi tenkých, vysokých a transformovaných importů.
 
 Windows sestavení se vytvoří pomocí `desktop/build-windows.ps1` s již dostupným NuGet balíčkem `Microsoft.Web.WebView2` 1.0.3719.77. C# kompilátor je součástí .NET Framework. Distribuce obsahuje Microsoft DLL a příslušnou licenci; runtime WebView2 používá systémový Evergreen runtime.
 
@@ -57,3 +64,5 @@ Windows sestavení se vytvoří pomocí `desktop/build-windows.ps1` s již dostu
 Test Windows sestavení prošel: WebView2 158.0.4370.61, 6 355 objektů, 61 assetů, vykresleno 1 221 697 trojúhelníků. Nativně uložený projekt měl přibližně 6,5 MB a jeho následná nezávislá dekomprese potvrdila 6 355 objektů a 61 assetů. Po dokončeném zápisu byl projekt označen jako uložený.
 
 Online nasazení z tohoto prostředí selhalo kvůli nedostupnému síťovému připojení Git. Windows aplikace i samostatné HTML pracují místně bez této závislosti.
+
+Náhledy i velký prohlížeč byly vizuálně ověřeny v nativním okně verze 0.3. Test spuštění a nativního uložení projektu znovu prošel s 6 355 objekty a 61 assety. Náhledy používají sdílený renderer a keš pro každý model; neprovádí se trvalá animační smyčka.
