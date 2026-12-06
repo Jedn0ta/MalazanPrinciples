@@ -7,6 +7,7 @@ Tady budeme vymýšlet a domýšlet herní svět: podobu města, modely, běžn�
 ## První oblast: Darujhistan
 
 - [Design města](cities/darujhistan/DESIGN.md): výtvarný směr, vrstvy města a první hratelný výřez.
+- [Objemový model města a bazaru](cities/darujhistan/city-foundation/README.md) podle přepisu knižní mapy.
 - [Knižní mapy](cities/darujhistan/MAPS.md): skutečně prohlédnutý podklad, čitelnost, severka, měřítko a mezery.
 - [Zadání modelu](cities/darujhistan/MODEL_BRIEF.md): cesta od mapy přes objemový model k detailním budovám.
 - [Střešní blok a 3D assety](cities/darujhistan/assets/rooftops/README.md) pro arkádový pohyb.
@@ -18,7 +19,7 @@ Tady budeme vymýšlet a domýšlet herní svět: podobu města, modely, běžn�
 
 ## Co je připravené
 
-Oddělený prostor, počáteční design a mapový registr. Na straně 6 dostupného PDF *Toll the Hounds* byla vizuálně ověřena mapa Darujhistanu. Její střed je částečně zakrytý vazbou. Hotová je první sada 3D budov s ukázkovým střešním blokem. Přepis všech ulic a kalibrovaná geometrie celého města zůstávají otevřené. Plán města z osmé knihy se automaticky nepovažuje za stav města v době první knihy.
+Oddělený prostor, počáteční design a mapový registr. Na straně 6 dostupného PDF *Toll the Hounds* byla vizuálně ověřena mapa Darujhistanu. Její střed je částečně zakrytý vazbou. Hotová je první sada 3D budov s ukázkovým střešním blokem. Základ města používá přepis viditelných linií. Přepis všech ulic a metrická kalibrace zůstávají otevřené. Plán města z osmé knihy se automaticky nepovažuje za stav města v době první knihy.
 
 ## Značení obsahu
 

@@ -17,5 +17,7 @@ Založeno 5. prosince 2026. Žádná položka tohoto deníku není důkazem pro 
 | GAME-011 | NÁVRH | První sada má sedm budov se čtyřmi až šesti podlažími, devět GLB a propojovací trasy v ukázkovém bloku. | Implementační rozsah revize 1.0. Rozmístění budov v ukázce vychází z návaznosti střešních tras. |
 | GAME-012 | NÁVRH | Samostatné fasádní a pouliční moduly s přípojkami pro stavbu mapy. Příkladem je tržní ulice, tmavá zalomená ulička s průchodem a vyvýšený dvůr. | Přímý podnět uživatele k vyměnitelným modelům, členění fasád a uličkám. Rozmístění a síť 2,4 × 2,8 prototypového metru jsou návrhové. |
 | GAME-013 | SCHVÁLENO PRO HRU | Tuniská medina a příbuzná severoafrická architektura jako hlavní výtvarná reference Darujhistanu. | Přímý podnět uživatele 5. 12. 2026. Konkrétní barvy, ornamenty a rozvržení ukázky mají stav NÁVRH. |
+| GAME-014 | SCHVÁLENO PRO HRU | Priorita je modulární, rozmanitá geometrie bez potřeby hotových textur. Okna mohou být jen na vybraných fasádách. Model města má zahrnout bazar. | Přímé zadání 6. 12. 2026. |
+| GAME-015 | NÁVRH | Přepis viditelné části mapy TtH, přibližná orientace na sever, tři označené spojky přes zakrytý střed a testovací bazar v Gadrobi. | První objemový průchod. Metrická kalibrace, dějové zasazení, navržené výšky a přesné parcely zůstávají otevřené. |
 
 Historické profily: [VISUAL_PROFILES.md](../work/malazan_design/VISUAL_PROFILES.md). Slouží jako záznam uživatelských preferencí, nikoli jako zdroj knižních faktů. Další rozhodnutí přidávat sem; původní záznam nepřepisovat tak, aby zmizel důvod změny.

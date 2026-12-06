@@ -1,6 +1,6 @@
 # Mapové podklady Darujhistanu
 
-**Registr pro herní model. Pozorování mapy není hotový geometrický přepis.** Kontrola: 5. prosince 2026.
+**Registr pro herní model. Pozorování mapy není hotový geometrický přepis.** Kontrola: 6. prosince 2026.
 
 ## MAP-TTH-DARU-01 — nalezený podklad
 
@@ -13,7 +13,7 @@
 | SHA-256 PDF | `df3fddd395dea74da27f0c37aa57273f1f633ad6c80f1da21f21d2d92d1d7876` |
 | Edice / vydavatel mapy | Bibliograficky dosud neověřeno; název lokálního souboru nestačí. |
 | Způsob kontroly | Přímé vizuální čtení celé strany, rendery s delší stranou 1300 a 2100 px. |
-| Stav | Podklad nalezen a prohlédnut; částečný přepis orientačních bodů, bez metrické kalibrace. |
+| Stav | Částečný přepis čitelných linií a orientačních bodů; metrická kalibrace otevřená. |
 
 Pátá strana téhož PDF obsahuje jinou mapu, **Black Coral & Environs**. Nepoužívat ji jako půdorys Darujhistanu. V prohlédnutém začátku dostupného GotM jsou na stranách 1–2 obálky a na straně 3 začíná prolog; mapu Darujhistanu z tohoto vydání zatím nemáme ověřenou. To není tvrzení, že mapa neexistuje v jiných vydáních.
 
@@ -30,7 +30,7 @@ Pátá strana téhož PDF obsahuje jinou mapu, **Black Coral & Environs**. Nepou
 
 [control-points.json](maps/control-points.json) uchovává přibližné středy šesti očíslovaných značek ve **stránkovém** systému: levý horní roh `(0,0)`, x doprava, y dolů. Referenční render má 1623 × 2100 px. Souřadnice jsou ručně odečtené, odhadovaná nejistota kliknutí ±8 px; nejde o statisticky ověřenou chybu. Nezahrnuje nepřesnost původní mapy ani deformaci skenu. Body se vztahují k celé stránce, nikoli k automaticky oříznutému obrázku.
 
-Tyto body pomohou identifikovat tentýž podklad a zkontrolovat orientaci. Nejsou parcelami ani přesnými středovými body staveb. Zatím chybí obrys pobřeží, hradeb a uliční polylinie.
+Tyto body pomohou identifikovat tentýž podklad a zkontrolovat orientaci. Nejsou parcelami ani přesnými středovými body staveb. Navazující [přepis čitelných linií](maps/trace-tth-page06.json) přidává pobřeží, molo, hradby a vybrané cesty. [Plán a model](city-foundation/README.md) ukazují jejich přibližnou orientaci po srovnání severky. Tři pracovní spojky u vazby zůstávají ve vrstvě NÁVRH.
 
 ## Postup doplnění
 

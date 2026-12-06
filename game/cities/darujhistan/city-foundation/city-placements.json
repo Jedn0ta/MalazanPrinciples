@@ -1,0 +1,930 @@
+{
+  "schemaVersion": 1,
+  "status": "NÁVRH",
+  "sourceId": "MAP-TTH-DARU-01",
+  "unit": "arbitrary-model-unit",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "modules": {
+    "plain_house": {
+      "modelBoundsHint": [
+        2.14,
+        2.7,
+        2.47
+      ],
+      "levels": 3,
+      "family": "blind",
+      "catalogTranslation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "tall_row": {
+      "modelBoundsHint": [
+        2.11,
+        2.55,
+        3.54
+      ],
+      "levels": 5,
+      "family": "row",
+      "catalogTranslation": [
+        6.199999809265137,
+        0.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "plaster_house": {
+      "modelBoundsHint": [
+        2.65,
+        2.86,
+        2.88
+      ],
+      "levels": 4,
+      "family": "plaster",
+      "catalogTranslation": [
+        12.399999618530273,
+        0.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "step_house": {
+      "modelBoundsHint": [
+        2.72,
+        2.95,
+        2.99
+      ],
+      "levels": 4,
+      "family": "towerbase",
+      "catalogTranslation": [
+        18.600000381469727,
+        0.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "workshop": {
+      "modelBoundsHint": [
+        2.14,
+        2.45,
+        1.55
+      ],
+      "levels": 2,
+      "family": "workshop",
+      "catalogTranslation": [
+        24.799999237060547,
+        0.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "courtyard_house": {
+      "modelBoundsHint": [
+        4.72,
+        4.26,
+        3.19
+      ],
+      "levels": 4,
+      "family": "court",
+      "catalogTranslation": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "arched_house": {
+      "modelBoundsHint": [
+        2.25,
+        2.75,
+        2.36
+      ],
+      "levels": 3,
+      "family": "barrel_roof",
+      "catalogTranslation": [
+        6.199999809265137,
+        6.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "civic_terraces": {
+      "modelBoundsHint": [
+        4.5,
+        3.8,
+        2.12
+      ],
+      "levels": 3,
+      "family": "civic",
+      "catalogTranslation": [
+        12.399999618530273,
+        6.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "belfry": {
+      "modelBoundsHint": [
+        1.72,
+        1.65,
+        4.45
+      ],
+      "levels": 5,
+      "family": "belfry",
+      "catalogTranslation": [
+        18.600000381469727,
+        6.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "lookout": {
+      "modelBoundsHint": [
+        1.5,
+        1.6,
+        4.62
+      ],
+      "levels": 6,
+      "family": "lookout",
+      "catalogTranslation": [
+        24.799999237060547,
+        6.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "lighthouse": {
+      "modelBoundsHint": [
+        1.38,
+        1.44,
+        4.84
+      ],
+      "levels": 5,
+      "family": "lighthouse",
+      "catalogTranslation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "market_arch": {
+      "modelBoundsHint": [
+        2.5,
+        0.43,
+        1.46
+      ],
+      "levels": 0,
+      "family": "arch",
+      "catalogTranslation": [
+        6.199999809265137,
+        12.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "market_stall_blue": {
+      "modelBoundsHint": [
+        1.64,
+        1.12,
+        1.14
+      ],
+      "levels": 0,
+      "family": "stall",
+      "catalogTranslation": [
+        12.399999618530273,
+        12.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "market_stall_ochre": {
+      "modelBoundsHint": [
+        1.64,
+        1.12,
+        1.14
+      ],
+      "levels": 0,
+      "family": "stall",
+      "catalogTranslation": [
+        18.600000381469727,
+        12.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "market_shade": {
+      "modelBoundsHint": [
+        3.18,
+        2.9,
+        1.68
+      ],
+      "levels": 0,
+      "family": "shade",
+      "catalogTranslation": [
+        24.799999237060547,
+        12.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "yard_steps": {
+      "modelBoundsHint": [
+        1.15,
+        1.05,
+        0.44
+      ],
+      "levels": 0,
+      "family": "steps",
+      "catalogTranslation": [
+        0.0,
+        18.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "fountain": {
+      "modelBoundsHint": [
+        1.65,
+        1.65,
+        0.39
+      ],
+      "levels": 0,
+      "family": "fountain",
+      "catalogTranslation": [
+        6.199999809265137,
+        18.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "roof_bridge": {
+      "modelBoundsHint": [
+        0.7,
+        1.4,
+        0.64
+      ],
+      "levels": 0,
+      "family": "bridge",
+      "catalogTranslation": [
+        12.399999618530273,
+        18.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "roof_ladder": {
+      "modelBoundsHint": [
+        0.43,
+        0.11,
+        1.97
+      ],
+      "levels": 0,
+      "family": "ladder",
+      "catalogTranslation": [
+        18.600000381469727,
+        18.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "wall_blank": {
+      "modelBoundsHint": [
+        1.8,
+        0.22,
+        1.18
+      ],
+      "levels": 0,
+      "family": "wallpanel",
+      "catalogTranslation": [
+        24.799999237060547,
+        18.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    },
+    "window_optional": {
+      "modelBoundsHint": [
+        0.48,
+        0.13,
+        0.51
+      ],
+      "levels": 0,
+      "family": "window",
+      "catalogTranslation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "status": "NÁVRH"
+    }
+  },
+  "bazaar": {
+    "localPlacements": [
+      {
+        "id": "Přední oblouk",
+        "module": "market_arch",
+        "position": [
+          0,
+          -4.0,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Zadní oblouk",
+        "module": "market_arch",
+        "position": [
+          0,
+          3.98,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Pergola nad krytou uličkou",
+        "module": "market_shade",
+        "position": [
+          0,
+          -1.74,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Západní dům se slepou stěnou",
+        "module": "plain_house",
+        "position": [
+          -4.1,
+          -2.46,
+          0
+        ],
+        "rotationZ": 1.5707963267948966,
+        "scale": 1.2
+      },
+      {
+        "id": "Úzký patrový dům",
+        "module": "tall_row",
+        "position": [
+          4.45,
+          -2.49,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 1.06
+      },
+      {
+        "id": "Dílna u vedlejšího průchodu",
+        "module": "workshop",
+        "position": [
+          -4.3,
+          0.46,
+          0
+        ],
+        "rotationZ": 1.5707963267948966,
+        "scale": 1.05
+      },
+      {
+        "id": "Oblouková střecha",
+        "module": "arched_house",
+        "position": [
+          4.47,
+          0.66,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 1.13
+      },
+      {
+        "id": "Dům se dvorem",
+        "module": "courtyard_house",
+        "position": [
+          -3.37,
+          3.73,
+          0.18
+        ],
+        "rotationZ": 0.0,
+        "scale": 0.9
+      },
+      {
+        "id": "Dům s ustoupeným patrem",
+        "module": "step_house",
+        "position": [
+          4.36,
+          3.78,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 1.05
+      },
+      {
+        "id": "Voda otevřeného dvorku",
+        "module": "fountain",
+        "position": [
+          -1.56,
+          1.53,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Stupně k soukromému dvoru",
+        "module": "yard_steps",
+        "position": [
+          -3.36,
+          2.25,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Nízký oddělovací panel",
+        "module": "wall_blank",
+        "position": [
+          1.56,
+          4.15,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Stánek 1",
+        "module": "market_stall_ochre",
+        "position": [
+          -2.04,
+          -3.04,
+          0
+        ],
+        "rotationZ": 1.5707963267948966,
+        "scale": 0.83
+      },
+      {
+        "id": "Stánek 2",
+        "module": "market_stall_blue",
+        "position": [
+          2.02,
+          -3.1,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 0.83
+      },
+      {
+        "id": "Stánek 3",
+        "module": "market_stall_ochre",
+        "position": [
+          -2.08,
+          -1.38,
+          0
+        ],
+        "rotationZ": 1.5707963267948966,
+        "scale": 0.83
+      },
+      {
+        "id": "Stánek 4",
+        "module": "market_stall_blue",
+        "position": [
+          2.05,
+          -1.36,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 0.83
+      },
+      {
+        "id": "Stánek 5",
+        "module": "market_stall_ochre",
+        "position": [
+          1.72,
+          0.96,
+          0
+        ],
+        "rotationZ": 0.0,
+        "scale": 0.83
+      },
+      {
+        "id": "Stánek 6",
+        "module": "market_stall_blue",
+        "position": [
+          2.43,
+          2.54,
+          0
+        ],
+        "rotationZ": -1.5707963267948966,
+        "scale": 0.83
+      },
+      {
+        "id": "Dřevěná lávka na střechu dvora",
+        "module": "roof_bridge",
+        "position": [
+          -4.94,
+          1.73,
+          1.57
+        ],
+        "rotationZ": 0.0,
+        "scale": 1
+      },
+      {
+        "id": "Žebřík k dílně",
+        "module": "roof_ladder",
+        "position": [
+          -2.99,
+          0.23,
+          0
+        ],
+        "rotationZ": 1.5707963267948966,
+        "scale": 1
+      },
+      {
+        "id": "Volitelná okenice",
+        "module": "window_optional",
+        "position": [
+          4.25,
+          -3.84,
+          1.72
+        ],
+        "rotationZ": 0.0,
+        "scale": 0.94
+      }
+    ],
+    "worldOrigin": [
+      -61.44419255472258,
+      -33.043002304545126,
+      1.3439463559830305
+    ],
+    "rotationZ": -0.15358696981582637,
+    "walkAxisLocal": [
+      [
+        0,
+        -5,
+        0
+      ],
+      [
+        0,
+        -3,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ]
+    ],
+    "sideConnectionLocal": [
+      [
+        0,
+        1.52,
+        0
+      ],
+      [
+        2.7,
+        1.52,
+        0
+      ],
+      [
+        3.32,
+        1.73,
+        0
+      ]
+    ]
+  },
+  "sourceAnchorModels": {
+    "map-poi-04": [
+      20.367744903507628,
+      12.830782031725072
+    ],
+    "map-poi-06": [
+      28.90066358334717,
+      69.6899888394466
+    ],
+    "map-poi-08": [
+      42.933770644618505,
+      46.40316625226445
+    ],
+    "map-poi-10": [
+      41.37553347946029,
+      37.67883264234789
+    ],
+    "map-poi-11": [
+      32.99813943030832,
+      34.726855517566385
+    ],
+    "map-poi-13": [
+      33.00412114687323,
+      20.92105368576151
+    ],
+    "western-wall-opening": [
+      -55.256106768326504,
+      -64.16886445003763
+    ],
+    "southern-wall-opening": [
+      9.086227462093419,
+      -33.210490368362514
+    ],
+    "south-east-wall-opening": [
+      36.58118765268749,
+      -22.02168953370436
+    ],
+    "east-wall-opening": [
+      57.75048257589263,
+      28.182857595558357
+    ],
+    "inner-gate-label": [
+      -79.69740065253566,
+      -8.790132492130532
+    ],
+    "lighthouse": [
+      -2.7186901787501374,
+      74.49330724106676
+    ]
+  },
+  "cityPlacements": [
+    {"id": "Phoenix Inn", "module": "courtyard_house", "position": [20.367744903507628, 12.830782031725072, 1.1028286844143684], "rotationZ": 0.8063441187809667, "scale": 1.1, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "Majesty Hill", "module": "civic_terraces", "position": [28.90066358334717, 69.6899888394466, 4.287293741870649], "rotationZ": -0.031413922176250504, "scale": 1.45, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "K'rul's Hill", "module": "belfry", "position": [42.933770644618505, 46.40316625226445, 4.0769027207861575], "rotationZ": 0.12566571050318417, "scale": 1.35, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "High Gallows Hill", "module": "civic_terraces", "position": [41.37553347946029, 37.67883264234789, 4.232178985325188], "rotationZ": -0.013960629656356827, "scale": 0.86, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "Baruk's Estate", "module": "courtyard_house", "position": [32.99813943030832, 34.726855517566385, 2.3536635508864396], "rotationZ": 0.0034926628635790972, "scale": 0.85, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "Hinter's Tower", "module": "lookout", "position": [33.00412114687323, 20.92105368576151, 1.701535752670948], "rotationZ": 0.178025588063029, "scale": 1.13, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "Lighthouse", "module": "lighthouse", "position": [-2.7186901787501374, 74.49330724106676, 0.2], "rotationZ": 0.45727826838214297, "scale": 0.9, "collection": "04 · Orientační body · objemové zástupné stavby"},
+    {"id": "Blok 001 · step_house", "module": "step_house", "position": [11.662790684101822, 31.208364245931996, 0.6039503630960248], "rotationZ": 1.5759969885034661, "scale": 1.0124478425277816, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 002 · tall_row", "module": "tall_row", "position": [38.729918695516616, 9.866596478294651, 1.0987753589827962], "rotationZ": -2.911350446737745, "scale": 1.0458156079610157, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 003 · tall_row", "module": "tall_row", "position": [-31.560478749809423, -25.228547222659895, 1.2103833846325593], "rotationZ": -1.267001594982374, "scale": 0.864711313719855, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 004 · workshop", "module": "workshop", "position": [-56.893757320785745, -24.008519016703335, 0.972557865319808], "rotationZ": -2.9517806558158775, "scale": 0.8808834052214056, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 005 · tall_row", "module": "tall_row", "position": [33.71569027065835, 56.40656880986033, 1.9664168658038512], "rotationZ": -1.180747679476927, "scale": 1.092896552986855, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 006 · plaster_house", "module": "plaster_house", "position": [20.39377065804339, 50.04091259509623, 0.6263708868042613], "rotationZ": 1.9997698542243938, "scale": 0.9659599028399246, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 007 · plain_house", "module": "plain_house", "position": [-43.32592931399594, -13.768598019794283, 0.8046950399802557], "rotationZ": -1.4753995589074707, "scale": 0.7925416632783246, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 008 · plain_house", "module": "plain_house", "position": [21.480096135242906, 19.84670162192142, 1.2287689289172992], "rotationZ": -1.9163738248276885, "scale": 0.9891934692816557, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 009 · arched_house", "module": "arched_house", "position": [-37.64302637348229, -2.2050966994863646, 0.6914946678549623], "rotationZ": 2.752267612065736, "scale": 0.8528414225540089, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 010 · step_house", "module": "step_house", "position": [18.21010722410134, -2.591394437354339, 0.797747039641141], "rotationZ": -0.532966236106638, "scale": 1.0738965228859954, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 011 · courtyard_house", "module": "courtyard_house", "position": [12.808025063402392, -9.966454601406847, 0.8685139178493396], "rotationZ": -2.056559777607326, "scale": 0.8016502388506737, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 012 · tall_row", "module": "tall_row", "position": [29.020817691562964, -4.120520615019549, 0.6860446715523335], "rotationZ": 1.44256907460107, "scale": 0.9574006178774086, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 013 · tall_row", "module": "tall_row", "position": [-38.66948091510827, -5.605402431697806, 0.7341151978983613], "rotationZ": 1.167353470753648, "scale": 0.9000545550215205, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 014 · plaster_house", "module": "plaster_house", "position": [-54.628194068261976, -1.4207004386167765, 0.47115626012149997], "rotationZ": -3.1016289728764073, "scale": 0.8276965953423843, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 015 · arched_house", "module": "arched_house", "position": [42.784997055551926, 23.99107372114414, 1.4872305323043833], "rotationZ": -0.13642067562614657, "scale": 1.0415637862837566, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 016 · plaster_house", "module": "plaster_house", "position": [-56.66678928490051, -49.4451452510769, 0.9886586125116794], "rotationZ": 1.0785456874815176, "scale": 1.0782834562643235, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 017 · plain_house", "module": "plain_house", "position": [-65.87092172300208, -43.90506336379477, 1.2546287446873992], "rotationZ": -0.6612955634344612, "scale": 0.9716361664389976, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 018 · plaster_house", "module": "plaster_house", "position": [21.244005266425233, -20.54247671615378, 0.771676120212485], "rotationZ": -0.8557528164867922, "scale": 0.8942223207674812, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 019 · plaster_house", "module": "plaster_house", "position": [2.0702308970755388, -31.33448244648605, 1.34661588712266], "rotationZ": 0.9538604255722292, "scale": 0.8729542596233217, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 020 · plaster_house", "module": "plaster_house", "position": [-60.17443200374929, -46.606903223691894, 1.1420165437877512], "rotationZ": 3.0985123875407687, "scale": 1.0471923483964292, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 021 · step_house", "module": "step_house", "position": [-46.83109875314556, -8.300563330816802, 0.6507010873732149], "rotationZ": -0.7124282372249285, "scale": 0.9323573723160585, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 022 · arched_house", "module": "arched_house", "position": [-81.24507483224333, -35.64882704669299, 0.8243591034763467], "rotationZ": -0.40397606129036007, "scale": 1.1359958104064973, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 023 · plaster_house", "module": "plaster_house", "position": [-15.385086028266512, 3.7885920749804898, 0.7899606804088373], "rotationZ": 0.3117658167930256, "scale": 1.09185817953849, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 024 · step_house", "module": "step_house", "position": [-20.019592999274924, -19.37247479474586, 1.3881756484547], "rotationZ": -2.5031526396198465, "scale": 0.8247490012378262, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 025 · tall_row", "module": "tall_row", "position": [-48.52183430123167, -47.41530621088441, 0.9538602001470563], "rotationZ": -0.4161774169766762, "scale": 1.0965439170988869, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 026 · step_house", "module": "step_house", "position": [-74.70666692314884, -18.131976914177525, 0.6072731901407011], "rotationZ": -1.2806564744432203, "scale": 1.072345906771952, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 027 · arched_house", "module": "arched_house", "position": [10.290090323854473, 42.28003045558998, 0.4246164605695094], "rotationZ": -2.077502333569618, "scale": 0.9907748186854437, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 028 · courtyard_house", "module": "courtyard_house", "position": [3.8915607360735804, 23.160993843974378, 0.5021107013998272], "rotationZ": -3.0934668401782646, "scale": 1.1281515284399328, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 029 · step_house", "module": "step_house", "position": [-9.605357142414832, -34.5891668644847, 1.5076246172215195], "rotationZ": -0.854178946768206, "scale": 0.8556845760152839, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 030 · arched_house", "module": "arched_house", "position": [-41.351800070578676, -26.697182690440236, 1.0591269048120142], "rotationZ": 0.5221798828432457, "scale": 0.8259427514404115, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 031 · plain_house", "module": "plain_house", "position": [23.433997770522073, -2.006863653237981, 0.7662546060748259], "rotationZ": -0.26854707996994315, "scale": 0.9664047282676744, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 032 · workshop", "module": "workshop", "position": [-41.00400372681835, -46.3839161858352, 0.9410196683065674], "rotationZ": -0.725741083886157, "scale": 1.0406520518675075, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 033 · plain_house", "module": "plain_house", "position": [-36.47985789453265, -41.252500471441344, 1.0697820037217147], "rotationZ": 2.3509728880834824, "scale": 0.7832385538671224, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 034 · plain_house", "module": "plain_house", "position": [-20.493052416012866, -9.471590462137968, 1.1471357424831], "rotationZ": 0.392370130106349, "scale": 0.8717815026551388, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 035 · tall_row", "module": "tall_row", "position": [38.856194303652224, 56.3497198626441, 2.018710199723405], "rotationZ": 2.032859544548746, "scale": 0.8672343062506148, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 036 · plain_house", "module": "plain_house", "position": [-58.18910830888057, 2.243397510582107, 0.4148920437476686], "rotationZ": -1.8124283558348446, "scale": 0.919397753662287, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 037 · workshop", "module": "workshop", "position": [-80.46164240498216, -0.4284105697750795, 0.3460259181696162], "rotationZ": -0.6311014302148902, "scale": 1.0570064791670184, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 038 · plain_house", "module": "plain_house", "position": [-4.47066217985633, -22.691125817852246, 1.4569244851198164], "rotationZ": 1.670619775924276, "scale": 0.9222229375019089, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 039 · plain_house", "module": "plain_house", "position": [-82.32629886907425, -40.01361225053781, 0.7816814503508855], "rotationZ": -2.4006991779558686, "scale": 1.0896643026920994, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 040 · tall_row", "module": "tall_row", "position": [26.59137312553566, -12.556463242671388, 0.6525420788165117], "rotationZ": 0.30469700820839374, "scale": 0.7928224902965441, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 041 · workshop", "module": "workshop", "position": [-50.08854972921007, -57.551377615579824, 0.6930821857167178], "rotationZ": -2.7842722325928952, "scale": 0.9029342980949374, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 042 · plain_house", "module": "plain_house", "position": [-72.44829686193688, -39.99870109606924, 1.1842606658275938], "rotationZ": -1.898973642053616, "scale": 0.9033461204986759, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 043 · plaster_house", "module": "plaster_house", "position": [-64.901318926271, 5.032498642939426, 0.3692913227282895], "rotationZ": 2.6641380211459227, "scale": 0.7855508899079892, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 044 · step_house", "module": "step_house", "position": [23.70255807355019, -16.378509908929477, 0.7010160255634119], "rotationZ": 0.8812814109097058, "scale": 0.8251042922516616, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 045 · plaster_house", "module": "plaster_house", "position": [-79.40948157940387, -22.736163571667312, 0.6307156022815961], "rotationZ": -1.7232410943658647, "scale": 1.0323087963438284, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 046 · workshop", "module": "workshop", "position": [-17.139176108345907, -34.04182721916956, 1.485711842137221], "rotationZ": -1.2616029385603786, "scale": 0.9668729733542281, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 047 · workshop", "module": "workshop", "position": [-18.434129307649435, 0.5963063736900176, 0.8821070597726661], "rotationZ": -1.2192985457867829, "scale": 0.8915236984877543, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 048 · tall_row", "module": "tall_row", "position": [39.031203947409644, 2.881981633009827, 0.7857849511189022], "rotationZ": -1.2886037212759769, "scale": 0.9342878367609095, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 049 · plain_house", "module": "plain_house", "position": [-6.856796472659016, -36.661897302529994, 1.4615952547965705], "rotationZ": 0.3948905103030703, "scale": 0.7810445067397807, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 050 · plaster_house", "module": "plaster_house", "position": [-23.11662660087208, -22.80596421843432, 1.3744289452949283], "rotationZ": -2.5158023413422748, "scale": 0.9070014892615106, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 051 · step_house", "module": "step_house", "position": [-57.20331833463054, -4.6410834038341084, 0.48674656215253664], "rotationZ": -0.0023053227012230578, "scale": 0.8213960220335446, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 052 · arched_house", "module": "arched_house", "position": [2.555791182754424, 10.584669908980183, 0.6645997841313362], "rotationZ": 1.130572948788052, "scale": 1.1035828388875766, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 053 · arched_house", "module": "arched_house", "position": [34.02184638726185, -10.966469391638418, 0.5507251135655512], "rotationZ": 2.743526899140407, "scale": 0.827314311390826, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 054 · plaster_house", "module": "plaster_house", "position": [-32.3782160921212, -11.324544756050008, 0.9611302661263351], "rotationZ": -1.4551413387176284, "scale": 0.8774472162555645, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 055 · plain_house", "module": "plain_house", "position": [-81.44849396770891, -18.696331917550317, 0.5214421457078406], "rotationZ": -1.7750553722898703, "scale": 0.8768438839855568, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 056 · tall_row", "module": "tall_row", "position": [-16.582277777299076, -12.756485083578426, 1.27809631567847], "rotationZ": -0.02427543025729468, "scale": 0.8462979157435451, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 057 · step_house", "module": "step_house", "position": [-2.0159636814630035, -26.057147363505468, 1.4442909358892133], "rotationZ": 0.9450956756642319, "scale": 0.781731440808528, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 058 · plaster_house", "module": "plaster_house", "position": [-59.67218246476595, -57.23612740618238, 0.7223241276049075], "rotationZ": 2.421848776593804, "scale": 1.0875441946107531, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 059 · arched_house", "module": "arched_house", "position": [-37.77534062299967, -25.11907281386265, 1.0809328659399393], "rotationZ": -0.17562731149305214, "scale": 0.9973322577910184, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 060 · plaster_house", "module": "plaster_house", "position": [36.71847115336858, 62.17551243675654, 2.2027956760323812], "rotationZ": 2.000402896673232, "scale": 0.8485722151407628, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 061 · arched_house", "module": "arched_house", "position": [24.290485164780414, 49.142434237497476, 0.7944591219092343], "rotationZ": 1.9099836869398814, "scale": 0.8977950535355822, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 062 · plain_house", "module": "plain_house", "position": [-7.233718359735376, -2.9778694515896302, 1.0015129565852041], "rotationZ": -1.3372749273204008, "scale": 0.8349576030829687, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 063 · workshop", "module": "workshop", "position": [-41.98246403996451, -50.90731550870164, 0.8446080379474309], "rotationZ": -0.3418711446489725, "scale": 0.8516755069657356, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 064 · plaster_house", "module": "plaster_house", "position": [12.152024643661813, 24.970988486914262, 0.7506440748892522], "rotationZ": -1.87980434267125, "scale": 0.7897397208028345, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 065 · tall_row", "module": "tall_row", "position": [37.829934731210294, -8.834331611192475, 0.5170727020854511], "rotationZ": -2.042645678307023, "scale": 0.8530717558969829, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 066 · workshop", "module": "workshop", "position": [-51.548783592606995, -7.081492144822647, 0.5746677028870164], "rotationZ": -1.915964540822029, "scale": 0.9057005581555408, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 067 · arched_house", "module": "arched_house", "position": [13.764358798682983, 2.1697553569849752, 0.8229981749418134], "rotationZ": -0.31086427834426605, "scale": 1.095076758170367, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 068 · workshop", "module": "workshop", "position": [31.78818155565942, 62.81093643544886, 2.95679611948714], "rotationZ": 2.522359286197249, "scale": 0.8671521732018336, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 069 · arched_house", "module": "arched_house", "position": [45.829186233906945, 18.359559662746893, 1.0827294590930876], "rotationZ": -2.196209861742041, "scale": 1.1253482934347365, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 070 · arched_house", "module": "arched_house", "position": [40.79476786402311, 42.94884383922894, 4.255501909215031], "rotationZ": -1.2905001249578025, "scale": 0.893854970706607, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 071 · plaster_house", "module": "plaster_house", "position": [-69.10495636078844, -48.19947684638846, 1.0781661371959868], "rotationZ": -0.6207072618760786, "scale": 0.7999186967582915, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 072 · arched_house", "module": "arched_house", "position": [-48.36078025535586, -42.29414070404116, 1.0724846153136656], "rotationZ": 0.19856178436722227, "scale": 0.9426958338006314, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 073 · step_house", "module": "step_house", "position": [-50.30077572529371, -24.434463161097796, 0.9570356132239962], "rotationZ": -1.0071336641552437, "scale": 1.0208542658136666, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 074 · tall_row", "module": "tall_row", "position": [-19.683541207044666, -14.010738845728445, 1.2843099388504262], "rotationZ": 2.2821975510311283, "scale": 0.7800388466750513, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 075 · courtyard_house", "module": "courtyard_house", "position": [-22.05801202117298, -41.807817887798954, 1.2282988271675817], "rotationZ": 0.562363509381201, "scale": 1.031956214034098, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 076 · step_house", "module": "step_house", "position": [47.66299547279293, 25.49925077049118, 1.1576187331053267], "rotationZ": -0.9655814744578793, "scale": 1.0148217594716682, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 077 · plaster_house", "module": "plaster_house", "position": [-13.517444143290627, 9.817018730041081, 0.6457347206153434], "rotationZ": 0.7841790124732722, "scale": 1.0185581113851003, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 078 · plaster_house", "module": "plaster_house", "position": [-15.805733552604563, -37.7353771944528, 1.432173764133322], "rotationZ": -1.519925659405613, "scale": 1.019895360642325, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 079 · workshop", "module": "workshop", "position": [-11.874370001553212, -24.570085540484527, 1.5418561092389367], "rotationZ": 0.06011527998823463, "scale": 0.9496377212579528, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 080 · plain_house", "module": "plain_house", "position": [-18.28464275568813, -4.3920734968098545, 1.0166320235175605], "rotationZ": -2.7372180770271113, "scale": 0.9771904074682461, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 081 · workshop", "module": "workshop", "position": [24.43608917635798, 42.37309656165128, 0.8164199358734885], "rotationZ": -2.707962277687119, "scale": 0.7853258023568112, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 082 · tall_row", "module": "tall_row", "position": [-59.01650969722286, 7.73920494251572, 0.38164806468584606], "rotationZ": 2.865501630948971, "scale": 0.8214785946300516, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 083 · tall_row", "module": "tall_row", "position": [-24.890562907835516, -37.59828917072905, 1.3128522804372333], "rotationZ": 1.228756357250577, "scale": 0.8256758989287017, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 084 · arched_house", "module": "arched_house", "position": [27.536467341569416, -0.00890129006610366, 0.7788885905281795], "rotationZ": 2.726593088235972, "scale": 1.0781847997926965, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 085 · step_house", "module": "step_house", "position": [30.257001316262354, 50.15145568412625, 1.365752600764242], "rotationZ": 0.33080681122727107, "scale": 0.8267878204165221, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 086 · step_house", "module": "step_house", "position": [37.19393401822163, 25.937576176063786, 1.8799177663383297], "rotationZ": 0.0007164128211206548, "scale": 0.8703956727511424, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 087 · step_house", "module": "step_house", "position": [28.25993159376993, 16.02092706837468, 1.4761478360499813], "rotationZ": -0.6721632493159059, "scale": 0.8099268183538628, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 088 · step_house", "module": "step_house", "position": [31.771891990195442, -18.852357160273186, 0.5461775488178291], "rotationZ": -2.703409357875604, "scale": 1.1221145623216682, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 089 · workshop", "module": "workshop", "position": [-48.64932423130932, -31.16635494599841, 1.1050852036335646], "rotationZ": -0.9555267156917364, "scale": 0.8222063115621183, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 090 · workshop", "module": "workshop", "position": [-17.50796526696766, -29.451135732728066, 1.5164646153671495], "rotationZ": 1.9991323740938645, "scale": 0.9656182953559315, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 091 · plain_house", "module": "plain_house", "position": [-10.068560661594086, 3.951386391087216, 0.793796464482738], "rotationZ": 2.7861574869918293, "scale": 1.1209796147283426, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 092 · workshop", "module": "workshop", "position": [-60.965815893644255, -20.805863235016734, 0.8507225088641601], "rotationZ": -0.6134168549688633, "scale": 0.8755069486464107, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 093 · plaster_house", "module": "plaster_house", "position": [-67.16686760363729, -0.060662106512209865, 0.3840625237386042], "rotationZ": -1.5787130699948349, "scale": 0.9585810286646451, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 094 · tall_row", "module": "tall_row", "position": [54.791168055201894, 29.736008436574636, 0.7383596326949887], "rotationZ": -1.0778092041176517, "scale": 0.8107465801919351, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 095 · workshop", "module": "workshop", "position": [-61.40981850789822, -11.153958167835953, 0.5720237963999708], "rotationZ": -2.914635003504233, "scale": 0.9058593647055404, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 096 · workshop", "module": "workshop", "position": [-76.31920153040346, 11.33467768334606, 0.33045199446657925], "rotationZ": -2.792526613469626, "scale": 0.8521084256732546, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 097 · workshop", "module": "workshop", "position": [-14.31119490940089, -6.978135177935997, 1.1214183635301371], "rotationZ": -1.2913045823570215, "scale": 1.110998421873545, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 098 · step_house", "module": "step_house", "position": [-57.31332678671538, -18.417637011127674, 0.7760925711867049], "rotationZ": -1.78767559270536, "scale": 0.9299992296044685, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 099 · arched_house", "module": "arched_house", "position": [10.046166756667356, -2.679405887184379, 0.8529666868455948], "rotationZ": -0.44382996227838467, "scale": 0.8019006565188658, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 100 · plain_house", "module": "plain_house", "position": [-75.1980340422991, -45.93371359127053, 0.9758302129681224], "rotationZ": -0.5799889044279031, "scale": 1.0846790447615278, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 101 · plaster_house", "module": "plaster_house", "position": [25.441824501156788, -19.891066260447747, 0.6788996592680683], "rotationZ": 0.1973644883381553, "scale": 0.9778309678042784, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 102 · workshop", "module": "workshop", "position": [-36.23664410442309, -8.936617695476603, 0.8472673791443867], "rotationZ": 1.1994124780266342, "scale": 0.7876529321004225, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 103 · plaster_house", "module": "plaster_house", "position": [-62.3355216526164, -51.955013990849125, 0.9557828300713825], "rotationZ": -0.5486339259686358, "scale": 0.8333003323546975, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 104 · plain_house", "module": "plain_house", "position": [-37.54707648628404, -31.982495811618943, 1.1350218325564052], "rotationZ": -1.4217640267924097, "scale": 0.922926208171813, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 105 · workshop", "module": "workshop", "position": [-70.01061663931715, -17.796875108038186, 0.666737984736602], "rotationZ": 0.5548111184869369, "scale": 1.1373742011694208, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 106 · tall_row", "module": "tall_row", "position": [-34.2587475627067, -29.000201433422767, 1.1798061448724422], "rotationZ": -0.2624107082577628, "scale": 1.0772151643577217, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 107 · plain_house", "module": "plain_house", "position": [36.28845927920234, 5.494975193282361, 0.9313747804476845], "rotationZ": -1.8091295798244238, "scale": 0.9916281662060226, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 108 · tall_row", "module": "tall_row", "position": [25.918083486723894, -8.253850020126619, 0.6807989406642094], "rotationZ": 2.4185353784809283, "scale": 0.8670023334511383, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 109 · tall_row", "module": "tall_row", "position": [-23.92956832108242, -9.717032576952787, 1.1001423480319028], "rotationZ": -3.1384479279544677, "scale": 0.8032990651749979, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 110 · arched_house", "module": "arched_house", "position": [-60.10409562234173, -41.318259555564325, 1.30629041031013], "rotationZ": 1.8108757696378848, "scale": 0.7838931236649473, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 111 · workshop", "module": "workshop", "position": [-69.23442801988463, -4.236725917230232, 0.40953659090416544], "rotationZ": 2.7446953224609527, "scale": 0.9887712227919708, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 112 · workshop", "module": "workshop", "position": [27.727161242529068, 60.19844564052635, 2.275162133200891], "rotationZ": 2.5125903378112895, "scale": 1.1376140854430457, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 113 · arched_house", "module": "arched_house", "position": [-80.81956666381106, -28.460764509755844, 0.732090797775246], "rotationZ": -1.756945617174365, "scale": 1.003536649384923, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 114 · tall_row", "module": "tall_row", "position": [-76.88011722943381, 1.828565237230044, 0.34585845351662836], "rotationZ": 1.2077879343457765, "scale": 1.0612572739505484, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 115 · tall_row", "module": "tall_row", "position": [-78.02277071598063, 8.541916307941705, 0.3314738668506873], "rotationZ": -2.8134750856293222, "scale": 0.9179563407093191, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 116 · plain_house", "module": "plain_house", "position": [27.76915294509998, 11.556973791323642, 1.2568898866519906], "rotationZ": -0.7977843116160074, "scale": 0.9533067846978442, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 117 · step_house", "module": "step_house", "position": [19.399483198130216, -7.514461061324946, 0.7674223146660952], "rotationZ": 2.408149307621113, "scale": 0.8263585734969693, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 118 · tall_row", "module": "tall_row", "position": [-44.957673748086904, -5.1166626900576055, 0.6279192737075376], "rotationZ": 3.0616532257707094, "scale": 0.8494018517231224, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 119 · plaster_house", "module": "plaster_house", "position": [22.958166582486108, 60.39650311627065, 1.818949945224427], "rotationZ": -2.812712068825385, "scale": 0.9404588259488298, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 120 · plain_house", "module": "plain_house", "position": [-31.858622434043525, -17.520221879447504, 1.1023265991616178], "rotationZ": -0.005324257857585641, "scale": 0.829162507684602, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 121 · plain_house", "module": "plain_house", "position": [-81.32336001903063, 11.795890258570008, 0.32597269293032044], "rotationZ": -0.38033111150176313, "scale": 0.871492158620719, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 122 · tall_row", "module": "tall_row", "position": [-53.83118399218007, -11.980179850183413, 0.6389584085475133], "rotationZ": -0.3847052281171411, "scale": 0.9141025617114559, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 123 · plaster_house", "module": "plaster_house", "position": [-82.01610803666662, 6.213706237373152, 0.3290641397972541], "rotationZ": 0.07830862046619134, "scale": 1.0573217727761475, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 124 · plain_house", "module": "plain_house", "position": [-38.93181285262897, -36.08698553763343, 1.1083543863577976], "rotationZ": -3.1372841153477125, "scale": 1.125384690811361, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 125 · plaster_house", "module": "plaster_house", "position": [20.60197285675673, 3.107439464462723, 0.8533514526012677], "rotationZ": -0.4818626716869051, "scale": 0.9796770219479436, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 126 · tall_row", "module": "tall_row", "position": [-47.27997940521569, -34.685839026025086, 1.128036032872171], "rotationZ": -3.0815297142888958, "scale": 0.819044926910321, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 127 · plain_house", "module": "plain_house", "position": [-32.0121381800612, -36.16506962578928, 1.1955729554735894], "rotationZ": 1.141971626326235, "scale": 0.7940176066013931, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 128 · step_house", "module": "step_house", "position": [-77.21285503036985, -40.28668719173319, 0.9779475165996631], "rotationZ": -0.2991879710597861, "scale": 1.1016652899087065, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 129 · plain_house", "module": "plain_house", "position": [13.098777040131791, 50.958073514478144, 0.4393927333390342], "rotationZ": -0.1026301851574781, "scale": 0.9166617759237735, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 130 · courtyard_house", "module": "courtyard_house", "position": [31.52510204392165, 27.755747262775238, 1.6103816447084744], "rotationZ": 0.36942453387565755, "scale": 1.1305541031084985, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 131 · step_house", "module": "step_house", "position": [-61.50744168401074, -4.480153488670511, 0.4515300729755251], "rotationZ": -1.5015423764011804, "scale": 1.0083806535119217, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 132 · courtyard_house", "module": "courtyard_house", "position": [48.617513650860914, 32.69403482579043, 1.5565262651371783], "rotationZ": -2.403550859823134, "scale": 0.7981586233342919, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 133 · plain_house", "module": "plain_house", "position": [-73.43357420084662, -10.807881261715474, 0.47202304657721733], "rotationZ": -2.4708303867531174, "scale": 0.9009997613273569, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 134 · tall_row", "module": "tall_row", "position": [35.447392994375306, 40.61119509289189, 2.9388700069387994], "rotationZ": 1.1904308055080748, "scale": 0.8041827092035841, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 135 · tall_row", "module": "tall_row", "position": [-20.78557372623019, -35.76160512202754, 1.4067032590115542], "rotationZ": -0.6401454179535573, "scale": 1.1131257449529959, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 136 · plain_house", "module": "plain_house", "position": [42.14997797399398, 7.205180804203787, 0.8854272008181356], "rotationZ": -0.978791857718661, "scale": 1.1100484269199042, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 137 · step_house", "module": "step_house", "position": [-26.829311679152724, -6.236417307252746, 0.9578342801474682], "rotationZ": 0.39258967626596797, "scale": 0.8474728757993392, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 138 · step_house", "module": "step_house", "position": [19.901136516207846, 28.08234042077672, 1.0408559585185548], "rotationZ": -2.014666857251422, "scale": 0.9912202862989551, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 139 · plain_house", "module": "plain_house", "position": [-67.2899575148996, -52.373428389985094, 0.9349579397030856], "rotationZ": -2.1159856926500455, "scale": 0.9095448403392608, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 140 · workshop", "module": "workshop", "position": [-3.8819056278320203, -8.464697962181546, 1.1362891303807254], "rotationZ": 0.9197338710575714, "scale": 0.9386385225946843, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 141 · tall_row", "module": "tall_row", "position": [-8.551854581233112, -22.726171442213815, 1.5091070028920424], "rotationZ": -1.558751455742227, "scale": 0.8149586107109704, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 142 · tall_row", "module": "tall_row", "position": [-51.32188099768853, -37.168098175932705, 1.1772352351107505], "rotationZ": 0.25097276112501943, "scale": 0.9684774661965675, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 143 · arched_house", "module": "arched_house", "position": [-48.594319602108335, 1.5357201155826816, 0.49826597433085096], "rotationZ": -1.9979954132305062, "scale": 0.8210843623798691, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 144 · workshop", "module": "workshop", "position": [-2.955963739980277, -15.874431521069525, 1.3041234738564587], "rotationZ": 2.0548757975517313, "scale": 1.1087934972632574, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 145 · step_house", "module": "step_house", "position": [7.580403278913693, -31.821346123801124, 1.185084236754727], "rotationZ": 2.0227184118879924, "scale": 0.8916531538044536, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 146 · workshop", "module": "workshop", "position": [-70.03022223728296, 10.258399505705636, 0.3406329142398509], "rotationZ": -0.35091796178979756, "scale": 0.9400897075299196, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 147 · tall_row", "module": "tall_row", "position": [41.745102163999974, 32.00313881148824, 2.638134007151409], "rotationZ": 0.5491125544478148, "scale": 1.0168368485675146, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 148 · tall_row", "module": "tall_row", "position": [-24.03974789831811, -33.500666907234574, 1.3799758732549865], "rotationZ": -0.7395280701565871, "scale": 0.8383650430347244, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 149 · workshop", "module": "workshop", "position": [26.54770100615774, 34.76078213656039, 1.2224504091291992], "rotationZ": 0.10586929848855983, "scale": 0.9162214657554458, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 150 · plaster_house", "module": "plaster_house", "position": [-80.58300094314147, -9.155764554253956, 0.39918830923067417], "rotationZ": -0.6604464426315851, "scale": 0.7872841295847273, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 151 · tall_row", "module": "tall_row", "position": [5.175486515750642, 28.815942247542335, 0.5087705187282082], "rotationZ": -0.529050291544749, "scale": 0.9993312203285237, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 152 · plaster_house", "module": "plaster_house", "position": [-56.755114284441355, -44.340036242245546, 1.1799864394343218], "rotationZ": 1.951579493373548, "scale": 0.8785130292104945, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 153 · courtyard_house", "module": "courtyard_house", "position": [36.83853367299444, -14.855122556071901, 0.4802806539077406], "rotationZ": 1.1204211237463906, "scale": 0.8731737731628065, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 154 · workshop", "module": "workshop", "position": [-13.00839394079912, -32.10716063997201, 1.5429048637047162], "rotationZ": -0.0339410467747596, "scale": 0.9207031115461594, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 155 · workshop", "module": "workshop", "position": [-70.54425994656641, 2.398505285593575, 0.3615904410680415], "rotationZ": 3.0483925409033983, "scale": 0.8820883002404198, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 156 · plaster_house", "module": "plaster_house", "position": [-73.67735098985544, -5.708889298545298, 0.401857754014971], "rotationZ": 3.127679939275519, "scale": 0.8359055128218658, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 157 · tall_row", "module": "tall_row", "position": [-0.8723157630586345, -19.334430867470747, 1.3477412605162158], "rotationZ": 1.822734272672174, "scale": 0.8440188254978298, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 158 · workshop", "module": "workshop", "position": [-65.25061954478569, -6.854266890831809, 0.4664538525901721], "rotationZ": -1.032720121392629, "scale": 1.0930796115360524, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 159 · workshop", "module": "workshop", "position": [-74.5910397312689, -23.13706931310576, 0.7661254556793929], "rotationZ": -1.8729326084282722, "scale": 0.9464855593438201, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 160 · arched_house", "module": "arched_house", "position": [-45.2990969459143, -1.28766200217959, 0.569663245375341], "rotationZ": -2.0400346440200114, "scale": 0.7999603703423039, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 161 · plain_house", "module": "plain_house", "position": [-63.56678332799949, -24.320924441959527, 0.9680927045875908], "rotationZ": 0.9642458109132794, "scale": 0.9338504191416859, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 162 · arched_house", "module": "arched_house", "position": [46.98341324261189, 41.4586897393451, 3.0864482620808635], "rotationZ": 1.9752947747547527, "scale": 1.0828771242203685, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 163 · workshop", "module": "workshop", "position": [-28.36137836846013, -12.30116190965087, 1.0637376384468062], "rotationZ": 0.05722757995917621, "scale": 1.1136973709304527, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 164 · plain_house", "module": "plain_house", "position": [-6.9775886778139, -27.11445489581143, 1.5270475480912564], "rotationZ": -0.937859939508299, "scale": 1.0957480365686636, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 165 · plain_house", "module": "plain_house", "position": [-85.23405963990079, -34.43860481351714, 0.6831924342427946], "rotationZ": 2.863898993185445, "scale": 1.0045190562657087, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 166 · tall_row", "module": "tall_row", "position": [8.02048903429156, 33.84544979561697, 0.5068639237690626], "rotationZ": -0.6093363454608536, "scale": 0.8128405859300936, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 167 · tall_row", "module": "tall_row", "position": [-41.58195306161035, -3.617661616396716, 0.6549855014983651], "rotationZ": -2.0756642725646355, "scale": 0.8811780763003054, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 168 · arched_house", "module": "arched_house", "position": [21.030721148919618, -25.205830768143, 0.7900246129817644], "rotationZ": -1.1913467213955506, "scale": 1.0920839717419106, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 169 · tall_row", "module": "tall_row", "position": [-12.944163480699443, 0.3444413905891316, 0.906506622047619], "rotationZ": -0.3512596076096873, "scale": 0.8290782109327759, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 170 · plaster_house", "module": "plaster_house", "position": [11.734907603991303, 46.09752465717796, 0.4155563704679486], "rotationZ": 1.0963664854780069, "scale": 0.9176021351566503, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 171 · tall_row", "module": "tall_row", "position": [8.234513861261355, 20.091992264366873, 0.6646215355485042], "rotationZ": -1.5966287155755998, "scale": 0.8297931528463252, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 172 · plaster_house", "module": "plaster_house", "position": [-69.31002061700343, 6.0552803379732305, 0.35017086145980014], "rotationZ": -1.676289922508977, "scale": 0.9759031049560987, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 173 · workshop", "module": "workshop", "position": [-37.32538777555577, -13.491884065237532, 0.9038830027772896], "rotationZ": 0.6823608093189965, "scale": 1.1204113002737701, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 174 · step_house", "module": "step_house", "position": [-51.93790671032149, -20.203710618103187, 0.8453876390033447], "rotationZ": -2.231148412578149, "scale": 0.8859210832314277, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 175 · plaster_house", "module": "plaster_house", "position": [-44.07985329144997, -54.39808829274286, 0.7448446496939238], "rotationZ": -0.4524345991539203, "scale": 0.97905711383055, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 176 · tall_row", "module": "tall_row", "position": [37.39856010944767, 20.131278148226382, 1.60297656045822], "rotationZ": -0.425956627755222, "scale": 1.0559459702537346, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 177 · plaster_house", "module": "plaster_house", "position": [40.66862596129502, -5.578126920762652, 0.5102611110818736], "rotationZ": 1.1227601173600537, "scale": 1.0959745678823083, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 178 · plain_house", "module": "plain_house", "position": [4.6971785765851495, -25.879580314278314, 1.2801865910965091], "rotationZ": 1.6309082816339553, "scale": 1.0089455047311406, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 179 · tall_row", "module": "tall_row", "position": [26.518643091912885, 52.28285552022373, 1.065021454063986], "rotationZ": -0.5184243047197056, "scale": 1.0151616181304877, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 180 · workshop", "module": "workshop", "position": [-20.443285557374747, -31.3691109581518, 1.4651883167498176], "rotationZ": 0.8638878113633637, "scale": 0.8370358995374254, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 181 · workshop", "module": "workshop", "position": [-69.86255286228422, -8.155427588135025, 0.46000677668562195], "rotationZ": -1.0232985376636854, "scale": 0.9134249263569088, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 182 · plaster_house", "module": "plaster_house", "position": [-47.51293672418249, -14.373270999426236, 0.7496196337038301], "rotationZ": -0.6960707230048132, "scale": 0.9651124259400153, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 183 · arched_house", "module": "arched_house", "position": [-29.37784079971973, -28.761553427863383, 1.2670430879253622], "rotationZ": 0.8839735754333716, "scale": 1.0906962333217938, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 184 · courtyard_house", "module": "courtyard_house", "position": [16.21269523578136, -15.153106319468854, 0.8414188476022971], "rotationZ": -0.44031264671489245, "scale": 0.79886071650029, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 185 · plain_house", "module": "plain_house", "position": [-48.808608732597705, -2.809842051517977, 0.5446795085622623], "rotationZ": -0.436808317741432, "scale": 0.9957500010316958, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 186 · plaster_house", "module": "plaster_house", "position": [-55.05900865699499, 5.67537468561867, 0.4088083516047465], "rotationZ": -1.9548483534666297, "scale": 0.9909592128265653, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 187 · tall_row", "module": "tall_row", "position": [15.939742410029494, 16.782101537375354, 0.9401633174633877], "rotationZ": 1.1508114656896713, "scale": 0.9288686218935553, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 188 · workshop", "module": "workshop", "position": [7.953515231041685, 1.4054709263808025, 0.8153155148707085], "rotationZ": -2.195465175513753, "scale": 0.9096784512988185, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 189 · plaster_house", "module": "plaster_house", "position": [-31.796088274247573, -43.099718879716384, 1.0775056873088253], "rotationZ": 1.6592263897877615, "scale": 0.9690344615650682, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 190 · arched_house", "module": "arched_house", "position": [-77.06074823600827, -31.129527711259218, 0.9256303566756289], "rotationZ": -2.025994179414567, "scale": 0.9980060605162864, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 191 · plaster_house", "module": "plaster_house", "position": [14.100557135968145, 35.16035729377011, 0.6056476743908138], "rotationZ": 1.7487594463825924, "scale": 0.8905544330916094, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 192 · plain_house", "module": "plain_house", "position": [4.877116294363331, 15.924663100644912, 0.6307197534377826], "rotationZ": -1.525200379141476, "scale": 0.8509422353028181, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 193 · arched_house", "module": "arched_house", "position": [31.616717569281267, 13.449151241155493, 1.3928668589598192], "rotationZ": 0.8708876065760958, "scale": 1.0026188703174277, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 194 · tall_row", "module": "tall_row", "position": [23.040176011959883, 46.06729747365659, 0.6958822628495704], "rotationZ": -2.718643396313878, "scale": 0.8234804340652462, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 195 · tall_row", "module": "tall_row", "position": [48.429711781981155, 12.1783253621838, 0.8167066873026319], "rotationZ": 0.28013275101212604, "scale": 0.806128767467507, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 196 · tall_row", "module": "tall_row", "position": [-66.59384833380106, 9.475378526313726, 0.34881203407690015], "rotationZ": -1.8374871200536296, "scale": 0.9958480693594906, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 197 · arched_house", "module": "arched_house", "position": [0.8605580168823804, 28.96422437464748, 0.4482587856544707], "rotationZ": -0.5592038462229748, "scale": 0.8542519003728515, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 198 · arched_house", "module": "arched_house", "position": [27.70666236918579, 46.2806496933278, 0.9906876730804866], "rotationZ": 2.2139657661205416, "scale": 0.9360728391333467, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 199 · plaster_house", "module": "plaster_house", "position": [-57.356701547738886, -10.035395371011433, 0.5648271951817476], "rotationZ": 0.09037383227055482, "scale": 1.0454832995782892, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 200 · step_house", "module": "step_house", "position": [-16.047379344905835, -16.67023839127917, 1.3701040963356248], "rotationZ": 0.7783979350056571, "scale": 0.9323459569821813, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 201 · workshop", "module": "workshop", "position": [-10.742396435757275, -19.6844055517255, 1.4659155588204897], "rotationZ": -2.581976288008453, "scale": 0.8319531678146357, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 202 · plaster_house", "module": "plaster_house", "position": [31.736651620697018, -0.709533476662876, 0.7526771008017182], "rotationZ": 1.8700059375363893, "scale": 0.8416445448962644, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 203 · tall_row", "module": "tall_row", "position": [22.527922683084135, 65.60639717122211, 2.7981218479306795], "rotationZ": 1.148285031574521, "scale": 0.8166396452373358, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 204 · arched_house", "module": "arched_house", "position": [-50.27900966153179, -52.594451213741884, 0.8356993817588705], "rotationZ": -0.5199903439121495, "scale": 0.7837605045131449, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 205 · arched_house", "module": "arched_house", "position": [42.43322304471115, 16.108440220242496, 1.233423296415773], "rotationZ": -2.2270377750131205, "scale": 0.975314409842219, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 206 · step_house", "module": "step_house", "position": [-42.003386633295065, 0.7385026705374463, 0.5785505999014904], "rotationZ": -0.4538586422051934, "scale": 0.889933381733231, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 207 · plain_house", "module": "plain_house", "position": [-43.1221173304737, -30.150209469285446, 1.0870429924570066], "rotationZ": -3.0129589001216495, "scale": 0.7920042235955972, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 208 · plain_house", "module": "plain_house", "position": [38.00170198896895, -2.304586147722676, 0.6211863054968366], "rotationZ": -1.8964302069145746, "scale": 0.8842182868653554, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 209 · plain_house", "module": "plain_house", "position": [-5.252607416325843, -18.86702771397139, 1.4075147666970707], "rotationZ": -1.1552204648267361, "scale": 0.8568157325037637, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 210 · workshop", "module": "workshop", "position": [-53.7692265349348, -26.787517251696443, 1.0476110325067778], "rotationZ": -1.3741465207004653, "scale": 0.8559723021898549, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 211 · plain_house", "module": "plain_house", "position": [-70.47280316363181, -34.70934220527436, 1.212485832311794], "rotationZ": 1.2202187699553173, "scale": 1.0799816976658645, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 212 · workshop", "module": "workshop", "position": [-25.783694800482454, -19.959086545038137, 1.278249941731739], "rotationZ": 2.160285986214442, "scale": 1.1005436682375822, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 213 · plaster_house", "module": "plaster_house", "position": [-61.86454031855001, 0.16479289817568357, 0.4081459976817558], "rotationZ": 0.09304644313948215, "scale": 0.8937585039568385, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 214 · workshop", "module": "workshop", "position": [27.49438885665747, 41.19104523853999, 1.091912219660614], "rotationZ": -2.3929868127588096, "scale": 0.934807589253684, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 215 · plain_house", "module": "plain_house", "position": [-66.70692963517138, -14.10930501538491, 0.6069426189958042], "rotationZ": -1.0773279856718154, "scale": 0.8533741694965451, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 216 · tall_row", "module": "tall_row", "position": [25.842094793209647, 20.268224174079283, 1.4555572024108812], "rotationZ": 2.502576606163245, "scale": 1.0897973313348521, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 217 · plain_house", "module": "plain_house", "position": [-1.760728012237843, -33.394825876141375, 1.422906622235203], "rotationZ": -1.3024581889776232, "scale": 0.8557857079872094, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 218 · step_house", "module": "step_house", "position": [-24.78772324606744, -14.964313154870542, 1.1947850871135817], "rotationZ": -2.11356286870034, "scale": 1.034438153568813, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 219 · arched_house", "module": "arched_house", "position": [-12.565498522138148, -11.270905436453326, 1.2547492861936511], "rotationZ": -1.1846696588723182, "scale": 0.9275198272224994, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 220 · step_house", "module": "step_house", "position": [9.022498963400327, 27.457164539483834, 0.602255221529109], "rotationZ": -0.24802226233198388, "scale": 0.8921697433182315, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 221 · workshop", "module": "workshop", "position": [-36.082897530897675, -20.367732669632744, 1.0524783170453418], "rotationZ": -0.33271055599310295, "scale": 1.0252194432501878, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 222 · plain_house", "module": "plain_house", "position": [-50.117132543333526, -10.323525763980298, 0.6447997136635713], "rotationZ": -1.7555806637957947, "scale": 0.8622670263675799, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 223 · step_house", "module": "step_house", "position": [13.96655020602736, 7.1706172914589, 0.8236878811309122], "rotationZ": -0.7377402303664539, "scale": 0.8147882385221497, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 224 · plaster_house", "module": "plaster_house", "position": [35.58965191175564, 14.671737808870773, 1.4315442706300532], "rotationZ": 0.06623933047744396, "scale": 0.8488383395965147, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 225 · plaster_house", "module": "plaster_house", "position": [-76.46043920385067, -13.52527843710904, 0.4967385572537923], "rotationZ": -2.6014828974241504, "scale": 0.8114454343551676, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 226 · workshop", "module": "workshop", "position": [50.61278532296562, 17.6424362157396, 0.8301267166568532], "rotationZ": -0.5993841929907635, "scale": 0.8931370231513444, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 227 · tall_row", "module": "tall_row", "position": [28.274678206687792, -16.538874105551656, 0.6214053710160363], "rotationZ": -2.8615112395617843, "scale": 0.8660995578047698, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 228 · plain_house", "module": "plain_house", "position": [45.95233522353579, 36.318601420831754, 3.0241229748240155], "rotationZ": 0.9265929544356714, "scale": 0.845711235092506, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 229 · tall_row", "module": "tall_row", "position": [-37.648307593174664, -48.92702526988407, 0.893536209448879], "rotationZ": -0.8705196926817153, "scale": 1.0785157906045808, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 230 · tall_row", "module": "tall_row", "position": [41.45296293417046, -0.2722802521265706, 0.6222020447077277], "rotationZ": -2.006986284344364, "scale": 0.9093111364366201, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 231 · tall_row", "module": "tall_row", "position": [-40.598243502670606, -10.966282225277924, 0.7983926035535873], "rotationZ": -1.5418306012648586, "scale": 0.8304655866820001, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 232 · workshop", "module": "workshop", "position": [-83.4924150484914, 14.873368464854591, 0.32353937686007694], "rotationZ": 2.7902410300685387, "scale": 0.7811453314477999, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 233 · tall_row", "module": "tall_row", "position": [-68.54590653816176, -38.88793546411775, 1.3028630664158167], "rotationZ": -0.4987715425139892, "scale": 0.9554440666060232, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 234 · plaster_house", "module": "plaster_house", "position": [-70.41521924922651, -43.73201363433209, 1.1763290432687565], "rotationZ": -0.5594659157028801, "scale": 1.0232000093260605, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 235 · tall_row", "module": "tall_row", "position": [-78.42309374890559, -3.709676997614894, 0.3680574788547724], "rotationZ": 1.5756894059788098, "scale": 0.8312653770362834, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 236 · arched_house", "module": "arched_house", "position": [-56.54392616332389, -54.11826926517578, 0.8283028724216575], "rotationZ": -1.9252571419156843, "scale": 1.053140373642472, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Blok 237 · workshop", "module": "workshop", "position": [-39.818109014753546, -40.445929025075394, 1.0618254331855004], "rotationZ": -0.6840738455903429, "scale": 0.8199582967317324, "collection": "05 · Návrhová zástavba · editovatelné instance"},
+    {"id": "Přední oblouk", "module": "market_arch", "position": [-62.05612797679703, -36.995917056877964, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Zadní oblouk", "module": "market_arch", "position": [-60.835316809758496, -29.109852125973955, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Pergola nad krytou uličkou", "module": "market_shade", "position": [-61.710384463324964, -34.76252022180991, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Západní dům se slepou stěnou", "module": "plain_house", "position": [-65.87227046043952, -34.846811069603504, 1.3439463559830305], "rotationZ": 1.4172093569790702, "scale": 1.2, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Úzký patrový dům", "module": "tall_row", "position": [-57.427504692993644, -36.184469894930146, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 1.06, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Dílna u vedlejšího průchodu", "module": "workshop", "position": [-65.62320333994181, -31.930586529296807, 1.3439463559830305], "rotationZ": 1.4172093569790702, "scale": 1.05, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Oblouková střecha", "module": "arched_house", "position": [-56.92584097434835, -33.07460920457841, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 1.13, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Dům se dvorem", "module": "courtyard_house", "position": [-64.20389345247855, -28.841353704897028, 1.5239463559830304], "rotationZ": -0.15358696981582637, "scale": 0.9, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Dům s ustoupeným patrem", "module": "step_house", "position": [-56.55723650081943, -29.974507473651755, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 1.05, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Voda otevřeného dvorku", "module": "fountain", "position": [-62.7517640091889, -31.29235759716878, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stupně k soukromému dvoru", "module": "yard_steps", "position": [-64.42042727176528, -30.305462001815364, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Nízký oddělovací panel", "module": "wall_blank", "position": [-59.267672800910525, -29.180508063608844, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 1", "module": "market_stall_ochre", "position": [-63.92524999918891, -35.73513045106011, 1.3439463559830305], "rotationZ": 1.4172093569790702, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 2", "module": "market_stall_blue", "position": [-59.9222205569022, -36.41553862575067, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 3", "module": "market_stall_ochre", "position": [-63.71082594655134, -34.08855147462124, 1.3439463559830305], "rotationZ": 1.4172093569790702, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 4", "module": "market_stall_blue", "position": [-59.626381787657316, -34.70061022415145, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 5", "module": "market_stall_ochre", "position": [-59.59757470992159, -32.35743499547726, 1.3439463559830305], "rotationZ": -0.15358696981582637, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Stánek 6", "module": "market_stall_blue", "position": [-58.654217849663105, -30.90465220572401, 1.3439463559830305], "rotationZ": -1.7243832966107229, "scale": 0.83, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Dřevěná lávka na střechu dvora", "module": "roof_bridge", "position": [-66.06138020380642, -30.577626427899226, 2.9139463559830308], "rotationZ": -0.15358696981582637, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Žebřík k dílně", "module": "roof_ladder", "position": [-64.3638100453221, -32.35828797828533, 1.3439463559830305], "rotationZ": 1.4172093569790702, "scale": 1, "collection": "06 · Návrhový bazar · samostatné moduly"},
+    {"id": "Volitelná okenice", "module": "window_optional", "position": [-57.83167863556042, -37.487981852738756, 3.0639463559830302], "rotationZ": -0.15358696981582637, "scale": 0.94, "collection": "06 · Návrhový bazar · samostatné moduly"}
+  ]
+}

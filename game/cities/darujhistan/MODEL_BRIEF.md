@@ -2,7 +2,7 @@
 
 **HRA / ADAPTACE · pracovní zadání 0.1**
 
-Stav: připravené zadání a první mapové orientační body. [První sada modulárních budov](assets/rooftops/README.md) je připravená jako ukázkový blok. Podklad: [MAP-TTH-DARU-01](MAPS.md). Dějové období, finální měřítko, engine a výškový model zůstávají otevřené.
+Stav: připravené zadání a první mapové orientační body. [První sada modulárních budov](assets/rooftops/README.md) je připravená jako ukázkový blok. [Objemový model města](city-foundation/README.md) přidává záliv, hradby, cestní síť a bazar. Pracuje v návrhových jednotkách. Podklad: [MAP-TTH-DARU-01](MAPS.md). Dějové období, finální měřítko, engine a výškový model zůstávají otevřené.
 
 ## Pořadí stavby
 
