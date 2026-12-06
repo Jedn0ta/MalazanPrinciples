@@ -23,5 +23,6 @@ Založeno 5. prosince 2026. Žádná položka tohoto deníku není důkazem pro 
 | GAME-017 | NÁVRH | Samostatné fasádní úchopy s trajektorií rukou a nárožím, čtyři balkony s průchozím vstupem, vyměnitelná okna a střešní a plynové detaily. | Zadání uživatele a knižní podklady z GotM a TtH. Rozměry, skládání a dosah přehmatu jsou návrhové. |
 | GAME-018 | NÁVRH | Dřevěné přechody různých šířek a výšek mezi stěnami a střechami, samostatné podpěry, ochoz a ručkovací trám. | Zadání uživatele pro další modulární assety. Knižní podklad popisuje střešní trasy. Přesná umístění a rozměry jsou herní návrh. |
 | GAME-019 | NÁVRH | Zvětralé konstrukce, samostatné dveře a víka truhel, střídmá zeleň a úchopy na plynovém vedení. Domovní a hlavní uzávěr mají samostatná ovládací kola. | Zadání uživatele a knižní inspirace z GotM. Konkrétní modely, polohy a interakce jsou herní návrh. |
+| GAME-020 | NÁVRH | Odlišné objemy běžných domů, fasádní a střešní přístavby a opotřebení vyjádřené geometrií a materiálovou barvou bez textur. | Zadání uživatele pro rozmanitější zástavbu. Konkrétní tvary a místa oprav jsou návrhové. |
 
 Historické profily: [VISUAL_PROFILES.md](../work/malazan_design/VISUAL_PROFILES.md). Slouží jako záznam uživatelských preferencí, nikoli jako zdroj knižních faktů. Další rozhodnutí přidávat sem; původní záznam nepřepisovat tak, aby zmizel důvod změny.
