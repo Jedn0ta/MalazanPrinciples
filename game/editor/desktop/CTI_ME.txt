@@ -1,4 +1,4 @@
-MALAZ – EDITOR DARÚDŽHISTÁNU 0.4 / WINDOWS x64
+MALAZ – EDITOR DARÚDŽHISTÁNU 0.5 / WINDOWS x64
 
 1. Rozbal celý ZIP do běžné složky.
 2. Spusť MalazEditor.exe dvojklikem.
@@ -12,6 +12,10 @@ Import modelu ze ZIPu:
 2. Pro Medinu ponech Celé město a doporučený darujhistan-city.glb.
 3. Klikni Načíst město. Knihovna zůstane; Ctrl+Z vrátí původní scénu.
 Pro jednotlivé domy zvol Assety do knihovny a vyber požadované soubory.
+Limit 200 assetů v jedné dávce byl odstraněn. Import ukazuje průběh
+a můžeš jej zrušit; nedokončená dávka se do knihovny nezapíše.
+Větší knihovna má stránky po 80 kartách. Hledání prochází všechny assety.
+Náhledy vznikají až při prohlížení, bez předběžného vykreslení celé sady.
 GLB i glTF s texturami v ZIPu jsou podporovány; samotný .blend nejdřív exportuj do GLB.
 
 Ovládání:
@@ -35,7 +39,7 @@ Požadavky: Windows 10/11 x64, .NET Framework 4.8 a Microsoft Edge WebView2 Runt
 Na počítači použitelném pro tuto konverzaci byly obě součásti nalezeny.
 Pokud WebView2 chybí, aplikace zobrazí odkaz na oficiální instalátor Microsoftu.
 
-Verze 0.4 upravuje objekty; modelování jednotlivých vrcholů, sculptování
+Verze 0.5 upravuje objekty; modelování jednotlivých vrcholů, sculptování
 terénu, hromadný výběr a práce s animovanými postavami zatím nejsou součástí.
 Město je herní adaptace a jednotky nejsou ověřenou kalibrací knižní mapy.
 

@@ -49,7 +49,8 @@ export async function openZip(file){
   const entry=Object.freeze({name,size,compressed,method,flags,crc,local});entries.push(entry);byName.set(name,entry);
  }
  if(cursor!==length)throw new Error('Nepodporovaný konec seznamu souborů ZIP.');
- async function read(name){
+ async function read(name,{signal}={}){
+  signal?.throwIfAborted();
   const entry=byName.get(name);if(!entry)throw new Error('V ZIPu chybí soubor: '+name);
   if(entry.flags&0x41)throw new Error('ZIP chráněný heslem není podporován.');
   if(![0,8].includes(entry.method))throw new Error('ZIP musí používat běžnou kompresi Deflate nebo Store.');
@@ -65,9 +66,12 @@ export async function openZip(file){
    stream=stream.pipeThrough(decompressor);
   }
   const output=new Uint8Array(entry.size),reader=stream.getReader();let position=0;
+  const cancel=()=>{reader.cancel(signal.reason).catch(()=>{});};
+  signal?.addEventListener('abort',cancel,{once:true});
   try{
-   for(;;){const {value,done}=await reader.read();if(done)break;if(position+value.length>output.length)throw new Error('Rozbalený soubor je větší než uvádí ZIP: '+name);output.set(value,position);position+=value.length;}
-  }catch(error){await reader.cancel().catch(()=>{});throw error;}finally{reader.releaseLock();}
+   signal?.throwIfAborted();
+   for(;;){const {value,done}=await reader.read();signal?.throwIfAborted();if(done)break;if(position+value.length>output.length)throw new Error('Rozbalený soubor je větší než uvádí ZIP: '+name);output.set(value,position);position+=value.length;}
+  }catch(error){await reader.cancel().catch(()=>{});throw error;}finally{signal?.removeEventListener('abort',cancel);reader.releaseLock();}
   if(position!==entry.size||crc32(output)!==entry.crc)throw new Error('Kontrola ZIP selhala; soubor je poškozený: '+name);
   return output;
  }

@@ -12,8 +12,8 @@ using Microsoft.Web.WebView2.WinForms;
 [assembly: AssemblyTitle("Malaz – Editor Darúdžhistánu")]
 [assembly: AssemblyDescription("Desktop map editor with bundled Darujhistan city and assets")]
 [assembly: AssemblyProduct("Malaz Editor")]
-[assembly: AssemblyVersion("0.4.0.0")]
-[assembly: AssemblyFileVersion("0.4.0.0")]
+[assembly: AssemblyVersion("0.5.0.0")]
+[assembly: AssemblyFileVersion("0.5.0.0")]
 
 internal static class Program
 {

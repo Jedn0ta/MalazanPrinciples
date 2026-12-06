@@ -9,6 +9,7 @@ import {createDesktopFileSaver} from './desktop-save.mjs';
 import {AssetPreview} from './asset-preview.mjs';
 import {openZip,describeModels,ZIP_LIMITS} from './zip-reader.mjs';
 import {loadZipModel} from './zip-model.mjs';
+import {stageImports} from './import-batch.mjs';
 
 const $=id=>document.getElementById(id);
 const viewport=$('viewport');
@@ -50,8 +51,8 @@ function resize(){const w=viewport.clientWidth,h=viewport.clientHeight;renderer.
 new ResizeObserver(resize).observe(viewport);orbit.addEventListener('change',invalidate);gizmo.addEventListener('change',invalidate);
 gizmo.addEventListener('dragging-changed',e=>{orbit.enabled=!e.value;if(e.value){dragStart=selected?transformState(selected):null;dragMoved=true;}else if(selected&&dragStart){const obj=selected,before=dragStart,after=transformState(obj);if(after.scale.some(x=>x<.001)){applyTransform(obj,before);status('Velikost musí zůstat kladná.');}else if(JSON.stringify(before)!==JSON.stringify(after))history.record({undo:()=>applyTransform(obj,before),redo:()=>applyTransform(obj,after)});dragStart=null;updateInspector();}});
 gizmo.addEventListener('objectChange',()=>{updateInspector();invalidate();});
-function lockUI(value,message){busy=value;$('busy').hidden=!value;if(message)$('busy-text').textContent=message;document.querySelectorAll('header button').forEach(b=>b.disabled=value);}
-async function run(task,message){if(busy)return;lockUI(true,message);await new Promise(r=>setTimeout(r,30));try{await task();}catch(e){console.error(e);status(`Chyba: ${e.message}`);alert(e.message);}finally{lockUI(false);invalidate();}}
+function lockUI(value,message){busy=value;$('busy').hidden=!value;if(message)$('busy-text').textContent=message;document.querySelectorAll('header button').forEach(b=>b.disabled=value);document.querySelectorAll('.left,.right,.toolbar').forEach(el=>el.inert=value);if(!value)scheduleThumbnails();}
+async function run(task,message){if(busy)return;lockUI(true,message);await new Promise(r=>setTimeout(r,30));try{await task();}catch(e){if(e.name==='AbortError')status('Import zrušen. Město a knihovna zůstaly beze změny.');else{console.error(e);status(`Chyba: ${e.message}`);alert(e.message);}}finally{lockUI(false);invalidate();}}
 function visibleObject(obj){return obj.userData.editor.visible!==false&&layerVisible[obj.userData.editor.layer]!==false;}
 function syncVisibility(){world.children.forEach(o=>o.visible=visibleObject(o));if(selected)attachGizmo();}
 function attachGizmo(){gizmo.detach();if(selected?.visible&&!selected.userData.editor.locked)gizmo.attach(selected);}
@@ -97,6 +98,32 @@ function updateSceneList(){if($('scene-panel').hidden)return;const query=$('scen
 const labels={quay_straight:'Rovné nábřeží',quay_corner:'Roh nábřeží',quay_end:'Konec nábřeží',quay_parapet:'Kamenný parapet',quay_stairs:'Schody k vodě',quay_slipway:'Skluz k vodě',pier_straight:'Dřevěné molo',pier_corner:'Roh mola',pier_end:'Konec mola',pier_broken:'Poškozené molo',rowboat_open:'Otevřený člun',tree_young:'Mladý strom',tree_umbrella:'Rozložitý strom',tree_wind:'Strom ve větru',tree_pollard:'Ořezaný strom',tree_half_dry:'Proschlý strom',tree_dead:'Suchý strom',tree_twin:'Dvojitý kmen',bush_hedge:'Živý plot',ivy_corner:'Břečťan na rohu',ivy_window:'Břečťan u okna',ivy_patch:'Břečťan',planter_tree:'Strom v květináči',planter_bush:'Keř v květináči',waterfront_rope:'Svinuté lano',waterfront_bollard:'Vyvazovací pachole',waterfront_ring:'Vyvazovací kruh',waterfront_reeds:'Rákosí',waterfront_grass:'Pobřežní tráva'};
 Object.assign(labels,{pier_ramp:'Rampa mola',shore_rock:'Skalnatý břeh',shore_gravel:'Štěrkový břeh',shore_sand:'Písčitý břeh',waterfront_piles:'Dřevěné piloty',waterfront_driftwood:'Naplavené dřevo',waterfront_boulder:'Pobřežní balvan',waterfront_breakwater:'Vlnolam',bush_sparse:'Řídký keř',bush_dry:'Suchý keř',ground_green:'Zelený podrost',ground_dry:'Suchý podrost',ground_moss:'Mech'});
 const assetPreview=new AssetPreview();
+let assetPage=0,thumbnailFrame=0,activeZipImport=null;
+const ASSET_PAGE_SIZE=80,thumbnailEntries=new WeakMap(),pendingThumbnails=new Map();
+const thumbnailObserver=new IntersectionObserver(changes=>{
+ for(const change of changes){
+  if(change.isIntersecting&&change.target.isConnected&&change.target.dataset.pending)pendingThumbnails.set(change.target,thumbnailEntries.get(change.target));
+  else pendingThumbnails.delete(change.target);
+ }
+ scheduleThumbnails();
+},{root:$('asset-list'),rootMargin:'100px'});
+function scheduleThumbnails(){
+ if(thumbnailFrame||busy||activeZipImport||previewDialog.open||$('assets-panel').hidden||!pendingThumbnails.size)return;
+ thumbnailFrame=requestAnimationFrame(()=>{
+  thumbnailFrame=0;
+  if(busy||activeZipImport||previewDialog.open||$('assets-panel').hidden)return;
+  const [img,entry]=pendingThumbnails.entries().next().value||[];
+  if(img){pendingThumbnails.delete(img);thumbnailObserver.unobserve(img);
+   if(img.isConnected){try{img.src=thumbnail(entry.template);img.alt='';}catch(error){img.alt='Náhled nedostupný';console.warn(error);}delete img.dataset.pending;}
+  }
+  scheduleThumbnails();
+ });
+}
+function resetAssetPage(){assetPage=0;$('asset-list').scrollTop=0;renderAssets();}
+$('asset-page-prev').onclick=()=>{assetPage--;renderAssets();$('asset-list').scrollTop=0;};
+$('asset-page-next').onclick=()=>{assetPage++;renderAssets();$('asset-list').scrollTop=0;};
+$('cancel-import').onclick=()=>{if(activeZipImport){activeZipImport.abort();$('cancel-import').disabled=true;$('busy-text').textContent='Ruším import…';}};
+
 const previewDialog=$('asset-preview-dialog');let previewEntry=null;
 function openAssetPreview(entry){
  previewEntry=entry;
@@ -110,7 +137,7 @@ function openAssetPreview(entry){
  document.querySelectorAll('[data-preview-view]').forEach(b=>b.classList.toggle('active',b.dataset.previewView==='iso'));
 }
 $('asset-preview-close').onclick=()=>previewDialog.close();
-previewDialog.addEventListener('close',()=>{assetPreview.close();previewEntry=null;});
+previewDialog.addEventListener('close',()=>{assetPreview.close();previewEntry=null;scheduleThumbnails();});
 $('asset-preview-place').onclick=()=>{const entry=previewEntry;previewDialog.close();if(entry)beginPlacement(entry);};
 document.querySelectorAll('[data-preview-view]').forEach(button=>button.onclick=()=>{
  assetPreview.fit(button.dataset.previewView);
@@ -119,17 +146,24 @@ document.querySelectorAll('[data-preview-view]').forEach(button=>button.onclick=
 new ResizeObserver(()=>{if(previewDialog.open)assetPreview.resize($('asset-preview-stage'));}).observe($('asset-preview-stage'));
 $('asset-card-size').onchange=()=>{$('asset-list').classList.toggle('large-cards',$('asset-card-size').value==='large');};
 function thumbnail(template){return assetPreview.thumbnail(template);}
-function registerTemplate(object,name,category){const template=object.clone(true);template.name=name;template.position.set(0,0,0);template.visible=true;template.userData.asset={name,category};delete template.userData.editor;library.add(template);return template;}
-function normalizeTemplate(object,name,category){const copy=object.clone(true);copy.position.set(0,0,0);copy.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(copy);copy.position.set(-(box.min.x+box.max.x)/2,-box.min.y,-(box.min.z+box.max.z)/2);const group=new THREE.Group();group.add(copy);return registerTemplate(group,name,category);}
-function rebuildCatalog(){assetEntries=library.children.map(template=>({template,name:template.userData.asset?.name||template.name,category:template.userData.asset?.category||'Vlastní',thumbnail:thumbnail(template)}));const categories=[...new Set(assetEntries.map(a=>a.category))];const previous=$('asset-category').value;$('asset-category').replaceChildren(new Option('Všechny kategorie',''),...categories.map(c=>new Option(c,c)));$('asset-category').value=categories.includes(previous)?previous:'';renderAssets();}
+function registerTemplate(object,name,category,attach=true){const template=object.clone(true);template.name=name;template.position.set(0,0,0);template.visible=true;template.userData.asset={name,category};delete template.userData.editor;if(attach)library.add(template);return template;}
+function normalizeTemplate(object,name,category,attach=true){const copy=object.clone(true);copy.position.set(0,0,0);copy.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(copy);copy.position.set(-(box.min.x+box.max.x)/2,-box.min.y,-(box.min.z+box.max.z)/2);const group=new THREE.Group();group.add(copy);return registerTemplate(group,name,category,attach);}
+function rebuildCatalog(){assetEntries=library.children.map(template=>({template,name:template.userData.asset?.name||template.name,category:template.userData.asset?.category||'Vlastní'}));const categories=[...new Set(assetEntries.map(a=>a.category))];const previous=$('asset-category').value;$('asset-category').replaceChildren(new Option('Všechny kategorie',''),...categories.map(c=>new Option(c,c)));$('asset-category').value=categories.includes(previous)?previous:'';renderAssets();}
 function renderAssets(){
+ thumbnailObserver.disconnect();pendingThumbnails.clear();
+ if(thumbnailFrame)cancelAnimationFrame(thumbnailFrame);thumbnailFrame=0;
  const query=$('asset-search').value.toLocaleLowerCase('cs'),category=$('asset-category').value;
  const filtered=assetEntries.filter(a=>(!category||a.category===category)&&a.name.toLocaleLowerCase('cs').includes(query));
  const frag=document.createDocumentFragment();
- for(const entry of filtered){
+ const pages=Math.max(1,Math.ceil(filtered.length/ASSET_PAGE_SIZE));assetPage=Math.max(0,Math.min(assetPage,pages-1));
+ $('asset-pagination').hidden=pages===1;$('asset-page-label').textContent=(assetPage+1)+' / '+pages;
+ $('asset-page-prev').disabled=assetPage===0;$('asset-page-next').disabled=assetPage===pages-1;
+ for(const entry of filtered.slice(assetPage*ASSET_PAGE_SIZE,(assetPage+1)*ASSET_PAGE_SIZE)){
   const card=document.createElement('article');card.className='asset-card'+(placing===entry?' active':'');
   const view=document.createElement('button');view.className='asset-image';view.title='Prohlédnout: '+entry.name;view.setAttribute('aria-label','3D náhled: '+entry.name);
-  const img=new Image();img.src=entry.thumbnail;img.alt='';img.width=384;img.height=288;
+  const img=new Image();img.width=384;img.height=288;img.decoding='async';
+  const cached=assetPreview.cachedThumbnail(entry.template);
+  if(cached){img.src=cached;img.alt='';}else{img.alt='Připravuji náhled…';img.dataset.pending='true';thumbnailEntries.set(img,entry);}
   const hint=document.createElement('span');hint.className='asset-view-hint';hint.textContent='⤢ 3D náhled';
   view.append(img,hint);view.onclick=()=>openAssetPreview(entry);
   const name=document.createElement('b');name.textContent=entry.name;
@@ -139,7 +173,7 @@ function renderAssets(){
  }
  if(!filtered.length){const empty=document.createElement('p');empty.className='asset-empty';empty.textContent='Žádný model neodpovídá hledání.';frag.append(empty);}
  $('asset-count').textContent=filtered.length+' / '+assetEntries.length;
- $('asset-list').replaceChildren(frag);
+ $('asset-list').replaceChildren(frag);$('asset-list').querySelectorAll('img[data-pending]').forEach(img=>thumbnailObserver.observe(img));
 }
 function makeAsset(){if(!selected)return;const name=selected.name+' · asset';const template=registerTemplate(selected,name,'Vlastní');library.remove(template);history.execute({redo:()=>{library.add(template);rebuildCatalog();},undo:()=>{library.remove(template);rebuildCatalog();}});status('Vybraný model přidán do knihovny.');}
 function beginPlacement(entry){cancelPlacement();placing=entry;ghost=entry.template.clone(true);ghost.traverse(o=>{if(o.material){const mats=Array.isArray(o.material)?o.material:[o.material];const ghostMats=mats.map(m=>{const c=m.clone();c.transparent=true;c.opacity=.55;c.depthWrite=false;return c;});o.material=Array.isArray(o.material)?ghostMats:ghostMats[0];}});ghost.visible=false;scene.add(ghost);gizmo.detach();$('placement-bar').hidden=false;$('placement-name').textContent=entry.name;renderAssets();status(`Vkládání: ${entry.name}. Klikni na povrch; Shift přidá více kopií.`);}
@@ -161,7 +195,7 @@ async function decodeProject(file){if(file.size>350*1024*1024)throw new Error('P
 function download(blob,name){if(nativeSave)return nativeSave(blob,name);const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;setTimeout(()=>URL.revokeObjectURL(url),60000);a.click();return Promise.resolve(true);}
 async function saveProject(){const savedRevision=revision;const blob=await encodeProject(projectDocument());const saved=await download(blob,`Darujhistan-${new Date().toISOString().slice(0,10)}.malaz`);if(saved){if(revision===savedRevision)dirty=false;status(`Projekt uložen (${(blob.size/1048576).toFixed(1)} MB), včetně knihovny assetů.`);}else status('Uložení nebylo dokončeno. Změny zůstávají v editoru.');return saved;}
 function disposeTree(root){const geometries=new Set(),materials=new Set(),textures=new Set();root.traverse(o=>{if(o.geometry)geometries.add(o.geometry);if(o.material)for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);Object.values(m).forEach(v=>{if(v?.isTexture)textures.add(v);});}});geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());textures.forEach(t=>t.dispose());}
-async function loadProject(doc){validateDocument(doc);const parsed=await new THREE.ObjectLoader().parseAsync(doc.scene);const nextWorld=parsed.children.find(c=>c.name==='World'),nextLibrary=parsed.children.find(c=>c.name==='AssetLibrary');if(!nextWorld||!nextLibrary)throw new Error('Chybí obsah projektu.');for(const o of nextWorld.children){o.userData.editor??={layer:classify(o),visible:o.visible,locked:false};if(!LAYERS.includes(o.userData.editor.layer))o.userData.editor.layer='Vlastní';}cancelPlacement();select(null);disposeTree(documentRoot);documentRoot.clear();world=nextWorld;library=nextLibrary;library.visible=false;documentRoot.add(world,library);layerVisible=Object.fromEntries(LAYERS.map(l=>[l,doc.layers?.[l]!==false]));document.querySelectorAll('#layers input').forEach((el,i)=>el.checked=layerVisible[LAYERS[i]]);history.clear();dirty=false;rebuildCatalog();refresh();setView(doc.view?.camera==='top');if(doc.view?.position?.every(Number.isFinite)&&doc.view?.target?.every(Number.isFinite)){camera.position.fromArray(doc.view.position);orbit.target.fromArray(doc.view.target);if(camera===ortho&&doc.view.ortho){for(const key of ['top','bottom','left','right','zoom'])if(Number.isFinite(doc.view.ortho[key]))ortho[key]=doc.view.ortho[key];ortho.updateProjectionMatrix();resize();}orbit.update();}status('Projekt otevřen.');}
+async function loadProject(doc){validateDocument(doc);const parsed=await new THREE.ObjectLoader().parseAsync(doc.scene);const nextWorld=parsed.children.find(c=>c.name==='World'),nextLibrary=parsed.children.find(c=>c.name==='AssetLibrary');if(!nextWorld||!nextLibrary)throw new Error('Chybí obsah projektu.');for(const o of nextWorld.children){o.userData.editor??={layer:classify(o),visible:o.visible,locked:false};if(!LAYERS.includes(o.userData.editor.layer))o.userData.editor.layer='Vlastní';}cancelPlacement();select(null);assetPreview.cache.clear();disposeTree(documentRoot);documentRoot.clear();world=nextWorld;library=nextLibrary;library.visible=false;documentRoot.add(world,library);layerVisible=Object.fromEntries(LAYERS.map(l=>[l,doc.layers?.[l]!==false]));document.querySelectorAll('#layers input').forEach((el,i)=>el.checked=layerVisible[LAYERS[i]]);history.clear();dirty=false;rebuildCatalog();refresh();setView(doc.view?.camera==='top');if(doc.view?.position?.every(Number.isFinite)&&doc.view?.target?.every(Number.isFinite)){camera.position.fromArray(doc.view.position);orbit.target.fromArray(doc.view.target);if(camera===ortho&&doc.view.ortho){for(const key of ['top','bottom','left','right','zoom'])if(Number.isFinite(doc.view.ortho[key]))ortho[key]=doc.view.ortho[key];ortho.updateProjectionMatrix();resize();}orbit.update();}status('Projekt otevřen.');}
 async function exportGLB(){const exportScene=new THREE.Scene();for(const object of world.children)if(object.visible)exportScene.add(object.clone(true));const result=await new GLTFExporter().parseAsync(exportScene,{binary:true,onlyVisible:true,trs:true});const saved=await download(new Blob([result],{type:'model/gltf-binary'}),'Darujhistan-upraveny.glb');status(saved?'GLB s viditelnými objekty je uložený.':'Export do souboru nebyl dokončen.');}
 let dbPromise;
 function database(){return dbPromise??=new Promise((resolve,reject)=>{const request=indexedDB.open('malaz-map-editor',1);request.onupgradeneeded=()=>request.result.createObjectStore('projects');request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);});}
@@ -170,11 +204,11 @@ function scheduleAutosave(){clearTimeout(autosaveTimer);$('autosave-status').tex
 async function restoreBackup(){const db=await database();const blob=await new Promise((resolve,reject)=>{const r=db.transaction('projects').objectStore('projects').get('autosave');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});if(!blob)throw new Error('V tomto prohlížeči zatím není místní záloha.');if(dirty&&!confirm('Nahradit rozpracovanou scénu místní zálohou?'))return;await loadProject(await decodeProject(blob));}
 
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));$('assets-panel').hidden=b.dataset.tab!=='assets';$('scene-panel').hidden=b.dataset.tab!=='scene';updateSceneList();});
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));$('assets-panel').hidden=b.dataset.tab!=='assets';$('scene-panel').hidden=b.dataset.tab!=='scene';updateSceneList();scheduleThumbnails();});
 $('space').onchange=()=>{gizmo.setSpace($('space').value);invalidate();};for(const id of ['snap','snap-step','angle-step'])$(id).onchange=updateSnap;
 $('undo').onclick=()=>history.undo();$('redo').onclick=()=>history.redo();$('view-top').onclick=()=>setView(true);$('view-iso').onclick=()=>setView(false);$('frame-all').onclick=()=>frame(world,true);
 $('grid-toggle').onclick=()=>{grid.visible=!grid.visible;$('grid-toggle').classList.toggle('active',grid.visible);invalidate();};$('focus').onclick=()=>selected&&frame(selected);$('duplicate').onclick=duplicate;$('delete').onclick=remove;$('ground').onclick=ground;$('make-asset').onclick=makeAsset;
-$('asset-search').oninput=renderAssets;$('asset-category').onchange=renderAssets;$('scene-search').oninput=()=>{sceneLimit=100;updateSceneList();};$('scene-more').onclick=()=>{sceneLimit+=100;updateSceneList();};$('cancel-placement').onclick=cancelPlacement;
+$('asset-search').oninput=resetAssetPage;$('asset-category').onchange=resetAssetPage;$('scene-search').oninput=()=>{sceneLimit=100;updateSceneList();};$('scene-more').onclick=()=>{sceneLimit+=100;updateSceneList();};$('cancel-placement').onclick=cancelPlacement;
 $('help').onclick=()=>$('help-dialog').showModal();document.querySelector('.dialog-close').onclick=()=>$('help-dialog').close();
 const zipDialog=$('zip-import-dialog');let zipState=null,zipPreferred='auto';
 function replaceCity(gltf,source){
@@ -184,36 +218,44 @@ function replaceCity(gltf,source){
  history.execute({redo:()=>{world.clear();world.add(...next);world.userData.importSource=source;},undo:()=>{world.clear();world.add(...previous);world.userData.importSource=previousSource;}});
  frame(world,true);
 }
-async function importZipSelection(archive,paths,mode){
- if(!paths.length||paths.length>200||(mode==='city'&&paths.length!==1))throw new Error('Vyber jeden model města nebo 1 až 200 assetů.');
+async function importZipSelection(archive,paths,mode,{onProgress}={}){
+ paths=[...new Set(paths)];
+ if(!['city','assets'].includes(mode)||!paths.length||(mode==='city'&&paths.length!==1))throw new Error('Vyber jeden model města nebo alespoň jeden asset.');
  let total=0;for(const path of paths){const e=archive.byName.get(path);if(!e)throw new Error('Vybraný model v ZIPu chybí.');total+=e.size;}
  if(total>ZIP_LIMITS.selection)throw new Error('Vybrané modely přesahují 500 MB. Vyber menší část.');
- const prepared=[];
+ const controller=new AbortController();activeZipImport=controller;
+ $('cancel-import').hidden=false;$('cancel-import').disabled=false;
+ const progress=$('import-progress');progress.hidden=false;progress.max=paths.length;progress.value=0;
  try{
-  for(let i=0;i<paths.length;i++){
-   const path=paths[i];$('busy-text').textContent='Načítám '+(i+1)+' / '+paths.length+': '+path.split('/').pop();
-   await new Promise(resolve=>requestAnimationFrame(resolve));
-   const gltf=await loadZipModel(archive,path);
-   let meshes=0;gltf.scene.traverse(o=>{if(o.isMesh)meshes++;});if(!meshes){disposeTree(gltf.scene);throw new Error('Model neobsahuje geometrii: '+path);}
-   prepared.push({gltf,path});
-  }
- }catch(error){prepared.forEach(item=>disposeTree(item.gltf.scene));throw error;}
- if(mode==='city'){
-  replaceCity(prepared[0].gltf,{archive:archive.name,path:prepared[0].path});
-  status('Město ze ZIPu načteno: '+world.children.length.toLocaleString('cs')+' objektů. Ctrl+Z vrátí původní scénu.');
- }else{
-  const templates=[];
-  try{
-   for(const {gltf,path} of prepared){
-    const name=path.split('/').pop().replace(/\.(glb|gltf)$/i,'').replaceAll('_',' ');
-    const template=normalizeTemplate(gltf.scene,name,'ZIP · '+archive.name.replace(/\.zip$/i,''));library.remove(template);
-    template.userData.asset.source={archive:archive.name,path};templates.push(template);thumbnail(template);
+  const prepared=await stageImports(paths,{
+   signal:controller.signal,
+   yieldToUI:()=>new Promise(resolve=>requestAnimationFrame(resolve)),
+   load:async(path,signal)=>({gltf:await loadZipModel(archive,path,{signal}),path}),
+   prepare:item=>{
+    let meshes=0;item.gltf.scene.traverse(o=>{if(o.isMesh)meshes++;});if(!meshes)throw new Error('Model neobsahuje geometrii: '+item.path);
+    if(mode==='assets'){
+     const name=item.path.split('/').pop().replace(/.(glb|gltf)$/i,'').replaceAll('_',' ');
+     item.template=normalizeTemplate(item.gltf.scene,name,'ZIP · '+archive.name.replace(/.zip$/i,''),false);
+     item.template.userData.asset.source={archive:archive.name,path:item.path};
+    }
+   },
+   dispose:item=>disposeTree(item.gltf.scene),
+   onProgress:update=>{
+    progress.value=update.completed;
+    $('busy-text').textContent='Načítám '+update.completed+' / '+update.total+': '+update.item.split('/').pop();
+    onProgress?.(update);
    }
-  }catch(error){prepared.forEach(item=>disposeTree(item.gltf.scene));throw error;}
-  history.execute({redo:()=>{library.add(...templates);rebuildCatalog();},undo:()=>{templates.forEach(t=>library.remove(t));rebuildCatalog();}});
-  status('Ze ZIPu přidáno '+templates.length+' assetů. Celou sadu vrátí Ctrl+Z.');
- }
- return {objects:world.children.length,assets:assetEntries.length,imported:paths.length,mode};
+  });
+  if(mode==='city'){
+   replaceCity(prepared[0].gltf,{archive:archive.name,path:prepared[0].path});
+   status('Město ze ZIPu načteno: '+world.children.length.toLocaleString('cs')+' objektů. Ctrl+Z vrátí původní scénu.');
+  }else{
+   const templates=prepared.map(item=>item.template);
+   history.execute({redo:()=>{for(const t of templates)library.add(t);rebuildCatalog();},undo:()=>{for(const t of templates)library.remove(t);rebuildCatalog();}});
+   status('Ze ZIPu přidáno '+templates.length+' assetů. Celou sadu vrátí Ctrl+Z.');
+  }
+  return {objects:world.children.length,assets:assetEntries.length,imported:paths.length,mode};
+ }finally{activeZipImport=null;progress.hidden=true;$('cancel-import').hidden=true;scheduleThumbnails();}
 }
 function setZipMode(mode){
  if(!zipState)return;zipState.mode=mode;
@@ -307,6 +349,13 @@ async function initialize(){
     await importZipSelection(archive,[main.name],'city');
     const importedObjects=world.children.length;
     const props=models.filter(m=>m.asset).map(m=>m.name);
+    let zipBatchCancelled=null;
+    if(props.length>200){
+     const steps=history.undoStack.length,unchangedRevision=revision;
+     try{await importZipSelection(archive,props,'assets',{onProgress:({completed})=>{if(completed===Math.min(250,props.length))activeZipImport.abort();}});}
+     catch(error){if(error.name!=='AbortError')throw error;zipBatchCancelled=true;}
+     if(!zipBatchCancelled||assetEntries.length!==beforeAssets||world.children.length!==importedObjects||history.undoStack.length!==steps||revision!==unchangedRevision)throw new Error('Cancelled import changed the project.');
+    }
     if(props.length)await importZipSelection(archive,props,'assets');
     let zipUndoRedo=true;
     if(props.length)history.undo();history.undo();
@@ -314,8 +363,14 @@ async function initialize(){
     history.redo();if(props.length)history.redo();
     zipUndoRedo&&=world.children.length===importedObjects&&assetEntries.length===beforeAssets+props.length;
     await new Promise(resolve=>requestAnimationFrame(resolve));render();
+    const zipLibraryCount=assetEntries.length;
+    const zipLibraryPaged=$('asset-list').querySelectorAll('.asset-card').length<=ASSET_PAGE_SIZE;
+    const lastEntry=assetEntries.at(-1);$('asset-search').value=lastEntry.name;resetAssetPage();
+    const zipLastAssetPreview=$('asset-list').textContent.includes(lastEntry.name)&&thumbnail(lastEntry.template).startsWith('data:image/png;base64,');
+    $('asset-search').value='';resetAssetPage();
+    if(!zipLibraryPaged||!zipLastAssetPreview)throw new Error('Large library navigation failed.');
     let textures=0;world.traverse(o=>{if(o.material)for(const m of Array.isArray(o.material)?o.material:[o.material])if(m.map?.image?.width)textures++;});
-    nativeHost.postMessage({type:'editor-zip-checked',zipImported:importedObjects>0,zipUndoRedo,zipObjects:importedObjects,zipAssets:props.length,zipModels:models.length,zipTriangles:renderer.info.render.triangles,zipTexturedMeshes:textures,zipMainModel:main.name});
+    nativeHost.postMessage({type:'editor-zip-checked',zipImported:importedObjects>0,zipUndoRedo,zipObjects:importedObjects,zipAssets:props.length,zipBatchCancelled,zipLibraryCount,zipLibraryPaged,zipLastAssetPreview,zipModels:models.length,zipTriangles:renderer.info.render.triangles,zipTexturedMeshes:textures,zipMainModel:main.name});
    }
    dirty=true;revision++;const saved=await saveProject();let projectReloaded=false;
    if(saved&&new URLSearchParams(location.search).get('zip-check')==='1'){

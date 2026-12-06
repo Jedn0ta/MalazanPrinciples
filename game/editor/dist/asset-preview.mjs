@@ -54,7 +54,7 @@ export class AssetPreview {
   this.controls.enableDamping=false;this.controls.enablePan=false;
   this.controls.minZoom=.35;this.controls.maxZoom=6;this.controls.maxPolarAngle=Math.PI*.49;
   this.controls.addEventListener('change',()=>this.render());
-  this.cache=new WeakMap();this.current=null;this.view='iso';this.aspect=4/3;
+  this.cache=new Map();this.current=null;this.view='iso';this.aspect=4/3;
  }
  setModel(template) {
   if(this.current)this.scene.remove(this.current.root);
@@ -68,12 +68,19 @@ export class AssetPreview {
   this.controls.update();this.render();
  }
  render(){if(this.current)this.renderer.render(this.scene,this.camera);}
+ cachedThumbnail(template){
+  const image=this.cache.get(template);
+  if(image){this.cache.delete(template);this.cache.set(template,image);}
+  return image;
+ }
  thumbnail(template) {
-  if(this.cache.has(template))return this.cache.get(template);
+  const cached=this.cachedThumbnail(template);if(cached)return cached;
   this.controls.enabled=false;this.setModel(template);
   this.renderer.setPixelRatio(1);this.renderer.setSize(384,288,false);this.aspect=4/3;this.fit();
   const image=this.renderer.domElement.toDataURL('image/png');
-  this.cache.set(template,image);this.clear();return image;
+  this.cache.set(template,image);
+  if(this.cache.size>256)this.cache.delete(this.cache.keys().next().value);
+  this.clear();return image;
  }
  open(template,container) {
   this.controls.enabled=true;this.setModel(template);container.append(this.renderer.domElement);

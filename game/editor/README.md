@@ -1,4 +1,4 @@
-# Malaz · Editor Darúdžhistánu 0.4
+# Malaz · Editor Darúdžhistánu 0.5
 
 HRA / ADAPTACE. Editor pracuje se současným modelem města s přístavem. Geometrie, mapové souřadnice a metadata zdrojových modelů se nemění při importu; objekty dostávají samostatný editační pivot. Jednotky jsou návrhové, bez potvrzené metrické kalibrace mapy.
 
@@ -11,6 +11,18 @@ Desktopový profil s místní zálohou se ukládá do `%LOCALAPPDATA%/MalazEdito
 Stáhněte `Malaz_Editor_Darujhistan.html` a otevřete jej v aktuálním Chrome nebo Edge. V souboru je celé město, knihovna i 3D engine. Není potřeba server, instalace ani internet. Soubor vytvoří `node build-standalone.mjs` do `release/`.
 
 Pro vývoj spusťte v tomto adresáři `node server.mjs` a otevřete `http://127.0.0.1:4180`. Node.js 24; instalace balíčků není potřeba. Server poskytuje pouze `dist/` a naslouchá lokálně.
+
+## Větší knihovny ve verzi 0.5
+
+Pevný limit 200 assetů v jedné dávce ZIPu je odstraněn. Nebyl limitem celé knihovny ani počtu umístěných objektů. Nadále platí níže uvedené limity objemu dat a 10 000 souborů v jednom ZIPu; 1 000 assetů je velikost ověřovací sady, nikoli nový limit importu.
+
+Modely se načítají postupně s průběhem a tlačítkem **Zrušit import**. Před dokončením celé dávky se knihovna nemění. Zrušení během čtení zastaví rozbalování; právě probíhající parsování GLB se může nejprve dokončit. Připravené modely se při zrušení nebo chybě uvolní. Úspěšný import lze vrátit jedním Ctrl+Z.
+
+Knihovna zobrazuje stránky po 80 kartách a vyhledává v celé sadě. Náhledy se vytvářejí postupně pouze pro viditelné a blízké položky. Mezipaměť uchovává nejvýše 256 náhledů. Tato čísla omezují množství právě zobrazovaných karet a obrázků, nikoli počet assetů v knihovně.
+
+Ověření: všech 23 automatických testů prošlo. Nativní Windows aplikace importovala 1 000 samostatných texturovaných testovacích assetů, vytvořila knihovnu s 1 061 položkami, ověřila náhled posledního modelu, undo/redo a uložení i opětovné otevření projektu. Zrušení druhé zkušební dávky po 250 modelech zachovalo scénu, knihovnu i historii. Sada obsahuje malé modely pro ověření počtu; nejde o měření výkonu tisíce detailních budov.
+
+Zkušební ZIP vytvoří `node tests/make-bulk-fixture.mjs`. Kontrola běží pomocí `MalazEditor.exe --check-zip cesta-k-bulk-1000-test.zip`. Testovací archiv ani výstupní projekt se nepřibalují do aplikace.
 
 ## Import ZIP ve verzi 0.4
 
