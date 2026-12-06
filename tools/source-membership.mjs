@@ -13,11 +13,19 @@ export function validateEditorialSequences(events,facts){
  if(ids.size!==events.length)throw Error('Duplicate timeline event');
  for(const e of selected){
   const c=e.chronology,key=c?.sequenceId+':'+c?.narrativeOrder;
-  if(!c||c.calendarYear!==null||!Number.isInteger(c.narrativeOrder)||c.narrativeOrder<1||orders.has(key))throw Error('Invalid editorial chronology: '+e.eventId);
+  if(!c||typeof c.sequenceId!=='string'||!c.sequenceId.trim()||c.calendarYear!==null||!Number.isInteger(c.narrativeOrder)||c.narrativeOrder<1||orders.has(key))throw Error('Invalid editorial chronology: '+e.eventId);
   orders.add(key);
   if(!e.linkedClaimIds?.length||e.linkedClaimIds.some(id=>{const f=facts.get(id);return !f||f.claimType!=='history'||!f.evidenceRefs?.some(r=>r.bookId===e.bookId);}))throw Error('Unresolved event evidence: '+e.eventId);
   if(!Array.isArray(c.chronologicalAfterEventIds))throw Error('Missing chronological dependencies');
-  for(const id of [...c.chronologicalAfterEventIds,...(c.narrativeAfterEventId?[c.narrativeAfterEventId]:[])]){const p=ids.get(id);if(!p||p.bookId!==e.bookId||p.chronology?.sequenceId!==c.sequenceId||p.chronology.narrativeOrder>=c.narrativeOrder)throw Error('Invalid event predecessor: '+id);}
+  if(new Set(c.chronologicalAfterEventIds).size!==c.chronologicalAfterEventIds.length)throw Error('Duplicate chronological predecessor: '+e.eventId);
+  const predecessor=id=>{const p=ids.get(id);if(!p||p===e||p.audit?.status!=='editorial-scene-anchors'||p.bookId!==e.bookId||p.chronology?.sequenceId!==c.sequenceId)throw Error('Invalid event predecessor: '+id);return p;};
+  // A later-narrated flashback can be chronologically earlier. Narrative edges
+  // alone must point backwards in narration; chronological edges must form a DAG.
+  for(const id of c.chronologicalAfterEventIds)predecessor(id);
+  if(c.narrativeAfterEventId!==null&&c.narrativeAfterEventId!==undefined){const p=predecessor(c.narrativeAfterEventId);if(p.chronology.narrativeOrder>=c.narrativeOrder)throw Error('Invalid narrative predecessor: '+p.eventId);}
  }
+ const states=new Map();
+ const visit=e=>{const state=states.get(e.eventId);if(state===1)throw Error('Cyclic chronological predecessor: '+e.eventId);if(state===2)return;states.set(e.eventId,1);for(const id of e.chronology.chronologicalAfterEventIds)visit(ids.get(id));states.set(e.eventId,2);};
+ for(const e of selected)visit(e);
  return selected;
 }

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "package": "B196-B205",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "7167e20837299a431c826407a1d2f2d80df61383",
+  "predecessorPackage": "B186-B195",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 91,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "cards": 2007,
+    "characters": 1260,
+    "places": 36,
+    "linksChecked": 7700,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 45,
+    "sha256Matched": 45,
+    "completeTextCorpusMatches": 45,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 1288,
+    "priorTimelineAnchors": 26,
+    "priorReadableCardBodies": 1997,
+    "unchangedReaderGameAndExportFiles": 29,
+    "byteIdenticalHistoricalSnapshots": 132,
+    "unchangedCensusRows": 1600
+  },
+  "newDocumentLinksChecked": 50,
+  "scope": "Ten new scene-bounded dossiers across seven books and twenty chronology anchors; source full texts are excluded."
+}

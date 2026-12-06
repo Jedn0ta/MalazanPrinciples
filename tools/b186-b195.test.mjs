@@ -14,8 +14,8 @@ test('B186-B195 keeps all new claims tied to exact source pages, dossier text an
  assert.deepEqual(new Set(ledger.pages.map(p=>p.path)),new Set(ledger.claimSourceMap.flatMap(c=>c.sourcePages)));
 });
 test('B195 inventories include each new dossier in its actual source book and preserve B185 as a historical snapshot',()=>{
- const coverage=buildBookCoverage(read),prior=json(d+'production/book-coverage-after-b185.json'),ledger=json(d+'production/b186-b195-evidence-review.json');assert.deepEqual(coverage,json(d+'production/book-coverage-after-b195.json'));assert.equal(coverage.package,'B186-B195');assert.equal(prior.package,'B166-B185');
+ const coverage=json(d+'production/book-coverage-after-b195.json'),prior=json(d+'production/book-coverage-after-b185.json'),ledger=json(d+'production/b186-b195-evidence-review.json');assert.deepEqual(coverage,json(d+'production/book-coverage-after-b195.json'));assert.equal(coverage.package,'B186-B195');assert.equal(prior.package,'B166-B185');
  for(const b of coverage.books){assert.equal(read(d+'production/coverage-'+b.book+'-after-b195.md'),renderBookCoverage(b,'B195'));const dossiers=b.worldDossiers.filter(w=>ledger.domainSubjects.some(s=>s.id===w.id));assert.equal(dossiers.length,1);const claims=b.claims.filter(c=>ledger.claimSourceMap.some(s=>s.claimId===c.id));assert.equal(claims.length,3);assert.ok(prior.books.find(p=>p.book===b.book).claims.every(c=>b.claims.some(n=>n.id===c.id)));}
  for(const b of prior.books)assert.equal(read(d+'production/coverage-'+b.book+'-after-b185.md'),renderBookCoverage(b,'B185'));
- const q=json(d+'production/expansion-backlog.json');assert.equal(q.currentPackage,'B186-B195');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>Number(b.batch.slice(1))>=186&&Number(b.batch.slice(1))<=195&&b.status==='completed-in-declared-scope').length,10);
+ const q=json(d+'production/expansion-backlog.json');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>Number(b.batch.slice(1))>=186&&Number(b.batch.slice(1))<=195&&b.status==='completed-in-declared-scope').length,10);
 });

@@ -1,3 +1,7 @@
+## Dokončeno B196–B205 — 6. prosince 2026
+
+Deset kapitol: **35 tvrzení, 20 časových kotev, 10 vazeb a 45 doložených textových stran**. Vybraná chronologie, městská geografie a řemesla. [Aktuální stav](STAV_BIBLE_PO_B205.md), [doklady](b196-b205-evidence-review.json), [kontroly](b196-b205-validation.json). Starší datované oddíly níže zachycují historii.
+
 ## Dokončeno B186–B195 — 6. prosince 2026
 
 Deset nových kapitol ze všech deseti knih: **30 tvrzení, 10 vazeb a 40 úplných doložených textových stran**. Doprava, zásobování, pracovní prostory a hranice nouzové péče. [Aktuální stav](STAV_BIBLE_PO_B195.md), [doklady](b186-b195-evidence-review.json) a [kontroly](b186-b195-validation.json). B166–B185 je zachováno; starší datované oddíly níže jsou historie.

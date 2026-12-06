@@ -13,7 +13,7 @@ test('B166-B185 supplies twenty declared batches with source-bound claims and no
  for(const c of ledger.claimSourceMap){const fact=facts.get(c.claimId);assert.ok(fact);assert.equal(fact.entityId,c.entityId);assert.equal(fact.claimSummary,c.summary);assert.equal(fact.safeVisibleFromBook,c.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),c.sourcePages);assert.equal(admitted.has(c.claimId),false);assert.ok(read(c.profileSource).includes(c.summary));assert.ok(c.sourcePages.every(p=>ledger.pages.some(e=>e.path===p)));assert.deepEqual(c.bookGates,books.filter(b=>fact.evidenceRefs.some(e=>e.bookId===b)));}
 });
 test('five event sequences retain narrative order separately from proven chronological dependencies',()=>{
- const all=json(d+'book_event_timeline_seed.json').timeline,events=validateEditorialSequences(all,facts);assert.equal(events.length,15);
+ const all=json(d+'book_event_timeline_seed.json').timeline,events=validateEditorialSequences(all,facts).filter(e=>/^sequence-b17[0-4]$/.test(e.chronology.sequenceId));assert.equal(events.length,15);
  for(const b of ['mt','rg','tth','dod','tcg'])assert.equal(events.filter(e=>e.bookId===b).length,3);
  for(const e of events)assert.deepEqual(e.gameAdaptation,{status:'not-authored',unlocks:[],locked:[]});
  assert.deepEqual(events.find(e=>e.eventId==='event_b171_spirit_death').chronology.chronologicalAfterEventIds,[]);assert.deepEqual(events.find(e=>e.eventId==='event_b172_gate').chronology.chronologicalAfterEventIds,[]);
