@@ -28,7 +28,20 @@ Transformace vychází z přibližné osy severky a používá +Y pro sever v Bl
 
 Městské jádro kombinuje nízké dílny, vysoké řadové domy, slepé fasády, ustoupená patra, domy kolem dvora, obloukové střechy a věžové dominanty. Stěna a okenice jsou samostatné moduly. Výřez bazaru kombinuje dva obloukové vstupy, částečně krytou osu se stánky, otevřené místo s vodou, boční průchod a pracovní střešní spojku. Umístění bazaru u Gadrobi je herní rozhodnutí pro tuto ukázku.
 
-V Blenderu otevři scénu **Darujhistan | katalog modulů**, zapni Asset Browser a vyber **Current File**. Pro jemnější členění použij samostatné fasádní a pouliční díly z [dřívější stavebnice](../assets/builder-kit/README.md).
+## Úpravy mapy po jednotlivých objektech
+
+Stáhni [doplněk Darujhistan Map Editor](darujhistan_map_editor.py). V Blenderu 4.3 otevři **Edit → Preferences → Add-ons → Install from Disk**, vyber soubor a doplněk povol. Otevři [městský model](darujhistan-foundation.blend) nebo jeho pracovní kopii. Ve scéně města nebo bazaru stiskni v 3D pohledu **N** a otevři panel **Darujhistan**.
+
+| Akce | Co dělá |
+| --- | --- |
+| Přidat u 3D kurzoru | Vloží zvolený modul na pozici 3D kurzoru. Pak ho lze normálně posunout, otočit a škálovat. |
+| Vyměnit vybraný objekt | Aktivní budova nebo předmět dostane novou geometrii. Zachová pozici, natočení a měřítko. |
+| Osamostatnit geometrii | Vytvoří vlastní síť objektu, takže úpravy vrcholů v **Edit Mode** neovlivní jiné kopie. |
+| Odebrat vybrané objekty | Odebere herní objekty v aktuální scéně. Mapové linie a katalog jsou před odebráním přes panel chráněné. |
+| Zkopírovat výběr do katalogu | Vloží vybranou importovanou síť do katalogu pro další použití. Před kopírováním nastav patu objektu jako jeho pivot a aplikuj požadované natočení a měřítko. |
+
+Ruční změny ukládej do pracovní kopie Blender souboru. Panel umí exportovat aktivní scénu do GLB i s upraveným rozmístěním. Soubor s výchozími rozmístěními slouží generátoru jako výstup jeho původního běhu. Ruční změny se do něj nezapisují. Pro jemnější členění použij samostatné fasádní a pouliční díly z [dřívější stavebnice](../assets/builder-kit/README.md).
+
 
 Model pokrývá jádro u zálivu a vybrané vnější příjezdy. Hustota zástavby je pracovní a část předměstí zatím tvoří terén. Výsledek poskytuje vizuální geometrii a rozmístění. Navmesh, hráčské kolize a trasy se ladí v cílovém enginu po volbě měřítka.
 
