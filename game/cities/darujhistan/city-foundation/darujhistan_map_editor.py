@@ -46,10 +46,11 @@ def source_module(context):
 def set_module_metadata(obj, template):
     obj["module_id"] = template["module_id"]
     obj["status"] = "NÁVRH"
-    if "wall_grips" in template:
-        obj["wall_grips"] = template["wall_grips"]
-    elif "wall_grips" in obj:
-        del obj["wall_grips"]
+    for key in ("wall_grips", "roof_crossing"):
+        if key in template:
+            obj[key] = template[key]
+        elif key in obj:
+            del obj[key]
 
 
 def already_in_catalog(obj):
@@ -171,8 +172,9 @@ class DARU_OT_register_module(bpy.types.Operator):
         template.asset_mark()
         template["module_id"] = obj.get("module_id", template.name)
         template["status"] = "NÁVRH"
-        if "wall_grips" in obj:
-            template["wall_grips"] = obj["wall_grips"]
+        for key in ("wall_grips", "roof_crossing"):
+            if key in obj:
+                template[key] = obj[key]
         set_module_metadata(obj, template)
         context.scene.daru_editor_module = template.name
         return {"FINISHED"}
