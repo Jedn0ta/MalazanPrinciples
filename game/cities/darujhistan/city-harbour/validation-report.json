@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "originalBuildingTransformsVerified": 3206,
+  "shoreAlignedWarehousesVerified": 34,
+  "harbourInstancesVerified": 819,
+  "sharedHarbourMeshes": 6,
+  "colliderObjects": 314,
+  "quayDirectionsDegrees": 123,
+  "dockLengthRangeProposal": [
+    17.28,
+    46.080000000000005
+  ],
+  "originalCoastAnchorsPreserved": 46,
+  "maxCoastDeviationProposal": 3.7768,
+  "connectedRouteNodes": 851,
+  "connectedRouteEdges": 850,
+  "supportedCentrelineSamples": 5359,
+  "completeCityNavmesh": false,
+  "float32SeamToleranceProposal": 0.001,
+  "limitations": [
+    "Harbour centreline and collider continuity verified; engine capsule movement and full city navigation are not certified.",
+    "Collider export covers quays and timber decks, not the city, stairs, boats or props."
+  ],
+  "files": {
+    "darujhistan-city-harbour.glb": "7ee7cc47495c10c82f53c8a6818046c23c9490f95c4cc7e0844ffac2903ca949",
+    "harbour-collision.glb": "425dd34065283366a0db67737a4c725c9b922a2f972923395e2edefaa7f02636",
+    "harbour-placements.json": "78c5b40fd1528d2394d12fa31436502c6cad8c359f60d33f12d2de42d7df3dd2"
+  }
+}

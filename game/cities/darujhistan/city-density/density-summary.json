@@ -1,0 +1,82 @@
+{
+  "buildings": 3206,
+  "detailedLandmarks": 3,
+  "otherSiteReservations": 7,
+  "blocks": 296,
+  "urbanAreaKm2Proposal": 3.145,
+  "buildingCoveragePercent": 38.7,
+  "districts": {
+    "gadrobi": {
+      "buildings": 1017,
+      "meanFloors": 3.9,
+      "footprintM2": 385488,
+      "grossFloorM2": 1504297,
+      "netResidentialM2": 644437,
+      "residentScenarioAt20M2PerPerson": 32222,
+      "residentScenarioAt16M2PerPerson": 40277,
+      "residentScenarioAt12M2PerPerson": 53703
+    },
+    "marsh": {
+      "buildings": 419,
+      "meanFloors": 4.84,
+      "footprintM2": 153627,
+      "grossFloorM2": 740914,
+      "netResidentialM2": 415114,
+      "residentScenarioAt20M2PerPerson": 20756,
+      "residentScenarioAt16M2PerPerson": 25945,
+      "residentScenarioAt12M2PerPerson": 34593
+    },
+    "lakefront": {
+      "buildings": 440,
+      "meanFloors": 4.89,
+      "footprintM2": 170612,
+      "grossFloorM2": 836888,
+      "netResidentialM2": 406781,
+      "residentScenarioAt20M2PerPerson": 20339,
+      "residentScenarioAt16M2PerPerson": 25424,
+      "residentScenarioAt12M2PerPerson": 33898
+    },
+    "daru": {
+      "buildings": 619,
+      "meanFloors": 5.04,
+      "footprintM2": 232998,
+      "grossFloorM2": 1171130,
+      "netResidentialM2": 695908,
+      "residentScenarioAt20M2PerPerson": 34795,
+      "residentScenarioAt16M2PerPerson": 43494,
+      "residentScenarioAt12M2PerPerson": 57992
+    },
+    "estates": {
+      "buildings": 711,
+      "meanFloors": 2.99,
+      "footprintM2": 274187,
+      "grossFloorM2": 820631,
+      "netResidentialM2": 384055,
+      "residentScenarioAt20M2PerPerson": 19203,
+      "residentScenarioAt16M2PerPerson": 24003,
+      "residentScenarioAt12M2PerPerson": 32005
+    }
+  },
+  "netResidentialM2Proposal": 2546295,
+  "residentScenarios": {
+    "20m2_per_person": 127315,
+    "16m2_per_person": 159143,
+    "12m2_per_person": 212191,
+    "8m2_per_person": 318287
+  },
+  "visitors": {
+    "count": null,
+    "note": "Not quantified by this model; visitors and transit are separate from overnight residential capacity."
+  },
+  "canonicalPeopleInCityReference": 300000,
+  "canonicalAlleysLowerBound": 20000,
+  "distinctCanonicalAlleysModelled": null,
+  "generatedPassageAxisCount": 1805,
+  "rejectedCandidates": {
+    "outside": 1145,
+    "urban-edge": 15,
+    "map-corridor": 825,
+    "steep-terrace": 389,
+    "site": 142
+  }
+}

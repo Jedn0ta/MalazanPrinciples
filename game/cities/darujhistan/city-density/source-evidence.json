@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "status": "adaptation-reference; not a new bible fact",
+  "source": {
+    "book": "Gardens of the Moon",
+    "edition": "English text supplied in the project; publisher and print pagination not established here",
+    "pageConvention": "page field of the supplied 687-page text corpus; not asserted to match printed pagination",
+    "corpusSha256": "8d49b12d38b6ca45971f9df3796853b7924df954f1f9a7ce35ca800d8ffd6853",
+    "corpusIncluded": false
+  },
+  "entries": [
+    {
+      "evidenceId": "DENSITY-GOTM-175",
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "corpusPage": 175,
+      "pageTextSha256": "a06e8110ef5f0626547e9e1075acfbe8bde0978419b33f6bd3bf1b7bfd9e9e2f",
+      "reviewStatus": "PASSAGE_READ",
+      "target": "silhouette",
+      "paraphraseCs": "Zástavba od přístaviště stoupá přes městské čtvrti a vyšší sídla k Majesty Hill; rozmanité střechy tvoří hustý celek a stíní vedlejší ulice.",
+      "interpretationLimitCs": "Výšky a počty domů nejsou v pasáži určeny. Návrhová hustota sama nedokládá splnění popisu zastínění."
+    },
+    {
+      "evidenceId": "DENSITY-GOTM-176",
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "corpusPage": 176,
+      "pageTextSha256": "3a51981650867e8eaf2aa77365867796b0f094bb6ca4c65f3992813605f51870",
+      "reviewStatus": "PASSAGE_READ",
+      "target": "alleys",
+      "paraphraseCs": "Text zmiňuje více než dvacet tisíc uliček, jejichž šířku přirovnává k dvoukolovému vozu.",
+      "interpretationLimitCs": "Počet generovaných úseků není počet odlišných uliček. Tento návrh tento požadavek ještě neplní."
+    },
+    {
+      "evidenceId": "DENSITY-GOTM-191",
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "corpusPage": 191,
+      "pageTextSha256": "a20076859cd6743697da1b3160248a2e2fc84efd44482d391a2248496b337ef8",
+      "reviewStatus": "PASSAGE_READ",
+      "target": "tiers_and_connections",
+      "paraphraseCs": "Vnitrozemí stoupá od přístavu ve čtyřech úrovních k východu. Pět obchodních ulic vede přes Marsh do Lakefront. Následuje dvanáct dřevěných bran do Daru a dvanáct hlídaných bran s železnými mřížemi mezi dolním a horním městem.",
+      "interpretationLimitCs": "Přesné metrické výšky a souřadnice bran pasáž neurčuje. Čtyři pásy jsou návrh; úplná topologie průchodů zatím není realizována."
+    },
+    {
+      "evidenceId": "DENSITY-GOTM-637",
+      "bookId": "gotm",
+      "title": "Gardens of the Moon",
+      "corpusPage": 637,
+      "pageTextSha256": "4dd17af4dee2704c4549c54b25a59d13b39709d3d883650e2a80d7335bca8823",
+      "reviewStatus": "PASSAGE_READ",
+      "target": "people_present",
+      "paraphraseCs": "Během slavnosti Baruk uvádí tři sta tisíc lidí v Darujhistanu a v ulicích.",
+      "interpretationLimitCs": "Pasáž neobsahuje rozpad na stálé obyvatele a návštěvníky. Neopravňuje k vymyšlenému počtu turistů ani k pevnému počtu obyvatel na budovu. Pohyb ulicemi sám o sobě neznamená, že člověk ve městě nebydlí."
+    }
+  ],
+  "modelAssumptions": {
+    "buildingCount": 3206,
+    "floors": [
+      2,
+      6
+    ],
+    "netUsableFraction": 0.72,
+    "netM2PerPersonScenarios": [
+      20,
+      16,
+      12,
+      8
+    ],
+    "residentVisitorSplit": null,
+    "metricScaleVerified": false
+  },
+  "mapSource": "../MAPS.md; map geometry from Toll the Hounds, story-period correspondence remains open"
+}

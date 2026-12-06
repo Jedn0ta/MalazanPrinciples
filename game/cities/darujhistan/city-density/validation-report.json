@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "buildingInstances": 3206,
+  "nearbyFootprintPairsChecked": 17630,
+  "gltfNodesWithBuildingId": 3206,
+  "gltfUniqueMeshes": 2226,
+  "gltfBytes": 12256736,
+  "checks": [
+    "finite exported positions and unit normals",
+    "actual GLB building identities and transforms",
+    "no parcel overlap",
+    "all ordinary building parcels inside working urban boundary",
+    "observed road/wall/shore corridor clearance",
+    "foundation depth",
+    "capacity arithmetic",
+    "unknown visitor count and uncalibrated map scale remain explicit"
+  ],
+  "limits": [
+    "Not a crowd or fire-escape simulation.",
+    "Proposed local passages still require connectivity and walkability review.",
+    "Exact tier gate counts and the 20,000 distinct alley requirement remain unresolved."
+  ]
+}
