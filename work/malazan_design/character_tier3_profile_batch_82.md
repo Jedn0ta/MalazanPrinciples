@@ -1,39 +1,41 @@
-# ULT-05 Tier-3 Compact Profiles — Batch 82
+# ULT-05 Tier-3 Compact Profiles - Batch 82
 
-Internal spoiler-bearing file. Status: open; direct-context guardrails recorded.
+Internal all-book editorial reference. Status: corrected; three bounded biographies and one retained alias reviewed on 2026-12-06.
+
+[Evidence ledger](production/five-b82-evidence-review.json). Page numbers are extraction indices, not printed pagination.
 
 ## Vedor
-- **first_read:** Vedor is a Falahd of Y'Ghatan in the Bonehunters. [BH 261](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt)
-- **guardrail:** Office and place are direct; appearance, actions and fate require review.
-- **identity_and_belonging:** Vedor is a local Falahd associated with Y'Ghatan's civic and military order.
-- **recognition:** Falahd title is secure; no complete portrait supplied.
-- **role_and_actions:** He represents local authority in the Y'Ghatan context. **state_change_or_outcome:** no individual terminal event.
-- **sources_and_gate:** BH gates title and place; confidence medium. **canonical_unknowns:** age, family, policies, appearance and fate unknown.
-- **game_adaptation_separate:** Civic authority NPC only; invented powers design-only.
+
+- **identity_and_belonging:** Falah'd of Y'Ghatan, encountered by Leoman and Corabb on their arrival. He offers the soldiers barracks and Leoman temporary palace hospitality, expecting their onward departure after reprovisioning. [BH 260](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0260.txt) [BH 261](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt) [BH 262](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt)
+- **recognition:** Corabb sees a sallow, sunken face, murky eyes, trembling veined hands and staining around the mouth; he interprets these signs as d'bayang addiction. Silk robes are visible. Keep the diagnosis as Corabb's reading of the signs. [BH 261](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt) [BH 262](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt)
+- **family_report:** Corabb calls Vedor ferret-faced and reports that his brother was found dead in a lover's bed. The account and speculation about the woman are Corabb's report, not a narrated investigation. [BH 189](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0189.txt)
+- **state_change_or_outcome:** After Vedor laughs at Leoman's intention to remain and await the Malazans, Leoman beheads him with a kethra knife and claims rule in Dryjhna's name. The next page follows Vedor's headless corpse on the horse until Dunsparrow pushes it off. His death is explicit, superseding the earlier unknown-outcome stub. [BH 262](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt) [BH 263](../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0263.txt)
+- **review_scope:** Bounded scenes listed here; no claim that every life detail has been exhausted. Unstated particulars remain unestablished in this review.
+- **sources_and_gate:** All facts retain the supporting book and scene; later outcomes are not available in earlier scenes.
 
 ## Veed
-- **first_read:** Veed is a Gral warrior and agent in Reaper's Gale. [RG 451](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0451.txt)
-- **guardrail:** People, role and affiliation are direct; appearance, loyalties and fate require review.
-- **identity_and_belonging:** Veed belongs to the Gral and works as an agent.
-- **recognition:** Gral warrior identity is secure; no stable portrait supplied.
-- **role_and_actions:** He performs agent work for the Gral. **state_change_or_outcome:** no isolated terminal event.
-- **sources_and_gate:** RG gates affiliation and role; confidence medium. **canonical_unknowns:** age, family, rank, employer and fate unknown.
-- **game_adaptation_separate:** Gral agent NPC; hidden agenda is design-only.
+
+- **identity_and_belonging:** Shortened name of [Taralack Veed](character_canon_veed_reconciliation.md#taralack-veed), demonstrated by RG 450-451. The DoD inner persona is a later state route, not a second living Gral or proof of resurrection.
+- **review:** The original census row and its former anchors remain in provenance; the old card redirects to the canonical dossier with a RG identity-reveal boundary.
 
 ## Venaz
-- **first_read:** Venaz is a child and bully in Toll the Hounds. [TtH 544](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0544.txt)
-- **guardrail:** Child identity and behavior are direct; family, later change and fate require review.
-- **identity_and_belonging:** Venaz is a Darujhistan child in the local street social world.
-- **recognition:** Bullying behavior is the secure marker; no full portrait supplied.
-- **role_and_actions:** He intimidates other children. **state_change_or_outcome:** no later state established.
-- **sources_and_gate:** TtH gates child status and behavior; confidence medium. **canonical_unknowns:** age, family, motives and fate unknown.
-- **game_adaptation_separate:** Non-combatant child NPC; violence mechanics are design-only.
+
+- **identity_and_belonging:** An older boy at the Chuffs mining camp, initially assigned to the kitchen rather than simply a Darujhistan street child. Bainisk protects Harllo there; Venaz resents Harllo displacing him as Bainisk's favourite and later challenges Bainisk's authority over the moles. [TTH 543](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0543.txt) [TTH 544](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0544.txt) [TTH 545](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0545.txt) [TTH 548](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0548.txt) [TTH 568](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0568.txt) [TTH 809](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0809.txt) [TTH 860](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0860.txt)
+- **family_and_motive:** His stepfather sold him to the mine four years earlier; his mother was too drunk to resist. He leads younger boys and hopes that serving Gorlas Vidikas, including violence against Harllo, will earn him a place in the noble's household. This narrated background explains the context of his ambition without excusing it or establishing his exact age. [TTH 1139](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1139.txt) [TTH 1140](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1140.txt) [TTH 1141](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1141.txt)
+- **pursuit_and_bainisk:** Venaz and other boys pursue Bainisk and Harllo into the Settle and seize their rope from above. Bainisk, not Venaz, cuts the rope. Later Venaz returns as the new head of the moles to obtain proof of their deaths, finds Bainisk's body, and realizes Harllo escaped. Do not replace this sequence with a claim that Venaz personally cut the rope or struck the fatal blow. [TTH 1144](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1144.txt) [TTH 1145](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1145.txt) [TTH 1150](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1150.txt) [TTH 1236](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1236.txt) [TTH 1237](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1237.txt) [TTH 1238](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1238.txt) [TTH 1239](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1239.txt)
+- **state_change_or_outcome:** Venaz pursues Harllo out of the mine and strangles him on the road. Another boy intervenes; Venaz breaks that boy's left arm. Harllo then hits Venaz's head with a large stone. Venaz staggers into a ditch with a dented skull, blood-filled eyes and involuntary movements. The scene shows a grave head injury and collapse, but does not explicitly pronounce him dead. [TTH 1240](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1240.txt) [TTH 1241](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1241.txt) [TTH 1242](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1242.txt) [TTH 1276](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1276.txt) [TTH 1277](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1277.txt) [TTH 1278](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1278.txt) [TTH 1279](../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1279.txt)
+- **review_scope:** Bounded scenes listed here; no claim that every life detail has been exhausted. Unstated particulars remain unestablished in this review.
+- **sources_and_gate:** All facts retain the supporting book and scene; later outcomes are not available in earlier scenes.
 
 ## Venitt Sathad
-- **first_read:** Venitt Sathad is a Letherii agent and steward in Reaper's Gale. [RG 50](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0050.txt)
-- **guardrail:** Office and faction are direct; appearance, patrons and fate require review.
-- **identity_and_belonging:** Venitt serves Letherii interests as an agent and steward.
-- **recognition:** Administrative office is secure; no complete portrait supplied.
-- **role_and_actions:** He manages information or household duties for Letherii power. **state_change_or_outcome:** no isolated terminal event.
-- **sources_and_gate:** RG gates office and faction; confidence medium. **canonical_unknowns:** age, family, patron, crimes and fate unknown.
-- **game_adaptation_separate:** Bureaucratic agent NPC; secret missions design-only.
+
+- **identity_and_belonging:** House steward and principal agent of Rautos Hivanar. His family has been Indebted to the Hivanars for six generations; his authority as an agent coexists with inherited servitude. [RG 50](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0050.txt) [RG 51](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0051.txt) [RG 52](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0052.txt)
+- **reputation_and_speech:** In Drene, Orbyn Truthfinder describes Venitt as outwardly unremarkable and credits him with covert killings, foreign operations and paying off Gerun Eberict's murderer. Venitt calmly makes Orbyn bargain for his life and demands the Patriotists be exposed to public retribution. Orbyn's claimed hundred victims is testimony, not an independently counted kill list. [RG 1189](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1189.txt) [RG 1190](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1190.txt) [RG 1191](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1191.txt) [RG 1192](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1192.txt)
+- **private_allegiance:** Venitt's own thoughts identify him as an Indebted slave and assassin of Rautos, while wishing Tehol and Bugg success in bringing the system down. Apparent obedience to his master therefore does not exhaust his private aims. [RG 1193](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1193.txt)
+- **state_change_or_outcome:** Venitt kills Letur Anict by driving a knife through his left eye into the brain, cleans the blade and leaves. The narration then says he sets out to eliminate Anict's heirs and acts as an Indebted who has had enough, no longer as Liberty Consign's agent. The killing is completed on-page; killing the wife and children is an intention/departure, not a completed act in this passage. [RG 1471](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1471.txt) [RG 1472](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1472.txt)
+- **review_scope:** Bounded scenes listed here; no claim that every life detail has been exhausted. Unstated particulars remain unestablished in this review.
+- **sources_and_gate:** All facts retain the supporting book and scene; later outcomes are not available in earlier scenes.
+
+## Review boundary and propagation
+
+This is one of five working batches: B82 and targeted revisions of B01-B04. New claims are registered with book gates; retained earlier text is not presented as newly read. No full book text, PDF or cache is included in publication. New material is not automatically admitted to the separately reviewed game projection.

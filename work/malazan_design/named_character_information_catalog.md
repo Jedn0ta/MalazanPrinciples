@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B81: 1,270 accepted identities, 92 linked aliases and all 1,600 provenance rows retained. Five B81 profiles corrected from bounded source scenes; earlier counts below are historical.
+> 2026-12-06, five-batch review: 1,269 accepted identities, 93 linked aliases, all 1,600 provenance rows retained. B82 plus targeted revisions B01-B04; older dated counts are history.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -230,7 +230,7 @@
 | T'amber | named-person-adjunct-aide-and-guard | hoc | hoc p.361 | [ULT-04-B26 deep dossier](character_tier2_dossier_batch_26.md) |
 | Talamandas | named-barghast-spirit | moi | moi p.355 | [ULT-04-B27 deep dossier](character_tier2_dossier_batch_27.md) |
 | Tanakalian | named-person-perish-shield-anvil | bh | bh p.1240 | [ULT-04-B27 deep dossier](character_tier2_dossier_batch_27.md) |
-| Taralack Veed | named-person-gral-warrior-and-nameless-agent | bh | bh p.24 | [ULT-04-B27 deep dossier](character_tier2_dossier_batch_27.md) |
+| Taralack Veed | named-person-gral-warrior-and-nameless-agent | bh, rg, dod (scene-gated) | bh p.23 | [Five-batch B82 review](character_canon_veed_reconciliation.md) |
 | Tarr | named-person-malazan-corporal | hoc | hoc p.277 | deep dossier |
 | Tattersail | named-person-imperial-sorceress | gotm | gotm p.50 | deep dossier |
 | Tavore | named-person-adjunct-and-military-commander | gotm, moi | gotm p.48 | [ULT-04-B27 deep dossier](character_tier2_dossier_batch_27.md) |
@@ -273,26 +273,26 @@
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
-| A'Karonys | named-person-malazan-high-mage | moi | moi p.333 | [ULT-05-B01 compact profile](character_tier3_profile_batch_01.md) |
-| Able | named-person-malazan-sapper | bh | bh p.422 | [ULT-05-B01 compact profile](character_tier3_profile_batch_01.md) |
-| Absi | named-person-child | tcg | tcg p.83 | [ULT-05-B01 compact profile](character_tier3_profile_batch_01.md) |
-| Ahlrada Ahn | named-person-tiste-edur-captain-and-warrior | mt | mt p.767 | [ULT-05-B01 compact profile](character_tier3_profile_batch_01.md) |
-| Aimanan | named-jaghut | tcg | tcg p.15 | [ULT-05-B01 compact profile](character_tier3_profile_batch_01.md) |
-| Aimless | named-person-bridgeburner-corporal | moi | moi p.440 | [ULT-05-B02 compact profile](character_tier3_profile_batch_02.md) |
-| Amby Bole | named-person-mott-irregular-and-trygalle-shareholder | tth | tth p.11 | [ULT-05-B02 compact profile](character_tier3_profile_batch_02.md) |
-| Ameron | named-person-imperial-old-guard | hoc | hoc p.272 | [ULT-05-B02 compact profile](character_tier3_profile_batch_02.md) |
-| Ampelas | named-eleint | bh | bh p.93 | [ULT-05-B02 compact profile](character_tier3_profile_batch_02.md) |
-| Anaster | named-person-first-child-of-the-dead-seed | moi | moi p.386 | [ULT-05-B02 compact profile](character_tier3_profile_batch_02.md) |
-| Andarist | named-person-tiste-andii | hoc | hoc p.511 | [ULT-05-B03 compact profile](character_tier3_profile_batch_03.md) |
-| Apt | named-demon-aptorian | dhg | dhg p.233 | [ULT-05-B03 compact profile](character_tier3_profile_batch_03.md) |
-| Aragan | named-person-imperial-officer | gotm | gotm p.30 | [ULT-05-B03 compact profile](character_tier3_profile_batch_03.md) |
-| Arard | named-person-prince | moi | moi p.815 | [ULT-05-B03 compact profile](character_tier3_profile_batch_03.md) |
-| Ardata | deity-or-ascendant-queen-of-spiders | bh | bh p.645 | [ULT-05-B03 compact profile](character_tier3_profile_batch_03.md) |
-| Asane | named-person-ghost-or-soul-state | dod | dod p.39 | [ULT-05-B04 compact profile](character_tier3_profile_batch_04.md) |
-| Avalt | named-person-conquestor-and-army-commander | dod | dod p.154 | [ULT-05-B04 compact profile](character_tier3_profile_batch_04.md) |
-| Ay Estos | named-tlan-imass-bonecaster | moi | moi p.776 | [ULT-05-B04 compact profile](character_tier3_profile_batch_04.md) |
-| B'nagga | named-person-theck-dominant-and-warrior | mt | mt p.763 | [ULT-05-B04 compact profile](character_tier3_profile_batch_04.md) |
-| Baaljagg | named-animal-ay | moi | moi p.286 | [ULT-05-B04 compact profile](character_tier3_profile_batch_04.md) |
+| A'Karonys | named-person-malazan-high-mage | gotm, moi (scene-gated) | moi p.891 | [Five-batch B01 review](character_tier3_profile_batch_01.md) |
+| Able | named-person-malazan-sapper | bh (scene-gated) | bh p.422 | [Five-batch B01 review](character_tier3_profile_batch_01.md) |
+| Absi | named-person-child | dod, tcg (scene-gated) | dod p.906 | [Five-batch B01 review](character_tier3_profile_batch_01.md) |
+| Ahlrada Ahn | named-person-tiste-andii-concealed-among-edur | mt, bh (scene-gated) | bh p.1492 | [Five-batch B01 review](character_tier3_profile_batch_01.md) |
+| Aimanan | named-jaghut | tcg (scene-gated) | tcg p.1090 | [Five-batch B01 review](character_tier3_profile_batch_01.md) |
+| Aimless | named-person-bridgeburner-corporal | moi, bh (scene-gated) | moi p.440 | [Five-batch B02 review](character_tier3_profile_batch_02.md) |
+| Amby Bole | named-person-mott-irregular-and-trygalle-shareholder | tth, dod, tcg (scene-gated) | tcg p.1052 | [Five-batch B02 review](character_tier3_profile_batch_02.md) |
+| Ameron | named-person-imperial-old-guard | dhg, hoc, dod (scene-gated) | dhg p.57 | [Five-batch B02 review](character_tier3_profile_batch_02.md) |
+| Ampelas | named-eleint | bh, tcg (scene-gated) | bh p.89 | [Five-batch B02 review](character_tier3_profile_batch_02.md) |
+| Anaster | named-person-first-child-of-the-dead-seed | moi (scene-gated) | moi p.791 | [Five-batch B02 review](character_tier3_profile_batch_02.md) |
+| Andarist | named-person-tiste-andii | hoc (scene-gated) | hoc p.499 | [Five-batch B03 review](character_tier3_profile_batch_03.md) |
+| Apt | named-demon-aptorian | dhg, bh (scene-gated) | bh p.1505 | [Five-batch B03 review](character_tier3_profile_batch_03.md) |
+| Aragan | named-person-imperial-officer | gotm, dhg, moi, bh, rg (scene-gated) | rg p.1017 | [Five-batch B03 review](character_tier3_profile_batch_03.md) |
+| Arard | named-person-prince | moi (scene-gated) | moi p.630 | [Five-batch B03 review](character_tier3_profile_batch_03.md) |
+| Ardata | deity-or-ascendant-queen-of-spiders | bh, dod, tcg (scene-gated) | dod p.642 | [Five-batch B03 review](character_tier3_profile_batch_03.md) |
+| Asane | named-person-internal-voice-in-icarium | dod (scene-gated) | dod p.37 | [Five-batch B04 review](character_tier3_profile_batch_04.md) |
+| Avalt | named-person-conquestor-and-army-commander | dod (scene-gated) | dod p.831 | [Five-batch B04 review](character_tier3_profile_batch_04.md) |
+| Ay Estos | named-tlan-imass-bonecaster | moi, hoc (scene-gated) | moi p.776 | [Five-batch B04 review](character_tier3_profile_batch_04.md) |
+| B'nagga | named-person-jheck-dominant-and-soletaken | mt (scene-gated) | mt p.763 | [Five-batch B04 review](character_tier3_profile_batch_04.md) |
+| Baaljagg | named-animal-ay-with-distinct-later-namesake | moi, dod, tcg (scene-gated) | moi p.285 | [Five-batch B04 review](character_tier3_profile_batch_04.md) |
 | Badan Gruk | named-person-malazan-sergeant | rg | rg p.1331 | [ULT-05-B05 compact profile](character_tier3_profile_batch_05.md) |
 | Baran (hound) | named-supernatural-hound-of-shadow | gotm | gotm p.388 | [ULT-05-B05 compact profile](character_tier3_profile_batch_05.md) |
 | Barathol Mekhar | named-person-blacksmith-and-warrior | bh | bh p.25 | [ULT-05-B05 compact profile](character_tier3_profile_batch_05.md) |
@@ -675,10 +675,9 @@
 | Varat Taun | named-person-letherii-officer-later-preda | bh, rg (scene-gated) | bh p.1495 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
 | Vastly Blank | named-person-seti-malazan-heavy-infantry | rg, dod, tcg (scene-gated) | rg p.19 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
 | Vedith | named-person-khundryl-raid-and-wing-commander | dod (scene-gated) | dod p.337 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
-| Vedor | named-person-falahd-of-yghatan | bh | bh p.261 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
-| Veed | named-person-gral-warrior-and-agent | rg | rg p.451 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
-| Venaz | named-person-child-and-bully | tth | tth p.544 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
-| Venitt Sathad | named-person-letherii-agent-and-steward | rg | rg p.50 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
+| Vedor | named-person-falahd-of-yghatan | bh (scene-gated) | bh p.189 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
+| Venaz | named-person-enslaved-mine-child | tth (scene-gated) | tth p.543 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
+| Venitt Sathad | named-person-letherii-agent-and-steward | rg (scene-gated) | rg p.50 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
 | Virrick | named-person-tiste-edur-household-slave | mt | mt p.684 | local character-context signals present |
 | Visto | named-person-child-of-the-snake | dod | dod p.273 | local character-context signals present |
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh | bh p.562 | local character-context signals present |

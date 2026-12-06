@@ -18,11 +18,13 @@ Internal spoiler-bearing file. Status: closed; five evidence summaries source-au
 - **unknowns:** age, appearance, unit, decisions and fate are unknown.
 
 ## A'Karonys
-- **summary:** A named mage associated with the Crimson Guard route; identity is retained as a mentioned magical actor. [GotM 671](../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0671.txt)
-- **book_gate:** GotM; name and mage association are bounded by the cited reference.
-- **unknowns:** appearance, warren, allegiance and fate are unknown.
+
+- **summary:** Dujek tells Whiskeyjack that A'Karonys reported suspicions about Nightchill to Tayschrenn, that Nightchill killed A'Karonys, and that Tayschrenn then struck at her. Dujek frames this as information learned afterwards and says he cornered Tayschrenn. It is later, attributed evidence, not a reason to give Tattersail this knowledge during GotM.
+- **review:** [Current bounded profile](character_tier3_profile_batch_01.md#a-karonys); its scene evidence, identity distinctions and limits supersede this earlier summary.
+
 
 ## Ahlrada Ahn
-- **summary:** A named Tiste Edur figure in the Midnight Tides social and political context. [MT 26](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt)
-- **book_gate:** MT; people affiliation is direct but a fuller route is not established here.
-- **unknowns:** role, appearance, kinship, actions and fate are unknown.
+
+- **summary:** Taralack notices a skin-lightening compound by smell; Icarium had not noticed. Separately, Varat recognizes Ahlrada's features from Bluerose and interprets him as an Andii infiltrator, wishing him success. Keep these observations and Varat's inference about his purpose distinct from an omniscient account of every motive.
+- **review:** [Current bounded profile](character_tier3_profile_batch_01.md#ahlrada-ahn); its scene evidence, identity distinctions and limits supersede this earlier summary.
+

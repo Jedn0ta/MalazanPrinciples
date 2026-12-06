@@ -27427,6 +27427,3167 @@
         "B81 2026-12-06; listed complete cache pages read and matched to supplied corpus.",
         "Evidence kind: scene-narration. Composite claim gated to latest supporting book. Scene and perspective require separate checks."
       ]
+    },
+    {
+      "claimId": "five-b82-vedor-identity-and-belonging",
+      "entityId": "vedor",
+      "claimType": "identity",
+      "claimSummary": "Falah'd of Y'Ghatan, encountered by Leoman and Corabb on their arrival. He offers the soldiers barracks and Leoman temporary palace hospitality, expecting their onward departure after reprovisioning.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 260,
+          "sceneContext": "Vedor - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0260.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 261,
+          "sceneContext": "Vedor - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 262,
+          "sceneContext": "Vedor - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-vedor-recognition",
+      "entityId": "vedor",
+      "claimType": "visual",
+      "claimSummary": "Corabb sees a sallow, sunken face, murky eyes, trembling veined hands and staining around the mouth; he interprets these signs as d'bayang addiction. Silk robes are visible. Keep the diagnosis as Corabb's reading of the signs.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "visual",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 261,
+          "sceneContext": "Vedor - recognition",
+          "evidenceSummary": "Preserve viewpoint-observation-and-inference attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0261.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 262,
+          "sceneContext": "Vedor - recognition",
+          "evidenceSummary": "Preserve viewpoint-observation-and-inference attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-vedor-family-report",
+      "entityId": "vedor",
+      "claimType": "identity",
+      "claimSummary": "Corabb calls Vedor ferret-faced and reports that his brother was found dead in a lover's bed. The account and speculation about the woman are Corabb's report, not a narrated investigation.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 189,
+          "sceneContext": "Vedor - family_report",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0189.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-vedor-state-change-or-outcome",
+      "entityId": "vedor",
+      "claimType": "state",
+      "claimSummary": "After Vedor laughs at Leoman's intention to remain and await the Malazans, Leoman beheads him with a kethra knife and claims rule in Dryjhna's name. The next page follows Vedor's headless corpse on the horse until Dunsparrow pushes it off. His death is explicit, superseding the earlier unknown-outcome stub.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 262,
+          "sceneContext": "Vedor - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0262.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 263,
+          "sceneContext": "Vedor - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Vedor",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0263.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-taralack-veed-identity-and-belonging",
+      "entityId": "taralack_veed",
+      "claimType": "identity",
+      "claimSummary": "Tattooed Gral warrior and last survivor of the Eroth bloodline. He slicks swept-back black hair with spittle, disturbing the flies in it, then arms himself and follows the released demon's trail.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 23,
+          "sceneContext": "Taralack Veed - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0023.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 24,
+          "sceneContext": "Taralack Veed - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0024.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 25,
+          "sceneContext": "Taralack Veed - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0025.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_veed_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-taralack-veed-reported-affiliation",
+      "entityId": "taralack_veed",
+      "claimType": "peopleCulture",
+      "claimSummary": "Mebra's tablet identifies him as an outlawed Gral and a feared instrument of the Nameless Ones; Apsalar reads this intelligence. Preserve the reporting chain, rather than treating the tablet as direct witness of every alleged act.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 164,
+          "sceneContext": "Taralack Veed - reported_affiliation",
+          "evidenceSummary": "Preserve reported-intelligence attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0164.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 165,
+          "sceneContext": "Taralack Veed - reported_affiliation",
+          "evidenceSummary": "Preserve reported-intelligence attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0165.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_veed_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-taralack-veed-identity-reconciliation",
+      "entityId": "taralack_veed",
+      "claimType": "identity",
+      "claimSummary": "The corridor scene first names Taralack Veed, then has Yan Tovis address the same man as Veed while he helps the exhausted Varat Taun. Veed is a shortened name of Taralack, not another living Gral. This local equivalence does not make the later DoD inner persona a physically resurrected man.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 450,
+          "sceneContext": "Taralack Veed - identity_reconciliation",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0450.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 451,
+          "sceneContext": "Taralack Veed - identity_reconciliation",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0451.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_veed_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-taralack-veed-state-change-or-outcome",
+      "entityId": "taralack_veed",
+      "claimType": "state",
+      "claimSummary": "During the destruction caused by Icarium's machine, Taralack initially avoids a falling wall, then a descending stone crushes and tears through his skull and brain. His last memories include his village and killing his woman, her lover and the man's brother. The fatal injury is narrated; the remembered killings remain his recollection.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1657,
+          "sceneContext": "Taralack Veed - state_change_or_outcome",
+          "evidenceSummary": "Preserve narrated-outcome-and-memory attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1657.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1660,
+          "sceneContext": "Taralack Veed - state_change_or_outcome",
+          "evidenceSummary": "Preserve narrated-outcome-and-memory attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1660.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1661,
+          "sceneContext": "Taralack Veed - state_change_or_outcome",
+          "evidenceSummary": "Preserve narrated-outcome-and-memory attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1661.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_veed_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-taralack-veed-later-persona",
+      "entityId": "taralack_veed",
+      "claimType": "peopleCulture",
+      "claimSummary": "DoD presents a Gral slayer who believes his family name is Veed. He kills figures in Icarium's inward experience, explains that the lives are fragments taken inside Icarium, then says that he too must step aside: they remain inside him. Sulkit sees only Icarium, and Veed vanishes. Keep this interior/persona route distinct from physical survival after RG.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1094,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1094.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1095,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1095.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1096,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1096.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1099,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1099.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1100,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1100.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1130,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1130.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1131,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1131.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "sceneContext": "Taralack Veed - later_persona",
+          "evidenceSummary": "Preserve interior-narrative-and-attributed-explanation attribution and stated limits.",
+          "searchQuery": "Taralack Veed",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_veed_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venaz-identity-and-belonging",
+      "entityId": "venaz",
+      "claimType": "identity",
+      "claimSummary": "An older boy at the Chuffs mining camp, initially assigned to the kitchen rather than simply a Darujhistan street child. Bainisk protects Harllo there; Venaz resents Harllo displacing him as Bainisk's favourite and later challenges Bainisk's authority over the moles.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 543,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0543.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 544,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0544.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 545,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0545.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 548,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0548.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 568,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0568.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 809,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0809.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 860,
+          "sceneContext": "Venaz - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0860.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venaz-family-and-motive",
+      "entityId": "venaz",
+      "claimType": "identity",
+      "claimSummary": "His stepfather sold him to the mine four years earlier; his mother was too drunk to resist. He leads younger boys and hopes that serving Gorlas Vidikas, including violence against Harllo, will earn him a place in the noble's household. This narrated background explains the context of his ambition without excusing it or establishing his exact age.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1139,
+          "sceneContext": "Venaz - family_and_motive",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1139.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1140,
+          "sceneContext": "Venaz - family_and_motive",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1140.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1141,
+          "sceneContext": "Venaz - family_and_motive",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1141.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venaz-pursuit-and-bainisk",
+      "entityId": "venaz",
+      "claimType": "peopleCulture",
+      "claimSummary": "Venaz and other boys pursue Bainisk and Harllo into the Settle and seize their rope from above. Bainisk, not Venaz, cuts the rope. Later Venaz returns as the new head of the moles to obtain proof of their deaths, finds Bainisk's body, and realizes Harllo escaped. Do not replace this sequence with a claim that Venaz personally cut the rope or struck the fatal blow.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1144,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1144.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1145,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1145.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1150,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1150.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1236,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1236.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1237,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1237.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1238,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1238.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1239,
+          "sceneContext": "Venaz - pursuit_and_bainisk",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1239.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venaz-state-change-or-outcome",
+      "entityId": "venaz",
+      "claimType": "state",
+      "claimSummary": "Venaz pursues Harllo out of the mine and strangles him on the road. Another boy intervenes; Venaz breaks that boy's left arm. Harllo then hits Venaz's head with a large stone. Venaz staggers into a ditch with a dented skull, blood-filled eyes and involuntary movements. The scene shows a grave head injury and collapse, but does not explicitly pronounce him dead.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1240,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1240.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1241,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1241.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1242,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1242.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1276,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1276.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1277,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1277.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1278,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1278.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1279,
+          "sceneContext": "Venaz - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venaz",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1279.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venitt-sathad-identity-and-belonging",
+      "entityId": "venitt_sathad",
+      "claimType": "identity",
+      "claimSummary": "House steward and principal agent of Rautos Hivanar. His family has been Indebted to the Hivanars for six generations; his authority as an agent coexists with inherited servitude.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 50,
+          "sceneContext": "Venitt Sathad - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0050.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 51,
+          "sceneContext": "Venitt Sathad - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0051.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 52,
+          "sceneContext": "Venitt Sathad - identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0052.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venitt-sathad-reputation-and-speech",
+      "entityId": "venitt_sathad",
+      "claimType": "peopleCulture",
+      "claimSummary": "In Drene, Orbyn Truthfinder describes Venitt as outwardly unremarkable and credits him with covert killings, foreign operations and paying off Gerun Eberict's murderer. Venitt calmly makes Orbyn bargain for his life and demands the Patriotists be exposed to public retribution. Orbyn's claimed hundred victims is testimony, not an independently counted kill list.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1189,
+          "sceneContext": "Venitt Sathad - reputation_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-character-testimony attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1189.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1190,
+          "sceneContext": "Venitt Sathad - reputation_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-character-testimony attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1190.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1191,
+          "sceneContext": "Venitt Sathad - reputation_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-character-testimony attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1191.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1192,
+          "sceneContext": "Venitt Sathad - reputation_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-character-testimony attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1192.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venitt-sathad-private-allegiance",
+      "entityId": "venitt_sathad",
+      "claimType": "peopleCulture",
+      "claimSummary": "Venitt's own thoughts identify him as an Indebted slave and assassin of Rautos, while wishing Tehol and Bugg success in bringing the system down. Apparent obedience to his master therefore does not exhaust his private aims.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1193,
+          "sceneContext": "Venitt Sathad - private_allegiance",
+          "evidenceSummary": "Preserve interior-monologue attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1193.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b82-venitt-sathad-state-change-or-outcome",
+      "entityId": "venitt_sathad",
+      "claimType": "state",
+      "claimSummary": "Venitt kills Letur Anict by driving a knife through his left eye into the brain, cleans the blade and leaves. The narration then says he sets out to eliminate Anict's heirs and acts as an Indebted who has had enough, no longer as Liberty Consign's agent. The killing is completed on-page; killing the wife and children is an intention/departure, not a completed act in this passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1471,
+          "sceneContext": "Venitt Sathad - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1471.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1472,
+          "sceneContext": "Venitt Sathad - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Venitt Sathad",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1472.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_82.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-a-karonys-later-causation-report",
+      "entityId": "a_karonys",
+      "claimType": "peopleCulture",
+      "claimSummary": "Dujek tells Whiskeyjack that A'Karonys reported suspicions about Nightchill to Tayschrenn, that Nightchill killed A'Karonys, and that Tayschrenn then struck at her. Dujek frames this as information learned afterwards and says he cornered Tayschrenn. It is later, attributed evidence, not a reason to give Tattersail this knowledge during GotM.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 891,
+          "sceneContext": "A'Karonys - later_causation_report",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "A'Karonys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0891.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 892,
+          "sceneContext": "A'Karonys - later_causation_report",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "A'Karonys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0892.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 893,
+          "sceneContext": "A'Karonys - later_causation_report",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "A'Karonys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0893.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-able-training-and-equipment",
+      "entityId": "able",
+      "claimType": "visual",
+      "claimSummary": "Bottle places Able with the group covered by Balgrid. Sands says Able, Jump and Gupp only decided to become sappers about a bell earlier that night; Pella sees them rush indoors carrying sharpers rather than throwing them in first. Do not infer formal sapper training or attribute Ebron's warning about Crump to Able.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "visual",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 422,
+          "sceneContext": "Able - training_and_equipment",
+          "evidenceSummary": "Preserve viewpoint-and-dialogue attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0422.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 423,
+          "sceneContext": "Able - training_and_equipment",
+          "evidenceSummary": "Preserve viewpoint-and-dialogue attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0423.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 446,
+          "sceneContext": "Able - training_and_equipment",
+          "evidenceSummary": "Preserve viewpoint-and-dialogue attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0446.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 447,
+          "sceneContext": "Able - training_and_equipment",
+          "evidenceSummary": "Preserve viewpoint-and-dialogue attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0447.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 448,
+          "sceneContext": "Able - training_and_equipment",
+          "evidenceSummary": "Preserve viewpoint-and-dialogue attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0448.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-able-state-change-or-outcome",
+      "entityId": "able",
+      "claimType": "state",
+      "claimSummary": "The building burns after sharpers and a burner go off. An unidentified burning sapper runs out and his munitions explode, killing Moak's squad; the scene does not name that sapper as Able. Gesler later sees only Tulip and Ramp with Thom Tissy and the building that swallowed Able, Jump and Gupp ablaze. Able is presumed lost in this bounded sequence; no individually identified corpse or escape is shown.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 448,
+          "sceneContext": "Able - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0448.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 449,
+          "sceneContext": "Able - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0449.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 450,
+          "sceneContext": "Able - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Able",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0450.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-absi-earlier-name-and-family",
+      "entityId": "absi",
+      "claimType": "identity",
+      "claimSummary": "DoD gives the boy's secret name as Absi Kire, glossed Autumn Promise and gifted by his father. Stavi carries him during the threat to the children; the narration identifies Hetan as mother of Absi, Stavi and Storii. These details are already DoD evidence and must not all be deferred to TCG.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 906,
+          "sceneContext": "Absi - earlier_name_and_family",
+          "evidenceSummary": "Preserve narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0906.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 919,
+          "sceneContext": "Absi - earlier_name_and_family",
+          "evidenceSummary": "Preserve narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0919.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1078,
+          "sceneContext": "Absi - earlier_name_and_family",
+          "evidenceSummary": "Preserve narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1078.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-absi-tcg-family-boundary",
+      "entityId": "absi",
+      "claimType": "identity",
+      "claimSummary": "Olar Ethil identifies Absi as Onos Toolan's son and says the daughters are not of his blood; Gruntle nevertheless calls all three his children. Distinguish biological paternity from Tool's family bond with the twins. Her plan to use Absi as an army's cause/banner is her stated agenda, not an objective prophecy or the child's own wish.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 79,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0079.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 80,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0080.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 81,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0081.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 82,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0082.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 83,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0083.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 84,
+          "sceneContext": "Absi - tcg_family_boundary",
+          "evidenceSummary": "Preserve dialogue-and-narration attribution and stated limits.",
+          "searchQuery": "Absi",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0084.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-ahlrada-ahn-disclosure-perspectives",
+      "entityId": "ahlrada_ahn",
+      "claimType": "identity",
+      "claimSummary": "Taralack notices a skin-lightening compound by smell; Icarium had not noticed. Separately, Varat recognizes Ahlrada's features from Bluerose and interprets him as an Andii infiltrator, wishing him success. Keep these observations and Varat's inference about his purpose distinct from an omniscient account of every motive.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1492,
+          "sceneContext": "Ahlrada Ahn - disclosure_perspectives",
+          "evidenceSummary": "Preserve viewpoint-inference attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1492.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1493,
+          "sceneContext": "Ahlrada Ahn - disclosure_perspectives",
+          "evidenceSummary": "Preserve viewpoint-inference attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1493.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1494,
+          "sceneContext": "Ahlrada Ahn - disclosure_perspectives",
+          "evidenceSummary": "Preserve viewpoint-inference attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1494.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1495,
+          "sceneContext": "Ahlrada Ahn - disclosure_perspectives",
+          "evidenceSummary": "Preserve viewpoint-inference attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1495.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1496,
+          "sceneContext": "Ahlrada Ahn - disclosure_perspectives",
+          "evidenceSummary": "Preserve viewpoint-inference attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1496.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-ahlrada-ahn-state-change-or-outcome",
+      "entityId": "ahlrada_ahn",
+      "claimType": "state",
+      "claimSummary": "Trull drags the wounded Ahlrada back to the First Throne chamber; his eyes reopen, he coughs blood, says Home, and dies. The death is explicit; what precisely Home means to him is not explained by this bounded passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1512,
+          "sceneContext": "Ahlrada Ahn - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1512.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1513,
+          "sceneContext": "Ahlrada Ahn - state_change_or_outcome",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ahlrada Ahn",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1513.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b01-aimanan-dialogue-boundary",
+      "entityId": "aimanan",
+      "claimType": "peopleCulture",
+      "claimSummary": "Gedoran addresses Aimanan as good with numbers and asks whether fourteen dead Jaghut make a slaughter. Aimanan replies by including five thousand Imass. This is grim battle humour in the armed Jaghut line immediately before its charge, not proof of mathematical magic or a report that Aimanan has already died.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1090,
+          "sceneContext": "Aimanan - dialogue_boundary",
+          "evidenceSummary": "Preserve dialogue-and-group-action attribution and stated limits.",
+          "searchQuery": "Aimanan",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1090.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1091,
+          "sceneContext": "Aimanan - dialogue_boundary",
+          "evidenceSummary": "Preserve dialogue-and-group-action attribution and stated limits.",
+          "searchQuery": "Aimanan",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1091.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_01.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-aimless-testimony-and-death-boundary",
+      "entityId": "aimless",
+      "claimType": "state",
+      "claimSummary": "Aimless denies being the soldiers' spokesman but reports their munitions and threatened disobedience; his claim to have broken a previous captain's neck is his own testimony. Quick Ben later names Aimless while passing the sarcophagi of Paran's fallen Bridgeburners. The burial supports death, but supplies no individual fatal blow.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 440,
+          "sceneContext": "Aimless - testimony_and_death_boundary",
+          "evidenceSummary": "Preserve dialogue-and-burial-identification attribution and stated limits.",
+          "searchQuery": "Aimless",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0440.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 441,
+          "sceneContext": "Aimless - testimony_and_death_boundary",
+          "evidenceSummary": "Preserve dialogue-and-burial-identification attribution and stated limits.",
+          "searchQuery": "Aimless",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0441.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1143,
+          "sceneContext": "Aimless - testimony_and_death_boundary",
+          "evidenceSummary": "Preserve dialogue-and-burial-identification attribution and stated limits.",
+          "searchQuery": "Aimless",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1143.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-amby-bole-rescue-motive",
+      "entityId": "amby_bole",
+      "claimType": "peopleCulture",
+      "claimSummary": "Precious first offers herself if Amby saves Faint; he rejects her and says he never wants to see her again. She then threatens to pursue him everywhere except the lethal manifestation, and he runs into it. The rescue must not be rewritten as his acceptance of her romantic bargain.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1052,
+          "sceneContext": "Amby Bole - rescue_motive",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Amby Bole",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1052.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1053,
+          "sceneContext": "Amby Bole - rescue_motive",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Amby Bole",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1053.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-amby-bole-rescue-and-acknowledgement",
+      "entityId": "amby_bole",
+      "claimType": "peopleCulture",
+      "claimSummary": "Amby emerges carrying Faint and hauling Aranict, followed by Brys; after collapsing, he coughs. Later Aranict explicitly says that without Amby they would still have failed. This establishes his contribution and immediate survival, not a later home or settled relationship.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1054,
+          "sceneContext": "Amby Bole - rescue_and_acknowledgement",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Amby Bole",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1054.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1061,
+          "sceneContext": "Amby Bole - rescue_and_acknowledgement",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Amby Bole",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1061.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1062,
+          "sceneContext": "Amby Bole - rescue_and_acknowledgement",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Amby Bole",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1062.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-ameron-history-disclosure",
+      "entityId": "ameron",
+      "claimType": "identity",
+      "claimSummary": "DG records Duiker's report of disappearance without a recovered body and Bult's alternative to presumed murder. The detailed corsair recruitment, half-Napan ancestry and Nok's explanation of shame and abandonment appear in HoC, not DG. They must retain their later disclosure gate and the speakers' attribution.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 57,
+          "sceneContext": "Ameron - history_disclosure",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "Ameron",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0057.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 272,
+          "sceneContext": "Ameron - history_disclosure",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "Ameron",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0272.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 273,
+          "sceneContext": "Ameron - history_disclosure",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "Ameron",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0273.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 274,
+          "sceneContext": "Ameron - history_disclosure",
+          "evidenceSummary": "Preserve retrospective-testimony attribution and stated limits.",
+          "searchQuery": "Ameron",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0274.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-ameron-later-reference",
+      "entityId": "ameron",
+      "claimType": "peopleCulture",
+      "claimSummary": "Quick Ben lists Ameron among the early imperial figures whose lives Tavore studied. This DoD mention expands the history of his reputation; it is not Ameron's living reappearance or proof of a new office.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1187,
+          "sceneContext": "Ameron - later_reference",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Ameron",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1187.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-ampelas-cosmological-testimony",
+      "entityId": "ampelas",
+      "claimType": "peopleCulture",
+      "claimSummary": "Edgewalker identifies Ampelas, Kalse and Eloth as pure-blood Eleint. Ampelas claims a shaping role in Emurlahn, comments on elemental forces and says the Crippled God works through the sundered realm. Cotillion challenges the dragons' claims; preserve this as a contested dialogue, not unqualified cosmological exposition.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 89,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0089.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 92,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0092.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 93,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0093.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 94,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0094.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 95,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0095.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 96,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0096.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 97,
+          "sceneContext": "Ampelas - cosmological_testimony",
+          "evidenceSummary": "Preserve attributed-cosmological-dialogue attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0097.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-ampelas-role-and-actions",
+      "entityId": "ampelas",
+      "claimType": "peopleCulture",
+      "claimSummary": "Silchas Ruin's sword releases Eloth, Ampelas and Kalse. With Silchas, Tulas Shorn and later Telorast and Curdle they form seven Ancients. The seven attack the dragons assailing Korabas to save her, drawing those attackers away. This corrects the former claim that Ampelas joins the attack against Korabas.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1166,
+          "sceneContext": "Ampelas - role_and_actions",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1166.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1167,
+          "sceneContext": "Ampelas - role_and_actions",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1167.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1168,
+          "sceneContext": "Ampelas - role_and_actions",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1168.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1169,
+          "sceneContext": "Ampelas - role_and_actions",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1169.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-ampelas-state-change-or-outcome",
+      "entityId": "ampelas",
+      "claimType": "state",
+      "claimSummary": "Eloth negotiates Silchas's promise to break their chains if they prevail. Ampelas's anticipation of death is not the final outcome: the later aftermath identifies the three Eleint from Emurlahn as surviving, their souls still bound to Silchas's sword. The scene does not explain the binding or show the promise of permanent release fulfilled.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1167,
+          "sceneContext": "Ampelas - state_change_or_outcome",
+          "evidenceSummary": "Preserve dialogue-and-later-aftermath attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1167.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1169,
+          "sceneContext": "Ampelas - state_change_or_outcome",
+          "evidenceSummary": "Preserve dialogue-and-later-aftermath attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1169.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1275,
+          "sceneContext": "Ampelas - state_change_or_outcome",
+          "evidenceSummary": "Preserve dialogue-and-later-aftermath attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1276,
+          "sceneContext": "Ampelas - state_change_or_outcome",
+          "evidenceSummary": "Preserve dialogue-and-later-aftermath attribution and stated limits.",
+          "searchQuery": "Ampelas",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1276.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-anaster-fear-and-transfer",
+      "entityId": "anaster",
+      "claimType": "peopleCulture",
+      "claimSummary": "The captured Anaster fears Itkovian and begs to be killed. Later the new Destriant of the Grey Swords requests him from Paran so that her own female Shield Anvil can remove his pain, which Anaster equates with his identity. Paran agrees. The latter proposal is not an embrace performed by Itkovian.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 791,
+          "sceneContext": "Anaster - fear_and_transfer",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0791.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 792,
+          "sceneContext": "Anaster - fear_and_transfer",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0792.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 899,
+          "sceneContext": "Anaster - fear_and_transfer",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0899.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 900,
+          "sceneContext": "Anaster - fear_and_transfer",
+          "evidenceSummary": "Preserve dialogue-and-action attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0900.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b02-anaster-state-change-or-outcome",
+      "entityId": "anaster",
+      "claimType": "state",
+      "claimSummary": "Gruntle later perceives the body as no longer empty; the new occupant explicitly recalls having been a Malazan scout before arriving in this body, and Toc's own viewpoint says that only the body is Anaster's. Keep original Anaster and Toc's occupancy separate. The exact removal and destination of Anaster's original soul are not directly narrated in these passages.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 1138,
+          "sceneContext": "Anaster - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-and-explicit-self-identification attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1138.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1147,
+          "sceneContext": "Anaster - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-and-explicit-self-identification attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1147.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1148,
+          "sceneContext": "Anaster - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-and-explicit-self-identification attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1148.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1151,
+          "sceneContext": "Anaster - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-and-explicit-self-identification attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1151.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1152,
+          "sceneContext": "Anaster - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-and-explicit-self-identification attribution and stated limits.",
+          "searchQuery": "Anaster",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1152.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_02.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-andarist-portrait-and-kinship-boundary",
+      "entityId": "andarist",
+      "claimType": "visual",
+      "claimSummary": "Cutter sees a long, lean, blood-covered frame, lost helm and matted hair. Apsalar expands Darist to Andarist; Cutter infers the brotherhood with Rake and reads Andarist's reaction as confirmation. The subsequent account identifies the young defenders as Rake's grandchildren. Keep direct bodily observations, Cutter's recognition and the account of kinship distinguishable.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "visual",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 499,
+          "sceneContext": "Andarist - portrait_and_kinship_boundary",
+          "evidenceSummary": "Preserve narration-and-viewpoint attribution and stated limits.",
+          "searchQuery": "Andarist",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0499.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 500,
+          "sceneContext": "Andarist - portrait_and_kinship_boundary",
+          "evidenceSummary": "Preserve narration-and-viewpoint attribution and stated limits.",
+          "searchQuery": "Andarist",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0500.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 501,
+          "sceneContext": "Andarist - portrait_and_kinship_boundary",
+          "evidenceSummary": "Preserve narration-and-viewpoint attribution and stated limits.",
+          "searchQuery": "Andarist",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0501.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-andarist-succession-boundary",
+      "entityId": "andarist",
+      "claimType": "peopleCulture",
+      "claimSummary": "Traveller takes the blade from Andarist's body, chooses the name Vengeance and says he will remain long enough to honour him. This temporary undertaking does not appoint Traveller a permanent successor by an otherwise unseen ceremony.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 510,
+          "sceneContext": "Andarist - succession_boundary",
+          "evidenceSummary": "Preserve action-and-dialogue attribution and stated limits.",
+          "searchQuery": "Andarist",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0510.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 511,
+          "sceneContext": "Andarist - succession_boundary",
+          "evidenceSummary": "Preserve action-and-dialogue attribution and stated limits.",
+          "searchQuery": "Andarist",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0511.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-apt-state-change-or-outcome",
+      "entityId": "apt",
+      "claimType": "state",
+      "claimSummary": "At the First Throne, Trull explicitly asks why Minala is holding Apt back. In the ensuing Icarium fight the single-forelegged, dark demon attacks to save Trull; Icarium severs its neck. The following page calls it the Aptorian and describes the jaws' death-grip. This continuous scene supports Apt's death and supersedes the earlier claim that this audit has no death scene.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1505,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1505.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1506,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1506.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1507,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1507.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1511,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1511.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1512,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1512.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1513,
+          "sceneContext": "Apt - state_change_or_outcome",
+          "evidenceSummary": "Preserve continuous-scene-identification attribution and stated limits.",
+          "searchQuery": "Apt",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1513.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-aragan-earlier-diplomacy-report",
+      "entityId": "aragan",
+      "claimType": "peopleCulture",
+      "claimSummary": "Fiddler recalls Aragan as a nobleborn dignitary among the negotiators with the Moranth, alongside Tayschrenn and Onos T'oolan, before the march on Mott. This is an RG retrospective account of an earlier event, not a new RG posting or direct present-day appearance.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1017,
+          "sceneContext": "Aragan - earlier_diplomacy_report",
+          "evidenceSummary": "Preserve retrospective-memory attribution and stated limits.",
+          "searchQuery": "Aragan",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1017.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1018,
+          "sceneContext": "Aragan - earlier_diplomacy_report",
+          "evidenceSummary": "Preserve retrospective-memory attribution and stated limits.",
+          "searchQuery": "Aragan",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1018.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1019,
+          "sceneContext": "Aragan - earlier_diplomacy_report",
+          "evidenceSummary": "Preserve retrospective-memory attribution and stated limits.",
+          "searchQuery": "Aragan",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1019.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-arard-identity-and-belonging",
+      "entityId": "arard",
+      "claimType": "identity",
+      "claimSummary": "Exiled prince of Coral, whose followers are called the Coralessian Company in the MoI glossary. His reported emergence from tunnels and the Mask Council coronation belong to Capustan, not to the later fall of Coral. Origin and location of the restoration must be kept separate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 630,
+          "sceneContext": "Arard - identity_and_belonging",
+          "evidenceSummary": "Preserve narrative-reports-and-glossary attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0630.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 815,
+          "sceneContext": "Arard - identity_and_belonging",
+          "evidenceSummary": "Preserve narrative-reports-and-glossary attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0815.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 816,
+          "sceneContext": "Arard - identity_and_belonging",
+          "evidenceSummary": "Preserve narrative-reports-and-glossary attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0816.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 996,
+          "sceneContext": "Arard - identity_and_belonging",
+          "evidenceSummary": "Preserve narrative-reports-and-glossary attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0996.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1160,
+          "sceneContext": "Arard - identity_and_belonging",
+          "evidenceSummary": "Preserve narrative-reports-and-glossary attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1160.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-arard-first-read",
+      "entityId": "arard",
+      "claimType": "peopleCulture",
+      "claimSummary": "Anaster suspects that Prince Arard hides beneath Capustan. Later Picker reports a man claiming that name demanding an audience with Onearm's Host; Paran directs him to the Thrall. Coll subsequently hears the drums of Arard's coronation under the Mask Council. These are reported/off-stage political events, not a direct portrait or voice.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 630,
+          "sceneContext": "Arard - first_read",
+          "evidenceSummary": "Preserve character-reports-and-scene-setting attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0630.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 815,
+          "sceneContext": "Arard - first_read",
+          "evidenceSummary": "Preserve character-reports-and-scene-setting attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0815.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 816,
+          "sceneContext": "Arard - first_read",
+          "evidenceSummary": "Preserve character-reports-and-scene-setting attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0816.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 996,
+          "sceneContext": "Arard - first_read",
+          "evidenceSummary": "Preserve character-reports-and-scene-setting attribution and stated limits.",
+          "searchQuery": "Arard",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0996.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b03-ardata-elder-reports",
+      "entityId": "ardata",
+      "claimType": "peopleCulture",
+      "claimSummary": "Sechul Lath calls Ardata elusive; Errastas says she has evaded him, and later asserts that she schemes anew after Korabas's release. These DoD/TCG conversations place her in the Elders' deliberations but do not show her physically present or confirm the Errant's confidence about her intentions.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 642,
+          "sceneContext": "Ardata - elder_reports",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Ardata",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0642.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 948,
+          "sceneContext": "Ardata - elder_reports",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Ardata",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0948.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 674,
+          "sceneContext": "Ardata - elder_reports",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Ardata",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0674.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 675,
+          "sceneContext": "Ardata - elder_reports",
+          "evidenceSummary": "Preserve character-testimony attribution and stated limits.",
+          "searchQuery": "Ardata",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0675.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_03.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-asane-identity-and-belonging",
+      "entityId": "asane",
+      "claimType": "identity",
+      "claimSummary": "One of the named voices in the solitary wanderer later identified as Icarium. The opening exterior description shows one gaunt, dusty-green, tusked body speaking in seven voices; it does not establish a newly constructed physical body for Asane.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 37,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0037.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 38,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0038.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 39,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0039.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 40,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0040.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1131,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1131.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "sceneContext": "Asane - identity_and_belonging",
+          "evidenceSummary": "Preserve exterior-narration-and-identity-reveal attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-asane-state-change-or-outcome",
+      "entityId": "asane",
+      "claimType": "state",
+      "claimSummary": "Last and Sheb hear Asane's screams cease and regard her as killed in the inward slayer sequence. Yet her voice later urges Icarium to remember the children of the world as he must seal the breach. This persistence defeats a claim of total annihilation at the internal killing; it does not establish a separately living body.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1124,
+          "sceneContext": "Asane - state_change_or_outcome",
+          "evidenceSummary": "Preserve interior-viewpoint-and-later-voice attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1124.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1125,
+          "sceneContext": "Asane - state_change_or_outcome",
+          "evidenceSummary": "Preserve interior-viewpoint-and-later-voice attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1125.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1578,
+          "sceneContext": "Asane - state_change_or_outcome",
+          "evidenceSummary": "Preserve interior-viewpoint-and-later-voice attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1578.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1579,
+          "sceneContext": "Asane - state_change_or_outcome",
+          "evidenceSummary": "Preserve interior-viewpoint-and-later-voice attribution and stated limits.",
+          "searchQuery": "Asane",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1579.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-avalt-logistics-and-command",
+      "entityId": "avalt",
+      "claimType": "peopleCulture",
+      "claimSummary": "Avalt reports deserting officers, failed boots and armour rigging, rotting bedding, spoiled staples and the army's inability to match the Perish pace. Rava refuses his offered resignation and orders repair of the army. Tanakalian's later comparison with the Evertine Legion is testimony about marching quality, not proof of Avalt's death or a narrated destruction of his force.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 831,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0831.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 832,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0832.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 833,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0833.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1299,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1299.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1300,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1300.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1301,
+          "sceneContext": "Avalt - logistics_and_command",
+          "evidenceSummary": "Preserve dialogue-and-later-assessment attribution and stated limits.",
+          "searchQuery": "Avalt",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1301.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-ay-estos-timeline-and-attribution",
+      "entityId": "ay_estos",
+      "claimType": "peopleCulture",
+      "claimSummary": "MoI directly shows Ay Estos speaking for the Logros at the Gathering and introducing Olar Ethil, who travelled separately on another task. HoC records Onrack remembering Ay Estos as lost in the last Jhag Odhan war and considering him only one possible renegade Bonecaster. These different narrative contexts do not establish a new disappearance after the Gathering, confirmed membership among the six, or death.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 776,
+          "sceneContext": "Ay Estos - timeline_and_attribution",
+          "evidenceSummary": "Preserve direct-scene-and-retrospective-speculation attribution and stated limits.",
+          "searchQuery": "Ay Estos",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0776.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 777,
+          "sceneContext": "Ay Estos - timeline_and_attribution",
+          "evidenceSummary": "Preserve direct-scene-and-retrospective-speculation attribution and stated limits.",
+          "searchQuery": "Ay Estos",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0777.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 752,
+          "sceneContext": "Ay Estos - timeline_and_attribution",
+          "evidenceSummary": "Preserve direct-scene-and-retrospective-speculation attribution and stated limits.",
+          "searchQuery": "Ay Estos",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-b-nagga-soletaken-and-intent",
+      "entityId": "b_nagga",
+      "claimType": "peopleCulture",
+      "claimSummary": "B'nagga leads the Soletaken Jheck into Letheras; the sequence explicitly describes more than nine thousand white-furred wolves and his joining their howls. His thoughts reveal a plan for Jheck supremacy and the slaughter of Rhulad and the Edur, whom he treats as temporary allies. This establishes the wolf-form group context and his ambition, not its successful accomplishment or individually measured beast proportions.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "peopleCulture",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 763,
+          "sceneContext": "B'nagga - soletaken_and_intent",
+          "evidenceSummary": "Preserve narration-and-interior-plan attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0763.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 764,
+          "sceneContext": "B'nagga - soletaken_and_intent",
+          "evidenceSummary": "Preserve narration-and-interior-plan attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0764.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 765,
+          "sceneContext": "B'nagga - soletaken_and_intent",
+          "evidenceSummary": "Preserve narration-and-interior-plan attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0765.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1157,
+          "sceneContext": "B'nagga - soletaken_and_intent",
+          "evidenceSummary": "Preserve narration-and-interior-plan attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1157.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1158,
+          "sceneContext": "B'nagga - soletaken_and_intent",
+          "evidenceSummary": "Preserve narration-and-interior-plan attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1158.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-b-nagga-state-change-or-outcome",
+      "entityId": "b_nagga",
+      "claimType": "state",
+      "claimSummary": "Feather Witch notes B'nagga's absence from Rhulad's immediate court after conquest. That observation does not report his death, confirm his planned overthrow or explain where he went.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 1258,
+          "sceneContext": "B'nagga - state_change_or_outcome",
+          "evidenceSummary": "Preserve viewpoint-observation attribution and stated limits.",
+          "searchQuery": "B'nagga",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1258.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-baaljagg-identity-and-belonging",
+      "entityId": "baaljagg",
+      "claimType": "identity",
+      "claimSummary": "The living female ay carries Fanderay's lost soul, not Togg's. Toc carries Togg; after Toc's death Kilava opens Baaljagg's way to him. The reunion shows Fanderay running beside Baaljagg before joining Togg. The vision of merged souls does not justify collapsing all three identities.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 285,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0285.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 286,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0286.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 287,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0287.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1073,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1073.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1088,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1088.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1089,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1089.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1103,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1103.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1104,
+          "sceneContext": "Baaljagg - identity_and_belonging",
+          "evidenceSummary": "Preserve vision-narrative-and-explicit-reunion attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1104.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-baaljagg-later-namesake",
+      "entityId": "baaljagg",
+      "claimType": "identity",
+      "claimSummary": "DoD explicitly has Toc recognize that the summoned undead ay guarding Tool's son is not the living Baaljagg. He calls it a reflection/simulacrum, then gives it the name Baaljagg. Later narration uses that name for the rotted, empty-eyed wolf travelling with Setoc and the children. Shared name is not proof that the original ay died and was resurrected.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1041,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1041.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1042,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1042.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1043,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1043.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1265,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1265.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1266,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1266.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1267,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1267.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1268,
+          "sceneContext": "Baaljagg - later_namesake",
+          "evidenceSummary": "Preserve viewpoint-identification-and-naming attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1268.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-baaljagg-state-change-or-outcome",
+      "entityId": "baaljagg",
+      "claimType": "state",
+      "claimSummary": "The undead ay bearing the name Baaljagg attacks Olar Ethil; she tears out part of its spine and it collapses. Gruntle explicitly calls this killing the boy's dog, and Absi kneels beside the desiccated body. This TCG death belongs to the later named undead guardian and must not be silently assigned to the living MoI ay.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "state",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 80,
+          "sceneContext": "Baaljagg - state_change_or_outcome",
+          "evidenceSummary": "Preserve narration-and-dialogue attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0080.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 81,
+          "sceneContext": "Baaljagg - state_change_or_outcome",
+          "evidenceSummary": "Preserve narration-and-dialogue attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0081.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 82,
+          "sceneContext": "Baaljagg - state_change_or_outcome",
+          "evidenceSummary": "Preserve narration-and-dialogue attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0082.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 83,
+          "sceneContext": "Baaljagg - state_change_or_outcome",
+          "evidenceSummary": "Preserve narration-and-dialogue attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0083.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 84,
+          "sceneContext": "Baaljagg - state_change_or_outcome",
+          "evidenceSummary": "Preserve narration-and-dialogue attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0084.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
+    },
+    {
+      "claimId": "five-b04-baaljagg-recognition",
+      "entityId": "baaljagg",
+      "claimType": "visual",
+      "claimSummary": "Living MoI ay: enormous female wolf, with soft brown eyes in Toc's vision encounter. Later named undead guardian: patchy rotted hide, exposed teeth and black eyeholes in Setoc's account. These are separately scoped appearances.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "visual",
+        "fallback": "Later identity, report or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 285,
+          "sceneContext": "Baaljagg - recognition",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0285.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1265,
+          "sceneContext": "Baaljagg - recognition",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1265.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1266,
+          "sceneContext": "Baaljagg - recognition",
+          "evidenceSummary": "Preserve scene-narration attribution and stated limits.",
+          "searchQuery": "Baaljagg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1266.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_04.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
+        "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
+      ]
     }
   ],
   "validatorRules": [

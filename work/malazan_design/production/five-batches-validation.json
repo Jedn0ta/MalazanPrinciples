@@ -1,0 +1,78 @@
+{
+  "reviewedOn": "2026-12-06",
+  "baseCommit": "4bd2170852374e012f88f0dbf9b1caf89f781968",
+  "scope": "Five working batches: completion of B82 and targeted revisions of B01-B04; 24 profile tasks plus retained Veed alias.",
+  "sourceReview": {
+    "uniqueCompletePages": 230,
+    "newRegisteredClaims": 52,
+    "visualPdfInspection": false,
+    "allListedPageHashesVerified": true,
+    "batches": [
+      {
+        "batch": "B82",
+        "listedPages": 79,
+        "claims": 17
+      },
+      {
+        "batch": "B01",
+        "listedPages": 32,
+        "claims": 8
+      },
+      {
+        "batch": "B02",
+        "listedPages": 51,
+        "claims": 10
+      },
+      {
+        "batch": "B03",
+        "listedPages": 25,
+        "claims": 7
+      },
+      {
+        "batch": "B04",
+        "listedPages": 53,
+        "claims": 10
+      }
+    ],
+    "sharedPagesCountedOnce": true
+  },
+  "validation": {
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 42,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "cards": 1292,
+      "characters": 1269,
+      "places": 23,
+      "linksChecked": 3079,
+      "errors": []
+    },
+    "identityLedger": {
+      "retainedRows": 1600,
+      "accepted": 1269,
+      "aliases": 93,
+      "tiers": [
+        248,
+        0,
+        409,
+        612
+      ]
+    },
+    "reviewScreen": {
+      "sectionsScreened": 409,
+      "candidates": 287,
+      "candidatesInDeclaredClosedBatches": 282,
+      "meaning": "Wording candidates, not confirmed semantic errors."
+    }
+  },
+  "limits": [
+    "Targeted revisions; unchanged earlier fields were not all freshly reread.",
+    "Baaljagg name route preserves distinction between the living ay and later named undead guardian; no resurrection asserted.",
+    "New claims not automatically admitted to the game projection.",
+    "No full books, PDFs, source page caches or raw discovery extracts included."
+  ],
+  "nextWork": "Targeted B05 onward; original B01-B82 has no declared-open batch, but ULT-05 and whole-bible review remain open."
+}

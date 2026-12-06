@@ -1,5 +1,16 @@
 # Named Character Identity Layer Closure — ULT-01 to ULT-03
 
+## Pět pracovních dávek: B82 a revize B01–B04 — 6. prosince 2026
+
+Dokončena B82 a cílená druhá revize B01–B04: 24 profilových zadání, s převedením duplicitního Veeda na [Taralacka Veeda](character_canon_veed_reconciliation.md). Opravy zahrnují Vedorovu smrt, Venazovu rodinu a důlní děj, Venittovo jednání, A’Karonysovo pozdější svědectví, Anasterovu léčbu a oddělení Toca, Ampelasovu pomoc Korabas a přežití, Aptinu smrt, Arardův původ oproti místu korunovace a obě pojmenování Baaljagg.
+
+Nově přečteno **230 různých celých stran**, porovnaných s dodaným korpusem. Pět manifestů registruje **52 nových tvrzení**: [B82](production/five-b82-evidence-review.json), [B01](production/five-b01-evidence-review.json), [B02](production/five-b02-evidence-review.json), [B03](production/five-b03-evidence-review.json), [B04](production/five-b04-evidence-review.json). Sdílené stránky jsou v tomto součtu započtené jednou. Neproběhla nová vizuální kontrola PDF. Nezměněné starší části profilů nejsou vydávány za nově přečtené ani úplné životopisy.
+
+Aktuálně **1 269 přijatých identit, 93 aliasů a 1 600 řádků provenience**, tiery 248 / 0 / 409 / 612. Knižní hranice, svědectví, vzpomínky, záměry, závažné zranění a doložená úmrtí zůstávají rozlišené. Nová evidence se automaticky neuvolňuje do herního kontextu. Původní řada B01–B82 už nemá otevřený první průchod; **ULT-05 zůstává otevřené pro obsahové revize**, dále B05 a následující rizikové profily. Starší datované stavy níže jsou historie.
+
+Kontrola pěti dávek: **42 testů prošlo, 3 079 katalogových cest a odkazů bez chyb**. Katalog má 1 269 postav a 23 míst; starý odkaz Veed vede na Taralacka Veeda. Screening eviduje 287 kandidátů ze 409 oddílů, nikoli 287 potvrzených chyb. [Výsledek kontrol](production/five-batches-validation.json).
+
+
 ## B80: opravy profilů a sjednocení Uruala / Urugala — 6. prosince 2026
 
 [B80](character_tier3_profile_batch_80.md) nyní obsahuje čtyři samostatné biografie a jeden zachovaný alias. Opraven rod Unnutal Hebaz a Uru Hely, doplněny doložené popisy, služba, vztahy a události dalších knih. Urstův profil rozlišuje postupné odhalení identity a nejistý osud; související chybný závěr u Pinosel je opraven. [Urual a Urugal](character_canon_urugal_reconciliation.md) jsou podle výslovného textu jedna postava; jde o promítnutí již známé identity do dosud rozporných záznamů.

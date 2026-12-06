@@ -148,5 +148,94 @@
     "resolutionSource": "work/malazan_design/production/b81-evidence-review.json",
     "resolution": "Five source-bounded biographies, linked B80 correction, propagated census and catalog, and central claims with book gates.",
     "impact": "Identity counts unchanged; previous evidence retained."
+  },
+  {
+    "id": "five-b82-profile-review",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-vedor",
+      "character-taralack-veed",
+      "character-venaz",
+      "character-venitt-sathad"
+    ],
+    "finding": "Targeted source review of identity, attribution, event location, action and later state; see per-claim corrections.",
+    "source": "work/malazan_design/character_tier3_profile_batch_82.md",
+    "resolutionSource": "work/malazan_design/production/five-b82-evidence-review.json",
+    "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
+    "impact": "Veed becomes alias; 1,269 accepted identities and 93 aliases, all 1,600 rows retained."
+  },
+  {
+    "id": "five-b01-profile-review",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-a-karonys",
+      "character-able",
+      "character-absi",
+      "character-ahlrada-ahn",
+      "character-aimanan"
+    ],
+    "finding": "Targeted source review of identity, attribution, event location, action and later state; see per-claim corrections.",
+    "source": "work/malazan_design/character_tier3_profile_batch_01.md",
+    "resolutionSource": "work/malazan_design/production/five-b01-evidence-review.json",
+    "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
+    "impact": "Identity counts unchanged by this revision."
+  },
+  {
+    "id": "five-b02-profile-review",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-aimless",
+      "character-amby-bole",
+      "character-ameron",
+      "character-ampelas",
+      "character-anaster"
+    ],
+    "finding": "Targeted source review of identity, attribution, event location, action and later state; see per-claim corrections.",
+    "source": "work/malazan_design/character_tier3_profile_batch_02.md",
+    "resolutionSource": "work/malazan_design/production/five-b02-evidence-review.json",
+    "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
+    "impact": "Identity counts unchanged by this revision."
+  },
+  {
+    "id": "five-b03-profile-review",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-andarist",
+      "character-apt",
+      "character-aragan",
+      "character-arard",
+      "character-ardata"
+    ],
+    "finding": "Targeted source review of identity, attribution, event location, action and later state; see per-claim corrections.",
+    "source": "work/malazan_design/character_tier3_profile_batch_03.md",
+    "resolutionSource": "work/malazan_design/production/five-b03-evidence-review.json",
+    "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
+    "impact": "Identity counts unchanged by this revision."
+  },
+  {
+    "id": "five-b04-profile-review",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-asane",
+      "character-avalt",
+      "character-ay-estos",
+      "character-b-nagga",
+      "character-baaljagg"
+    ],
+    "finding": "Targeted source review of identity, attribution, event location, action and later state; see per-claim corrections.",
+    "source": "work/malazan_design/character_tier3_profile_batch_04.md",
+    "resolutionSource": "work/malazan_design/production/five-b04-evidence-review.json",
+    "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
+    "impact": "Identity counts unchanged by this revision."
   }
 ]

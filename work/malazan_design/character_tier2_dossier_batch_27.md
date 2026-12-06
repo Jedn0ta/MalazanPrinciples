@@ -20,6 +20,8 @@ Internal spoiler-bearing file. Status: five connected fifteen-field dossiers clo
 - **guardrail:** This anchors declared lineage, appearance and tracking action; Nameless Ones' purpose and his later role with Icarium remain unread here.
 - **route_read_02:** As Icarium's self-appointed companion, Taralack tries to resist Karsa. Karsa casually strikes and twists his head; Taralack later groans, coughs and vomits, proving survival of the blow even though his condition and later fate remain unresolved in this audited route. [RG 894-898](../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0894.txt)
 
+- **later_review:** [Canonical name and state route](character_canon_veed_reconciliation.md#taralack-veed) supersedes this earlier bounded unknown later fate. RG death and DoD inward persona have separate evidence and gates.
+
 ## Tavore
 
 - **first_read:** Young Tavore Paran is one year younger than Ganoes, nearly his height, with plain bloodless angular features, short reddish hair and pale eyes. Already managing family obligations, she stands stiffly, reveals little and challenges her brother's absence and ambitions. [GotM 47-49](../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0047.txt)

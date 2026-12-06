@@ -1,6 +1,17 @@
 # Named Character Census
 
+## Pět pracovních dávek: B82 a revize B01–B04 — 6. prosince 2026
+
+Dokončena B82 a cílená druhá revize B01–B04: 24 profilových zadání, s převedením duplicitního Veeda na [Taralacka Veeda](character_canon_veed_reconciliation.md). Opravy zahrnují Vedorovu smrt, Venazovu rodinu a důlní děj, Venittovo jednání, A’Karonysovo pozdější svědectví, Anasterovu léčbu a oddělení Toca, Ampelasovu pomoc Korabas a přežití, Aptinu smrt, Arardův původ oproti místu korunovace a obě pojmenování Baaljagg.
+
+Nově přečteno **230 různých celých stran**, porovnaných s dodaným korpusem. Pět manifestů registruje **52 nových tvrzení**: [B82](production/five-b82-evidence-review.json), [B01](production/five-b01-evidence-review.json), [B02](production/five-b02-evidence-review.json), [B03](production/five-b03-evidence-review.json), [B04](production/five-b04-evidence-review.json). Sdílené stránky jsou v tomto součtu započtené jednou. Neproběhla nová vizuální kontrola PDF. Nezměněné starší části profilů nejsou vydávány za nově přečtené ani úplné životopisy.
+
+Aktuálně **1 269 přijatých identit, 93 aliasů a 1 600 řádků provenience**, tiery 248 / 0 / 409 / 612. Knižní hranice, svědectví, vzpomínky, záměry, závažné zranění a doložená úmrtí zůstávají rozlišené. Nová evidence se automaticky neuvolňuje do herního kontextu. Původní řada B01–B82 už nemá otevřený první průchod; **ULT-05 zůstává otevřené pro obsahové revize**, dále B05 a následující rizikové profily. Starší datované stavy níže jsou historie.
+
+
 > Internal, book-locked registry. It does not expose plot spoilers in ordinary communication.
+Kontrola pěti dávek: **42 testů prošlo, 3 079 katalogových cest a odkazů bez chyb**. Katalog má 1 269 postav a 23 míst; starý odkaz Veed vede na Taralacka Veeda. Screening eviduje 287 kandidátů ze 409 oddílů, nikoli 287 potvrzených chyb. [Výsledek kontrol](production/five-batches-validation.json).
+
 
 ## Scope and evidence rule
 
@@ -20,13 +31,13 @@ A discovery-list occurrence is never treated as canon proof. `verified-local-sou
 
 - External unique discovery targets classified: **1590**
 - Direct local residual supplements: **10**
-- Locally verified named-character identities: **1270**
+- Locally verified named-character identities: **1269**
 - Named collectives tracked separately: **24**
 - Non-characters or unnamed roles rejected: **214**
 - Alias/orthography cases still unresolved: **0**
 - Historical curated queue: **121** (not exhaustive)
 
-- Linked aliases: **92**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
+- Linked aliases: **93**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
 - [Reconciliation evidence and boundaries](character_canon_pannion_reconciliation.md).
 
 - [Thom/Thorn Tissy reconciliation](character_canon_tissy_reconciliation.md) additionally retires one duplicate spelling; old counts are historical.

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "method": "Deterministic wording screen across tier-3 profile sections, not a semantic or corpus audit. A flag can be a false positive; no record is changed by this tool.",
   "sourceFingerprints": {
-    "work/malazan_design/character_tier3_profile_batch_01.md": "6aba96161613685676e1424672d447162358dc9d5de45c112a41a4bd7f51aae1",
-    "work/malazan_design/character_tier3_profile_batch_02.md": "9adc4caee8c471d1926968c8042d23816d801e6b2c6018b2ae606346561c0ea2",
-    "work/malazan_design/character_tier3_profile_batch_03.md": "7fd2cf3b53eb314a97342d1b4945ab674469a377578b740299f2f66c508faf63",
-    "work/malazan_design/character_tier3_profile_batch_04.md": "befc59fe41f9e0045435f861e7cace11fb06d95749e09c1ac90d118df429c261",
+    "work/malazan_design/character_tier3_profile_batch_01.md": "39b2d1b8f6424345445e3c527975c2aa0589a5ba8d8974175043bebb30221b9a",
+    "work/malazan_design/character_tier3_profile_batch_02.md": "41286ceecc8974e771c8673a7bfdc8c92999244d8ccb22e024c3657d7cb3f4a1",
+    "work/malazan_design/character_tier3_profile_batch_03.md": "cf09dc60dfebeda956ee63a7f6588936f2ac95fbac221017f7a1aca991c5b149",
+    "work/malazan_design/character_tier3_profile_batch_04.md": "3889d2bbca6b953371452c3a1b841d8d79de440ceb93de12f5598dc571f1e658",
     "work/malazan_design/character_tier3_profile_batch_05.md": "c02cbe03460f148bfa0e04ae8812e7d3b7adb8c625c706f3da4b3185971a3ecb",
     "work/malazan_design/character_tier3_profile_batch_06.md": "974db907f8c8fa091491952a0fdfcfabbaf497cfdb68055f59728c2700d85e8d",
     "work/malazan_design/character_tier3_profile_batch_07.md": "590204f8eb14ccc0817179e5cc49f06847051c0a2618e1072edcbfc1322004ea",
@@ -83,29 +83,30 @@
     "work/malazan_design/character_tier3_profile_batch_79.md": "61e0396d78f9c7157fcf30a08f9a4ab39a6af71c0094dc75e99db7d978cd0541",
     "work/malazan_design/character_tier3_profile_batch_80.md": "2f64d9a3bfdcab5a92268401166c4428a430f074f45fb445712c236115f868c1",
     "work/malazan_design/character_tier3_profile_batch_81.md": "1ab2701f25b141ae27240e01f6e3bd9af077a57847aa64bdd09af6beb0cb227c",
-    "work/malazan_design/character_tier3_profile_batch_82.md": "b6d393c058ac572c6c4415c9f7ed73e59ab1c0f29d4d8c0a14b560f88827020e"
+    "work/malazan_design/character_tier3_profile_batch_82.md": "333fcd391fe84f556dee613c179ff46db1a366eaf6dbd9b7837857ca9814313a"
   },
   "sectionsScreened": 409,
-  "flaggedSections": 290,
-  "flaggedDeclaredClosed": 289,
+  "flaggedSections": 287,
+  "flaggedDeclaredClosed": 282,
   "rows": [
     {
       "name": "Aimanan",
       "source": "work/malazan_design/character_tier3_profile_batch_01.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
+      "declaredStatus": "corrected; five targeted profile revisions on 2026-12-06; retained earlier fields have not all been freshly reread",
       "signals": [
         "unknowns-without-explicit-review-scope"
       ],
       "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
       "sourceLinks": [
         "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0014.txt",
-        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1090.txt"
+        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1090.txt",
+        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1091.txt"
       ]
     },
     {
       "name": "Ameron",
       "source": "work/malazan_design/character_tier3_profile_batch_02.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
+      "declaredStatus": "corrected; five targeted profile revisions on 2026-12-06; retained earlier fields have not all been freshly reread",
       "signals": [
         "unknowns-without-explicit-review-scope"
       ],
@@ -113,27 +114,16 @@
       "sourceLinks": [
         "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0271.txt",
         "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0057.txt",
-        "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0272.txt"
-      ]
-    },
-    {
-      "name": "Apt",
-      "source": "work/malazan_design/character_tier3_profile_batch_03.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0232.txt",
-        "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0441.txt",
-        "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0860.txt"
+        "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0272.txt",
+        "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0273.txt",
+        "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0274.txt",
+        "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1187.txt"
       ]
     },
     {
       "name": "Aragan",
       "source": "work/malazan_design/character_tier3_profile_batch_03.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
+      "declaredStatus": "corrected; five targeted profile revisions on 2026-12-06; retained earlier fields have not all been freshly reread",
       "signals": [
         "unknowns-without-explicit-review-scope"
       ],
@@ -141,26 +131,16 @@
       "sourceLinks": [
         "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0030.txt",
         "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1123.txt",
-        "../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt"
-      ]
-    },
-    {
-      "name": "Arard",
-      "source": "work/malazan_design/character_tier3_profile_batch_03.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0814.txt",
-        "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0815.txt"
+        "../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt",
+        "../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1017.txt",
+        "../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1018.txt",
+        "../source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1019.txt"
       ]
     },
     {
       "name": "Ardata",
       "source": "work/malazan_design/character_tier3_profile_batch_03.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
+      "declaredStatus": "corrected; five targeted profile revisions on 2026-12-06; retained earlier fields have not all been freshly reread",
       "signals": [
         "unknowns-without-explicit-review-scope"
       ],
@@ -168,21 +148,10 @@
       "sourceLinks": [
         "../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0644.txt",
         "../source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0898.txt",
-        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0675.txt"
-      ]
-    },
-    {
-      "name": "B'nagga",
-      "source": "work/malazan_design/character_tier3_profile_batch_04.md",
-      "declaredStatus": "closed; five compact source-grounded profiles complete",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0762.txt",
-        "../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1157.txt",
-        "../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1258.txt"
+        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0675.txt",
+        "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0642.txt",
+        "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0948.txt",
+        "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0674.txt"
       ]
     },
     {

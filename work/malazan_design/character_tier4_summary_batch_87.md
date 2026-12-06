@@ -9,24 +9,28 @@ Internal spoiler-bearing file. Status: closed; nine evidence summaries source-au
 
 
 ## Vedor
-- **summary:** Falahd of Y'Ghatan, bounded to The Bonehunters p.261.
-- **book_gate:** The Bonehunters p.261.
-- **unknowns:** Political ties and later status remain unresolved.
+
+- **summary:** Falah'd of Y'Ghatan, encountered by Leoman and Corabb on their arrival. He offers the soldiers barracks and Leoman temporary palace hospitality, expecting their onward departure after reprovisioning.
+- **review:** [Current bounded profile](character_tier3_profile_batch_82.md#vedor); its scene evidence, identity distinctions and limits supersede this earlier summary.
+
 
 ## Veed
-- **summary:** Gral warrior and agent, bounded to Reaper's Gale p.451.
-- **book_gate:** Reaper's Gale p.451.
-- **unknowns:** Affiliations and fate remain unverified.
+
+- **summary:** Contextual shortened name of Taralack Veed, not a separately counted living Gral.
+- **review:** [Identity and later internal-state boundary](character_canon_veed_reconciliation.md#taralack-veed), RG and DoD separately gated.
+
 
 ## Venaz
-- **summary:** Child and bully, bounded to The Toll the Hounds p.544.
-- **book_gate:** The Toll the Hounds p.544.
-- **unknowns:** Family context and fate remain unresolved.
+
+- **summary:** An older boy at the Chuffs mining camp, initially assigned to the kitchen rather than simply a Darujhistan street child. Bainisk protects Harllo there; Venaz resents Harllo displacing him as Bainisk's favourite and later challenges Bainisk's authority over the moles.
+- **review:** [Current bounded profile](character_tier3_profile_batch_82.md#venaz); its scene evidence, identity distinctions and limits supersede this earlier summary.
+
 
 ## Venitt Sathad
-- **summary:** Letherii agent and steward, bounded to Reaper's Gale p.50.
-- **book_gate:** Reaper's Gale p.50.
-- **unknowns:** Institutional ties and later status remain unverified.
+
+- **summary:** House steward and principal agent of Rautos Hivanar. His family has been Indebted to the Hivanars for six generations; his authority as an agent coexists with inherited servitude.
+- **review:** [Current bounded profile](character_tier3_profile_batch_82.md#venitt-sathad); its scene evidence, identity distinctions and limits supersede this earlier summary.
+
 
 ## Virrick
 - **summary:** Tiste Edur household slave, bounded to Midnight Tides p.684.

@@ -2,7 +2,7 @@
 
 **Jde o kandidáty k četbě, nikoli o seznam prokázaných chyb.** Tento přehled a jeho počty vytváří stejný nástroj jako [strojovou frontu](profile-review-candidates.json).
 
-Nástroj prošel 409 profilových oddílů v 82 dávkách. U 290 našel neznámé údaje bez výslovného rozsahu prověrky nebo závěr o osudu omezený na první výňatek. 289 takových oddílů pochází z dávek označených jako uzavřené. Počty se týkají podkladů, nikoli nezávisle znovu ověřených identit.
+Nástroj prošel 409 profilových oddílů v 82 dávkách. U 287 našel neznámé údaje bez výslovného rozsahu prověrky nebo závěr o osudu omezený na první výňatek. 282 takových oddílů pochází z dávek označených jako uzavřené. Počty se týkají podkladů, nikoli nezávisle znovu ověřených identit.
 
 ## Použití
 

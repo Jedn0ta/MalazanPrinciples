@@ -1,18 +1,20 @@
 # ULT-05 Tier-3 Compact Profiles — Batch 04
 
-Internal spoiler-bearing file. Status: closed; five compact source-grounded profiles complete.
+Internal spoiler-bearing file. Status: corrected; five targeted profile revisions on 2026-12-06; retained earlier fields have not all been freshly reread.
 
 ## Asane
 
 - **first_read:** Asane is one of the voices travelling within a solitary, gaunt, dusty-green, tusked body in the Wastelands. Her own voice is frail and quavering and tries to stop Sheb's bullying. [DoD 38-40](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0038.txt)
 - **guardrail:** The visible body belongs to the composite wanderer; do not assign its physique independently to Asane without resolving the shared identity state.
-- **identity_and_belonging:** One of seven dead-person voices/personae carried within Icarium's constructed body-state in the Wastelands.
+- **identity_and_belonging:** One of the named voices in the solitary wanderer later identified as Icarium. The opening exterior description shows one gaunt, dusty-green, tusked body speaking in seven voices; it does not establish a newly constructed physical body for Asane. [DOD 37](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0037.txt) [DOD 38](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0038.txt) [DOD 39](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0039.txt) [DOD 40](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0040.txt) [DOD 1131](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1131.txt) [DOD 1132](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt)
 - **recognition:** Frail, quavering voice, fearful temperament and domestic actions such as preparing herbs or spinning; no independent present-day body is verified.
 - **role_and_actions:** Tries to reduce conflict, fears loss of self within the composite and supplies the compassionate reminder that children exist when Icarium must seal the breach. [DoD 1578-1579](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1578.txt)
-- **state_change_or_outcome:** A slayer kills her apparent internal avatar, yet her voice later speaks within Icarium; therefore the “death” is not evidence of total annihilation. [DoD 1124-1125](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1124.txt)
+- **state_change_or_outcome:** Last and Sheb hear Asane's screams cease and regard her as killed in the inward slayer sequence. Yet her voice later urges Icarium to remember the children of the world as he must seal the breach. This persistence defeats a claim of total annihilation at the internal killing; it does not establish a separately living body. [DOD 1124](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1124.txt) [DOD 1125](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1125.txt) [DOD 1578](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1578.txt) [DOD 1579](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1579.txt)
 - **sources_and_gate:** Composite identity, internal death and later persistence are all `DoD`-gated.
 - **canonical_unknowns:** The exact mechanics, autonomy and post-breach persistence of Asane's consciousness remain unresolved.
 - **game_adaptation_separate:** Treat her as an internal voice/state, not a separate physical party member, unless adaptation explicitly creates one.
+- **review_scope:** Targeted 2026-12-06 revision; [new evidence and corrections](production/five-b04-evidence-review.json). Unchanged earlier lines retain their earlier provenance and are not newly certified as an exhaustive biography.
+
 
 ## Avalt
 
@@ -25,6 +27,9 @@ Internal spoiler-bearing file. Status: closed; five compact source-grounded prof
 - **sources_and_gate:** All compact facts are `DoD`-gated.
 - **canonical_unknowns:** Final survival, later political standing and detailed outcome of his army remain unconfirmed.
 - **game_adaptation_separate:** Equipment-rich commander silhouette and command tension are canonical; tactical bonuses and final campaign result are adaptations.
+- **logistics_and_command:** Avalt reports deserting officers, failed boots and armour rigging, rotting bedding, spoiled staples and the army's inability to match the Perish pace. Rava refuses his offered resignation and orders repair of the army. Tanakalian's later comparison with the Evertine Legion is testimony about marching quality, not proof of Avalt's death or a narrated destruction of his force. [DOD 831](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0831.txt) [DOD 832](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0832.txt) [DOD 833](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0833.txt) [DOD 1299](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1299.txt) [DOD 1300](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1300.txt) [DOD 1301](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1301.txt)
+- **review_scope:** Targeted 2026-12-06 revision; [new evidence and corrections](production/five-b04-evidence-review.json). Unchanged earlier lines retain their earlier provenance and are not newly certified as an exhaustive biography.
+
 
 ## Ay Estos
 
@@ -33,10 +38,13 @@ Internal spoiler-bearing file. Status: closed; five compact source-grounded prof
 - **identity_and_belonging:** Logros T'lan Imass Bonecaster and formal representative at Silverfox's Second Gathering.
 - **recognition:** Taller and leaner than the surrounding Bonecasters, wearing the furs of arctic wolves over preserved undead remains.
 - **role_and_actions:** Reports the Logros hunt for renegades, speaks for the clans and introduces Olar Ethil as First among Bonecasters.
-- **state_change_or_outcome:** Onrack later remembers that Ay Estos was lost on the Jhag Odhan in the last war, but cannot confirm whether he is among the renegades being tracked. [HoC 752](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt)
+- **state_change_or_outcome:** Direct appearance at the MoI Gathering and Onrack's HoC recollection of being lost must retain their separate contexts. Publication order is not proof of a new disappearance between those scenes.
 - **sources_and_gate:** Direct Gathering role is `MoI`; lost-status report is `HoC`.
 - **canonical_unknowns:** “Lost” does not establish death, allegiance, location or whether he joined the six renegades.
 - **game_adaptation_separate:** Use wolf-fur Bonecaster silhouette and diplomatic function; final faction and fate must remain unresolved or adapted.
+- **timeline_and_attribution:** MoI directly shows Ay Estos speaking for the Logros at the Gathering and introducing Olar Ethil, who travelled separately on another task. HoC records Onrack remembering Ay Estos as lost in the last Jhag Odhan war and considering him only one possible renegade Bonecaster. These different narrative contexts do not establish a new disappearance after the Gathering, confirmed membership among the six, or death. [MOI 776](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0776.txt) [MOI 777](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0777.txt) [HOC 752](../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt)
+- **review_scope:** Targeted 2026-12-06 revision; [new evidence and corrections](production/five-b04-evidence-review.json). Unchanged earlier lines retain their earlier provenance and are not newly certified as an exhaustive biography.
+
 
 ## B'nagga
 
@@ -45,19 +53,28 @@ Internal spoiler-bearing file. Status: closed; five compact source-grounded prof
 - **identity_and_belonging:** Jheck Dominant and warchief allied with Fear Sengar's Edur force.
 - **recognition:** Wild iron-streaked hair, fat scar-seamed face, yellow eyes with grey whites and blue vessels, filed teeth, sealskin shirt and trophies from Edur gear.
 - **role_and_actions:** Commands Jheck scouts and fighters, recognizes Trull's prowess, joins the assault and later leads Soletaken Jheck into Letheras. [MT 1157-1158](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1157.txt)
-- **state_change_or_outcome:** Is absent from Rhulad's immediate inner court after conquest; the text does not convert absence into death. [MT 1258](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1258.txt)
+- **state_change_or_outcome:** Feather Witch notes B'nagga's absence from Rhulad's immediate court after conquest. That observation does not report his death, confirm his planned overthrow or explain where he went. [MT 1258](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1258.txt)
 - **sources_and_gate:** Appearance, command and last bounded status are `MT`-gated.
-- **canonical_unknowns:** Exact Soletaken form, post-conquest whereabouts and terminal state remain unknown.
+- **canonical_unknowns:** Within this bounded review, wolf form is supported by the continuous entry sequence. His individual beast size and markings beyond the group description, later whereabouts and terminal state are not established.
 - **game_adaptation_separate:** Jheck commander look and transformation-group role are canonical; individual beast design, stats and later fate are adaptations.
+- **soletaken_and_intent:** B'nagga leads the Soletaken Jheck into Letheras; the sequence explicitly describes more than nine thousand white-furred wolves and his joining their howls. His thoughts reveal a plan for Jheck supremacy and the slaughter of Rhulad and the Edur, whom he treats as temporary allies. This establishes the wolf-form group context and his ambition, not its successful accomplishment or individually measured beast proportions. [MT 763](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0763.txt) [MT 764](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0764.txt) [MT 765](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0765.txt) [MT 1157](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1157.txt) [MT 1158](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1158.txt)
+- **review_scope:** Targeted 2026-12-06 revision; [new evidence and corrections](production/five-b04-evidence-review.json). Unchanged earlier lines retain their earlier provenance and are not newly certified as an exhaustive biography.
+
 
 ## Baaljagg
 
 - **first_read:** Baaljagg is the last ay, a soft-brown-eyed female whose memories show the loss of her kin and an Elder God's promise of a lost spirit. Her immortal dream life and eventual merged soul are revealed through Toc's received vision. [MoI 285-287](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0285.txt)
 - **guardrail:** The vision is received through Toc and includes ancient memory and divine promise; distinguish witnessed present body from communicated inner history.
-- **identity_and_belonging:** Last living ay and vessel/companion for the lost wolf-god soul later identified with Togg; travels with Lady Envy, Toc and Tool before rejoining undead kin.
-- **recognition:** Enormous female plains wolf with soft brown eyes; capable of shifting between more modest and alarming scale, later appearing as an undead/desiccated ay.
+- **identity_and_belonging:** The living female ay carries Fanderay's lost soul, not Togg's. Toc carries Togg; after Toc's death Kilava opens Baaljagg's way to him. The reunion shows Fanderay running beside Baaljagg before joining Togg. The vision of merged souls does not justify collapsing all three identities. [MOI 285](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0285.txt) [MOI 286](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0286.txt) [MOI 287](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0287.txt) [MOI 1073](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1073.txt) [MOI 1088](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1088.txt) [MOI 1089](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1089.txt) [MOI 1103](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1103.txt) [MOI 1104](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1104.txt)
+- **recognition:** Living MoI ay: enormous female wolf, with soft brown eyes in Toc's vision encounter. Later named undead guardian: patchy rotted hide, exposed teeth and black eyeholes in Setoc's account. These are separately scoped appearances. [MOI 285](../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0285.txt) [DOD 1265](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1265.txt) [DOD 1266](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1266.txt)
 - **role_and_actions:** Shares memory with Toc, fights and scouts for the group, seeks an end to loneliness and carries wolf-soul memory into reunion with the T'lan Ay.
-- **state_change_or_outcome:** Returns in undead form with Setoc's group and attacks Olar Ethil to defend the children; Olar tears out a length of her spine and kills her. [TCG 81-84](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0081.txt)
-- **sources_and_gate:** Ancient memory and living route are `MoI`; undead return is `DoD`; final death is `TCG`.
-- **canonical_unknowns:** Exact division of Baaljagg, Togg and T'lan Ay souls across states, and any persistence after the final killing, remain unresolved.
-- **game_adaptation_separate:** Living/undead state variants and protective action are canon; resurrection rules, scale and combat tuning are adaptations.
+- **state_change_or_outcome:** The undead ay bearing the name Baaljagg attacks Olar Ethil; she tears out part of its spine and it collapses. Gruntle explicitly calls this killing the boy's dog, and Absi kneels beside the desiccated body. This TCG death belongs to the later named undead guardian and must not be silently assigned to the living MoI ay. [TCG 80](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0080.txt) [TCG 81](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0081.txt) [TCG 82](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0082.txt) [TCG 83](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0083.txt) [TCG 84](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0084.txt)
+- **sources_and_gate:** Living ay and Fanderay relationship are MoI-gated. Toc's naming of a distinct undead guardian is DoD-gated. That guardian's killing is TCG-gated.
+- **canonical_unknowns:** The reviewed passages do not explain the exact soul or summoning mechanism of the later guardian. They explicitly distinguish it from the original Baaljagg; do not use that uncertainty to erase the distinction or invent a resurrection.
+- **game_adaptation_separate:** The living ay and later named undead guardian need distinct identity/state labels; any resurrection connection would be an unsupported adaptation.
+- **later_namesake:** DoD explicitly has Toc recognize that the summoned undead ay guarding Tool's son is not the living Baaljagg. He calls it a reflection/simulacrum, then gives it the name Baaljagg. Later narration uses that name for the rotted, empty-eyed wolf travelling with Setoc and the children. Shared name is not proof that the original ay died and was resurrected. [DOD 1041](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1041.txt) [DOD 1042](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1042.txt) [DOD 1043](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1043.txt) [DOD 1265](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1265.txt) [DOD 1266](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1266.txt) [DOD 1267](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1267.txt) [DOD 1268](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1268.txt)
+- **review_scope:** Targeted 2026-12-06 revision; [new evidence and corrections](production/five-b04-evidence-review.json). Unchanged earlier lines retain their earlier provenance and are not newly certified as an exhaustive biography.
+
+## Review boundary and propagation
+
+This is one of five working batches: B82 and targeted revisions of B01-B04. New claims are registered with book gates; retained earlier text is not presented as newly read. No full book text, PDF or cache is included in publication. New material is not automatically admitted to the separately reviewed game projection.
