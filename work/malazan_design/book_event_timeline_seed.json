@@ -530,6 +530,680 @@
           "Tie to character_magic_audit_quick_ben.md before adding exact spells."
         ]
       }
+    },
+    {
+      "eventId": "event_b170_resurrection",
+      "sceneGateId": "event_b170_resurrection_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 100,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "In the House of the Dead, Trull and Fear find Rhulad alive beneath his funeral coins and wax; Udinaas calms him and removes the coins over his eyes. The passage explicitly contrasts this state with his prior death. This anchor precedes the later Lether throne-room encounter.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-resurrection"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: direct scene and Trull’s recognition"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b170_disable",
+      "sceneGateId": "event_b170_disable_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 200,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "In the Lether throne room Brys cuts Rhulad’s tendons and supporting muscles while deliberately avoiding fatal vessels. He refuses the king’s order to kill him; Rhulad remains conscious, immobilized and unable to heal in this state. This is incapacitation before the Guardian’s intervention, not another death.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-disable"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b170_resurrection",
+        "chronologicalAfterEventIds": [
+          "event_b170_resurrection"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated action and explicit explanation"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b170_guardian_intervention",
+      "sceneGateId": "event_b170_guardian_intervention_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 300,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "After the exchange identifying poison as the cause of the Champion’s condition, the Guardian takes Brys’s body and thrusts a sword into Rhulad’s back. The sequence ends with Rhulad spasming and screaming again. This reverses the prior immobilization; it is not Rhulad’s permanent death, and no calendar date is supplied.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-guardian-intervention"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b170_disable",
+        "chronologicalAfterEventIds": [
+          "event_b170_disable"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: continuous throne-room action; poison attributed in dialogue"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b171_shelter",
+      "sceneGateId": "event_b171_shelter_editorial_only",
+      "bookId": "rg",
+      "eraTag": "rg-selected-sequence",
+      "orderHint": 100,
+      "eventType": "campaignState",
+      "bookLore": {
+        "summary": "Beak lights every internal candle and creates a protective light around his friends as hostile sorcery overwhelms its own casters. Fiddler sees the encompassing wall; the opposing commander later observes that the dome held long enough for the sorcery to break. The internal candle experience and external observations are separate evidence perspectives.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "rg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-shelter"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: Beak’s interior experience and witnessed battlefield effect"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b171_spirit_death",
+      "sceneGateId": "event_b171_spirit_death_editorial_only",
+      "bookId": "rg",
+      "eraTag": "rg-selected-sequence",
+      "orderHint": 200,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "In the Crippled God’s presence, Rhulad’s spirit reaches for the sword and Karsa decapitates him. Karsa has warned that killing the spirit means oblivion; retain that explanation as his statement alongside the narrated killing. This scene is separate from the material-world duel and appears later in the narrative than the shelter battle.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "rg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-spirit-death"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b171_shelter",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated spiritual encounter with attributed metaphysical explanation"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b171_new_court",
+      "sceneGateId": "event_b171_new_court_editorial_only",
+      "bookId": "rg",
+      "eraTag": "rg-selected-sequence",
+      "orderHint": 300,
+      "eventType": "factionStateChange",
+      "bookLore": {
+        "summary": "The later court scene identifies Tehol as emperor and Janath as Chancellor and his wife. Tehol says that only three weeks have passed; the scene does not supply an absolute date. Its reform banter is not proof that the listed reforms have been enacted.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "rg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-new-court"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b171_spirit_death",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Tehol says three weeks in the later court scene; no absolute date is inferred."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated court with relative interval and dialogue"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b172_hood",
+      "sceneGateId": "event_b172_hood_editorial_only",
+      "bookId": "tth",
+      "eraTag": "tth-selected-sequence",
+      "orderHint": 100,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Rake decapitates Hood with Dragnipur in the street and then buckles under an unseen burden. This physical death precedes Rake’s duel with Dassem; it is not evidence that Hood ceases to act in every realm.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tth",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-hood"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated street encounter"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b172_rake",
+      "sceneGateId": "event_b172_rake_editorial_only",
+      "bookId": "tth",
+      "eraTag": "tth-selected-sequence",
+      "orderHint": 200,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "During the duel, Dassem’s crosswise blow drives Dragnipur’s own edge into Rake’s head. Rake falls and the narration explicitly declares him dead. Samar sees the blow and Karsa interprets it as cheating; the visible mechanics and witnesses’ interpretation remain distinct.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tth",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-rake"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b172_hood",
+        "chronologicalAfterEventIds": [
+          "event_b172_hood"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: observed duel and attributed reactions"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b172_gate",
+      "sceneGateId": "event_b172_gate_editorial_only",
+      "bookId": "tth",
+      "eraTag": "tth-selected-sequence",
+      "orderHint": 300,
+      "eventType": "placeStateChange",
+      "bookLore": {
+        "summary": "In Black Coral, Aranatha manifests as Mother Dark before the Dying God and speaks acceptance. The narration locates the Gate of Darkness’s new home in Black Coral. This is a later narrative anchor in another location; a page-order hint alone does not establish the minute-by-minute synchronization of both cities.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tth",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-gate"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b172_rake",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated manifestation and gate relocation"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b173_departure",
+      "sceneGateId": "event_b173_departure_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 100,
+      "eventType": "campaignState",
+      "bookLore": {
+        "summary": "Yan cuts her forearms while Pully and Skwish work the rite; a dark portal opens and the refugees enter. Yedan’s rearguard holds off the mob and he withdraws last. His immediate tally of one wounded and no dead on his side belongs to this action alone.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-departure"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: continuous evacuation sequence"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b173_city",
+      "sceneGateId": "event_b173_city_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 200,
+      "eventType": "firstReveal",
+      "bookLore": {
+        "summary": "At Kharkanas Yedan proposes clearing raised gardens and fishing the river. Yan rejects an assumed right to rule the city and chooses to continue through the forest beyond the river towards the First Shore. The proposals do not establish that the group creates a permanent farm settlement.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-city"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b173_departure",
+        "chronologicalAfterEventIds": [
+          "event_b173_departure"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: arrival discussion and stated onward decision"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b173_shore",
+      "sceneGateId": "event_b173_shore_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 300,
+      "eventType": "firstReveal",
+      "bookLore": {
+        "summary": "Yan and Yedan subsequently reach a shore of bone fragments before a falling wall of light. Their disagreement about its history and meaning is recorded separately from what they physically encounter. This is the next attested stop in this sequence, without a calculated duration for the intervening journey.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-shore"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b173_city",
+        "chronologicalAfterEventIds": [
+          "event_b173_city"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: observed arrival and competing inherited explanations"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b174_plan",
+      "sceneGateId": "event_b174_plan_editorial_only",
+      "bookId": "tcg",
+      "eraTag": "tcg-selected-sequence",
+      "orderHint": 100,
+      "eventType": "firstReveal",
+      "bookLore": {
+        "summary": "Before the assault Yedan proposes overrunning the beachhead, mortally wounding a dragon and using its life force to close the breach. He says the witches alone cannot do it without Yan’s participation. This is an announced plan, not an accomplished sealing rite.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tcg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-plan"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: Yedan’s tactical explanation"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b174_assault",
+      "sceneGateId": "event_b174_assault_editorial_only",
+      "bookId": "tcg",
+      "eraTag": "tcg-selected-sequence",
+      "orderHint": 200,
+      "eventType": "campaignState",
+      "bookLore": {
+        "summary": "During the later assault Yan kneels to her people, explicitly not to the Shore, and returns to their line. Yedan attacks a veering dragon but it gains height; he is crushed and thrown down while Andii Soletaken arrive. These events do not by themselves prove completion of the earlier proposed sealing ritual.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tcg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-assault"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b174_plan",
+        "chronologicalAfterEventIds": [
+          "event_b174_plan"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated action and Yedan’s realization of miscalculation"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b174_aftermath",
+      "sceneGateId": "event_b174_aftermath_editorial_only",
+      "bookId": "tcg",
+      "eraTag": "tcg-selected-sequence",
+      "orderHint": 300,
+      "eventType": "factionStateChange",
+      "bookLore": {
+        "summary": "Andii reinforcements drive the surviving Liosan back through the breach; Korlat sees only a few hundred Shake survivors. After this relief she asks to become Sister of Night and Yan welcomes her into the House of the Shake. Military relief and enacted affiliation are successive anchors; neither establishes a new permanent refugee settlement.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Keep the evidence voice and plan/outcome boundary.",
+          "No invented absolute calendar date."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "tcg",
+        "fallback": "Later event details withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-aftermath"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b174_assault",
+        "chronologicalAfterEventIds": [
+          "event_b174_assault"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B166-B185 expansion; no reader/game admission.",
+          "Evidence perspective: narrated battle aftermath and explicit acceptance"
+        ]
+      }
     }
   ],
   "timelineUseRules": {

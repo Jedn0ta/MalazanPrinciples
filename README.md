@@ -1,4 +1,8 @@
+> Aktuálně po B195: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B195.md).
+
 # Malazan Principles
+
+Aktuálně: [dokončeno všech 20 dávek B166–B185](work/malazan_design/production/STAV_BIBLE_PO_B185.md). Přibylo 19 kapitol světa, 58 tvrzení, 15 událostních kotev a přiřazení zdrojů míst a kultur. Starší datované přehledy níže jsou historie.
 
 Aktuálně: [dokončeno všech 15 dávek B151–B165](work/malazan_design/production/STAV_BIBLE_PO_B165.md). Všech 1 260 přijatých záznamů má čitelný text; dosavadní konkrétní fronta je uzavřena. Starší datované přehledy níže jsou historie.
 

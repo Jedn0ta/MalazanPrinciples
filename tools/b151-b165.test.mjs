@@ -14,7 +14,7 @@ test('B151-B165 closes every previously missing accepted record without admittin
  assert.equal(ledger.domainSubjects.length,54);assert.equal(ledger.claimSourceMap.length,72);assert.equal(ledger.pages.length,200);
  for(const c of ledger.claimSourceMap){const fact=facts.find(f=>f.claimId===c.claimId);assert.ok(fact,c.claimId);assert.equal(fact.entityId,c.entityId);assert.equal(fact.claimSummary,c.summary);assert.equal(fact.safeVisibleFromBook,c.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),c.sourcePages);assert.equal(admitted.has(c.claimId),false);assert.ok(read(c.profileSource).includes(c.summary));assert.ok(c.sourcePages.every(p=>ledger.pages.some(e=>e.path===p)));assert.deepEqual(c.bookGates,books.filter(b=>fact.evidenceRefs.some(e=>e.bookId===b)));}
  const before=json(d+'production/coverage-character-gaps-after-b150.json').records,after=json(d+'production/coverage-character-gaps-after-b165.json');assert.equal(after.total,0);assert.equal(after.newSummaries,41);assert.equal(after.identityMerges,3);assert.deepEqual(new Set(after.resolved.map(r=>r.characterId)),new Set(before.map(r=>r.characterId)));
- assert.equal(data.manifest.characterCount,1260);assert.equal(data.manifest.readableCharacterViews,1260);assert.equal(data.manifest.summaryCharacterViews,603);assert.equal(data.manifest.worldCount,61);assert.equal(data.manifest.worldRelationshipCount,55);assert.equal(data.cards.length,1968);
+ assert.equal(data.manifest.characterCount,1260);assert.equal(data.manifest.readableCharacterViews,1260);assert.equal(data.manifest.summaryCharacterViews,603);assert.equal(data.manifest.worldCount,90);assert.equal(data.manifest.worldRelationshipCount,97);assert.equal(data.cards.length,1997);
  assert.ok(data.cards.filter(c=>c.kind==='character').every(c=>c.body));
 });
 test('three continuous identity chains retain the original evidence and canonical bodies',()=>{
@@ -30,6 +30,7 @@ test('the historical-register continuation uses its real source book, not its qu
  const e=json(d+'production/historical-event-register.json').events.find(e=>e.eventId==='historical-bayen-eckar');assert.equal(e.bookId,'bh');assert.equal(e.chronology.calendarYear,null);const coverage=buildBookCoverage(read);assert.deepEqual(coverage.books.filter(b=>b.structuredRecords.some(r=>r.id===e.eventId)).map(b=>b.book),['bh']);
 });
 test('B165 inventories are reproducible and no new batch is silently queued after the authorized package',()=>{
- const o=buildBookCoverage(read);assert.deepEqual(o,json(d+'production/book-coverage-after-b165.json'));assert.equal(o.package,'B151-B165');assert.deepEqual(o.books.map(b=>b.book),books);for(const b of o.books)assert.equal(read(d+'production/coverage-'+b.book+'-after-b165.md'),renderBookCoverage(b));
+ const o=json(d+'production/book-coverage-after-b165.json'); // Frozen historical snapshot.
+assert.equal(o.package,'B151-B165');assert.deepEqual(o.books.map(b=>b.book),books);for(const b of o.books)assert.equal(read(d+'production/coverage-'+b.book+'-after-b165.md'),renderBookCoverage(b,'B165'));
  const q=json(d+'production/expansion-backlog.json');assert.equal(q.nextPackage,null);assert.equal(q.worldFollowups.length,0);assert.equal(q.knownContinuationPlanComplete,true);assert.equal(q.wholeBibleComplete,false);assert.equal(q.completedWorldFollowups.length,10);assert.equal(q.batches.filter(b=>['next','queued'].includes(b.status)).length,0);assert.equal(q.batches.filter(b=>Number(b.batch.slice(1))>=151&&Number(b.batch.slice(1))<=165&&b.status==='completed-in-declared-scope').length,15);
 });

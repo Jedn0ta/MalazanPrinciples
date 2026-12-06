@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-06",
+  "baseCommit": "9323477a0aefa70996b9bcee7baa09db36cfcf5d",
+  "predecessorPackage": "B166-B185",
+  "batches": [
+    "B186",
+    "B187",
+    "B188",
+    "B189",
+    "B190",
+    "B191",
+    "B192",
+    "B193",
+    "B194",
+    "B195"
+  ],
+  "scope": "Transport, supply, working spaces and the practical limits of emergency care across ten books.",
+  "publicFullTextIncluded": false,
+  "pagination": "Supplied PDF extraction indices; not printed pagination.",
+  "verification": "Complete cited text pages read and matched after CRLF and trailing-space normalization. No visual PDF inspection claimed.",
+  "reviewedPageCount": 40,
+  "pages": [
+    {
+      "book": "gotm",
+      "page": 263,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0263.txt",
+      "sha256": "a43fad7efff658dca87dc1933485439534bdf74b2032e1825c6e7116b0ab18fc",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "gotm",
+      "page": 264,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0264.txt",
+      "sha256": "bc9a7406714503c82860f18916cd758278fc2efff807e7d5e4abaa9613cd6304",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 361,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0361.txt",
+      "sha256": "4c98814ee4c60cf72f7b4e2577100684498240a2a391522012caee21bf95c619",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 365,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0365.txt",
+      "sha256": "a526bbb9826bf45094e82fb6b9d4ac775c77203bd08b92c96345a598dda4dca0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 386,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0386.txt",
+      "sha256": "e6a5a2bd8316c82776f134223f2bfa256955a5c7dc86e27dec66b1b22623d573",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 387,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0387.txt",
+      "sha256": "c47ddcaa74473a9c4ea27c4682d0659124cff9761b9020c2a334f732736f911f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 388,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0388.txt",
+      "sha256": "cff5355d5bba74a625f7f7b50e968704571e22f6cdb29441653c86113b722bfb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 391,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0391.txt",
+      "sha256": "0bb722024f186f5bdf3903e9ddeaf1827e648923c99ca9f135fe404c426a4cc4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 613,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0613.txt",
+      "sha256": "83c530ff5f8e96c428da156c52eb3b16ef99b8455b075e7367b5fc0244ef53c2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 623,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0623.txt",
+      "sha256": "14946df3aa1dc9e22a46631d92a154c69566c5126aaabdcfd4c7b2a7a2d140b0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 624,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0624.txt",
+      "sha256": "64f8a46af64984858f3de6bdae8b14da1d0860b5af90bb4ef3819f1f97fde8a4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 625,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0625.txt",
+      "sha256": "d6d1e981d02ceefe291f854c2fe025bda90b0e0119e8e17b85647a866ef58c0f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 586,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0586.txt",
+      "sha256": "9deb4ebc9465f962624b4b2d86dd9f037633c7db173ea12d441b2dac5830dcab",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 587,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0587.txt",
+      "sha256": "c4935509c3665c2d74b98b00d291a5247e09577a401b24dbe45287e3a0002835",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 588,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0588.txt",
+      "sha256": "1007a8b2578bfd9217820eb596536d46a5bff44eabf9c39b2b9874507d7a5210",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 119,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0119.txt",
+      "sha256": "057df4ef33d80f7b6f6dc0af540a4412e221d3148334a602889e8781c8fb984e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 120,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0120.txt",
+      "sha256": "757ac3b82eefef225894f66516bc24bfd6fd83d294119caf51203dbb3887adc4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 123,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0123.txt",
+      "sha256": "e8a91b6b23e1675b4bda1f36dc72ddc982cc105bdb95cb21053f8d65b9dc999f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 518,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0518.txt",
+      "sha256": "ebc08e15003bdef673df7415d70d1fec4dc035cad057689bf8b9b94c538c36cc",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 519,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0519.txt",
+      "sha256": "26f61b906535f911608464b9bbcc4c7c98b0eb070e757afb27d49859fe4d83d9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 520,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0520.txt",
+      "sha256": "e424b53bc00671b76ca3a16098b2e6cb79baea90b4bc9bdf2b815a00eefcbe0d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 521,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0521.txt",
+      "sha256": "6770a6bf3bd7485ea8a679bc39b00b4b77fa85a275f47eaa8e21580a4c83db9b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 523,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0523.txt",
+      "sha256": "36989d94378a381a4e7eb228fad13a3b74d26b7e7a4cce2551522b829884a5e6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 681,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0681.txt",
+      "sha256": "b83f3f0aac3dc66b7179a05c84b73fb05967bfe130b97b8d36a9a827a996abeb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 682,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0682.txt",
+      "sha256": "15cb538bb0162694fa2ac4c14631b4a593c3b98f5becfaf351eefec3902a0747",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 683,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0683.txt",
+      "sha256": "54c3013388f9ffb40b31781da675c0ac7cc97f94d3046afe37c1670d3fc3dc71",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 684,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0684.txt",
+      "sha256": "5d9c84274eee0353b97f6be3eedd60f8380438dbb6fe24f9930930dc2943de71",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 927,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0927.txt",
+      "sha256": "70b31afe38f826e02968d2802df6bef48f0c32a6ab627a54a3e5d2dd0e2546ae",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1194,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1194.txt",
+      "sha256": "4df0776797da87adb9df953fbed93f4992809f61960f8ffa24eea950a90d88cb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 76,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0076.txt",
+      "sha256": "0e697be4d766ad1a616c58215bcb013179421dd371a27d43ad79ce25a794fdef",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 98,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0098.txt",
+      "sha256": "41390481566d17c9b2c7404ab96ead33b18aef6ccfc4074aaf6471b33e5a9d5c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 99,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0099.txt",
+      "sha256": "95bd18c02f9586d95bec021c8ba993eb84498ec76f2df55e5758ef6f4cde7902",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 103,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0103.txt",
+      "sha256": "d2c5629a3da09136cc1ccfa5a4600ee248057ab9da0435d81c500007115acea2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 553,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0553.txt",
+      "sha256": "6c8a8b8cbe0b3762222b756131aac27c3523a8236ef8ddc28d7e64841d89a6e3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 554,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0554.txt",
+      "sha256": "e236f67e38d8362bb06189664f3a6d5c32d90bba12b944955b75e1088b6ea34b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 555,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0555.txt",
+      "sha256": "42b5d58e801ffa25a2dc6f3f4cbd991a01e6c8191ee8c21635470627441d9749",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 869,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt",
+      "sha256": "b4d71cef4f304afabf316f5a61836ee18903590822baebbf562f3663c7449cce",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 871,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0871.txt",
+      "sha256": "cc89dc5c2a21f6ce4286583d1c37ea5fa6533644e0cdb3f6a006f9788a564e7f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 872,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0872.txt",
+      "sha256": "e34714fe6e31d20e78553988507de2c6a71926dfe6ce865168668741dfa7cf79",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 873,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0873.txt",
+      "sha256": "1ba2d10455a96db5d6a1c8c8ba50202d5dcc9ecb3b7786e9462ef5360c9f0199",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    }
+  ],
+  "claimSourceMap": [
+    {
+      "claimId": "expansion-b186-rhivi-plain-inherited-tracks-and-mobile-communities-road",
+      "subject": "Rhivi Plain: inherited tracks and mobile communities",
+      "entityId": "world-rhivi-plain-travel",
+      "field": "road",
+      "summary": "Toc's third day out from Pale takes him onto a plain without a true road, but with a rough north-south caravan track along its western edge. Generations of wagons and horse trains have left a route even though that trade has ceased. This describes the surviving track at this point in the narrative, not permanent abandonment of every regional trade route.",
+      "evidenceType": "narrated travel and landscape",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_186.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0263.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B186",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b186-rhivi-plain-inherited-tracks-and-mobile-communities-seasonal-movement",
+      "subject": "Rhivi Plain: inherited tracks and mobile communities",
+      "entityId": "world-rhivi-plain-travel",
+      "field": "seasonal_movement",
+      "summary": "The Rhivi of the central plain move with the herds in a seasonal cycle. In the same passage they fight and scout alongside Brood's Andii against the Empire. Seasonal mobility and wartime service coexist; the passage does not fix a permanent village network or describe every Rhivi person's occupation.",
+      "evidenceType": "narrated regional description",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_186.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0263.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B186",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b186-rhivi-plain-inherited-tracks-and-mobile-communities-reports-and-encounter",
+      "subject": "Rhivi Plain: inherited tracks and mobile communities",
+      "entityId": "world-rhivi-plain-travel",
+      "field": "reports_and_encounter",
+      "summary": "Moranth reports place Rhivi groups far to the north and east, while Toc encounters a recent killing beside the trader's track. The reported distribution and this directly observed roadside scene are distinct sources of knowledge. The report is not an exhaustive population survey or a guarantee that the route is safe.",
+      "evidenceType": "attributed military report and Toc viewpoint",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_186.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0264.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B186",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b187-sekala-temporary-crossing-and-evacuation-infrastructure-crossing-order",
+      "subject": "Sekala: temporary crossing and evacuation infrastructure",
+      "entityId": "world-sekala-crossing-logistics",
+      "field": "crossing_order",
+      "summary": "Chenned reports a narrow, muddy ford over rock with a crossing of roughly 420 paces excluding the shallows; he later warns that its depth will slow movement. Coltaine orders wagons with the wounded first, then livestock, then refugees, resisting a proposal to privilege nobles. These are a reconnaissance report and an evacuation order, not measured dimensions valid in every season.",
+      "evidenceType": "officer report and explicit command",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_187.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0361.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0365.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B187",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b187-sekala-temporary-crossing-and-evacuation-infrastructure-raised-crossing",
+      "subject": "Sekala: temporary crossing and evacuation infrastructure",
+      "entityId": "world-sekala-crossing-logistics",
+      "field": "raised_crossing",
+      "summary": "During his passage Duiker recognizes that the engineers have built a submerged road from stone blocks carried beneath the wounded. Ropes on poles mark its edges and the reduced depth permits faster movement. After the withdrawal, the engineers destroy the crossing while pursuers occupy it. The constructed route is temporary military infrastructure, not a surviving permanent bridge.",
+      "evidenceType": "Duiker observation and narrated demolition",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_187.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0386.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0387.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0388.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B187",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b187-sekala-temporary-crossing-and-evacuation-infrastructure-reception-camp",
+      "subject": "Sekala: temporary crossing and evacuation infrastructure",
+      "entityId": "world-sekala-crossing-logistics",
+      "field": "reception_camp",
+      "summary": "After the crossing, refugees' tents are organized into blocks with broad avenues on the stony plain west of the ford. Wounded soldiers arrive in wagons and cutters and healers work in those avenues; livestock are sent south to the Barl Hills under drovers and mounted guard. Treatment, shelter and grazing therefore occupy distinct spaces in this particular camp.",
+      "evidenceType": "narrated camp organization",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_187.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0391.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B187",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b188-capustan-emergency-treatment-and-exhausted-healers-temporary-triage",
+      "subject": "Capustan: emergency treatment and exhausted healers",
+      "entityId": "world-capustan-emergency-care",
+      "field": "temporary_triage",
+      "summary": "Karnadas's cutters carry the barely breathing Itkovian into a nearby building intended to serve as triage for only a bell or two. Karnadas separately uses Denul to stop bleeding from the Shield Anvil's horse. Staff, improvised premises and sorcery are all present; this scene does not establish a permanent hospital or a uniform allocation of care.",
+      "evidenceType": "narrated evacuation and treatment",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_188.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0613.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B188",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b188-capustan-emergency-treatment-and-exhausted-healers-incomplete-recovery",
+      "subject": "Capustan: emergency treatment and exhausted healers",
+      "entityId": "world-capustan-emergency-care",
+      "field": "incomplete_recovery",
+      "summary": "Itkovian's wounds have been partly mended, yet moving his neck and knee still causes severe pain and near collapse. His reassuring words to Karnadas understate the impairment described by the narration. Closure of wounds must not be recorded as complete functional recovery.",
+      "evidenceType": "physical experience contrasted with reassuring dialogue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_188.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0623.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0624.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B188",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b188-capustan-emergency-treatment-and-exhausted-healers-staff-and-support",
+      "subject": "Capustan: emergency treatment and exhausted healers",
+      "entityId": "world-capustan-emergency-care",
+      "field": "staff_and_support",
+      "summary": "In the small treatment room exhausted cutters sleep beside occupied cots; Karnadas dies, and Itkovian asks for an orderly. Learning that an armourer's apprentice remains, he requests a knee brace made from whatever is available. The scene records a request for practical support after magical treatment, not confirmation that the brace has already been fitted.",
+      "evidenceType": "narrated condition and explicit requests",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_188.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0624.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0625.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B188",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b189-mersin-approaches-irrigated-farms-and-imperial-roads-settlement",
+      "subject": "Mersin approaches: irrigated farms and imperial roads",
+      "entityId": "world-mersin-agricultural-corridor",
+      "field": "settlement",
+      "summary": "Between Lato Revae and the Mersin River, Karsa finds a comparatively crowded landscape of villages, groves, wells and irrigation ditches. One village has low palm-frond roofs, a goat corral and dung smoke. This local agricultural corridor differs from the sparsely settled country he previously crossed; it cannot represent all Seven Cities.",
+      "evidenceType": "Karsa journey and observed landscape",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_189.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0586.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0587.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B189",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b189-mersin-approaches-irrigated-farms-and-imperial-roads-roads",
+      "subject": "Mersin approaches: irrigated farms and imperial roads",
+      "entityId": "world-mersin-agricultural-corridor",
+      "field": "roads",
+      "summary": "Most local tracks are winding, dusty and at ground level between ditches. Imperial roads are raised, straight and broad enough for two wagons to pass with spare room; damaged foundations and uprooted league markers show deterioration after the uprising. Karsa uses their deep roadside ditches for concealment. The observed road classes and damage should remain distinct.",
+      "evidenceType": "narrated road surfaces and use",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_189.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0587.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B189",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b189-mersin-approaches-irrigated-farms-and-imperial-roads-water-and-route-limits",
+      "subject": "Mersin approaches: irrigated farms and imperial roads",
+      "entityId": "world-mersin-agricultural-corridor",
+      "field": "water_and_route_limits",
+      "summary": "Karsa crosses irrigated grain fields and assumes their water comes from the river, while admitting that he does not understand its regulation. He also judges the road likely to connect Lato Revae and Ugarat and expects a Malazan bridge to be the best prospect of a surviving crossing. These are route and water-system inferences, not confirmation of a functioning bridge, canal intake or surveyed itinerary.",
+      "evidenceType": "Karsa assumptions and expectations",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_189.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0588.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B189",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b190-quillas-canal-workshop-conversion-and-household-services-workshop",
+      "subject": "Quillas Canal: workshop conversion and household services",
+      "entityId": "world-quillas-workshop-services",
+      "field": "workshop",
+      "summary": "The former carpenter's premises facing Quillas Canal combine a ground-floor workshop with upstairs residential rooms reached by a drop-down stair. Removable front panels, machinery holes, tool marks and a long worktable remain. A landing stands opposite, but its earlier use for the carpenter's deliveries is explicitly presumed rather than witnessed.",
+      "evidenceType": "narrated premises with a qualified delivery inference",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_190.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0119.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B190",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b190-quillas-canal-workshop-conversion-and-household-services-services",
+      "subject": "Quillas Canal: workshop conversion and household services",
+      "entityId": "world-quillas-workshop-services",
+      "field": "services",
+      "summary": "Shand describes the clay kitchen drain, a backyard privy emptying into the canal, and a cold shed containing a watertight ice box. She says the upstairs drain section has been removed and proposes a new partition and corridor. Existing facilities, an accomplished alteration and a proposed layout are separate; an ice box does not establish the quantity or year-round availability of ice.",
+      "evidenceType": "Shand explanation and proposed alterations",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_190.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0120.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B190",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b190-quillas-canal-workshop-conversion-and-household-services-rights",
+      "subject": "Quillas Canal: workshop conversion and household services",
+      "entityId": "world-quillas-workshop-services",
+      "field": "rights",
+      "summary": "In the discussion of canal dredging, Tehol says Biri holds the rights. Shand identifies Biri as his front, then admits that she guessed; Tehol's response recognizes the accuracy of her deduction. This exchange supports an attributed concealed-interest arrangement, not a reproduced title deed, an observed dredging operation or a general canal-licensing code.",
+      "evidenceType": "dialogue, deduction and confirming reaction",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_190.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0123.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B190",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b191-y-ghatan-buried-stores-and-emergency-use-containers",
+      "subject": "Y’Ghatan: buried stores and emergency use",
+      "entityId": "world-yghatan-buried-stores",
+      "field": "containers",
+      "summary": "Bottle finds a buried chamber packed with glazed urns capped in patterned iron. One cap comes free by repeated turning along a spiral groove, shedding sealing wax; the contents smell and taste like honey to him. The sealed containers and opening mechanism are directly explored, while their exact storage duration is unknown.",
+      "evidenceType": "tactile investigation and sensory identification",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_191.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0518.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0519.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B191",
+      "domain": "items"
+    },
+    {
+      "claimId": "expansion-b191-y-ghatan-buried-stores-and-emergency-use-provenance",
+      "subject": "Y’Ghatan: buried stores and emergency use",
+      "entityId": "world-yghatan-buried-stores",
+      "field": "provenance",
+      "summary": "In darkness Bottle compares the cap markings with his grandmother's ritual blade and tentatively identifies Jaghut ironwork. He calls the smooth urns First Empire and predicts that they would be blue if visible. These are his tactile attribution and colour prediction, not a visual reading of inscriptions or independently verified manufacture dates.",
+      "evidenceType": "Bottle interpretation under conditions of darkness",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_191.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0520.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B191",
+      "domain": "items"
+    },
+    {
+      "claimId": "expansion-b191-y-ghatan-buried-stores-and-emergency-use-effects",
+      "subject": "Y’Ghatan: buried stores and emergency use",
+      "entityId": "world-yghatan-buried-stores",
+      "field": "effects",
+      "summary": "Bottle and Cuttle experience numbness, dizziness and collapse after using the honey; Cuttle suspects poppy. Corabb later applies it to wounds and burns, experiences numbing bliss and recognizes Carelbarra, the God Bringer. The characters' use and identifications are recorded alongside the narrated impairment; this does not establish ordinary honey as the cause or define a standardized remedy.",
+      "evidenceType": "narrated effects and differing character identifications",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_191.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0521.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0523.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B191",
+      "domain": "items"
+    },
+    {
+      "claimId": "expansion-b192-letherii-campaign-supply-camps-protection-and-disruption-camp-security",
+      "subject": "Letherii campaign: supply camps, protection and disruption",
+      "entityId": "world-lether-army-supply-security",
+      "field": "camp_security",
+      "summary": "Brohl sees the supply camp on a broad hill west of his position, with animal corrals and hospital tents. Told that four hundred mixed infantry guard it, he orders two Edur cohorts to reinforce it; the camp is attacked before the arriving force can prevent collapse and flight into an Awl ambush. His reinforcement order is distinct from a successful defence.",
+      "evidenceType": "Brohl observation, reported guard strength and narrated attack",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_192.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0681.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0682.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0683.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0684.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B192",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b192-letherii-campaign-supply-camps-protection-and-disruption-wagon-defence",
+      "subject": "Letherii campaign: supply camps, protection and disruption",
+      "entityId": "world-lether-army-supply-security",
+      "field": "wagon_defence",
+      "summary": "In a later scene the Letherii column draws its supply wagons into a hollow square, with unhitched oxen and mules in two separate kraals inside. Foot formations deploy north and south while mounted troops range east and west. This is a particular defensive arrangement, not proof that all supply camps use the same plan.",
+      "evidenceType": "narrated deployment",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_192.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0927.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B192",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b192-letherii-campaign-supply-camps-protection-and-disruption-disruption",
+      "subject": "Letherii campaign: supply camps, protection and disruption",
+      "entityId": "world-lether-army-supply-security",
+      "field": "disruption",
+      "summary": "Later, the supply train from Drene has been disrupted for a cause still unknown to Brohl. Bivatt sends a hundred Bluerose lancers back to seek the wagons and escort, with a food shortage imminent. The passage establishes a threatened supply line and a search order, not confirmed starvation or an identified attacker at this stage.",
+      "evidenceType": "campaign situation through Brohl and reported search order",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_192.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1194.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B192",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b193-black-coral-palace-services-and-street-food-castellan",
+      "subject": "Black Coral: palace services and street food",
+      "entityId": "world-black-coral-working-spaces",
+      "field": "castellan",
+      "summary": "Endest's duties as castellan encompass kitchen provisions, watch schedules, hearth wood, candle wax and scribes' squid ink. He disparages these responsibilities while struggling with memories of lost magical power. The duties are evidence for continuing domestic and administrative work, while their worthlessness is his personal judgment.",
+      "evidenceType": "Endest account of duties and emotional interpretation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_193.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0076.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B193",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b193-black-coral-palace-services-and-street-food-palace-work",
+      "subject": "Black Coral: palace services and street food",
+      "entityId": "world-black-coral-working-spaces",
+      "field": "palace_work",
+      "summary": "In the New Palace, scribes and other officials work on the main floor, while kitchen staff, laundry workers, hearth keepers and lamp or candle attendants live and work below. Upper floors are largely empty. Two human servants say they cleaned a stair because they were bored, not because the castellan ordered them; the scene distinguishes spatial organization from an assumed compulsory work schedule.",
+      "evidenceType": "narrated layout and servants explanation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_193.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0098.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0099.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B193",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b193-black-coral-palace-services-and-street-food-street-food",
+      "subject": "Black Coral: palace services and street food",
+      "entityId": "world-black-coral-working-spaces",
+      "field": "street_food",
+      "summary": "A new Black Coral street restaurant has four tables, mismatched chairs, a converted-cart kitchen under canvas and a grill made from a horse trough. A family cooks and a waiter tends a table lantern; the occupied tables are human, and Bastion kelyk is described as increasingly popular. This is a specific modest enterprise rather than a standard plan for every local dining place.",
+      "evidenceType": "narrated street business",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_193.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0103.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B193",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b194-bonehunter-camps-illness-care-capacity-and-sanitation-work-care-capacity",
+      "subject": "Bonehunter camps: illness, care capacity and sanitation work",
+      "entityId": "world-bonehunter-camp-health",
+      "field": "care_capacity",
+      "summary": "The fever ward contains at least two hundred occupied cots. Cutters try to get water into delirious soldiers with wet cloths, and one reports that the last Denul healer has collapsed from exhaustion. The hospital compound lies between the army and baggage camps. This documents workload, practical care and depleted magical capacity in this outbreak, not a universal limit on Denul.",
+      "evidenceType": "observed ward and attributed healer report",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_194.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0553.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0555.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B194",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b194-bonehunter-camps-illness-care-capacity-and-sanitation-work-sanitation",
+      "subject": "Bonehunter camps: illness, care capacity and sanitation work",
+      "entityId": "world-bonehunter-camp-health",
+      "field": "sanitation",
+      "summary": "Fiddler recalls that sappers built sewage systems, deep wells and cold-pits after occupations before Moranth munitions dominated their work; Cuttle acknowledges doing such work too. Their discussion of contagion and immunity is character dialogue. It does not by itself establish the cause of the current ague, prove local immunity absent, or validate every part of Fiddler's medical reasoning.",
+      "evidenceType": "two soldiers recollection and contested explanations",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_194.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0554.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B194",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b194-bonehunter-camps-illness-care-capacity-and-sanitation-work-treatment-search",
+      "subject": "Bonehunter camps: illness, care capacity and sanitation work",
+      "entityId": "world-bonehunter-camp-health",
+      "field": "treatment_search",
+      "summary": "Seeing no Letherii carters or support workers among the ward patients, Fiddler infers that a local treatment exists and goes to seek Brys. Cuttle proposes local immunity as an alternative. The search for knowledge is an action, but the absence observed in this ward is not proof of a cure; no treatment is identified or administered in the cited exchange.",
+      "evidenceType": "limited observation, rival hypotheses and next action",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_194.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0553.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0554.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0555.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B194",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b195-glass-desert-route-estimates-and-emergency-water-collection-route-estimates",
+      "subject": "Glass Desert: route estimates and emergency water collection",
+      "entityId": "world-glass-desert-water-logistics",
+      "field": "route_estimates",
+      "summary": "Ruthan estimates Icarias nine or ten days southeast and the desert edge another ten or eleven days along their northeastern course. His report of scarce water on the Elan Plain relies on the children. These are estimates for this exhausted column and this route, not fixed distances or guaranteed arrival dates.",
+      "evidenceType": "Ruthan estimates with reported local knowledge",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_195.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B195",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b195-glass-desert-route-estimates-and-emergency-water-collection-detection-cost",
+      "subject": "Glass Desert: route estimates and emergency water collection",
+      "entityId": "world-glass-desert-water-logistics",
+      "field": "detection_cost",
+      "summary": "Asked whether the Imass can find water on the Elan Plain, Beroke says it may be possible but difficult within Akhrast Korvalain's influence, and that their efforts would be detected. Tavore acknowledges the answer. This is an attributed forecast of magical and tactical cost, not a failed search or a claim that the plain contains no water.",
+      "evidenceType": "Beroke assessment and Tavore acknowledgement",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_195.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B195",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b195-glass-desert-route-estimates-and-emergency-water-collection-collection-and-withdrawal",
+      "subject": "Glass Desert: route estimates and emergency water collection",
+      "entityId": "world-glass-desert-water-logistics",
+      "field": "collection_and_withdrawal",
+      "summary": "After Tavore drives the bloodied dagger into the ground, water rises across the basin. Banaschar orders casks readied; the subsequent description gives full casks and heavy waterskins. Horns then send the army towards higher ground as water continues rising. Resupply and a new flood hazard coexist, without demonstrating that the store will suffice for the entire remaining march.",
+      "evidenceType": "narrated consequence, collection order and withdrawal",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_195.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0871.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0872.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0873.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B195",
+      "domain": "institutions"
+    }
+  ],
+  "domainSubjects": [
+    {
+      "name": "Rhivi Plain: inherited tracks and mobile communities",
+      "id": "world-rhivi-plain-travel",
+      "domain": "geography",
+      "batch": "B186",
+      "source": "work/malazan_design/whole_bible_expansion_batch_186.md"
+    },
+    {
+      "name": "Sekala: temporary crossing and evacuation infrastructure",
+      "id": "world-sekala-crossing-logistics",
+      "domain": "organizations",
+      "batch": "B187",
+      "source": "work/malazan_design/whole_bible_expansion_batch_187.md"
+    },
+    {
+      "name": "Capustan: emergency treatment and exhausted healers",
+      "id": "world-capustan-emergency-care",
+      "domain": "institutions",
+      "batch": "B188",
+      "source": "work/malazan_design/whole_bible_expansion_batch_188.md"
+    },
+    {
+      "name": "Mersin approaches: irrigated farms and imperial roads",
+      "id": "world-mersin-agricultural-corridor",
+      "domain": "geography",
+      "batch": "B189",
+      "source": "work/malazan_design/whole_bible_expansion_batch_189.md"
+    },
+    {
+      "name": "Quillas Canal: workshop conversion and household services",
+      "id": "world-quillas-workshop-services",
+      "domain": "institutions",
+      "batch": "B190",
+      "source": "work/malazan_design/whole_bible_expansion_batch_190.md"
+    },
+    {
+      "name": "Y’Ghatan: buried stores and emergency use",
+      "id": "world-yghatan-buried-stores",
+      "domain": "items",
+      "batch": "B191",
+      "source": "work/malazan_design/whole_bible_expansion_batch_191.md"
+    },
+    {
+      "name": "Letherii campaign: supply camps, protection and disruption",
+      "id": "world-lether-army-supply-security",
+      "domain": "organizations",
+      "batch": "B192",
+      "source": "work/malazan_design/whole_bible_expansion_batch_192.md"
+    },
+    {
+      "name": "Black Coral: palace services and street food",
+      "id": "world-black-coral-working-spaces",
+      "domain": "institutions",
+      "batch": "B193",
+      "source": "work/malazan_design/whole_bible_expansion_batch_193.md"
+    },
+    {
+      "name": "Bonehunter camps: illness, care capacity and sanitation work",
+      "id": "world-bonehunter-camp-health",
+      "domain": "institutions",
+      "batch": "B194",
+      "source": "work/malazan_design/whole_bible_expansion_batch_194.md"
+    },
+    {
+      "name": "Glass Desert: route estimates and emergency water collection",
+      "id": "world-glass-desert-water-logistics",
+      "domain": "institutions",
+      "batch": "B195",
+      "source": "work/malazan_design/whole_bible_expansion_batch_195.md"
+    }
+  ],
+  "limits": [
+    "Ten bounded dossiers, one per supplied novel; not exhaustive novel-wide coverage.",
+    "Three new structured claims per dossier may elaborate subjects mentioned elsewhere; these are not a count of previously unknown facts.",
+    "Book attribution, personal interpretations, observed outcomes and unfulfilled orders remain distinct.",
+    "Fictional medical dialogue and treatments are recorded as story evidence, not real-world guidance.",
+    "No automatic reader/game admission and no source full-text publication."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "package": "B166-B185",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "9323477a0aefa70996b9bcee7baa09db36cfcf5d",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 85,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1987,
+    "characters": 1260,
+    "places": 36,
+    "linksChecked": 7529,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 120,
+    "sha256Matched": 120,
+    "completeTextCorpusMatches": 120,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 1200,
+    "priorReadableCardBodies": 1968,
+    "unchangedSceneCatalogs": 6,
+    "unchangedReaderAndGamePoolFiles": 20,
+    "unchangedCensusRows": 1600,
+    "priorTimelineRows": 11,
+    "byteIdenticalHistoricalSnapshots": 103,
+    "legacyCultureContentAndAdaptationPreserved": true
+  },
+  "newDocumentLinksChecked": 98,
+  "scope": "Twenty authorized batches: nineteen bounded dossiers and integration. Existing reader/game admission and semantic questions preserved. Selected event sequences are not full novel timelines; source full text remains excluded."
+}

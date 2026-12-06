@@ -1,6 +1,16 @@
+## Dokončeno B186–B195 — 6. prosince 2026
+
+Deset nových kapitol ze všech deseti knih: **30 tvrzení, 10 vazeb a 40 úplných doložených textových stran**. Doprava, zásobování, pracovní prostory a hranice nouzové péče. [Aktuální stav](production/STAV_BIBLE_PO_B195.md), [doklady](production/b186-b195-evidence-review.json) a [kontroly](production/b186-b195-validation.json). B166–B185 je zachováno; starší datované oddíly níže jsou historie.
+
 > **Knižní hranice herních podkladů — 6. prosince 2026:** výchozí prohlížeč nyní načítá pouze samostatně prověřená tvrzení do cílové knihy příběhu; použitelnost pro konkrétní scénu a znalosti NPC vyžaduje samostatnou kontrolu. Úplný editor a tento stavový dokument obsahují spoilery celé série. [Rozsah, pravidla a validace](production/SPOILER_POLICY.md).
 
 # Aktuální přehled bible
+
+## Dokončeno B166–B185 — 2026-12-06
+
+**Dvacet dávek: 19 kapitol světa, 58 tvrzení, 32 vazeb a 15 událostních kotev.** Sedm kulturních profilů a čtrnáct míst má doplněné přiřazení zdrojů. Nové doklady pokrývají 120 úplných textových stran. Vybrané časové sekvence nepředstavují úplné časové osy románů.
+
+[Stav po B185](production/STAV_BIBLE_PO_B185.md). [Doklady](production/b166-b185-evidence-review.json). [Ověření](production/b166-b185-validation.json). Starší datované plány níže jsou historie.
 
 ## Dokončeno B151–B165 — 2026-12-06
 

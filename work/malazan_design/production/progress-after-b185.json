@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "9323477a0aefa70996b9bcee7baa09db36cfcf5d",
+  "completedPackage": "B166-B185",
+  "completedBatches": 20,
+  "newContent": {
+    "worldDossiers": 19,
+    "claims": 58,
+    "distinctFullTextPages": 120,
+    "worldRelationships": 32,
+    "eventAnchors": 15,
+    "scopedCultureProfiles": 7,
+    "placeMembershipMappings": 14
+  },
+  "current": {
+    "acceptedCensusRecords": 1260,
+    "linkedAliases": 102,
+    "retainedProvenanceRows": 1600,
+    "substantialCharacterViews": 655,
+    "incidentalCharacterSummaries": 603,
+    "boundedCharacterNotes": 2,
+    "readableCharacterViews": 1260,
+    "incidentalSummaryGaps": 0,
+    "places": 36,
+    "worldDossiers": 80,
+    "worldRelationships": 87,
+    "sceneRecords": 611,
+    "catalogEntries": 1987,
+    "centralClaims": 1258
+  },
+  "remainingPlan": {
+    "authorizedBatches": 0,
+    "knownContinuationPlanComplete": true,
+    "wholeBibleComplete": false,
+    "meaning": "All twenty authorized batches completed. Five selected event sequences are not full novel timelines. Existing semantic questions and wider discovery remain open."
+  },
+  "limits": [
+    "Nineteen scene-bounded content dossiers and one integration batch, not a complete rereading of ten novels.",
+    "New source work covers the listed complete extraction pages; B185 also reuses existing B84-B91 place claims without claiming a fresh reread of all their pages.",
+    "Seven culture profiles gain scoped supplements; existing broad summaries are not re-certified wholesale.",
+    "Fifteen event anchors cover five selected sequences, not exhaustive timelines of those novels. Narrative order and chronological dependencies are separate.",
+    "Assail testimony does not validate the legacy North Assail label or infer a northward continental location.",
+    "Existing semantic questions remain open; new editorial content is not automatically admitted into reader/game pools."
+  ],
+  "nextPackage": null,
+  "queue": "expansion-backlog.json"
+}

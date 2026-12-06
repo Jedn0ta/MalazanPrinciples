@@ -1,6 +1,16 @@
+## Dokončeno B186–B195 — 6. prosince 2026
+
+Deset nových kapitol ze všech deseti knih: **30 tvrzení, 10 vazeb a 40 úplných doložených textových stran**. Doprava, zásobování, pracovní prostory a hranice nouzové péče. [Aktuální stav](STAV_BIBLE_PO_B195.md), [doklady](b186-b195-evidence-review.json) a [kontroly](b186-b195-validation.json). B166–B185 je zachováno; starší datované oddíly níže jsou historie.
+
 > **Redakční dokument: spoilery všech deseti knih.** Pro tvorbu hry podle konkrétní knihy použijte [výběr herních podkladů](../../../catalog/index.html). HTML funguje po stažení repozitáře; GitHub jej přímo nespouští.
 
 # Použitelná bible: katalog, produkce a opravy
+
+## Dokončeno B166–B185 — 2026-12-06
+
+**Dvacet dávek: 19 kapitol světa, 58 tvrzení, 32 vazeb a 15 událostních kotev.** Sedm kulturních profilů a čtrnáct míst má doplněné přiřazení zdrojů. Nové doklady pokrývají 120 úplných textových stran. Vybrané časové sekvence nepředstavují úplné časové osy románů.
+
+[Stav po B185](STAV_BIBLE_PO_B185.md). [Doklady](b166-b185-evidence-review.json). [Ověření](b166-b185-validation.json). Starší datované plány níže jsou historie.
 
 ## Dokončeno B151–B165 — 2026-12-06
 

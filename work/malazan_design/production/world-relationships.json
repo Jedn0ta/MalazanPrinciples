@@ -551,6 +551,426 @@
       ],
       "voice": "royal authorization and observed instruction",
       "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-darujhistan-levels-and-walls",
+      "to": "place-darujhistan",
+      "label": "City terrain and internal routes",
+      "claimIds": [
+        "expansion-b166-darujhistan-levels-walls-and-pedestrian-routes-hills"
+      ],
+      "voice": "direct observation through Crokus",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "world-darujhistan-gates-and-outskirts",
+      "to": "place-darujhistan",
+      "label": "Outside Two-Ox Gate",
+      "claimIds": [
+        "expansion-b167-darujhistan-gates-approaches-and-burial-grounds-outside-settlement"
+      ],
+      "voice": "narrated outward journey",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-darujhistan-port-labour",
+      "to": "place-darujhistan",
+      "label": "Quays, landings and harbour work",
+      "claimIds": [
+        "expansion-b168-darujhistan-waterfront-and-port-labour-working-waterfront"
+      ],
+      "voice": "narrated port activity",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-darujhistan-regional-transport",
+      "to": "place-darujhistan",
+      "label": "Regional transport reaches the city",
+      "claimIds": [
+        "expansion-b169-darujhistan-locks-road-approaches-and-market-connections-locks-report"
+      ],
+      "voice": "attributed itinerary",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-mt-event-sequence",
+      "to": "character-rhulad",
+      "label": "Rhulad’s state changes across the sequence",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-resurrection"
+      ],
+      "voice": "direct scene and Trull’s recognition",
+      "visibleFromBook": "mt"
+    },
+    {
+      "from": "world-mt-event-sequence",
+      "to": "character-brys-beddict",
+      "label": "Brys deliberately disables Rhulad",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-disable"
+      ],
+      "voice": "narrated action and explicit explanation",
+      "visibleFromBook": "mt"
+    },
+    {
+      "from": "world-rg-event-sequence",
+      "to": "character-beak",
+      "label": "Beak shelters soldiers",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-shelter"
+      ],
+      "voice": "Beak’s interior experience and witnessed battlefield effect",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-rg-event-sequence",
+      "to": "character-karsa-orlong",
+      "label": "Karsa kills Rhulad’s spirit",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-spirit-death"
+      ],
+      "voice": "narrated spiritual encounter with attributed metaphysical explanation",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-rg-event-sequence",
+      "to": "character-tehol-beddict",
+      "label": "Tehol appears as emperor",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-new-court"
+      ],
+      "voice": "narrated court with relative interval and dialogue",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-tth-event-sequence",
+      "to": "character-anomander-rake",
+      "label": "Rake kills Hood before his own duel",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-hood"
+      ],
+      "voice": "narrated street encounter",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-tth-event-sequence",
+      "to": "character-dassem-ultor",
+      "label": "Dassem’s blow drives Dragnipur into Rake",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-rake"
+      ],
+      "voice": "observed duel and attributed reactions",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-dod-shake-event-sequence",
+      "to": "character-yan-tovis",
+      "label": "Yan opens the road and chooses the onward journey",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-departure"
+      ],
+      "voice": "continuous evacuation sequence",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-dod-shake-event-sequence",
+      "to": "place-kharkanas",
+      "label": "Kharkanas is a stop, not an accepted permanent settlement",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-city"
+      ],
+      "voice": "arrival discussion and stated onward decision",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-tcg-shake-event-sequence",
+      "to": "character-yedan-derryg",
+      "label": "Yedan’s plan is distinct from its execution",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-plan"
+      ],
+      "voice": "Yedan’s tactical explanation",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-tcg-shake-event-sequence",
+      "to": "character-korlat",
+      "label": "Korlat joins the House of the Shake after the battle",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-aftermath"
+      ],
+      "voice": "narrated battle aftermath and explicit acceptance",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-lether-authority-transfer",
+      "to": "character-tavore",
+      "label": "Tavore receives the garrison surrender",
+      "claimIds": [
+        "expansion-b175-lether-surrender-acclaim-and-offices-of-the-new-court-surrender"
+      ],
+      "voice": "narrated surrender and Lostara’s interpretation",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-lether-authority-transfer",
+      "to": "character-janath-anar",
+      "label": "Janath’s court offices",
+      "claimIds": [
+        "expansion-b175-lether-surrender-acclaim-and-offices-of-the-new-court-offices"
+      ],
+      "voice": "narrated office and attributed title distinctions",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-malazan-soldier-culture",
+      "to": "character-mincer",
+      "label": "A mistaken promotion changes the engineers’ command",
+      "claimIds": [
+        "expansion-b176-malazan-soldiers-rank-equipment-and-solidarity-rank"
+      ],
+      "voice": "observed exchange with Duiker’s interpretation",
+      "visibleFromBook": "dhg"
+    },
+    {
+      "from": "world-malazan-soldier-culture",
+      "to": "character-beak",
+      "label": "Protection crosses the battle line",
+      "claimIds": [
+        "expansion-b176-malazan-soldiers-rank-equipment-and-solidarity-solidarity"
+      ],
+      "voice": "narrated invitation and Beak’s interior motive",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-daru-guild-work",
+      "to": "character-barathol-mekhar",
+      "label": "Barathol encounters guild barriers",
+      "claimIds": [
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission"
+      ],
+      "voice": "clerk’s stated procedure and observed refusal",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-wickan-memory-and-obligation",
+      "to": "character-sormo-e-nath",
+      "label": "Sormo’s return is identified in dialogue",
+      "claimIds": [
+        "expansion-b178-wickans-memory-clan-membership-and-refugee-obligations-memory"
+      ],
+      "voice": "Bult’s testimony and Sormo’s self-identification",
+      "visibleFromBook": "dhg"
+    },
+    {
+      "from": "world-wickan-memory-and-obligation",
+      "to": "character-nether",
+      "label": "Nether negotiates the clans’ contribution",
+      "claimIds": [
+        "expansion-b178-wickans-memory-clan-membership-and-refugee-obligations-refugees"
+      ],
+      "voice": "observed negotiation with attributed contribution totals",
+      "visibleFromBook": "dhg"
+    },
+    {
+      "from": "world-imass-living-memory",
+      "to": "character-onrack",
+      "label": "Onrack explains the taboo and reads living traces",
+      "claimIds": [
+        "expansion-b179-imass-living-traces-ritual-boundaries-and-the-image-taboo-image-taboo"
+      ],
+      "voice": "Onrack’s cultural explanation and personal disclosure",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-andii-memory-and-community",
+      "to": "character-korlat",
+      "label": "Korlat’s view of Andii relationships",
+      "claimIds": [
+        "expansion-b180-tiste-andii-remembrance-relationships-and-shared-burial-landscapes-relationships"
+      ],
+      "voice": "Korlat’s testimony and personal choice",
+      "visibleFromBook": "moi"
+    },
+    {
+      "from": "world-andii-memory-and-community",
+      "to": "character-endest-silann",
+      "label": "Endest’s room and recollections",
+      "claimIds": [
+        "expansion-b180-tiste-andii-remembrance-relationships-and-shared-burial-landscapes-memory"
+      ],
+      "voice": "present setting and Endest’s recollection",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-letherii-debt-and-belief",
+      "to": "character-udinaas",
+      "label": "Udinaas supplies a debtor’s perspective",
+      "claimIds": [
+        "expansion-b181-letherii-inherited-debt-commercial-coercion-and-personal-belief-inherited-debt"
+      ],
+      "voice": "Udinaas’s personal history and judgment",
+      "visibleFromBook": "mt"
+    },
+    {
+      "from": "world-barghast-clans-and-burial",
+      "to": "character-humbrall-taur",
+      "label": "Humbrall’s coalition is contested",
+      "claimIds": [
+        "expansion-b182-barghast-divided-clans-war-leadership-and-recovered-dead-coalition"
+      ],
+      "voice": "Paran’s observation and Humbrall’s political account",
+      "visibleFromBook": "moi"
+    },
+    {
+      "from": "world-barghast-clans-and-burial",
+      "to": "character-trotts",
+      "label": "Trotts’s office differs from Paran’s formal rank",
+      "claimIds": [
+        "expansion-b182-barghast-divided-clans-war-leadership-and-recovered-dead-command"
+      ],
+      "voice": "narrated practices and explicit institutional distinction",
+      "visibleFromBook": "moi"
+    },
+    {
+      "from": "world-darujhistan-built-spaces",
+      "to": "place-darujhistan",
+      "label": "Built fabric and maintenance",
+      "claimIds": [
+        "expansion-b183-darujhistan-built-spaces-light-workshops-and-waste-lighting"
+      ],
+      "voice": "narrated urban fabric and maintenance",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "world-darujhistan-built-spaces",
+      "to": "character-humble-measure",
+      "label": "Eldra premises and waste",
+      "claimIds": [
+        "expansion-b183-darujhistan-built-spaces-light-workshops-and-waste-industrial-layout"
+      ],
+      "voice": "narrated site layout",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-subsistence-resource-states",
+      "to": "place-darujhistan",
+      "label": "Fuel gathering supports household needs",
+      "claimIds": [
+        "expansion-b184-everyday-subsistence-fuel-recovered-food-and-temporary-refuge-fuel"
+      ],
+      "voice": "narrated household labour",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-subsistence-resource-states",
+      "to": "place-icarias",
+      "label": "Refuge resources are sufficient only for a time",
+      "claimIds": [
+        "expansion-b184-everyday-subsistence-fuel-recovered-food-and-temporary-refuge-refuge"
+      ],
+      "voice": "narrated emergency provisioning through Badalle’s viewpoint",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-rhivi-plain-travel",
+      "to": "character-toc-the-younger",
+      "label": "Toc follows the old caravan track",
+      "claimIds": [
+        "expansion-b186-rhivi-plain-inherited-tracks-and-mobile-communities-road"
+      ],
+      "voice": "narrated travel and landscape",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "world-sekala-crossing-logistics",
+      "to": "character-duiker",
+      "label": "Duiker witnesses the modified crossing",
+      "claimIds": [
+        "expansion-b187-sekala-temporary-crossing-and-evacuation-infrastructure-raised-crossing"
+      ],
+      "voice": "Duiker observation and narrated demolition",
+      "visibleFromBook": "dhg"
+    },
+    {
+      "from": "world-capustan-emergency-care",
+      "to": "character-itkovian",
+      "label": "Itkovian needs continued support after healing",
+      "claimIds": [
+        "expansion-b188-capustan-emergency-treatment-and-exhausted-healers-incomplete-recovery"
+      ],
+      "voice": "physical experience contrasted with reassuring dialogue",
+      "visibleFromBook": "moi"
+    },
+    {
+      "from": "world-mersin-agricultural-corridor",
+      "to": "character-karsa-orlong",
+      "label": "Karsa observes the cultivated road corridor",
+      "claimIds": [
+        "expansion-b189-mersin-approaches-irrigated-farms-and-imperial-roads-roads"
+      ],
+      "voice": "narrated road surfaces and use",
+      "visibleFromBook": "hoc"
+    },
+    {
+      "from": "world-quillas-workshop-services",
+      "to": "character-tehol-beddict",
+      "label": "Tehol inspects the canal-side premises",
+      "claimIds": [
+        "expansion-b190-quillas-canal-workshop-conversion-and-household-services-workshop"
+      ],
+      "voice": "narrated premises with a qualified delivery inference",
+      "visibleFromBook": "mt"
+    },
+    {
+      "from": "world-yghatan-buried-stores",
+      "to": "character-bottle",
+      "label": "Bottle distinguishes tactile evidence from provenance guesses",
+      "claimIds": [
+        "expansion-b191-y-ghatan-buried-stores-and-emergency-use-provenance"
+      ],
+      "voice": "Bottle interpretation under conditions of darkness",
+      "visibleFromBook": "bh"
+    },
+    {
+      "from": "world-lether-army-supply-security",
+      "to": "character-brohl-handar",
+      "label": "Brohl assesses protection of the supply camp",
+      "claimIds": [
+        "expansion-b192-letherii-campaign-supply-camps-protection-and-disruption-camp-security"
+      ],
+      "voice": "Brohl observation, reported guard strength and narrated attack",
+      "visibleFromBook": "rg"
+    },
+    {
+      "from": "world-black-coral-working-spaces",
+      "to": "character-endest-silann",
+      "label": "Endest manages household supplies and work",
+      "claimIds": [
+        "expansion-b193-black-coral-palace-services-and-street-food-castellan"
+      ],
+      "voice": "Endest account of duties and emotional interpretation",
+      "visibleFromBook": "tth"
+    },
+    {
+      "from": "world-bonehunter-camp-health",
+      "to": "character-fiddler",
+      "label": "Fiddler recalls construction work by sappers",
+      "claimIds": [
+        "expansion-b194-bonehunter-camps-illness-care-capacity-and-sanitation-work-sanitation"
+      ],
+      "voice": "two soldiers recollection and contested explanations",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-glass-desert-water-logistics",
+      "to": "character-tavore",
+      "label": "Tavore weighs onward travel and water access",
+      "claimIds": [
+        "expansion-b195-glass-desert-route-estimates-and-emergency-water-collection-route-estimates"
+      ],
+      "voice": "Ruthan estimates with reported local knowledge",
+      "visibleFromBook": "tcg"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "package": "B186-B195",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "9323477a0aefa70996b9bcee7baa09db36cfcf5d",
+  "predecessorPackage": "B166-B185",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 87,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "cards": 1997,
+    "characters": 1260,
+    "places": 36,
+    "linksChecked": 7602,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 40,
+    "sha256Matched": 40,
+    "completeTextCorpusMatches": 40,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 1258,
+    "priorReadableCardBodies": 1987,
+    "unchangedReaderGameAndExportFiles": 29,
+    "byteIdenticalHistoricalSnapshots": 118,
+    "unchangedCensusRows": 1600
+  },
+  "newDocumentLinksChecked": 46,
+  "scope": "Ten new scene-bounded dossiers across ten books. Combined publication also restores the validated B166-B185 package; source full texts are excluded."
+}

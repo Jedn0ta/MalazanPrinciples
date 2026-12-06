@@ -1,5 +1,11 @@
 # Ultimate Malazan Bible Roadmap
 
+## Dokončeno B166–B185 — 2026-12-06
+
+**Dvacet dávek: 19 kapitol světa, 58 tvrzení, 32 vazeb a 15 událostních kotev.** Sedm kulturních profilů a čtrnáct míst má doplněné přiřazení zdrojů. Nové doklady pokrývají 120 úplných textových stran. Vybrané časové sekvence nepředstavují úplné časové osy románů.
+
+[Stav po B185](production/STAV_BIBLE_PO_B185.md). [Doklady](production/b166-b185-evidence-review.json). [Ověření](production/b166-b185-validation.json). Starší datované plány níže jsou historie.
+
 ## Dokončeno B151–B165 — 2026-12-06
 
 **41 nových souhrnů, 10 kapitol světa, 3 sloučení aliasů a 72 tvrzení z 200 úplných textových stran.** Všech 1 260 přijatých záznamů má čitelný text. Dosavadní konkrétní fronta je uzavřena; další dávky nejsou automaticky přidány. Nejde o prohlášení úplnosti celé série.
