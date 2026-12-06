@@ -2,6 +2,17 @@
 
 # Použitelná bible: katalog, produkce a opravy
 
+## Nové rozšíření B83 a B84 — 6. prosince 2026
+
+Kontroly: **43 testů prošlo, 3 098 katalogových cest a odkazů bez chyb**. Katalog má 1 295 karet, včetně 26 míst. [Výsledek kontrol](b83-b84-validation.json).
+
+**Aktivní pokračování je B83 → B84 → B85. Nevracíme se k druhým revizím B01–B82.** [B83](../character_tier3_profile_batch_83.md) doplňuje pět dosud chybějících profilů: Virrick, Visto, Y’Ghatan (krysa), Yedan Derryg a zdrojový záznam Bern. [B84](../whole_bible_expansion_batch_84.md) přidává osm propojených celků z geografie, institucí, magie, předmětů a ekologie; tři místa mají nové katalogové karty.
+
+[Evidence](b83-b84-evidence-review.json): **143 různých celých stran**, **31 tvrzení B83 + 19 tvrzení B84**. U jména Bern proběhla i vizuální kontrola PDF; vztah k Beru zůstává výslovně nevyřešený. Pozdější pojmenované krysy nejsou aliasy matky Y’Ghatan. Součet identit se nemění: **1 269 přijatých záznamů, 93 aliasů, 1 600 řádků provenience**. To není nové potvrzení bezchybnosti všech identit.
+
+Starší tvrzení o úplném prvním průchodu u B82 bylo příliš silné: pět přijatých identit v řadě profilů chybělo. Nyní mají profily; tím však není hotová celá bible. **Další nová dávka je B85: východní geografie a politické prostředí Hada.** [Průběžná fronta](expansion-backlog.json) má oddělené hotové, další a neověřené kroky. Herní vrstva se novými tvrzeními automaticky neodemyká. Starší datované poznámky níže zůstávají historií.
+
+
 ## Pět pracovních dávek: B82 a revize B01–B04 — 6. prosince 2026
 
 Dokončena B82 a cílená druhá revize B01–B04: 24 profilových zadání, s převedením duplicitního Veeda na [Taralacka Veeda](../character_canon_veed_reconciliation.md). Opravy zahrnují Vedorovu smrt, Venazovu rodinu a důlní děj, Venittovo jednání, A’Karonysovo pozdější svědectví, Anasterovu léčbu a oddělení Toca, Ampelasovu pomoc Korabas a přežití, Aptinu smrt, Arardův původ oproti místu korunovace a obě pojmenování Baaljagg.

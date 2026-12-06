@@ -189634,7 +189634,7 @@
       "characterId": "virrick",
       "displayName": "Virrick",
       "disposition": "named-character",
-      "entityType": "named-person-tiste-edur-household-slave",
+      "entityType": "named-person-enslaved-household-servant",
       "status": "verified-local-source",
       "confidence": "high",
       "searchAliases": [
@@ -189648,6 +189648,218 @@
       ],
       "mentionedOnlyMarkerInAtLeastOneBook": false,
       "sourceAnchors": [
+        {
+          "bookId": "mt",
+          "page": 684,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 685,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 687,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0687.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "directContextAnchors": [
+        {
+          "bookId": "mt",
+          "page": 684,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 685,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 687,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0687.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "locallyAttestedBooks": [
+        "mt"
+      ],
+      "characterContextEvidence": {
+        "strongReasonCount": 5,
+        "reasonCounts": {
+          "addressed": 5
+        }
+      },
+      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+      "profileDepth": "reviewed-profile-with-bounded-expansion",
+      "gameAdaptation": {
+        "status": "not-derived-in-census",
+        "rule": "Keep adaptation proposals separate from book facts."
+      },
+      "manualAdjudication": {
+        "batchId": "ULT-01-B40",
+        "status": "confirmed-named-identity",
+        "rule": "Curated context overrides lexical occurrence noise."
+      },
+      "importanceTier": "tier_3_supporting_recurring",
+      "importanceBasis": [
+        "attested in 1 book(s); see direct action versus invocation boundaries",
+        "5 local character-context signals",
+        "2 discovery-list occurrence(s), used only for prioritization"
+      ],
+      "minimumInformation": {
+        "identity": "Virrick",
+        "entityType": "named-person-enslaved-household-servant",
+        "attestedBooks": [
+          "mt"
+        ],
+        "appearanceStatus": "Direct scenes reviewed; distinguish later references and related entities.",
+        "firstDirectSourceAnchor": {
+          "bookId": "mt",
+          "page": 684,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+          "contextSubject": "Virrick",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        "selectedDirectAnchorCount": 4,
+        "visualInformationStatus": "Individual scene descriptions bounded in B83.",
+        "speechProfileStatus": "Dialogue, interior perspective or remembered speech distinguished in B83.",
+        "knowledgeAndStateRouteStatus": "B83 bounded profile; preserve field-level scene, perspective and book gates.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preExpansionB83Evidence": {
+        "characterId": "virrick",
+        "displayName": "Virrick",
+        "disposition": "named-character",
+        "entityType": "named-person-tiste-edur-household-slave",
+        "status": "verified-local-source",
+        "confidence": "high",
+        "searchAliases": [
+          "Virrick"
+        ],
+        "locallyMatchedAliases": [
+          "Virrick"
+        ],
+        "discoveredInBooks": [
+          "mt"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": false,
+        "sourceAnchors": [
+          {
+            "bookId": "mt",
+            "page": 684,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+            "matchedAlias": "Virrick"
+          },
+          {
+            "bookId": "mt",
+            "page": 685,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt",
+            "matchedAlias": "Virrick"
+          },
+          {
+            "bookId": "mt",
+            "page": 686,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt",
+            "matchedAlias": "Virrick"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "mt",
+            "page": 684,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+            "matchedAlias": "Virrick"
+          },
+          {
+            "bookId": "mt",
+            "page": 685,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt",
+            "matchedAlias": "Virrick"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "mt"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": 5,
+          "reasonCounts": {
+            "addressed": 5
+          }
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B40",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "5 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Virrick",
+          "entityType": "named-person-tiste-edur-household-slave",
+          "attestedBooks": [
+            "mt"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "mt",
+            "page": 684,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
+            "matchedAlias": "Virrick"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        }
+      },
+      "lexicalDiscoveryAnchors": [
         {
           "bookId": "mt",
           "page": 684,
@@ -189667,64 +189879,12 @@
           "matchedAlias": "Virrick"
         }
       ],
-      "directContextAnchors": [
-        {
-          "bookId": "mt",
-          "page": 684,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
-          "matchedAlias": "Virrick"
-        },
-        {
-          "bookId": "mt",
-          "page": 685,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt",
-          "matchedAlias": "Virrick"
-        }
-      ],
-      "locallyAttestedBooks": [
-        "mt"
-      ],
-      "characterContextEvidence": {
-        "strongReasonCount": 5,
-        "reasonCounts": {
-          "addressed": 5
-        }
-      },
-      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
-      "gameAdaptation": {
-        "status": "not-derived-in-census",
-        "rule": "Keep adaptation proposals separate from book facts."
-      },
-      "manualAdjudication": {
-        "batchId": "ULT-01-B40",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
-      },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 1 book(s)",
-        "5 local character-context signals",
-        "2 discovery-list occurrence(s), used only for prioritization"
-      ],
-      "minimumInformation": {
-        "identity": "Virrick",
-        "entityType": "named-person-tiste-edur-household-slave",
-        "attestedBooks": [
-          "mt"
-        ],
-        "appearanceStatus": "local character-context signals present",
-        "firstDirectSourceAnchor": {
-          "bookId": "mt",
-          "page": 684,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt",
-          "matchedAlias": "Virrick"
-        },
-        "selectedDirectAnchorCount": 2,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+        "evidenceSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "New bounded profile; observations, reports and unresolved identities remain distinguished.",
+        "preserveBookGates": true
       }
     },
     {
@@ -189749,6 +189909,314 @@
           "bookId": "dod",
           "page": 21,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 272,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0272.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 273,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 274,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 275,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0275.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 276,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0276.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 279,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0279.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 280,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "directContextAnchors": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 272,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0272.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 273,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 274,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 275,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0275.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 276,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0276.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 279,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0279.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 280,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "locallyAttestedBooks": [
+        "dod"
+      ],
+      "characterContextEvidence": {
+        "strongReasonCount": 5,
+        "reasonCounts": {
+          "possessive": 5
+        }
+      },
+      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+      "profileDepth": "reviewed-profile-with-bounded-expansion",
+      "gameAdaptation": {
+        "status": "not-derived-in-census",
+        "rule": "Keep adaptation proposals separate from book facts."
+      },
+      "manualAdjudication": {
+        "batchId": "ULT-01-B40",
+        "status": "confirmed-named-identity",
+        "rule": "Curated context overrides lexical occurrence noise."
+      },
+      "importanceTier": "tier_3_supporting_recurring",
+      "importanceBasis": [
+        "attested in 1 book(s); see direct action versus invocation boundaries",
+        "5 local character-context signals",
+        "1 discovery-list occurrence(s), used only for prioritization"
+      ],
+      "minimumInformation": {
+        "identity": "Visto",
+        "entityType": "named-person-child-of-the-snake",
+        "attestedBooks": [
+          "dod"
+        ],
+        "appearanceStatus": "Direct scenes reviewed; distinguish later references and related entities.",
+        "firstDirectSourceAnchor": {
+          "bookId": "dod",
+          "page": 21,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt",
+          "contextSubject": "Visto",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        "selectedDirectAnchorCount": 10,
+        "visualInformationStatus": "Individual scene descriptions bounded in B83.",
+        "speechProfileStatus": "Dialogue, interior perspective or remembered speech distinguished in B83.",
+        "knowledgeAndStateRouteStatus": "B83 bounded profile; preserve field-level scene, perspective and book gates.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preExpansionB83Evidence": {
+        "characterId": "visto",
+        "displayName": "Visto",
+        "disposition": "named-character",
+        "entityType": "named-person-child-of-the-snake",
+        "status": "verified-local-source",
+        "confidence": "high",
+        "searchAliases": [
+          "Visto"
+        ],
+        "locallyMatchedAliases": [
+          "Visto"
+        ],
+        "discoveredInBooks": [
+          "dod"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": false,
+        "sourceAnchors": [
+          {
+            "bookId": "dod",
+            "page": 21,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt",
+            "matchedAlias": "Visto"
+          },
+          {
+            "bookId": "dod",
+            "page": 22,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt",
+            "matchedAlias": "Visto"
+          },
+          {
+            "bookId": "dod",
+            "page": 23,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt",
+            "matchedAlias": "Visto"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "dod",
+            "page": 273,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
+            "matchedAlias": "Visto"
+          },
+          {
+            "bookId": "dod",
+            "page": 274,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt",
+            "matchedAlias": "Visto"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": 5,
+          "reasonCounts": {
+            "possessive": 5
+          }
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B40",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "5 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Visto",
+          "entityType": "named-person-child-of-the-snake",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 273,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
+            "matchedAlias": "Visto"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        }
+      },
+      "lexicalDiscoveryAnchors": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt",
           "matchedAlias": "Visto"
         },
         {
@@ -189764,64 +190232,12 @@
           "matchedAlias": "Visto"
         }
       ],
-      "directContextAnchors": [
-        {
-          "bookId": "dod",
-          "page": 273,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
-          "matchedAlias": "Visto"
-        },
-        {
-          "bookId": "dod",
-          "page": 274,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt",
-          "matchedAlias": "Visto"
-        }
-      ],
-      "locallyAttestedBooks": [
-        "dod"
-      ],
-      "characterContextEvidence": {
-        "strongReasonCount": 5,
-        "reasonCounts": {
-          "possessive": 5
-        }
-      },
-      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
-      "gameAdaptation": {
-        "status": "not-derived-in-census",
-        "rule": "Keep adaptation proposals separate from book facts."
-      },
-      "manualAdjudication": {
-        "batchId": "ULT-01-B40",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
-      },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 1 book(s)",
-        "5 local character-context signals",
-        "1 discovery-list occurrence(s), used only for prioritization"
-      ],
-      "minimumInformation": {
-        "identity": "Visto",
-        "entityType": "named-person-child-of-the-snake",
-        "attestedBooks": [
-          "dod"
-        ],
-        "appearanceStatus": "local character-context signals present",
-        "firstDirectSourceAnchor": {
-          "bookId": "dod",
-          "page": 273,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt",
-          "matchedAlias": "Visto"
-        },
-        "selectedDirectAnchorCount": 2,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+        "evidenceSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "New bounded profile; observations, reports and unresolved identities remain distinguished.",
+        "preserveBookGates": true
       }
     },
     {
@@ -192327,9 +192743,7 @@
       "confidence": "high",
       "searchAliases": [
         "Y'Ghatan (rat)",
-        "Y'Ghatan",
-        "Baby Smiles",
-        "Little Koryk"
+        "Y'Ghatan"
       ],
       "locallyMatchedAliases": [
         "Baby Smiles",
@@ -192343,6 +192757,695 @@
       ],
       "mentionedOnlyMarkerInAtLeastOneBook": true,
       "sourceAnchors": [
+        {
+          "bookId": "bh",
+          "page": 496,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 497,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0497.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 498,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0498.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 499,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0499.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 500,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0500.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 545,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0545.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 547,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0547.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 550,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0550.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 551,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0551.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 552,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0552.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 553,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0553.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 559,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0559.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 560,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0560.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 561,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0561.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 562,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 584,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0584.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 585,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 657,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0657.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 658,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0658.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 659,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0659.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1101,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1101.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1102,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1102.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1103,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1103.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1108,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1108.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1109,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1109.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1175,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1175.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1433,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1433.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1434,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1434.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "directContextAnchors": [
+        {
+          "bookId": "bh",
+          "page": 496,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 497,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0497.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 498,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0498.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 499,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0499.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 500,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0500.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 545,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0545.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 547,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0547.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 550,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0550.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 551,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0551.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 552,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0552.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 553,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0553.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 559,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0559.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 560,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0560.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 561,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0561.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 562,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 584,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0584.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 585,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 657,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0657.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 658,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0658.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 659,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0659.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1101,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1101.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1102,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1102.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1103,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1103.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1108,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1108.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1109,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1109.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1175,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1175.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1433,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1433.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1434,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1434.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "locallyAttestedBooks": [
+        "bh"
+      ],
+      "characterContextEvidence": {
+        "strongReasonCount": 3,
+        "reasonCounts": {
+          "possessive": 2,
+          "addressed": 1
+        }
+      },
+      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+      "profileDepth": "reviewed-profile-with-bounded-expansion",
+      "gameAdaptation": {
+        "status": "not-derived-in-census",
+        "rule": "Keep adaptation proposals separate from book facts."
+      },
+      "manualAdjudication": {
+        "batchId": "ULT-01-B50",
+        "status": "confirmed-named-identity",
+        "rule": "Curated context overrides lexical occurrence noise."
+      },
+      "importanceTier": "tier_3_supporting_recurring",
+      "importanceBasis": [
+        "attested in 1 book(s); see direct action versus invocation boundaries",
+        "3 local character-context signals",
+        "4 discovery-list occurrence(s), used only for prioritization"
+      ],
+      "minimumInformation": {
+        "identity": "Y'Ghatan (rat)",
+        "entityType": "named-rat-and-bottle-familiar",
+        "attestedBooks": [
+          "bh"
+        ],
+        "appearanceStatus": "Direct scenes reviewed; distinguish later references and related entities.",
+        "firstDirectSourceAnchor": {
+          "bookId": "bh",
+          "page": 496,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt",
+          "contextSubject": "Y'Ghatan (rat)",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        "selectedDirectAnchorCount": 28,
+        "visualInformationStatus": "Individual scene descriptions bounded in B83.",
+        "speechProfileStatus": "Animal behaviour and mediated senses; no translated speech established.",
+        "knowledgeAndStateRouteStatus": "B83 bounded profile; preserve field-level scene, perspective and book gates.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preExpansionB83Evidence": {
+        "characterId": "y_ghatan_rat",
+        "displayName": "Y'Ghatan (rat)",
+        "disposition": "named-character",
+        "entityType": "named-rat-and-bottle-familiar",
+        "status": "verified-local-source",
+        "confidence": "high",
+        "searchAliases": [
+          "Y'Ghatan (rat)",
+          "Y'Ghatan",
+          "Baby Smiles",
+          "Little Koryk"
+        ],
+        "locallyMatchedAliases": [
+          "Baby Smiles",
+          "Little Koryk",
+          "Y'Ghatan"
+        ],
+        "discoveredInBooks": [
+          "bh",
+          "rg",
+          "dod"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": true,
+        "sourceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 5,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0005.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "dhg",
+            "page": 65,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0065.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "hoc",
+            "page": 447,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0447.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "hoc",
+            "page": 858,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0858.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "hoc",
+            "page": 930,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0930.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "bh",
+            "page": 36,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0036.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "bh",
+            "page": 47,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0047.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "bh",
+            "page": 161,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0161.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "rg",
+            "page": 727,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0727.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "rg",
+            "page": 728,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0728.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "rg",
+            "page": 755,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0755.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "dod",
+            "page": 50,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0050.txt",
+            "matchedAlias": "Baby Smiles"
+          },
+          {
+            "bookId": "dod",
+            "page": 61,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0061.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "dod",
+            "page": 175,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0175.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "tcg",
+            "page": 144,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0144.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "tcg",
+            "page": 276,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0276.txt",
+            "matchedAlias": "Y'Ghatan"
+          },
+          {
+            "bookId": "tcg",
+            "page": 452,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0452.txt",
+            "matchedAlias": "Y'Ghatan"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "bh",
+            "page": 562,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+            "matchedAlias": "Y'Ghatan (rat)"
+          },
+          {
+            "bookId": "bh",
+            "page": 585,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt",
+            "matchedAlias": "Y'Ghatan (rat)"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": 3,
+          "reasonCounts": {
+            "possessive": 2,
+            "addressed": 1
+          }
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B50",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "3 local character-context signals",
+          "4 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Y'Ghatan (rat)",
+          "entityType": "named-rat-and-bottle-familiar",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 562,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
+            "matchedAlias": "Y'Ghatan (rat)"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        }
+      },
+      "lexicalDiscoveryAnchors": [
         {
           "bookId": "gotm",
           "page": 5,
@@ -192446,65 +193549,32 @@
           "matchedAlias": "Y'Ghatan"
         }
       ],
-      "directContextAnchors": [
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+        "evidenceSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "New bounded profile; observations, reports and unresolved identities remain distinguished.",
+        "preserveBookGates": true
+      },
+      "lexicalSearchAliases": [
+        "Y'Ghatan (rat)",
+        "Y'Ghatan",
+        "Baby Smiles",
+        "Little Koryk"
+      ],
+      "excludedIdentityAliases": [
         {
-          "bookId": "bh",
-          "page": 562,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
-          "matchedAlias": "Y'Ghatan (rat)"
+          "name": "Baby Smiles",
+          "reason": "Separately named rat in DoD 50; no demonstrated identity with the mother."
         },
         {
-          "bookId": "bh",
-          "page": 585,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt",
-          "matchedAlias": "Y'Ghatan (rat)"
+          "name": "Little Koryk",
+          "reason": "Separately named rat in DoD 678; no demonstrated identity with the mother."
         }
       ],
-      "locallyAttestedBooks": [
-        "bh"
-      ],
-      "characterContextEvidence": {
-        "strongReasonCount": 3,
-        "reasonCounts": {
-          "possessive": 2,
-          "addressed": 1
-        }
-      },
-      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
-      "gameAdaptation": {
-        "status": "not-derived-in-census",
-        "rule": "Keep adaptation proposals separate from book facts."
-      },
-      "manualAdjudication": {
-        "batchId": "ULT-01-B50",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
-      },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 1 book(s)",
-        "3 local character-context signals",
-        "4 discovery-list occurrence(s), used only for prioritization"
-      ],
-      "minimumInformation": {
-        "identity": "Y'Ghatan (rat)",
-        "entityType": "named-rat-and-bottle-familiar",
-        "attestedBooks": [
-          "bh"
-        ],
-        "appearanceStatus": "local character-context signals present",
-        "firstDirectSourceAnchor": {
-          "bookId": "bh",
-          "page": 562,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt",
-          "matchedAlias": "Y'Ghatan (rat)"
-        },
-        "selectedDirectAnchorCount": 2,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      "bookPresence": {
+        "bh": "Mother rat acts directly; named after escape.",
+        "dod": "Other named rats only in the newly read passages; not evidence of the mother’s appearance."
       }
     },
     {
@@ -192900,6 +193970,1383 @@
       "sourceAnchors": [
         {
           "bookId": "rg",
+          "page": 696,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 697,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0697.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 698,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0698.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 699,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0699.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1260,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1260.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1261,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1261.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1262,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1262.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1263,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1263.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 133,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0133.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 134,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 135,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0135.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 136,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0136.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 137,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0137.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 499,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0499.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 500,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 501,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 502,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 503,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 504,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 505,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 506,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 617,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 618,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 619,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 620,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 621,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 622,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 623,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0623.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 624,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0624.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 625,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0625.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1083,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1084,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1086,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1133,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1134,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1135,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1136,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1136.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1137,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1140,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1140.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1332,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1332.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1333,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1333.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1334,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 189,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0189.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 190,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0190.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 191,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0191.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 192,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 193,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0193.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 194,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0194.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 332,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0332.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 333,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 335,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 336,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 611,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0611.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 612,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0612.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 613,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0613.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 614,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0614.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 628,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 629,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 630,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 631,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 632,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 804,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 805,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 806,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0806.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 807,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0807.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 808,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0808.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 809,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0809.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 810,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0810.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 826,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0826.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "directContextAnchors": [
+        {
+          "bookId": "rg",
+          "page": 696,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 697,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0697.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 698,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0698.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 699,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0699.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1260,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1260.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1261,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1261.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1262,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1262.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1263,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1263.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 133,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0133.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 134,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 135,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0135.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 136,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0136.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 137,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0137.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 499,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0499.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 500,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 501,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 502,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 503,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 504,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 505,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 506,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 617,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 618,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 619,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 620,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 621,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 622,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 623,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0623.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 624,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0624.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 625,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0625.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1083,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1084,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1086,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1133,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1134,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1135,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1136,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1136.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1137,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1140,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1140.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1332,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1332.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1333,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1333.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1334,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 189,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0189.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 190,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0190.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 191,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0191.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 192,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 193,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0193.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 194,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0194.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 332,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0332.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 333,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 335,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 336,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 611,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0611.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 612,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0612.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 613,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0613.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 614,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0614.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 628,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 629,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 630,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 631,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 632,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 804,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 805,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 806,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0806.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 807,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0807.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 808,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0808.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 809,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0809.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 810,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0810.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 826,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0826.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        }
+      ],
+      "locallyAttestedBooks": [
+        "rg",
+        "dod",
+        "tcg"
+      ],
+      "characterContextEvidence": {
+        "strongReasonCount": 23,
+        "reasonCounts": {
+          "capitalized_multi": 71,
+          "addressed": 7,
+          "speech_subject": 7,
+          "speech_object": 3,
+          "titled_name": 2,
+          "possessive": 4
+        }
+      },
+      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+      "profileDepth": "reviewed-profile-with-bounded-expansion",
+      "gameAdaptation": {
+        "status": "not-derived-in-census",
+        "rule": "Keep adaptation proposals separate from book facts."
+      },
+      "manualAdjudication": {
+        "batchId": "ULT-01-B49",
+        "status": "confirmed-named-identity",
+        "rule": "Curated context overrides lexical occurrence noise."
+      },
+      "importanceTier": "tier_3_supporting_recurring",
+      "importanceBasis": [
+        "attested in 3 book(s); see direct action versus invocation boundaries",
+        "23 local character-context signals",
+        "2 discovery-list occurrence(s), used only for prioritization"
+      ],
+      "minimumInformation": {
+        "identity": "Yedan Derryg",
+        "entityType": "named-person-shake-watch-and-commander",
+        "attestedBooks": [
+          "rg",
+          "dod",
+          "tcg"
+        ],
+        "appearanceStatus": "Direct scenes reviewed; distinguish later references and related entities.",
+        "firstDirectSourceAnchor": {
+          "bookId": "rg",
+          "page": 696,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt",
+          "contextSubject": "Yedan Derryg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        "selectedDirectAnchorCount": 74,
+        "visualInformationStatus": "Individual scene descriptions bounded in B83.",
+        "speechProfileStatus": "Dialogue, interior perspective or remembered speech distinguished in B83.",
+        "knowledgeAndStateRouteStatus": "B83 bounded profile; preserve field-level scene, perspective and book gates.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preExpansionB83Evidence": {
+        "characterId": "yedan_derryg",
+        "displayName": "Yedan Derryg",
+        "disposition": "named-character",
+        "entityType": "named-person-shake-watch-and-commander",
+        "status": "verified-local-source",
+        "confidence": "high",
+        "searchAliases": [
+          "Yedan Derryg"
+        ],
+        "locallyMatchedAliases": [
+          "Yedan Derryg"
+        ],
+        "discoveredInBooks": [
+          "dod",
+          "tcg"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": false,
+        "sourceAnchors": [
+          {
+            "bookId": "rg",
+            "page": 15,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "rg",
+            "page": 661,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0661.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "rg",
+            "page": 696,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "dod",
+            "page": 13,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0013.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "dod",
+            "page": 132,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0132.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "dod",
+            "page": 133,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0133.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 2,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0002.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 189,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0189.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 192,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt",
+            "matchedAlias": "Yedan Derryg"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "rg",
+            "page": 15,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
+            "matchedAlias": "Yedan Derryg"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": 23,
+          "reasonCounts": {
+            "capitalized_multi": 71,
+            "addressed": 7,
+            "speech_subject": 7,
+            "speech_object": 3,
+            "titled_name": 2,
+            "possessive": 4
+          }
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B49",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "23 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Yedan Derryg",
+          "entityType": "named-person-shake-watch-and-commander",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 15,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
+            "matchedAlias": "Yedan Derryg"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        }
+      },
+      "lexicalDiscoveryAnchors": [
+        {
+          "bookId": "rg",
           "page": 15,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
           "matchedAlias": "Yedan Derryg"
@@ -192953,63 +195400,12 @@
           "matchedAlias": "Yedan Derryg"
         }
       ],
-      "directContextAnchors": [
-        {
-          "bookId": "rg",
-          "page": 15,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
-          "matchedAlias": "Yedan Derryg"
-        }
-      ],
-      "locallyAttestedBooks": [
-        "rg"
-      ],
-      "characterContextEvidence": {
-        "strongReasonCount": 23,
-        "reasonCounts": {
-          "capitalized_multi": 71,
-          "addressed": 7,
-          "speech_subject": 7,
-          "speech_object": 3,
-          "titled_name": 2,
-          "possessive": 4
-        }
-      },
-      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
-      "gameAdaptation": {
-        "status": "not-derived-in-census",
-        "rule": "Keep adaptation proposals separate from book facts."
-      },
-      "manualAdjudication": {
-        "batchId": "ULT-01-B49",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
-      },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 1 book(s)",
-        "23 local character-context signals",
-        "2 discovery-list occurrence(s), used only for prioritization"
-      ],
-      "minimumInformation": {
-        "identity": "Yedan Derryg",
-        "entityType": "named-person-shake-watch-and-commander",
-        "attestedBooks": [
-          "rg"
-        ],
-        "appearanceStatus": "local character-context signals present",
-        "firstDirectSourceAnchor": {
-          "bookId": "rg",
-          "page": 15,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
-          "matchedAlias": "Yedan Derryg"
-        },
-        "selectedDirectAnchorCount": 1,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+        "evidenceSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "New bounded profile; observations, reports and unresolved identities remain distinguished.",
+        "preserveBookGates": true
       }
     },
     {
@@ -194092,25 +196488,47 @@
         "rg",
         "dod"
       ],
-      "mentionedOnlyMarkerInAtLeastOneBook": false,
+      "mentionedOnlyMarkerInAtLeastOneBook": true,
       "sourceAnchors": [
         {
           "bookId": "dhg",
           "page": 689,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 67,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0067.txt",
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         },
         {
           "bookId": "rg",
           "page": 415,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         },
         {
           "bookId": "dod",
           "page": 413,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 414,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0414.txt",
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         }
       ],
       "directContextAnchors": [
@@ -194118,23 +196536,46 @@
           "bookId": "dhg",
           "page": 689,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 67,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0067.txt",
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         },
         {
           "bookId": "rg",
           "page": 415,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         },
         {
           "bookId": "dod",
           "page": 413,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt",
-          "matchedAlias": "Bern"
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 414,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0414.txt",
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
         }
       ],
       "locallyAttestedBooks": [
         "dhg",
+        "moi",
         "rg",
         "dod"
       ],
@@ -194144,7 +196585,7 @@
         "note": "Added by direct residual page-neighbourhood review, not external discovery."
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "reviewed-profile-with-bounded-expansion",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -194156,28 +196597,175 @@
       },
       "importanceTier": "tier_3_supporting_recurring",
       "importanceBasis": [
-        "attested in 3 book(s)"
+        "attested in 4 book(s); see direct action versus invocation boundaries"
       ],
       "minimumInformation": {
         "identity": "Bern",
         "entityType": "deity-or-ascendant",
         "attestedBooks": [
           "dhg",
+          "moi",
           "rg",
           "dod"
         ],
-        "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+        "appearanceStatus": "Invoked or discussed; no direct manifestation established in these scenes.",
         "firstDirectSourceAnchor": {
+          "bookId": "dhg",
+          "page": 689,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+          "contextSubject": "Bern",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_83.md"
+        },
+        "selectedDirectAnchorCount": 5,
+        "visualInformationStatus": "No individual appearance established by the reviewed invocations.",
+        "speechProfileStatus": "The quoted theological statements belong to mortals, not the deity.",
+        "knowledgeAndStateRouteStatus": "B83 bounded profile; preserve field-level scene, perspective and book gates.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preExpansionB83Evidence": {
+        "characterId": "bern",
+        "displayName": "Bern",
+        "disposition": "named-character",
+        "entityType": "deity-or-ascendant",
+        "status": "verified-local-residual-supplement",
+        "confidence": "high",
+        "searchAliases": [
+          "Bern"
+        ],
+        "locallyMatchedAliases": [
+          "Bern"
+        ],
+        "discoveredInBooks": [
+          "dhg",
+          "rg",
+          "dod"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": false,
+        "sourceAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 689,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+            "matchedAlias": "Bern"
+          },
+          {
+            "bookId": "rg",
+            "page": 415,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
+            "matchedAlias": "Bern"
+          },
+          {
+            "bookId": "dod",
+            "page": 413,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt",
+            "matchedAlias": "Bern"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 689,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+            "matchedAlias": "Bern"
+          },
+          {
+            "bookId": "rg",
+            "page": 415,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
+            "matchedAlias": "Bern"
+          },
+          {
+            "bookId": "dod",
+            "page": 413,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt",
+            "matchedAlias": "Bern"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "dhg",
+          "rg",
+          "dod"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": null,
+          "reasonCounts": {},
+          "note": "Added by direct residual page-neighbourhood review, not external discovery."
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B10",
+          "status": "confirmed-named-identity",
+          "rule": "Curated local-supplement context has been manually reviewed."
+        },
+        "importanceTier": "tier_3_supporting_recurring",
+        "importanceBasis": [
+          "attested in 3 book(s)"
+        ],
+        "minimumInformation": {
+          "identity": "Bern",
+          "entityType": "deity-or-ascendant",
+          "attestedBooks": [
+            "dhg",
+            "rg",
+            "dod"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 689,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+            "matchedAlias": "Bern"
+          },
+          "selectedDirectAnchorCount": 3,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        }
+      },
+      "lexicalDiscoveryAnchors": [
+        {
           "bookId": "dhg",
           "page": 689,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
           "matchedAlias": "Bern"
         },
-        "selectedDirectAnchorCount": 3,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        {
+          "bookId": "rg",
+          "page": 415,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
+          "matchedAlias": "Bern"
+        },
+        {
+          "bookId": "dod",
+          "page": 413,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt",
+          "matchedAlias": "Bern"
+        }
+      ],
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+        "evidenceSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "New bounded profile; observations, reports and unresolved identities remain distinguished.",
+        "preserveBookGates": true
+      },
+      "identityResolution": {
+        "status": "documented-ambiguity",
+        "possibleRelatedRecord": "beru_god",
+        "rule": "Do not merge on spelling similarity; supplied PDF visibly prints Bern."
+      },
+      "bookPresence": {
+        "dhg": "Invocation or dialogue about the deity, not a direct manifestation.",
+        "moi": "Invocation or dialogue about the deity, not a direct manifestation.",
+        "rg": "Invocation or dialogue about the deity, not a direct manifestation.",
+        "dod": "Invocation or dialogue about the deity, not a direct manifestation."
       }
     },
     {

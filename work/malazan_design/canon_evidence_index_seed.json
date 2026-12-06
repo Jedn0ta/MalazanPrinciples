@@ -30588,6 +30588,3609 @@
         "Five working batches, 2026-12-06. Full cited cache pages read and corpus-matched; no visual PDF inspection.",
         "Composite claim conservatively gated to latest supporting book. Scene and perspective require separate checks."
       ]
+    },
+    {
+      "claimId": "expansion-b83-virrick-identity-and-belonging",
+      "entityId": "virrick",
+      "claimType": "identity",
+      "claimSummary": "An enslaved household servant in the setting of Rhulad’s new rule. Udinaas addresses him as a fellow slave and trusts him to organize food and wine for the emperor. Service in an Edur household does not by itself establish Virrick’s ancestry or make him an Indebted like Udinaas.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 684,
+          "sceneContext": "Virrick — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 685,
+          "sceneContext": "Virrick — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "sceneContext": "Virrick — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-virrick-recognition-and-speech",
+      "entityId": "virrick",
+      "claimType": "visual",
+      "claimSummary": "Udinaas finds him huddled in the kitchen corridor, frightened, with terrified eyes. Virrick calls the emperor a god; Udinaas rejects that description. Fear and deference shape this exchange, but no secure age, skin colour or individual costume is supplied here.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "visual",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 684,
+          "sceneContext": "Virrick — recognition_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-observed-behaviour attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 685,
+          "sceneContext": "Virrick — recognition_and_speech",
+          "evidenceSummary": "Preserve dialogue-and-observed-behaviour attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-virrick-relationships-and-work",
+      "entityId": "virrick",
+      "claimType": "peopleCulture",
+      "claimSummary": "Udinaas recalls their shared servant life and private laughter behind their masters’ backs, then asks Virrick to restore routine: prepare food and wine and give the customary low whistle at the curtain. Virrick’s liking for secrets is Udinaas’s characterization.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 685,
+          "sceneContext": "Virrick — relationships_and_work",
+          "evidenceSummary": "Preserve dialogue-and-observed-behaviour attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "sceneContext": "Virrick — relationships_and_work",
+          "evidenceSummary": "Preserve dialogue-and-observed-behaviour attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-virrick-last-reviewed-action",
+      "entityId": "virrick",
+      "claimType": "state",
+      "claimSummary": "Virrick reports Feather Witch’s flight, recognizes Udinaas’s new position as the emperor’s slave and condemns her failure to serve; Udinaas asks him not to judge her too harshly. Virrick hurries away to carry out the order. The passage supplies no subsequent death or emancipation.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "state",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 686,
+          "sceneContext": "Virrick — last_reviewed_action",
+          "evidenceSummary": "Preserve reported-news-and-scene-action attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 687,
+          "sceneContext": "Virrick — last_reviewed_action",
+          "evidenceSummary": "Preserve reported-news-and-scene-action attribution and the explicit limits of the claim.",
+          "searchQuery": "Virrick",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0687.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-visto-identity-and-belonging",
+      "entityId": "visto",
+      "claimType": "identity",
+      "claimSummary": "A fourteen-year-old boy from Okan among the refugee children of the Snake. His mother sent him away with a sister two years older; during the destruction of the city she was torn from his grasp. He flees west, through the stripped Forest of Stet towards the Elan Plain. The reviewed passage does not establish his mother’s or sister’s later fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Visto — identity_and_belonging",
+          "evidenceSummary": "Preserve narrated-background-and-memory attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Visto — identity_and_belonging",
+          "evidenceSummary": "Preserve narrated-background-and-memory attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Visto — identity_and_belonging",
+          "evidenceSummary": "Preserve narrated-background-and-memory attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-visto-body-and-illness",
+      "entityId": "visto",
+      "claimType": "peopleCulture",
+      "claimSummary": "Satra Riders infest his swollen abdomen; his growth has stopped and his back and feet have become deformed. His condition and exhaustion belong to this particular child’s experience, not a standardized diagnosis for every child in the Snake.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Visto — body_and_illness",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Visto — body_and_illness",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Visto — body_and_illness",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-visto-desire-and-memory",
+      "entityId": "visto",
+      "claimType": "peopleCulture",
+      "claimSummary": "His sister’s screams recur in his nights. Expecting to die, he hopes that scavenging dogs and the pursuers will inherit his parasites, and imagines returning in spirit to his mother and sister. These are wishes and anticipations, not confirmed transmission or proof of an afterlife reunion.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Visto — desire_and_memory",
+          "evidenceSummary": "Preserve interior-memory-and-desire attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Visto — desire_and_memory",
+          "evidenceSummary": "Preserve interior-memory-and-desire attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-visto-death-and-mourning",
+      "entityId": "visto",
+      "claimType": "state",
+      "claimSummary": "Badalle and Rutt encounter his shrunken, leathery corpse with a ruptured abdomen; dogs have dragged it but withdrawn. Badalle gives him a deading poem, and the children mourn. The narration shows his death, rather than merely predicting it.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "state",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 272,
+          "sceneContext": "Visto — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0272.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 273,
+          "sceneContext": "Visto — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 274,
+          "sceneContext": "Visto — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 275,
+          "sceneContext": "Visto — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0275.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 276,
+          "sceneContext": "Visto — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0276.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-visto-poem-is-not-amnesia",
+      "entityId": "visto",
+      "claimType": "peopleCulture",
+      "claimSummary": "Badalle’s poem says he could not remember where he came from. Saddic objects that Visto remembered too much, and Badalle acknowledges the poem’s untruth as something made for the survivors. Preserve that disagreement: the elegy must not erase the boy’s narrated memories or become a factual amnesia diagnosis.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 273,
+          "sceneContext": "Visto — poem_is_not_amnesia",
+          "evidenceSummary": "Preserve poetry-and-explicit-correction attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 274,
+          "sceneContext": "Visto — poem_is_not_amnesia",
+          "evidenceSummary": "Preserve poetry-and-explicit-correction attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 279,
+          "sceneContext": "Visto — poem_is_not_amnesia",
+          "evidenceSummary": "Preserve poetry-and-explicit-correction attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0279.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Visto — poem_is_not_amnesia",
+          "evidenceSummary": "Preserve poetry-and-explicit-correction attribution and the explicit limits of the claim.",
+          "searchQuery": "Visto",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-identity-and-belonging",
+      "entityId": "y_ghatan_rat",
+      "claimType": "identity",
+      "claimSummary": "The female rat Bottle takes up beneath the burning city and names Y’Ghatan after the survivors emerge. He stops Faradan Sort from crushing her and credits her with saving their lives. The rat is distinct from the city whose name she receives.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 496,
+          "sceneContext": "Y'Ghatan (rat) — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 497,
+          "sceneContext": "Y'Ghatan (rat) — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0497.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 559,
+          "sceneContext": "Y'Ghatan (rat) — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0559.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 560,
+          "sceneContext": "Y'Ghatan (rat) — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0560.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 561,
+          "sceneContext": "Y'Ghatan (rat) — identity_and_belonging",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0561.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-rescue-and-agency",
+      "entityId": "y_ghatan_rat",
+      "claimType": "state",
+      "claimSummary": "Bottle captures and rides her awareness to seek a route through buried streets and rubble. Later her resistance to his direction draws attention to warm air from a mined shaft. Her passage is not proof of a human-sized escape: Cuttle must shift a block and Bottle must enlarge the opening, with outside rescuers completing the work.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 496,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 497,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0497.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 498,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0498.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 499,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0499.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 500,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0500.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 545,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0545.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 547,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0547.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 550,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0550.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 551,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0551.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 552,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0552.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 553,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0553.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 559,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0559.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 560,
+          "sceneContext": "Y'Ghatan (rat) — rescue_and_agency",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0560.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-recognition-and-brood",
+      "entityId": "y_ghatan_rat",
+      "claimType": "visual",
+      "claimSummary": "She has smooth fur, black eyes and a whiskered nose; she is pregnant and hungry after the escape. Bottle later finds roughly ten or more pink, wrinkled pups in an old martin nest and carries them away with their mother. Smiles’s jokes and Bottle’s possessive affection are not evidence of human biological fatherhood.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "visual",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 561,
+          "sceneContext": "Y'Ghatan (rat) — recognition_and_brood",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0561.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 585,
+          "sceneContext": "Y'Ghatan (rat) — recognition_and_brood",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 657,
+          "sceneContext": "Y'Ghatan (rat) — recognition_and_brood",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0657.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 658,
+          "sceneContext": "Y'Ghatan (rat) — recognition_and_brood",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0658.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 659,
+          "sceneContext": "Y'Ghatan (rat) — recognition_and_brood",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0659.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-survivors-and-bond",
+      "entityId": "y_ghatan_rat",
+      "claimType": "peopleCulture",
+      "claimSummary": "Survivors gently touch her head in gratitude; she bites the offered fingers and Bottle’s finger, then sleeps against his foot. Bottle reflects on their bound souls. Gesler’s language about rat worship expresses the survivors’ debt, not proof of an organized cult.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 562,
+          "sceneContext": "Y'Ghatan (rat) — survivors_and_bond",
+          "evidenceSummary": "Preserve scene-action-and-viewpoint-language attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0562.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 584,
+          "sceneContext": "Y'Ghatan (rat) — survivors_and_bond",
+          "evidenceSummary": "Preserve scene-action-and-viewpoint-language attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0584.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 585,
+          "sceneContext": "Y'Ghatan (rat) — survivors_and_bond",
+          "evidenceSummary": "Preserve scene-action-and-viewpoint-language attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0585.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-senses-and-surveillance",
+      "entityId": "y_ghatan_rat",
+      "claimType": "peopleCulture",
+      "claimSummary": "On the Silanda Bottle listens through her beneath the map table and feels the discomfort of her nursing body. He must keep mother and brood from abandoning the unnerving ship. Fiddler later calls out the spying rat; she retreats into inaccessible gaps. A subsequent listening scene explicitly uses one of her pups, not necessarily the mother.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1101,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1101.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1102,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1102.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1103,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1103.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1108,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1108.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1109,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1109.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1175,
+          "sceneContext": "Y'Ghatan (rat) — senses_and_surveillance",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1175.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-last-reviewed-state",
+      "entityId": "y_ghatan_rat",
+      "claimType": "state",
+      "claimSummary": "In Malaz City she remains under Bottle’s shirt. He decides against releasing her into danger and anticipates needing her senses. This is a living late-BH state; later maternal fate is not established by the scenes read here.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1433,
+          "sceneContext": "Y'Ghatan (rat) — last_reviewed_state",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1433.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1434,
+          "sceneContext": "Y'Ghatan (rat) — last_reviewed_state",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1434.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-y-ghatan-rat-other-named-rats",
+      "entityId": "y_ghatan_rat",
+      "claimType": "peopleCulture",
+      "claimSummary": "DoD separately names Baby Smiles as one of Bottle’s rats in a tavern operation and Little Koryk as a rat caught in a sack while spying. These names are not demonstrated aliases of the mother Y’Ghatan. The passages do not by themselves prove either rat’s parentage. Their names are excluded from her identity aliases.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 49,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0049.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 50,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0050.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 51,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0051.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 677,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0677.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 678,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0678.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 679,
+          "sceneContext": "Y'Ghatan (rat) — other_named_rats",
+          "evidenceSummary": "Preserve identity-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Y'Ghatan (rat)",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0679.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-identity-and-belonging",
+      "entityId": "yedan_derryg",
+      "claimType": "identity",
+      "claimSummary": "The Watch, a Shake prince and Yan Tovis’s older maternal half-brother. At their reunion he identifies himself as Master at Arms of Boaral Keep and recognizes her as Twilight and queen. He says he left their mother’s household because he and Yan’s father did not get along.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 696,
+          "sceneContext": "Yedan Derryg — identity_and_belonging",
+          "evidenceSummary": "Preserve direct-scene-and-personal-report attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 697,
+          "sceneContext": "Yedan Derryg — identity_and_belonging",
+          "evidenceSummary": "Preserve direct-scene-and-personal-report attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0697.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 698,
+          "sceneContext": "Yedan Derryg — identity_and_belonging",
+          "evidenceSummary": "Preserve direct-scene-and-personal-report attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0698.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 699,
+          "sceneContext": "Yedan Derryg — identity_and_belonging",
+          "evidenceSummary": "Preserve direct-scene-and-personal-report attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0699.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-recognition-and-equipment",
+      "entityId": "yedan_derryg",
+      "claimType": "visual",
+      "claimSummary": "At the reunion he wears a visored helm and blackened chain, carries a long-handled single-bladed axe and has a black beard. His jaw repeatedly bunches as though chewing. Later Withal observes an angular profile and dark, calm eyes. The Hust sword is a later acquisition, not his weapon throughout his life.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "visual",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 696,
+          "sceneContext": "Yedan Derryg — recognition_and_equipment",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0696.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 697,
+          "sceneContext": "Yedan Derryg — recognition_and_equipment",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0697.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "sceneContext": "Yedan Derryg — recognition_and_equipment",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-speech-and-judgement",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "Usually terse, he nevertheless advises Yan to learn from the Andii rather than trust distorted traditions and responds to her sarcasm with dry humour. His DoD thoughts explain his contempt for bluster, manipulation and disguised stupidity; preserve these judgements as his perspective, not the bible’s verdict on whole populations.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1260,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1260.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1261,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1261.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1262,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1262.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1263,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1263.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 133,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0133.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 134,
+          "sceneContext": "Yedan Derryg — speech_and_judgement",
+          "evidenceSummary": "Preserve dialogue-and-interior-viewpoint attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-witchslayer-and-banishment",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "He kills twenty-eight Shake witches and warlocks, saying they meant to impose a king they could control. Yan condemns the slaughter and forbids him to kill Pully and Skwish. After he offers to accept death at sea, she orders him into exile in the old Edur lands. His claim to be protecting her does not make the killings an authorized royal order.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 134,
+          "sceneContext": "Yedan Derryg — witchslayer_and_banishment",
+          "evidenceSummary": "Preserve aftermath-dialogue-and-motive attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 135,
+          "sceneContext": "Yedan Derryg — witchslayer_and_banishment",
+          "evidenceSummary": "Preserve aftermath-dialogue-and-motive attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0135.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 136,
+          "sceneContext": "Yedan Derryg — witchslayer_and_banishment",
+          "evidenceSummary": "Preserve aftermath-dialogue-and-motive attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0136.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 137,
+          "sceneContext": "Yedan Derryg — witchslayer_and_banishment",
+          "evidenceSummary": "Preserve aftermath-dialogue-and-motive attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0137.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-rearguard-and-return",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "Returning with his troop during the uprising, he holds off the looters while Yan opens the Road of Gallan. Pithy, Brevity and their people help; he withdraws last through the fading portal. His own side has one wounded and none dead in this action. That limited outcome must not be extended to the later battle at Lightfall.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 499,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0499.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 500,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 501,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 502,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 503,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 504,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 505,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 506,
+          "sceneContext": "Yedan Derryg — rearguard_and_return",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-repose-and-liosan-scouts",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "He leaves the road to intercept danger while Yan recovers, kills the Forkrul Assail Repose and fights five mounted Liosan scouts. The last scout is explicitly finished with a lance. Yedan suffers a deep wrist wound. These victories precede acquisition of the Hust blade and cannot be attributed to it.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 617,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 618,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 619,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 620,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 621,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 622,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 623,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0623.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 624,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0624.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 625,
+          "sceneContext": "Yedan Derryg — repose_and_liosan_scouts",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0625.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-kharkanas-and-inherited-history",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "He reaches Kharkanas with Yan, proposes gardens, fishing and settlement, then accompanies her to the First Shore. Their exchange connects the Shake, Shadow, the ancient Watch and Gallan’s escape road, but mixes returning memory, inherited traditions and argument. It does not establish that the present Yedan personally lived through the ancient wars.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1083,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1084,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1086,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1133,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1134,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1135,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1136,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1136.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1137,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1140,
+          "sceneContext": "Yedan Derryg — kharkanas_and_inherited_history",
+          "evidenceSummary": "Preserve observed-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1140.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-hust-sword",
+      "entityId": "yedan_derryg",
+      "claimType": "visual",
+      "claimSummary": "After searching the shore he returns with a long, narrow Hust blade and a wire basket hilt, green in the reflected light. He identifies it as a healed five-blade weapon and explains the forge tradition and dragon-blood quenching. The object’s recovery is narrated; its ancient ownership and testing come through the siblings’ accounts.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "visual",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1140,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1140.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1332,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1332.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1333,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1333.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1334,
+          "sceneContext": "Yedan Derryg — hust_sword",
+          "evidenceSummary": "Preserve observed-object-and-weapon-lore attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-private-life-and-training",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "He tells Withal that he is not interested in women and later describes himself as a prince who will produce no heir; no specific partner is identified in that exchange. He explains that he and Yan trained as Letherii officers to learn leadership for the Shake.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 332,
+          "sceneContext": "Yedan Derryg — private_life_and_training",
+          "evidenceSummary": "Preserve personal-disclosure-and-reported-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0332.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 333,
+          "sceneContext": "Yedan Derryg — private_life_and_training",
+          "evidenceSummary": "Preserve personal-disclosure-and-reported-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "sceneContext": "Yedan Derryg — private_life_and_training",
+          "evidenceSummary": "Preserve personal-disclosure-and-reported-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 335,
+          "sceneContext": "Yedan Derryg — private_life_and_training",
+          "evidenceSummary": "Preserve personal-disclosure-and-reported-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-command-at-lightfall",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "He prepares Shake and Letherii to hold the narrow breach at the First Shore. Pithy challenges his assumptions about motive and command. His plan is to disable a dragon in the opening so Yan and the witches can use its life force to close it; this is a plan with conditions, not an already completed seal.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 189,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0189.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 190,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0190.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 191,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0191.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 192,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 193,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0193.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 194,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0194.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 333,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 335,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 336,
+          "sceneContext": "Yedan Derryg — command_at_lightfall",
+          "evidenceSummary": "Preserve dialogue-and-military-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-dragons-hounds-and-limits",
+      "entityId": "yedan_derryg",
+      "claimType": "peopleCulture",
+      "claimSummary": "With the Hust sword he decapitates the dragon subsequently identified as Iparth Erule, but the body is dragged away before the intended closure. He also kills Hounds of Light and strikes the dragon Eldat Pressen inside the breach. His disorientation in the Lightfall and eventual fatal injuries show that neither his skill nor the sword makes him invulnerable.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 611,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0611.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 612,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0612.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 613,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0613.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 614,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0614.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 628,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 629,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 630,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 631,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 632,
+          "sceneContext": "Yedan Derryg — dragons_hounds_and_limits",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-yedan-derryg-death-and-mourning",
+      "entityId": "yedan_derryg",
+      "claimType": "state",
+      "claimSummary": "In the final assault he attacks an airborne Soletaken with the Hust sword, is caught and crushed by its talons, then thrown down. Yan reaches him; his last words express that he has come home. The subsequent narrative calls him the body of their prince and shows the Shake and Letherii mourning him. His death is established; his final vision does not establish a mapped afterlife.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "state",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 804,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 805,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 806,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0806.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 807,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0807.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 808,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0808.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 809,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0809.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 810,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0810.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 826,
+          "sceneContext": "Yedan Derryg — death_and_mourning",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan Derryg",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0826.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-bern-identity-and-belonging",
+      "entityId": "bern",
+      "claimType": "identity",
+      "claimSummary": "A divine name printed as Bern in the supplied edition: DHG uses it in a sailor’s blessing; MoI in Quick Ben’s inward invocation. These are references by mortals, not appearances or speech by the deity. The DoD spelling has also been checked visually in the supplied PDF.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 689,
+          "sceneContext": "Bern — identity_and_belonging",
+          "evidenceSummary": "Preserve invocation-and-edition-reading attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 67,
+          "sceneContext": "Bern — identity_and_belonging",
+          "evidenceSummary": "Preserve invocation-and-edition-reading attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0067.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 413,
+          "sceneContext": "Bern — identity_and_belonging",
+          "evidenceSummary": "Preserve invocation-and-edition-reading attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-bern-attributed-domain-and-kinship",
+      "entityId": "bern",
+      "claimType": "identity",
+      "claimSummary": "Toc explains the expression about Bern’s mercy by saying she has none. In DoD, Bottle speaks of Mael’s daughter, Quick Ben asks Bern, and Bottle confirms while calling Lady of Fair Seas an ironic title. Record the feminine reference, kinship and title as this dialogue’s account; it is not a direct divine self-identification.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 415,
+          "sceneContext": "Bern — attributed_domain_and_kinship",
+          "evidenceSummary": "Preserve attributed-theological-dialogue attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 413,
+          "sceneContext": "Bern — attributed_domain_and_kinship",
+          "evidenceSummary": "Preserve attributed-theological-dialogue attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 414,
+          "sceneContext": "Bern — attributed_domain_and_kinship",
+          "evidenceSummary": "Preserve attributed-theological-dialogue attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0414.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b83-bern-identity-boundary",
+      "entityId": "bern",
+      "claimType": "identity",
+      "claimSummary": "The existing census also has Beru (god). Similar spelling is insufficient to merge the records, and the supplied DoD page visibly prints Bern rather than showing a cache-only OCR substitution. Keep the two source routes accessible and the possible variant relationship unresolved pending edition-level or explicit textual corroboration. No individual body, costume, direct action or final fate is established for Bern by the reviewed invocations.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 413,
+          "sceneContext": "Bern — identity_boundary",
+          "evidenceSummary": "Preserve edition-variant-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0413.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 414,
+          "sceneContext": "Bern — identity_boundary",
+          "evidenceSummary": "Preserve edition-variant-boundary attribution and the explicit limits of the claim.",
+          "searchQuery": "Bern",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0414.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_83.md"
+      ],
+      "auditNotes": [
+        "New B83 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-kharkanas-settlement-and-resources",
+      "entityId": "place-kharkanas",
+      "claimType": "location",
+      "claimSummary": "In the returning Shake’s DoD visit, Kharkanas contains a damaged citadel and temple, dusty mosaics, the Terondai and remnants of the dead. Yedan proposes clearing raised gardens, finding farmers and fishing the river. These are plans for sustaining refugees: neither a successful harvest nor the river’s fish yield is demonstrated by the proposal.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1083,
+          "sceneContext": "Kharkanas — settlement_and_resources",
+          "evidenceSummary": "Preserve observed-place-and-proposed-logistics attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1084,
+          "sceneContext": "Kharkanas — settlement_and_resources",
+          "evidenceSummary": "Preserve observed-place-and-proposed-logistics attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "sceneContext": "Kharkanas — settlement_and_resources",
+          "evidenceSummary": "Preserve observed-place-and-proposed-logistics attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1086,
+          "sceneContext": "Kharkanas — settlement_and_resources",
+          "evidenceSummary": "Preserve observed-place-and-proposed-logistics attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1334,
+          "sceneContext": "Kharkanas — settlement_and_resources",
+          "evidenceSummary": "Preserve observed-place-and-proposed-logistics attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-kharkanas-access-and-authority",
+      "entityId": "place-kharkanas",
+      "claimType": "location",
+      "claimSummary": "Yan and Yedan arrive by the Road of Gallan in the Realm of Darkness. Yan rejects an automatic claim that their royal blood made them rulers of this city. Yedan’s practical intention to occupy it is not evidence that the Shake founded Kharkanas or have uncontested sovereignty over it.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "sceneContext": "Kharkanas — access_and_authority",
+          "evidenceSummary": "Preserve route-and-contested-authority attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1086,
+          "sceneContext": "Kharkanas — access_and_authority",
+          "evidenceSummary": "Preserve route-and-contested-authority attribution and the explicit limits of the claim.",
+          "searchQuery": "Kharkanas",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-road-of-gallan-opening-and-evacuation",
+      "entityId": "place-road-of-gallan",
+      "claimType": "location",
+      "claimSummary": "During the uprising, Yan cuts her forearms while Pully and Skwish work at a sanctified shell midden; a dark portal opens and the refugees pass through. Yedan’s soldiers and the islanders hold the rear, then he follows last. The road’s access is a particular prepared event involving blood and ritual, not an unrestricted public transport route.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 500,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 501,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 502,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 503,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 504,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 505,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 506,
+          "sceneContext": "Road of Gallan — opening_and_evacuation",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-road-of-gallan-travel-and-knowledge",
+      "entityId": "place-road-of-gallan",
+      "claimType": "location",
+      "claimSummary": "The road leads the Shake through dangerous realms before Kharkanas. Yedan leaves it to intercept Repose and Liosan scouts while the column depends on Yan’s recovery. His judgement of the witches’ alternative ritual is a character’s assessment, not a proven universal formula. The siblings’ later account of Gallan and Silchas is inherited history, distinct from their present crossing.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 617,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 618,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 619,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 620,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 621,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 622,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1085,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1137,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "sceneContext": "Road of Gallan — travel_and_knowledge",
+          "evidenceSummary": "Preserve present-route-and-attributed-history attribution and the explicit limits of the claim.",
+          "searchQuery": "Road of Gallan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-first-shore-lightfall-physical-boundary",
+      "entityId": "place-first-shore-lightfall",
+      "claimType": "location",
+      "claimSummary": "The shore reached by Yan and Yedan has fragments of bone where sand would be, larger bones along the strand, darkness behind and a descending wall of light ahead. It is not an ordinary saltwater coastline. Yan identifies it as the boundary of Thyrllan and darkness; Yedan’s wider origin story remains an attributed explanation.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1132,
+          "sceneContext": "First Shore / Lightfall — physical_boundary",
+          "evidenceSummary": "Preserve observed-landscape-and-character-identification attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1133,
+          "sceneContext": "First Shore / Lightfall — physical_boundary",
+          "evidenceSummary": "Preserve observed-landscape-and-character-identification attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1134,
+          "sceneContext": "First Shore / Lightfall — physical_boundary",
+          "evidenceSummary": "Preserve observed-landscape-and-character-identification attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1135,
+          "sceneContext": "First Shore / Lightfall — physical_boundary",
+          "evidenceSummary": "Preserve observed-landscape-and-character-identification attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-first-shore-lightfall-defence-and-scale",
+      "entityId": "place-first-shore-lightfall",
+      "claimType": "location",
+      "claimSummary": "In TCG Yedan describes an approximately thousand-pace stretch weakened by old wounds as the enemy’s entry point. The observed breach admits Liosan infantry, Hounds and Soletaken. Treat his estimate as this tactical frontage, not a measured circumference or a universal width of the entire First Shore.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 192,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 333,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 336,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 628,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 629,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 630,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 631,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 632,
+          "sceneContext": "First Shore / Lightfall — defence_and_scale",
+          "evidenceSummary": "Preserve military-estimate-and-observed-breach attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-first-shore-lightfall-the-queens-gesture",
+      "entityId": "place-first-shore-lightfall",
+      "claimType": "location",
+      "claimSummary": "At the final assault Yan kneels to her remaining people. The narration explicitly distinguishes the people from the Shore as the object of her gesture. This must remain separate from the earlier proposed sanctification on which Yedan’s sealing plan depended.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 334,
+          "sceneContext": "First Shore / Lightfall — the_queens_gesture",
+          "evidenceSummary": "Preserve narrated-act-versus-earlier-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 335,
+          "sceneContext": "First Shore / Lightfall — the_queens_gesture",
+          "evidenceSummary": "Preserve narrated-act-versus-earlier-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 804,
+          "sceneContext": "First Shore / Lightfall — the_queens_gesture",
+          "evidenceSummary": "Preserve narrated-act-versus-earlier-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 805,
+          "sceneContext": "First Shore / Lightfall — the_queens_gesture",
+          "evidenceSummary": "Preserve narrated-act-versus-earlier-plan attribution and the explicit limits of the claim.",
+          "searchQuery": "First Shore / Lightfall",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-shake-royal-offices-and-coven-succession-and-subjugation",
+      "entityId": "institution-shake-royal-offices",
+      "claimType": "peopleCulture",
+      "claimSummary": "In her negotiation with Tavore, Yan describes the Shake as an indigenous coastal and island people subjugated by Lether and says succession passes through women. Queen, Watch and the disputed Rise belong to a political order whose titles survive subjugation. Deadsmell’s linguistic explanation and ancient ancestry claims should remain attributed to him.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1077,
+          "sceneContext": "Shake royal offices and coven — succession_and_subjugation",
+          "evidenceSummary": "Preserve political-and-linguistic-testimony attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1077.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1078,
+          "sceneContext": "Shake royal offices and coven — succession_and_subjugation",
+          "evidenceSummary": "Preserve political-and-linguistic-testimony attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1078.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1079,
+          "sceneContext": "Shake royal offices and coven — succession_and_subjugation",
+          "evidenceSummary": "Preserve political-and-linguistic-testimony attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1079.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1080,
+          "sceneContext": "Shake royal offices and coven — succession_and_subjugation",
+          "evidenceSummary": "Preserve political-and-linguistic-testimony attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1080.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-shake-royal-offices-and-coven-competing-authority",
+      "entityId": "institution-shake-royal-offices",
+      "claimType": "peopleCulture",
+      "claimSummary": "The witches choose Pully and Skwish to represent them; Yan needs their influence among islanders who do not automatically acknowledge her crown. Yedan later destroys most of the coven without her permission and is banished. This sequence separates queen, armed protector and rival religious authority rather than treating the Shake as one obedient hierarchy.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1260,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1260.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1261,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1261.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1262,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1262.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 134,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 135,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0135.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 136,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0136.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 137,
+          "sceneContext": "Shake royal offices and coven — competing_authority",
+          "evidenceSummary": "Preserve scene-specific-institutional-synthesis attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0137.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-shake-royal-offices-and-coven-army-and-civic-support",
+      "entityId": "institution-shake-royal-offices",
+      "claimType": "peopleCulture",
+      "claimSummary": "Pithy and Brevity bring islander volunteers into the rearguard, salvage weapons and help evacuate the wounded. In TCG Pithy negotiates the reasons these Letherii might fight alongside the Shake. Their service is a developing coalition with distinct motives, not evidence that every islander was already a hereditary Shake soldier.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 503,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 504,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 505,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 506,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 189,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0189.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 190,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0190.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 191,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0191.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 192,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 193,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0193.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 194,
+          "sceneContext": "Shake royal offices and coven — army_and_civic_support",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Shake royal offices and coven",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0194.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-yedan-s-recovered-hust-sword-object-and-transmission",
+      "entityId": "artifact-yedan-hust-sword",
+      "claimType": "magic",
+      "claimSummary": "The recovered sword is long and narrow with a wire basket hilt; it flashes green in the light. Yedan identifies it as a healed five-blade Hust weapon. The account of Silchas dropping it, Gallan’s escort casting it away and its ancient forge testing comes through the siblings’ traditions and explanations. Keep this object distinct from every other blade called Hust.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1138,
+          "sceneContext": "Yedan’s recovered Hust sword — object_and_transmission",
+          "evidenceSummary": "Preserve physical-object-and-attributed-provenance attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1139,
+          "sceneContext": "Yedan’s recovered Hust sword — object_and_transmission",
+          "evidenceSummary": "Preserve physical-object-and-attributed-provenance attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1140,
+          "sceneContext": "Yedan’s recovered Hust sword — object_and_transmission",
+          "evidenceSummary": "Preserve physical-object-and-attributed-provenance attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1140.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1332,
+          "sceneContext": "Yedan’s recovered Hust sword — object_and_transmission",
+          "evidenceSummary": "Preserve physical-object-and-attributed-provenance attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1332.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1333,
+          "sceneContext": "Yedan’s recovered Hust sword — object_and_transmission",
+          "evidenceSummary": "Preserve physical-object-and-attributed-provenance attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1333.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-yedan-s-recovered-hust-sword-demonstrated-workings",
+      "entityId": "artifact-yedan-hust-sword",
+      "claimType": "magic",
+      "claimSummary": "In TCG the blade audibly laughs or howls, cuts through a dragon’s neck and is driven into its chest. Later it cuts through armour, shields and bodies with force that pulls Yedan after it. These are observed events for this weapon; Yedan’s claim of resistance to decay does not prove that every Hust weapon is unbreakable.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 611,
+          "sceneContext": "Yedan’s recovered Hust sword — demonstrated_workings",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0611.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 612,
+          "sceneContext": "Yedan’s recovered Hust sword — demonstrated_workings",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0612.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 613,
+          "sceneContext": "Yedan’s recovered Hust sword — demonstrated_workings",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0613.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 806,
+          "sceneContext": "Yedan’s recovered Hust sword — demonstrated_workings",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0806.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 807,
+          "sceneContext": "Yedan’s recovered Hust sword — demonstrated_workings",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0807.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-yedan-s-recovered-hust-sword-wielder-and-failure-limit",
+      "entityId": "artifact-yedan-hust-sword",
+      "claimType": "magic",
+      "claimSummary": "Yedan kills Repose and fights the Liosan scouts before finding this sword. At Lightfall he is nevertheless fatally crushed by a dragon while still wielding it. Neither his earlier victories nor his later protection can be collapsed into a claim that the sword grants universal immunity or explains all his skill.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 621,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 622,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 623,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0623.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 624,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0624.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 625,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0625.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1333,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1333.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 806,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0806.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 807,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0807.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 809,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0809.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 810,
+          "sceneContext": "Yedan’s recovered Hust sword — wielder_and_failure_limit",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Yedan’s recovered Hust sword",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0810.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-satra-riders-and-the-snake-host-and-observed-aftermath",
+      "entityId": "ecology-satra-riders",
+      "claimType": "ecology",
+      "claimSummary": "Visto’s abdomen carries the worms called Satra Riders, alongside arrested growth and bodily deformation. At his corpse Badalle observes the aftermath: the large worms have gone and eggs remain at his mouth. These are observations associated with one dying child; an exhaustive parasite lifecycle is not supplied.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 273,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0273.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 274,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0274.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 275,
+          "sceneContext": "Satra Riders and the Snake — host_and_observed_aftermath",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0275.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-satra-riders-and-the-snake-transmission-and-landscape-limits",
+      "entityId": "ecology-satra-riders",
+      "claimType": "ecology",
+      "claimSummary": "Visto hopes scavengers and pursuers will acquire his parasites by eating him; that imagined revenge is not a demonstrated transmission experiment. The surrounding flight passes from destroyed Okan through the denuded Forest of Stet towards the Elan Plain. Environmental stripping, hunger and pursuit belong to the refugee route, but the scenes do not quantify a region-wide infection rate or identify an ecological cure.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Satra Riders and the Snake — transmission_and_landscape_limits",
+          "evidenceSummary": "Preserve observed-route-and-unrealized-expectation attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Satra Riders and the Snake — transmission_and_landscape_limits",
+          "evidenceSummary": "Preserve observed-route-and-unrealized-expectation attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Satra Riders and the Snake — transmission_and_landscape_limits",
+          "evidenceSummary": "Preserve observed-route-and-unrealized-expectation attribution and the explicit limits of the claim.",
+          "searchQuery": "Satra Riders and the Snake",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-bottle-s-rat-bond-connection-and-independence",
+      "entityId": "magic-bottle-rat-bond",
+      "claimType": "magic",
+      "claimSummary": "Bottle takes control of a living rat’s awareness beneath Y’Ghatan, reads through her senses and later recovers the connection after an interruption. At a critical shaft she resists his direction, helping him recognize a route. The account combines control, perception and an animal’s own responses; it does not turn the rat into an interchangeable summoned construct.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "magic",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 496,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0496.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 497,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0497.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 545,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0545.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 547,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0547.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 550,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0550.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 551,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0551.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 552,
+          "sceneContext": "Bottle’s rat bond — connection_and_independence",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0552.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-bottle-s-rat-bond-plural-network-and-costs",
+      "entityId": "magic-bottle-rat-bond",
+      "claimType": "magic",
+      "claimSummary": "Aboard the Silanda he uses the mother’s senses while managing her and her brood’s reactions to the ship. Later one pup listens separately. In DoD Baby Smiles and Little Koryk perform distinct surveillance tasks, and Bottle must suppress other simultaneous impressions to focus. Separate named animals and their limitations from the human soldiers whose names they echo.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1102,
+          "sceneContext": "Bottle’s rat bond — plural_network_and_costs",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1102.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1103,
+          "sceneContext": "Bottle’s rat bond — plural_network_and_costs",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1103.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1175,
+          "sceneContext": "Bottle’s rat bond — plural_network_and_costs",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1175.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 50,
+          "sceneContext": "Bottle’s rat bond — plural_network_and_costs",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0050.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 678,
+          "sceneContext": "Bottle’s rat bond — plural_network_and_costs",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Bottle’s rat bond",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0678.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-service-in-rhulad-s-household-work-and-unequal-status",
+      "entityId": "institution-rhulad-household-service",
+      "claimType": "peopleCulture",
+      "claimSummary": "Udinaas’s exchange with Virrick shows an enslaved service network organized around the emperor’s food, wine, curtains and summons. A customary whistle conveys readiness. Udinaas’s position as the emperor’s slave gives him immediate authority to organize others, without proving that the servants share his inherited debt status or an identical rank.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 684,
+          "sceneContext": "Service in Rhulad’s household — work_and_unequal_status",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0684.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 685,
+          "sceneContext": "Service in Rhulad’s household — work_and_unequal_status",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "sceneContext": "Service in Rhulad’s household — work_and_unequal_status",
+          "evidenceSummary": "Preserve scene-narration attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b84-service-in-rhulad-s-household-private-life-and-crisis",
+      "entityId": "institution-rhulad-household-service",
+      "claimType": "peopleCulture",
+      "claimSummary": "The servants’ remembered laughter and secrecy coexist with fear of the transformed ruler. Virrick treats Feather Witch’s departure as failure of service, while Udinaas urges restraint. Preserve the difference between the household’s expectations, a servant’s accusation and a neutral legal finding; the passage does not provide a complete slave code.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail, testimony or outcome withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 685,
+          "sceneContext": "Service in Rhulad’s household — private_life_and_crisis",
+          "evidenceSummary": "Preserve remembered-practice-and-contested-judgement attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0685.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 686,
+          "sceneContext": "Service in Rhulad’s household — private_life_and_crisis",
+          "evidenceSummary": "Preserve remembered-practice-and-contested-judgement attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0686.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 687,
+          "sceneContext": "Service in Rhulad’s household — private_life_and_crisis",
+          "evidenceSummary": "Preserve remembered-practice-and-contested-judgement attribution and the explicit limits of the claim.",
+          "searchQuery": "Service in Rhulad’s household",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0687.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_84.md"
+      ],
+      "auditNotes": [
+        "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
+        "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
+      ]
     }
   ],
   "validatorRules": [

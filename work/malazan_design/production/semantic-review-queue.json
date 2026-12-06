@@ -237,5 +237,34 @@
     "resolutionSource": "work/malazan_design/production/five-b04-evidence-review.json",
     "resolution": "New bounded claims propagated to profile, census and selected catalog authority; earlier provenance retained.",
     "impact": "Identity counts unchanged by this revision."
+  },
+  {
+    "id": "b83-omitted-tier3-profiles",
+    "priority": "high",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-virrick",
+      "character-visto",
+      "character-y-ghatan-rat",
+      "character-yedan-derryg",
+      "character-bern"
+    ],
+    "finding": "B01-B82 heading inventory omitted five accepted tier-3 identities, despite a historical first-pass closure declaration.",
+    "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+    "resolutionSource": "work/malazan_design/production/b83-b84-evidence-review.json",
+    "resolution": "Five new bounded profiles, with an explicit Bern ambiguity and corrected rat-name boundaries. New content continues as B84 and B85, not a B05 review restart."
+  },
+  {
+    "id": "bern-beru-edition-identity",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-bern",
+      "character-beru-god"
+    ],
+    "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+    "finding": "The supplied DoD PDF visibly prints Bern in a discussion of Mael’s daughter; another accepted record is Beru (god). The relationship is not proved by the reviewed sources.",
+    "resolution": "Preserve both records and the textual variants; require explicit corroboration before merging. This uncertainty does not block unrelated expansion."
   }
 ]

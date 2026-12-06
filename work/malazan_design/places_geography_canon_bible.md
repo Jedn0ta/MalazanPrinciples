@@ -939,6 +939,36 @@ HRA / ADAPTACE
 
 - Use as dangerous route and political magical domain, not generic purple shadow level.
 
+## B84: Shake Journey And First Shore
+
+### Kharkanas
+
+KNIHY / KANON — bounded scene dossier, B84.
+
+- **settlement_and_resources:** In the returning Shake’s DoD visit, Kharkanas contains a damaged citadel and temple, dusty mosaics, the Terondai and remnants of the dead. Yedan proposes clearing raised gardens, finding farmers and fishing the river. These are plans for sustaining refugees: neither a successful harvest nor the river’s fish yield is demonstrated by the proposal. [DOD 1083](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt) [DOD 1084](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt) [DOD 1085](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt) [DOD 1086](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt) [DOD 1334](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt)
+- **access_and_authority:** Yan and Yedan arrive by the Road of Gallan in the Realm of Darkness. Yan rejects an automatic claim that their royal blood made them rulers of this city. Yedan’s practical intention to occupy it is not evidence that the Shake founded Kharkanas or have uncontested sovereignty over it. [DOD 1085](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt) [DOD 1086](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt)
+
+[Connected B84 dossier](whole_bible_expansion_batch_84.md#kharkanas). DoD and TCG fields remain separate; no timeless ownership or transit rule is implied.
+
+### Road of Gallan
+
+KNIHY / KANON — bounded scene dossier, B84.
+
+- **opening_and_evacuation:** During the uprising, Yan cuts her forearms while Pully and Skwish work at a sanctified shell midden; a dark portal opens and the refugees pass through. Yedan’s soldiers and the islanders hold the rear, then he follows last. The road’s access is a particular prepared event involving blood and ritual, not an unrestricted public transport route. [DOD 500](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt) [DOD 501](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt) [DOD 502](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt) [DOD 503](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt) [DOD 504](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt) [DOD 505](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt) [DOD 506](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt)
+- **travel_and_knowledge:** The road leads the Shake through dangerous realms before Kharkanas. Yedan leaves it to intercept Repose and Liosan scouts while the column depends on Yan’s recovery. His judgement of the witches’ alternative ritual is a character’s assessment, not a proven universal formula. The siblings’ later account of Gallan and Silchas is inherited history, distinct from their present crossing. [DOD 617](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt) [DOD 618](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt) [DOD 619](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt) [DOD 620](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt) [DOD 621](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt) [DOD 622](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt) [DOD 1085](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt) [DOD 1137](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt) [DOD 1138](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt) [DOD 1139](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt)
+
+[Connected B84 dossier](whole_bible_expansion_batch_84.md#road-of-gallan). DoD and TCG fields remain separate; no timeless ownership or transit rule is implied.
+
+### First Shore / Lightfall
+
+KNIHY / KANON — bounded scene dossier, B84.
+
+- **physical_boundary:** The shore reached by Yan and Yedan has fragments of bone where sand would be, larger bones along the strand, darkness behind and a descending wall of light ahead. It is not an ordinary saltwater coastline. Yan identifies it as the boundary of Thyrllan and darkness; Yedan’s wider origin story remains an attributed explanation. [DOD 1132](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt) [DOD 1133](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt) [DOD 1134](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt) [DOD 1135](../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt)
+- **defence_and_scale:** In TCG Yedan describes an approximately thousand-pace stretch weakened by old wounds as the enemy’s entry point. The observed breach admits Liosan infantry, Hounds and Soletaken. Treat his estimate as this tactical frontage, not a measured circumference or a universal width of the entire First Shore. [TCG 192](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt) [TCG 333](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt) [TCG 334](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt) [TCG 336](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt) [TCG 628](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt) [TCG 629](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt) [TCG 630](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt) [TCG 631](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt) [TCG 632](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt)
+- **the_queens_gesture:** At the final assault Yan kneels to her remaining people. The narration explicitly distinguishes the people from the Shore as the object of her gesture. This must remain separate from the earlier proposed sanctification on which Yedan’s sealing plan depended. [TCG 334](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt) [TCG 335](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt) [TCG 804](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt) [TCG 805](../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt)
+
+[Connected B84 dossier](whole_bible_expansion_batch_84.md#first-shore-lightfall). DoD and TCG fields remain separate; no timeless ownership or transit rule is implied.
+
 ## First Level-Design Priorities
 
 KNIHY / KANON

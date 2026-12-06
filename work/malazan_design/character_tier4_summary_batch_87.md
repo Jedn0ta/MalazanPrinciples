@@ -33,22 +33,22 @@ Internal spoiler-bearing file. Status: closed; nine evidence summaries source-au
 
 
 ## Virrick
-- **summary:** Tiste Edur household slave, bounded to Midnight Tides p.684.
-- **book_gate:** Midnight Tides p.684.
-- **unknowns:** Household ties and fate remain unresolved.
+
+- **summary:** An enslaved household servant in the setting of Rhulad’s new rule. Udinaas addresses him as a fellow slave and trusts him to organize food and wine for the emperor. Service in an Edur household does not by itself establish Virrick’s ancestry or make him an Indebted like Udinaas.
+- **source:** [New B83 profile](character_tier3_profile_batch_83.md#virrick); its field-level evidence and book gates supersede the old one-page stub.
 
 ## Visto
-- **summary:** Child of the Snake, bounded to Dust of Dreams p.273.
-- **book_gate:** Dust of Dreams p.273.
-- **unknowns:** Family context and later status remain unverified.
+
+- **summary:** A fourteen-year-old boy from Okan among the refugee children of the Snake. His mother sent him away with a sister two years older; during the destruction of the city she was torn from his grasp. He flees west, through the stripped Forest of Stet towards the Elan Plain. The reviewed passage does not establish his mother’s or sister’s later fate.
+- **source:** [New B83 profile](character_tier3_profile_batch_83.md#visto); its field-level evidence and book gates supersede the old one-page stub.
 
 ## Y'Ghatan (rat)
-- **summary:** Rat and bottle familiar, bounded to The Bonehunters p.562.
-- **book_gate:** The Bonehunters p.562.
-- **unknowns:** Nature and recurrence remain unresolved.
+
+- **summary:** The female rat Bottle takes up beneath the burning city and names Y’Ghatan after the survivors emerge. He stops Faradan Sort from crushing her and credits her with saving their lives. The rat is distinct from the city whose name she receives.
+- **source:** [New B83 profile](character_tier3_profile_batch_83.md#yghatan-rat); its field-level evidence and book gates supersede the old one-page stub.
 
 ## Yedan Derryg
-- **summary:** Shake watch and commander, bounded to Reaper's Gale p.15.
-- **book_gate:** Reaper's Gale p.15.
-- **unknowns:** Command history and fate remain unverified.
+
+- **summary:** The Watch, a Shake prince and Yan Tovis’s older maternal half-brother. At their reunion he identifies himself as Master at Arms of Boaral Keep and recognizes her as Twilight and queen. He says he left their mother’s household because he and Yan’s father did not get along.
+- **source:** [New B83 profile](character_tier3_profile_batch_83.md#yedan-derryg); its field-level evidence and book gates supersede the old one-page stub.
 

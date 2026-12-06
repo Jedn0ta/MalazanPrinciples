@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-12-06",
+  "mode": "New whole-bible content in sequential batches; do not restart old profile reviews by default.",
+  "batches": [
+    {
+      "batch": "B83",
+      "status": "completed-with-explicit-identity-limit",
+      "source": "work/malazan_design/character_tier3_profile_batch_83.md",
+      "subjects": [
+        "Virrick",
+        "Visto",
+        "Y'Ghatan (rat)",
+        "Yedan Derryg",
+        "Bern"
+      ]
+    },
+    {
+      "batch": "B84",
+      "status": "completed-in-listed-scene-scope",
+      "source": "work/malazan_design/whole_bible_expansion_batch_84.md",
+      "subjects": [
+        "Kharkanas",
+        "Road of Gallan",
+        "First Shore / Lightfall",
+        "Shake royal offices and coven",
+        "Yedan’s recovered Hust sword",
+        "Satra Riders and the Snake",
+        "Bottle’s rat bond",
+        "Service in Rhulad’s household"
+      ]
+    },
+    {
+      "batch": "B85",
+      "status": "next",
+      "scope": "Eastern geography and political setting of the Snake: Okan, Elan Plain, Icarias and connecting routes. Add source-grounded place, culture and history dossiers; do not infer facts from the plan.",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B86",
+      "status": "queued",
+      "scope": "Extend eastern ecology, materials and subsistence from B85 evidence, including changes in habitat and civilian logistics.",
+      "sourceReview": "not-yet-performed"
+    }
+  ],
+  "postponed": "Unpublished second review B05 is outside this continuation.",
+  "wholeBibleComplete": false
+}

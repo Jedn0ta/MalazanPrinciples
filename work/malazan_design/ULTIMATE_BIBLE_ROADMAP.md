@@ -1,5 +1,16 @@
 # Ultimate Malazan Bible Roadmap
 
+## Nové rozšíření B83 a B84 — 6. prosince 2026
+
+Kontroly: **43 testů prošlo, 3 098 katalogových cest a odkazů bez chyb**. Katalog má 1 295 karet, včetně 26 míst. [Výsledek kontrol](production/b83-b84-validation.json).
+
+**Aktivní pokračování je B83 → B84 → B85. Nevracíme se k druhým revizím B01–B82.** [B83](character_tier3_profile_batch_83.md) doplňuje pět dosud chybějících profilů: Virrick, Visto, Y’Ghatan (krysa), Yedan Derryg a zdrojový záznam Bern. [B84](whole_bible_expansion_batch_84.md) přidává osm propojených celků z geografie, institucí, magie, předmětů a ekologie; tři místa mají nové katalogové karty.
+
+[Evidence](production/b83-b84-evidence-review.json): **143 různých celých stran**, **31 tvrzení B83 + 19 tvrzení B84**. U jména Bern proběhla i vizuální kontrola PDF; vztah k Beru zůstává výslovně nevyřešený. Pozdější pojmenované krysy nejsou aliasy matky Y’Ghatan. Součet identit se nemění: **1 269 přijatých záznamů, 93 aliasů, 1 600 řádků provenience**. To není nové potvrzení bezchybnosti všech identit.
+
+Starší tvrzení o úplném prvním průchodu u B82 bylo příliš silné: pět přijatých identit v řadě profilů chybělo. Nyní mají profily; tím však není hotová celá bible. **Další nová dávka je B85: východní geografie a politické prostředí Hada.** [Průběžná fronta](production/expansion-backlog.json) má oddělené hotové, další a neověřené kroky. Herní vrstva se novými tvrzeními automaticky neodemyká. Starší datované poznámky níže zůstávají historií.
+
+
 > Continuous-batch rule: closing a batch is a checkpoint, not a stopping condition. Immediately after its updates and validators pass, open and begin the next highest-priority batch in the same run. Stop only when the active queue is empty, a validator fails and cannot be repaired safely, or a genuine source/authority decision requires the user.
 
 Status: `active`; the earlier bounded ten-book closure remains a valid baseline, not the endpoint of this expanded quality target.

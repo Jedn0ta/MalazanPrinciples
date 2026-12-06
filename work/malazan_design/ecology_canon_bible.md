@@ -884,3 +884,10 @@ First prototype-friendly ecology set:
 10. `jegura_cactus`
 11. `kelyk`
 12. `azath_growth`
+
+## B84 — Satra Riders and living rat companions
+
+New scene-linked dossiers complement the earlier bounded closure; they do not declare whole-series completeness.
+
+- [Satra Riders and the Snake](whole_bible_expansion_batch_84.md#satra-riders-and-the-snake): Visto’s abdomen carries the worms called Satra Riders, alongside arrested growth and bodily deformation. At his corpse Badalle observes the aftermath: the large worms have gone and eggs remain at his mouth. These are observations associated with one dying child; an exhaustive parasite lifecycle is not supplied.
+- [Bottle’s rat bond](whole_bible_expansion_batch_84.md#bottle-s-rat-bond): Bottle takes control of a living rat’s awareness beneath Y’Ghatan, reads through her senses and later recovers the connection after an interruption. At a critical shaft she resists his direction, helping him recognize a route. The account combines control, perception and an animal’s own responses; it does not turn the rat into an interchangeable summoned construct.

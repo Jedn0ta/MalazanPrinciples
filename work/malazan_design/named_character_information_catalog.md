@@ -303,7 +303,7 @@
 | Bellig Harn | named-person-soldier | bh | bh p.562 | [ULT-05-B06 compact profile](character_tier3_profile_batch_06.md) |
 | Bellurdan | named-person-thelomen-high-mage | gotm | gotm p.71 | [ULT-05-B06 compact profile](character_tier3_profile_batch_06.md) |
 | Bent | named-animal-wickan-cattle-dog | bh | bh p.289 | [ULT-05-B06 compact profile](character_tier3_profile_batch_06.md) |
-| Bern | deity-or-ascendant | dhg, rg, dod | dhg p.689 | name locally attested; scene function not yet deeply audited |
+| Bern | deity-or-ascendant | dhg, moi, rg, dod (scene-gated) | dhg p.689 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Beroke Soft Voice | named-tlan-imass-unbound | hoc | hoc p.13 | [ULT-05-B07 compact profile](character_tier3_profile_batch_07.md) |
 | Beshur | named-person-atri-preda | rg | rg p.1651 | [ULT-05-B07 compact profile](character_tier3_profile_batch_07.md) |
 | Binadas Sengar | named-person-tiste-edur | mt | mt p.3 | [ULT-05-B07 compact profile](character_tier3_profile_batch_07.md) |
@@ -678,10 +678,10 @@
 | Vedor | named-person-falahd-of-yghatan | bh (scene-gated) | bh p.189 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
 | Venaz | named-person-enslaved-mine-child | tth (scene-gated) | tth p.543 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
 | Venitt Sathad | named-person-letherii-agent-and-steward | rg (scene-gated) | rg p.50 | [Five-batch B82 review](character_tier3_profile_batch_82.md) |
-| Virrick | named-person-tiste-edur-household-slave | mt | mt p.684 | local character-context signals present |
-| Visto | named-person-child-of-the-snake | dod | dod p.273 | local character-context signals present |
-| Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh | bh p.562 | local character-context signals present |
-| Yedan Derryg | named-person-shake-watch-and-commander | rg | rg p.15 | local character-context signals present |
+| Virrick | named-person-enslaved-household-servant | mt (scene-gated) | mt p.684 | [B83 new profile](character_tier3_profile_batch_83.md) |
+| Visto | named-person-child-of-the-snake | dod (scene-gated) | dod p.21 | [B83 new profile](character_tier3_profile_batch_83.md) |
+| Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
+| Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
 ## tier_4_incidental_or_mentioned (612)
 

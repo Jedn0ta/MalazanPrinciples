@@ -214,7 +214,7 @@ test('browser loader decompresses offline data and loads the application',async(
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
- assert.equal(context.window.BIBLE_DATA.cards.length,1292);assert.equal(nodes[0].src,'app.js');
+ assert.equal(context.window.BIBLE_DATA.cards.length,1295);assert.equal(nodes[0].src,'app.js');
 });
 test('B74 correction survives identity reconciliation and preserves physical ageing distinction',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
@@ -416,4 +416,23 @@ test('five batch evidence agrees across ledgers, census, manifest and central ga
  const progress=JSON.parse(read(dir+'production/tier3-progress.json'));
  for(const n of ['01','02','03','04','82'])assert.ok(progress.batches.find(b=>b.file.endsWith('batch_'+n+'.md')).status.startsWith('corrected'));
  assert.equal(progress.declaredOpen,0);
+});
+
+test('new expansion covers every accepted tier-3 identity and preserves independently gated domain claims',()=>{
+ const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
+ const census=JSON.parse(read(d+'named_character_census.json'));
+ const progress=JSON.parse(read(d+'production/tier3-progress.json'));
+ const names=new Set(progress.batches.flatMap(b=>b.profiles));
+ assert.deepEqual(census.records.filter(r=>r.disposition==='named-character'&&r.importanceTier==='tier_3_supporting_recurring'&&!names.has(r.displayName)).map(r=>r.displayName),[]);
+ const ledger=JSON.parse(read(d+'production/b83-b84-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
+ const admitted=new Set(JSON.parse(read(d+'production/reader-claim-review.json')).entries.map(e=>e.claimId));
+ for(const c of ledger.claimSourceMap){const fact=index.claims.find(x=>x.claimId===c.claimId);assert.ok(fact);assert.equal(fact.claimSummary,c.summary);assert.equal(fact.safeVisibleFromBook,c.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(r=>r.pageTextPath),c.sourcePages);assert.equal(admitted.has(c.claimId),false);}
+ const rat=census.records.find(r=>r.characterId==='y_ghatan_rat');assert.deepEqual(rat.locallyAttestedBooks,['bh']);assert.ok(!rat.searchAliases.includes('Baby Smiles'));assert.ok(!rat.searchAliases.includes('Little Koryk'));
+ const y=census.records.find(r=>r.characterId==='yedan_derryg');assert.deepEqual(y.locallyAttestedBooks,['rg','dod','tcg']);
+ assert.equal(census.records.find(r=>r.characterId==='bern').identityResolution.status,'documented-ambiguity');
+ const places=parsePlaces(read(d+'places_geography_canon_bible.md'));for(const id of ['place-kharkanas','place-road-of-gallan','place-first-shore-lightfall'])assert.ok(places.some(p=>p.id===id));
+ const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
+ for(const name of ledger.profileNames)assert.equal(data.cards.find(c=>c.name===name).bodySource,d+'character_tier3_profile_batch_83.md');
+ assert.equal(data.manifest.sourceFingerprints[d+'whole_bible_expansion_batch_84.md'],hash(read(d+'whole_bible_expansion_batch_84.md')));
+ assert.equal(JSON.parse(read(d+'production/expansion-backlog.json')).batches.find(b=>b.status==='next').batch,'B85');
 });

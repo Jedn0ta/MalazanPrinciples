@@ -419,3 +419,10 @@ This domain is closed for the current ten-book reference phase because:
 - game mechanics, balance and simulation rules remain deferred.
 
 Future discoveries should amend individual records or marked unknowns. They do not require reopening the architecture unless they overturn these classification boundaries.
+
+## B84 — Shake government and household service
+
+New scene-linked dossiers complement the earlier bounded closure; they do not declare whole-series completeness.
+
+- [Shake royal offices and coven](whole_bible_expansion_batch_84.md#shake-royal-offices-and-coven): In her negotiation with Tavore, Yan describes the Shake as an indigenous coastal and island people subjugated by Lether and says succession passes through women. Queen, Watch and the disputed Rise belong to a political order whose titles survive subjugation. Deadsmell’s linguistic explanation and ancient ancestry claims should remain attributed to him.
+- [Service in Rhulad’s household](whole_bible_expansion_batch_84.md#service-in-rhulad-s-household): Udinaas’s exchange with Virrick shows an enslaved service network organized around the emperor’s food, wine, curtains and summons. A customary whistle conveys readiness. Udinaas’s position as the emperor’s slave gives him immediate authority to organize others, without proving that the servants share his inherited debt status or an identical rank.

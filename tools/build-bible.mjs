@@ -25,6 +25,7 @@ const expansionEvidencePath=dir+'production/b74-b75-evidence-review.json';inputs
 const b76EvidencePath=dir+'production/b76-evidence-review.json';inputs.set(b76EvidencePath,hash(read(b76EvidencePath)));
 const b77EvidencePath=dir+'production/b77-evidence-review.json';inputs.set(b77EvidencePath,hash(read(b77EvidencePath)));
 for(const b of ['b82','b01','b02','b03','b04']){const p=dir+'production/five-'+b+'-evidence-review.json';inputs.set(p,hash(read(p)));}
+for(const p of [dir+'production/b83-b84-evidence-review.json',dir+'whole_bible_expansion_batch_84.md',dir+'production/expansion-backlog.json'])inputs.set(p,hash(read(p)));
 const b81EvidencePath=dir+'production/b81-evidence-review.json';inputs.set(b81EvidencePath,hash(read(b81EvidencePath)));
 const b80EvidencePath=dir+'production/b80-evidence-review.json';inputs.set(b80EvidencePath,hash(read(b80EvidencePath)));
 const b79EvidencePath=dir+'production/b79-evidence-review.json';inputs.set(b79EvidencePath,hash(read(b79EvidencePath)));

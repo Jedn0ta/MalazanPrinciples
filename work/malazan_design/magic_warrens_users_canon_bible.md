@@ -1901,3 +1901,10 @@ Deferred until the remaining canon bibles are complete. Existing buildable artif
 - `test_ben_spell_kit.md`
 - `magic_ui_rules.md`
 - `warren_visual_bible.md`
+
+## B84 — Particular weapons and animal perception
+
+New scene-linked dossiers complement the earlier bounded closure; they do not declare whole-series completeness.
+
+- [Yedan’s recovered Hust sword](whole_bible_expansion_batch_84.md#yedan-s-recovered-hust-sword): The recovered sword is long and narrow with a wire basket hilt; it flashes green in the light. Yedan identifies it as a healed five-blade Hust weapon. The account of Silchas dropping it, Gallan’s escort casting it away and its ancient forge testing comes through the siblings’ traditions and explanations. Keep this object distinct from every other blade called Hust.
+- [Bottle’s rat bond](whole_bible_expansion_batch_84.md#bottle-s-rat-bond): Bottle takes control of a living rat’s awareness beneath Y’Ghatan, reads through her senses and later recovers the connection after an interruption. At a critical shaft she resists his direction, helping him recognize a route. The account combines control, perception and an animal’s own responses; it does not turn the rat into an interchangeable summoned construct.
