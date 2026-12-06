@@ -1,5 +1,17 @@
 # Stav a plan bible Malazu
 
+## Continuation B89–B90 — 2026-12-06
+
+[B89](whole_bible_expansion_batch_89.md) adds Ampelas Rooted and K’Chain food production; [B90](whole_bible_expansion_batch_90.md) adds communication, differentiated roles and the human-champion commission. **5 further dossiers, 14 claims**, from 14 distinct full text pages, with [attributed evidence](production/b89-b90-evidence-review.json). The combined B85–B90 continuation has **26 new dossiers and 70 new claims**. Kalyth’s interpretation, Matron orders, private sendings and later officeholders remain separate. Next: **B91**, new eastern geography and institutions. No return to the old character review cycle.
+
+
+## Nové rozšíření B85–B88 — 6. prosince 2026
+
+Pokračování celé bible přidává **21 nových dossierů**: [B85 — šest míst](whole_bible_expansion_batch_85.md), [B86 — ekologie a obživa](whole_bible_expansion_batch_86.md), [B87 — kultura a instituce](whole_bible_expansion_batch_87.md) a [B88 — magie a předměty](whole_bible_expansion_batch_88.md). **56 nových tvrzení** má vlastní zdroje, knižní hranice a určený hlas svědectví; [evidence](production/b85-b88-evidence-review.json) obsahuje 104 různých celých stran použitých pro tvrzení.
+
+Katalog nově zpřístupňuje také samostatné karty světa a doložené vazby mezi nimi. Pět dřívějších témat B84 získává karty bez započítání jako nový obsah. Další dávka je **B89: Ampelas Rooted**, poté B90. [Aktuální fronta](production/expansion-backlog.json). B01–B82 se znovu nerevidují; starší datované plány níže jsou historie. Celá bible zůstává otevřená dalšímu rozšiřování.
+
+
 ## Nové rozšíření B83 a B84 — 6. prosince 2026
 
 Kontroly: **43 testů prošlo, 3 098 katalogových cest a odkazů bez chyb**. Katalog má 1 295 karet, včetně 26 míst. [Výsledek kontrol](production/b83-b84-validation.json).

@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {gzipSync} from 'node:zlib';
 import {hash,slug,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {attachReviewCandidates} from './profile-review.mjs';
+import {loadWorldCatalog,attachWorldRelationships} from './world-catalog.mjs';
 import './build-reader.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
@@ -11,10 +12,15 @@ const write=(p,t)=>{fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true
 const dir='work/malazan_design/';
 const characters=parseCharacters(read(dir+'named_character_information_catalog.md'));
 const places=parsePlaces(read(dir+'places_geography_canon_bible.md'));
-const cards=[...characters,...places];
+const world=loadWorldCatalog(read,[...characters,...places]);
+const cards=[...characters,...places,...world.cards];
+attachWorldRelationships(cards,world.relations);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)throw Error('Duplicate canonical card IDs');
 const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier|canon).*\.md$/.test(n)).sort();
-const inputs=new Map();
+const inputs=new Map(world.inputs);
+const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
+const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
+const geographyExpansionPath=dir+'whole_bible_expansion_batch_85.md';inputs.set(geographyExpansionPath,hash(read(geographyExpansionPath)));
 const overridePath=dir+'production/reviewed-profile-overrides.json';
 const overrides=JSON.parse(read(overridePath));inputs.set(overridePath,hash(read(overridePath)));
 const queuePath=dir+'production/semantic-review-queue.json';const queue=JSON.parse(read(queuePath));inputs.set(queuePath,hash(read(queuePath)));
@@ -70,7 +76,7 @@ for(const b of briefs){
 }
 for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>['open','documented-ambiguity'].includes(q.status)&&q.entities.includes(c.id));c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
 const reviewScreen=attachReviewCandidates(cards,screen,read);
-const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
+const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
 const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });

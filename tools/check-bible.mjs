@@ -6,6 +6,7 @@ import {gunzipSync} from 'node:zlib';
 import {hash,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {buildReaderPack} from './reader-core.mjs';
 import {buildBookSources} from './game-context.mjs';
+import {loadWorldCatalog,attachWorldRelationships} from './world-catalog.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
@@ -22,6 +23,11 @@ for(const [book,count] of Object.entries(readerManifest.counts)){
 }
 for(const [p,h] of Object.entries(manifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale catalog: '+p);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)errors.push('Duplicate ID');
+const world=loadWorldCatalog(read,cards.filter(c=>c.kind!=='world'));
+if(world.cards.length!==manifest.worldCount||world.relations.length!==manifest.worldRelationshipCount)errors.push('Stale world counts');
+const expectedCards=cards.filter(c=>c.kind!=='world').map(c=>({...c,relationships:[]})).concat(world.cards);
+attachWorldRelationships(expectedCards,world.relations);
+for(const expected of expectedCards){const actual=cards.find(c=>c.id===expected.id);if(JSON.stringify(actual.relationships||[])!==JSON.stringify(expected.relationships||[]))errors.push('Stale relationship: '+expected.id);if(expected.kind==='world'&&(actual.body!==expected.body||JSON.stringify(actual.claimIds)!==JSON.stringify(expected.claimIds)))errors.push('Stale world dossier: '+expected.id);}
 for(const c of cards)for(const r of [{path:c.source},...c.routes]){links++;if(!fs.existsSync(sourcePath(root,r.path.split('#')[0])))errors.push('Missing route: '+r.path);}
 const briefs=JSON.parse(read('work/malazan_design/production/briefs.json'));
 for(const b of briefs)errors.push(...validateBrief(b).map(x=>b.id+': '+x));

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "scope": "Editorial connections with supporting claim and source voice, not automatic game knowledge.",
+  "relations": [
+    {
+      "from": "place-forest-stet-and-stump-road",
+      "to": "world-snake-chal-managal",
+      "label": "Refugee groups converge along this route",
+      "claimIds": [
+        "expansion-b85-forest-stet-and-stump-road-refugee-convergence"
+      ],
+      "voice": "refugee journey narration",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "place-elan-plain",
+      "to": "place-glass-desert",
+      "label": "Kalyth describes Elan lands on three sides",
+      "claimIds": [
+        "expansion-b85-elan-plain-spatial-extent"
+      ],
+      "voice": "Kalyth testimony",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "place-estobanse",
+      "to": "world-elan-people",
+      "label": "Abrastal reports distant kin to the north",
+      "claimIds": [
+        "expansion-b85-estobanse-personal-and-late-connections"
+      ],
+      "voice": "Brayderal recollection and Abrastal report",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "place-icarias",
+      "to": "world-snake-subsistence",
+      "label": "Temporary food and water refuge",
+      "claimIds": [
+        "expansion-b85-icarias-refuge-and-water"
+      ],
+      "voice": "children’s occupation",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "place-icarias",
+      "to": "world-icarias-memory-engine",
+      "label": "Underground retained images",
+      "claimIds": [
+        "expansion-b88-icarias-memory-engine-observed-past"
+      ],
+      "voice": "Saddic experience versus earlier interpretation",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-elan-people",
+      "to": "world-elan-herds",
+      "label": "Kalyth recalls pastoral life and conflicts",
+      "claimIds": [
+        "expansion-b86-elan-herds-and-crossings-livelihood-and-conflict"
+      ],
+      "voice": "Kalyth retrospective testimony",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-elan-people",
+      "to": "world-elan-clay-figurines",
+      "label": "Inherited birth and kin practice",
+      "claimIds": [
+        "expansion-b88-elan-clay-figurines-birth-and-kin"
+      ],
+      "voice": "Kalyth inherited practice",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-elan-people",
+      "to": "world-spotted-horse",
+      "label": "Kalyth recalls visionary teaching",
+      "claimIds": [
+        "expansion-b88-spotted-horse-rite-inherited-teaching"
+      ],
+      "voice": "Kalyth inherited teaching",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-snake-chal-managal",
+      "to": "world-snake-subsistence",
+      "label": "Care meets the army’s supply crisis",
+      "claimIds": [
+        "expansion-b86-snake-food-and-water-joining-the-army"
+      ],
+      "voice": "meeting with Tavore",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-glass-desert-scavengers",
+      "to": "world-shards-fragmented-god",
+      "label": "Later identity revelation; preserve book boundary",
+      "claimIds": [
+        "expansion-b86-glass-desert-scavengers-later-identity-boundary"
+      ],
+      "voice": "cross-book identity boundary",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-bugg-dagger",
+      "to": "place-glass-desert",
+      "label": "Water intervention during the crossing",
+      "claimIds": [
+        "expansion-b88-bugg-dagger-and-water-activation-and-result"
+      ],
+      "voice": "desert water scene",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-adjudicator-regime",
+      "to": "place-okan",
+      "label": "Refugee experience separately supports persecution",
+      "claimIds": [
+        "expansion-b87-adjudicator-regime-in-kolanse-rule-and-environment"
+      ],
+      "voice": "Kalyth history and refugee experience",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "place-ampelas-rooted",
+      "to": "world-kchain-food-production",
+      "label": "Feed is part of the traversed hive",
+      "claimIds": [
+        "expansion-b89-k-chain-food-production-fixed-hive"
+      ],
+      "voice": "Kalyth traversal of Feed",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "place-ampelas-rooted",
+      "to": "world-kchain-roles",
+      "label": "Distinct guards and assigned roles",
+      "claimIds": [
+        "expansion-b90-k-chain-differentiated-roles-soldiers-and-sentinels"
+      ],
+      "voice": "Kalyth observation and named assignments",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "world-kchain-signals",
+      "to": "world-kchain-roles",
+      "label": "Information leakage differs from role and authority",
+      "claimIds": [
+        "expansion-b90-k-chain-mental-and-chemical-signals-sendings-and-privacy"
+      ],
+      "voice": "K’Chain dialogue and perspective",
+      "visibleFromBook": "dod"
+    },
+    {
+      "from": "place-ampelas-rooted",
+      "to": "world-kchain-human-champions",
+      "label": "Acyl commissions the search",
+      "claimIds": [
+        "expansion-b90-human-champions-of-the-k-chain-commission"
+      ],
+      "voice": "Matron instruction and Kalyth response",
+      "visibleFromBook": "dod"
+    }
+  ]
+}

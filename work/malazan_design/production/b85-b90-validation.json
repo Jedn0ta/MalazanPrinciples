@@ -1,0 +1,34 @@
+{
+  "validatedOn": "2026-12-06",
+  "batches": [
+    "B85",
+    "B86",
+    "B87",
+    "B88",
+    "B89",
+    "B90"
+  ],
+  "newDossiers": 26,
+  "newClaims": 70,
+  "characterCount": 1269,
+  "placeCount": 33,
+  "worldCount": 24,
+  "totalCards": 1326,
+  "worldRelationships": 16,
+  "tests": {
+    "passed": 47,
+    "failed": 0,
+    "command": "node --test tools/bible.test.mjs"
+  },
+  "catalogCheck": {
+    "errors": 0,
+    "linksChecked": 3163,
+    "command": "node tools/check-bible.mjs"
+  },
+  "newDocumentLinkCheck": {
+    "errors": 0,
+    "linksChecked": 68
+  },
+  "sourcePolicy": "No raw book pages, images or text cache included. Complete cited text pages read and corpus-matched; no visual PDF audit claimed.",
+  "publication": "Prepared against main 4c17e9f16f1593197d8805e342104d3476bc81de; final commit and remote verification recorded separately."
+}

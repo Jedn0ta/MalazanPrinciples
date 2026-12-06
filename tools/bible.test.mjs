@@ -10,6 +10,7 @@ import vm from 'node:vm';
 import {gunzipSync} from 'node:zlib';
 import {hash,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {attachReviewCandidates} from './profile-review.mjs';
+import {loadWorldCatalog,attachWorldRelationships} from './world-catalog.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const briefs=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/production/briefs.json')));
 test('B81 source review reaches all five cards while retaining prior records and admission boundaries',()=>{
@@ -214,7 +215,7 @@ test('browser loader decompresses offline data and loads the application',async(
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
- assert.equal(context.window.BIBLE_DATA.cards.length,1295);assert.equal(nodes[0].src,'app.js');
+ assert.equal(context.window.BIBLE_DATA.cards.length,context.window.BIBLE_DATA.manifest.characterCount+context.window.BIBLE_DATA.manifest.placeCount+context.window.BIBLE_DATA.manifest.worldCount);assert.equal(nodes[0].src,'app.js');
 });
 test('B74 correction survives identity reconciliation and preserves physical ageing distinction',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
@@ -434,5 +435,48 @@ test('new expansion covers every accepted tier-3 identity and preserves independ
  const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
  for(const name of ledger.profileNames)assert.equal(data.cards.find(c=>c.name===name).bodySource,d+'character_tier3_profile_batch_83.md');
  assert.equal(data.manifest.sourceFingerprints[d+'whole_bible_expansion_batch_84.md'],hash(read(d+'whole_bible_expansion_batch_84.md')));
- assert.equal(JSON.parse(read(d+'production/expansion-backlog.json')).batches.find(b=>b.status==='next').batch,'B85');
+ assert.ok(Number(JSON.parse(read(d+'production/expansion-backlog.json')).batches.find(b=>b.status==='next').batch.slice(1))>84);
+});
+
+test('world registry resolves source sections and keeps evidence outside game admission',()=>{
+ const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
+ const base=[...parseCharacters(read(d+'named_character_information_catalog.md')),...parsePlaces(read(d+'places_geography_canon_bible.md'))];
+ const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,24);assert.equal(world.relations.length,16);
+ const all=[...base,...world.cards];attachWorldRelationships(all,world.relations);
+ assert.ok(all.find(c=>c.id==='place-icarias').relationships.some(r=>r.target==='world-icarias-memory-engine'));
+ const ledger=JSON.parse(read(d+'production/b85-b88-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
+ const admitted=new Set(JSON.parse(read(d+'production/reader-claim-review.json')).entries.map(e=>e.claimId));
+ assert.equal(ledger.domainSubjects.length,21);assert.equal(ledger.claimSourceMap.length,56);
+ for(const claim of ledger.claimSourceMap){const fact=index.claims.find(c=>c.claimId===claim.claimId);assert.equal(fact.claimSummary,claim.summary);assert.equal(fact.safeVisibleFromBook,claim.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),claim.sourcePages);assert.equal(admitted.has(claim.claimId),false);assert.ok(claim.sourcePages.every(p=>ledger.pages.some(e=>e.path===p)));}
+ const early=index.claims.find(c=>c.claimId==='expansion-b86-glass-desert-scavengers-children-names');assert.equal(early.safeVisibleFromBook,'dod');
+ const later=index.claims.find(c=>c.claimId==='expansion-b86-glass-desert-scavengers-later-identity-boundary');assert.equal(later.safeVisibleFromBook,'tcg');
+});
+test('world registry rejects source escape, stale evidence, unknown endpoints and premature relationship gates',()=>{
+ const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
+ const base=[...parseCharacters(read(d+'named_character_information_catalog.md')),...parsePlaces(read(d+'places_geography_canon_bible.md'))];
+ const registry=d+'production/world-catalog.json',graph=d+'production/world-relationships.json';
+ const changed=(file,mutate)=>p=>{const s=read(p);if(p!==file)return s;const data=JSON.parse(s);mutate(data);return JSON.stringify(data);};
+ assert.throws(()=>loadWorldCatalog(changed(registry,x=>x.entries[0].source='game/invention.md'),base),/Game adaptation/);
+ assert.throws(()=>loadWorldCatalog(changed(registry,x=>x.entries[0].source=d+'../../outside.md'),base),/outside/);
+ assert.throws(()=>loadWorldCatalog(changed(registry,x=>x.entries[0].heading='Absent heading'),base),/Missing or ambiguous/);
+ assert.throws(()=>loadWorldCatalog(changed(registry,x=>x.entries[0].claimIds=['missing-claim']),base),/Unresolved world evidence/);
+ assert.throws(()=>loadWorldCatalog(changed(graph,x=>x.relations[0].to='unknown-card'),base),/Unresolved world relationship/);
+ assert.throws(()=>loadWorldCatalog(changed(graph,x=>x.relations[0].visibleFromBook='gotm'),base),/Unsafe relationship/);
+});
+test('world filter finds dossiers and renders evidence-backed peer links as text',()=>{
+ class Element{constructor(){this.children=[];this.value='';this.hidden=true;}append(...xs){this.children.push(...xs);}replaceChildren(...xs){this.children=xs;}set textContent(v){this.text=String(v);}get textContent(){return this.text||'';}}
+ const ids=Object.fromEntries(['open','gate','workspace','search','kind','review','count','list','detail'].map(id=>[id,new Element()]));
+ const window={addEventListener:()=>{}},context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#world-icarias-memory-engine'}};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
+ vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Icarias memory engine');
+ ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,24);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
+ const flatten=n=>[n,...n.children.flatMap(flatten)];assert.ok(flatten(ids.detail).some(n=>n.href==='#place-icarias'));
+});
+
+test('B89 and B90 distinguish the original commission from later officeholders',()=>{
+ const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8'),ledger=JSON.parse(read(d+'production/b89-b90-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
+ const admitted=new Set(JSON.parse(read(d+'production/reader-claim-review.json')).entries.map(c=>c.claimId));
+ assert.equal(ledger.domainSubjects.length,5);assert.equal(ledger.claimSourceMap.length,14);
+ for(const claim of ledger.claimSourceMap){const fact=index.claims.find(c=>c.claimId===claim.claimId);assert.equal(fact.claimSummary,claim.summary);assert.equal(fact.safeVisibleFromBook,claim.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),claim.sourcePages);assert.equal(admitted.has(claim.claimId),false);}
+ const commission=index.claims.find(c=>c.claimId==='expansion-b90-human-champions-of-the-k-chain-commission'),later=index.claims.find(c=>c.claimId==='expansion-b90-human-champions-of-the-k-chain-later-officeholders');assert.equal(commission.safeVisibleFromBook,'dod');assert.equal(later.safeVisibleFromBook,'tcg');
 });

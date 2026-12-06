@@ -34191,6 +34191,3963 @@
         "New B84 expansion, 2026-12-06. Complete listed pages read and corpus-matched; limited visual PDF check recorded in the ledger.",
         "Composite claim conservatively gated to latest supporting book. Scene validity and perspective knowledge need separate admission."
       ]
+    },
+    {
+      "claimId": "expansion-b85-okan-destruction",
+      "entityId": "place-okan",
+      "claimType": "location",
+      "claimSummary": "Visto remembers Okan as a city consumed by fire while bone-thin inquisitors and starving people advance. His mother sends him away with his older sister; their subsequent separation belongs to his escape story, not a census of all refugees.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Okan — destruction",
+          "evidenceSummary": "Preserve attribution: Visto recollection.",
+          "searchQuery": "Okan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-okan-food-and-route",
+      "entityId": "place-okan",
+      "claimType": "location",
+      "claimSummary": "Visto recalls the slaughter of Okan’s livestock before his flight. His westward escape passes stripped hills and the remains of forest. These scenes establish a direction and devastated surroundings, not a measured road from Okan to Icarias.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Okan — food_and_route",
+          "evidenceSummary": "Preserve attribution: Visto recollection and journey.",
+          "searchQuery": "Okan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Okan — food_and_route",
+          "evidenceSummary": "Preserve attribution: Visto recollection and journey.",
+          "searchQuery": "Okan",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-forest-stet-and-stump-road-road-material",
+      "entityId": "place-forest-stet-and-stump-road",
+      "claimType": "location",
+      "claimSummary": "The children’s route includes a wooden road made from rows of end-grain tree sections. Forest Road and Stump Road name this route in the refugee account; the surviving surface does not mean the surrounding forest is intact.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 20,
+          "sceneContext": "Forest Stet and Stump Road — road_material",
+          "evidenceSummary": "Preserve attribution: refugee journey narration.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0020.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-forest-stet-and-stump-road-refugee-convergence",
+      "entityId": "place-forest-stet-and-stump-road",
+      "claimType": "location",
+      "claimSummary": "Children arrive from southern towns and the Otpelas islands, some following the Pelasiar coast to western Stet. Groups converge at the northern forest edge, including Rutt’s group from northern Kolanse. This is a network of converging journeys, not one shared point of departure.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 20,
+          "sceneContext": "Forest Stet and Stump Road — refugee_convergence",
+          "evidenceSummary": "Preserve attribution: refugee journey narration.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0020.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Forest Stet and Stump Road — refugee_convergence",
+          "evidenceSummary": "Preserve attribution: refugee journey narration.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Forest Stet and Stump Road — refugee_convergence",
+          "evidenceSummary": "Preserve attribution: refugee journey narration.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-forest-stet-and-stump-road-degraded-landscape",
+      "entityId": "place-forest-stet-and-stump-road",
+      "claimType": "location",
+      "claimSummary": "The passage through Stet exposes stumps, roots, gouged ground, scrub and dry channels. Rutt is treated as a guide although he is himself lost; his authority cannot validate a precise map.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 20,
+          "sceneContext": "Forest Stet and Stump Road — degraded_landscape",
+          "evidenceSummary": "Preserve attribution: narration and Rutt perspective.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0020.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Forest Stet and Stump Road — degraded_landscape",
+          "evidenceSummary": "Preserve attribution: narration and Rutt perspective.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Forest Stet and Stump Road — degraded_landscape",
+          "evidenceSummary": "Preserve attribution: narration and Rutt perspective.",
+          "searchQuery": "Forest Stet and Stump Road",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-elan-plain-western-march",
+      "entityId": "place-elan-plain",
+      "claimType": "location",
+      "claimSummary": "The opening labels the Elan Plain west of Kolanse. The children travel west over grey grass, exposed bulbs, gravel and dark bedrock; dry wind and poor water shape the journey. These observations describe the travelled portion at this time.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 17,
+          "sceneContext": "Elan Plain — western_march",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0017.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 18,
+          "sceneContext": "Elan Plain — western_march",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0018.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Elan Plain — western_march",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 24,
+          "sceneContext": "Elan Plain — western_march",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0024.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-elan-plain-spatial-extent",
+      "entityId": "place-elan-plain",
+      "claimType": "location",
+      "claimSummary": "Kalyth describes Elan lands around three sides of the Glass Desert, distinguishing her northern clan from southern kin. This distinguishes a wider Elan region from the particular group she believes lost.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 545,
+          "sceneContext": "Elan Plain — spatial_extent",
+          "evidenceSummary": "Preserve attribution: Kalyth testimony.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0545.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 546,
+          "sceneContext": "Elan Plain — spatial_extent",
+          "evidenceSummary": "Preserve attribution: Kalyth testimony.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0546.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-elan-plain-outsider-uncertainty",
+      "entityId": "place-elan-plain",
+      "claimType": "location",
+      "claimSummary": "Brys’s briefing preserves caravan-route reports and a possible connection between the Elan and Awl. The proposed ancestry is explicitly uncertain; his knowledge of eastern politics does not expose the children’s recent experience.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1493,
+          "sceneContext": "Elan Plain — outsider_uncertainty",
+          "evidenceSummary": "Preserve attribution: Brys briefing and speculation.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1493.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1494,
+          "sceneContext": "Elan Plain — outsider_uncertainty",
+          "evidenceSummary": "Preserve attribution: Brys briefing and speculation.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1494.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1495,
+          "sceneContext": "Elan Plain — outsider_uncertainty",
+          "evidenceSummary": "Preserve attribution: Brys briefing and speculation.",
+          "searchQuery": "Elan Plain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1495.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-icarias-refuge-and-water",
+      "entityId": "place-icarias",
+      "claimType": "location",
+      "claimSummary": "The children find rooms, unfamiliar juicy orchard fruit and a fountain whose crystal figure sheds sweet water. The damaged basin drains away part of its supply. This provides temporary sustenance, not an inexhaustible source.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1388,
+          "sceneContext": "Icarias — refuge_and_water",
+          "evidenceSummary": "Preserve attribution: children’s occupation.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1388.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1389,
+          "sceneContext": "Icarias — refuge_and_water",
+          "evidenceSummary": "Preserve attribution: children’s occupation.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1389.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1390,
+          "sceneContext": "Icarias — refuge_and_water",
+          "evidenceSummary": "Preserve attribution: children’s occupation.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1390.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-icarias-built-form",
+      "entityId": "place-icarias",
+      "claimType": "location",
+      "claimSummary": "Most of the complex extends underground through many levels of crystal-rooted chambers, stairs and coloured light. The palace has been deliberately damaged; the city’s full dimensions and destruction history remain unestablished.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1390,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1390.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1391,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1391.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1392,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1392.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1393,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1393.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1394,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1394.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1395,
+          "sceneContext": "Icarias — built_form",
+          "evidenceSummary": "Preserve attribution: Saddic exploration.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1395.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-icarias-changing-water-state",
+      "entityId": "place-icarias",
+      "claimType": "location",
+      "claimSummary": "After leaving, Badalle recalls the wells already running low. Tavore’s army therefore cannot assume that returning to the children’s refuge would solve its water shortage. Her estimate of the journey is not a measured distance.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 686,
+          "sceneContext": "Icarias — changing_water_state",
+          "evidenceSummary": "Preserve attribution: Badalle report after departure.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0686.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 687,
+          "sceneContext": "Icarias — changing_water_state",
+          "evidenceSummary": "Preserve attribution: Badalle report after departure.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0687.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 688,
+          "sceneContext": "Icarias — changing_water_state",
+          "evidenceSummary": "Preserve attribution: Badalle report after departure.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0688.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 689,
+          "sceneContext": "Icarias — changing_water_state",
+          "evidenceSummary": "Preserve attribution: Badalle report after departure.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0689.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-icarias-route-estimates",
+      "entityId": "place-icarias",
+      "claimType": "location",
+      "claimSummary": "Ruthan estimates a much longer march than the children report, later places Icarias southeast of the army and offers a different estimate from that later position. He considers a warren transit but also describes local magic as dead. Preserve the unresolved discrepancy; do not turn either estimate into fixed coordinates.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 707,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0707.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 708,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0708.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 709,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0709.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 867,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0867.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 868,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0868.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 869,
+          "sceneContext": "Icarias — route_estimates",
+          "evidenceSummary": "Preserve attribution: Ruthan estimates and inference.",
+          "searchQuery": "Icarias",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-glass-desert-approach-and-detour",
+      "entityId": "place-glass-desert",
+      "claimType": "location",
+      "claimSummary": "The Snake encounters glittering scavengers near the desert and a failed southern detour to unpleasant green sinkhole water. Rutt chooses the crossing after this failure. Brayderal’s claim that nobody crosses is a character’s warning, not an established universal rule.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 507,
+          "sceneContext": "Glass Desert — approach_and_detour",
+          "evidenceSummary": "Preserve attribution: journey and competing testimony.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0507.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 508,
+          "sceneContext": "Glass Desert — approach_and_detour",
+          "evidenceSummary": "Preserve attribution: journey and competing testimony.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0508.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 509,
+          "sceneContext": "Glass Desert — approach_and_detour",
+          "evidenceSummary": "Preserve attribution: journey and competing testimony.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0509.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 510,
+          "sceneContext": "Glass Desert — approach_and_detour",
+          "evidenceSummary": "Preserve attribution: journey and competing testimony.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0510.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-glass-desert-surface-and-dead-animals",
+      "entityId": "place-glass-desert",
+      "claimType": "location",
+      "claimSummary": "Later scenes describe a hard crystalline floor and the remains of large reptilian animals. Mappo’s approach to Icarias tears his boots and feet on crystal. These hazards belong to particular routes; they do not specify a uniform surface everywhere.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1009,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1009.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1010,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1010.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1011,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1011.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 663,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0663.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 664,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0664.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 665,
+          "sceneContext": "Glass Desert — surface_and_dead_animals",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0665.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-glass-desert-navigation-limits",
+      "entityId": "place-glass-desert",
+      "claimType": "location",
+      "claimSummary": "The army loses the trail of bones without knowing exactly when. Ruthan proposes following the basin northeast toward the edge. His advice comes from a specific position and must not be combined with earlier travel estimates as one timeless itinerary.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 867,
+          "sceneContext": "Glass Desert — navigation_limits",
+          "evidenceSummary": "Preserve attribution: army navigation scene.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0867.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 868,
+          "sceneContext": "Glass Desert — navigation_limits",
+          "evidenceSummary": "Preserve attribution: army navigation scene.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0868.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 869,
+          "sceneContext": "Glass Desert — navigation_limits",
+          "evidenceSummary": "Preserve attribution: army navigation scene.",
+          "searchQuery": "Glass Desert",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-estobanse-location-and-wealth",
+      "entityId": "place-estobanse",
+      "claimType": "location",
+      "claimSummary": "Kalyth describes a spring-fed valley, mountains north and south, sea to the east and plains to the west. She recalls Estobanse as a wealthy kingdom extending influence across the southern Pelasiar kingdoms. These are her descriptions rather than a surveyed boundary.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 113,
+          "sceneContext": "Estobanse — location_and_wealth",
+          "evidenceSummary": "Preserve attribution: Kalyth historical and geographical testimony.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 114,
+          "sceneContext": "Estobanse — location_and_wealth",
+          "evidenceSummary": "Preserve attribution: Kalyth historical and geographical testimony.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0114.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 115,
+          "sceneContext": "Estobanse — location_and_wealth",
+          "evidenceSummary": "Preserve attribution: Kalyth historical and geographical testimony.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0115.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 116,
+          "sceneContext": "Estobanse — location_and_wealth",
+          "evidenceSummary": "Preserve attribution: Kalyth historical and geographical testimony.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0116.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b85-estobanse-personal-and-late-connections",
+      "entityId": "place-estobanse",
+      "claimType": "location",
+      "claimSummary": "Brayderal identifies Estobanse as her childhood home. Much later Abrastal reports remote kin of the Elan among bhederin herders on a plateau north of Estobanse. Neither statement establishes survival of Kalyth’s own clan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1163,
+          "sceneContext": "Estobanse — personal_and_late_connections",
+          "evidenceSummary": "Preserve attribution: Brayderal recollection and Abrastal report.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1163.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1164,
+          "sceneContext": "Estobanse — personal_and_late_connections",
+          "evidenceSummary": "Preserve attribution: Brayderal recollection and Abrastal report.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1164.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1283,
+          "sceneContext": "Estobanse — personal_and_late_connections",
+          "evidenceSummary": "Preserve attribution: Brayderal recollection and Abrastal report.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1283.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1284,
+          "sceneContext": "Estobanse — personal_and_late_connections",
+          "evidenceSummary": "Preserve attribution: Brayderal recollection and Abrastal report.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1284.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1285,
+          "sceneContext": "Estobanse — personal_and_late_connections",
+          "evidenceSummary": "Preserve attribution: Brayderal recollection and Abrastal report.",
+          "searchQuery": "Estobanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1285.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_85.md"
+      ],
+      "auditNotes": [
+        "New B85 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-gamleh-and-leaf-like-moths-opening-observation",
+      "entityId": "world-gamleh-and-moths",
+      "claimType": "ecology",
+      "claimSummary": "A lone gamleh appears to bear grey leaves which disappear overnight; Rutt explains the change as the anger of trees. That explanation belongs to him, not to an established botanical mechanism.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 17,
+          "sceneContext": "Gamleh and leaf-like moths — opening_observation",
+          "evidenceSummary": "Preserve attribution: Rutt observation and explanation.",
+          "searchQuery": "Gamleh and leaf-like moths",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0017.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 18,
+          "sceneContext": "Gamleh and leaf-like moths — opening_observation",
+          "evidenceSummary": "Preserve attribution: Rutt observation and explanation.",
+          "searchQuery": "Gamleh and leaf-like moths",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0018.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-gamleh-and-leaf-like-moths-later-moth-observation",
+      "entityId": "world-gamleh-and-moths",
+      "claimType": "ecology",
+      "claimSummary": "Saddic later watches leaf-like moths leave a small group of trees to feed. This supplies a plausible ecological reading of the earlier image, but the scenes do not establish that every moth-bearing tree is a gamleh or give a complete life cycle.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Gamleh and leaf-like moths — later_moth_observation",
+          "evidenceSummary": "Preserve attribution: Saddic observation; limited cross-scene inference.",
+          "searchQuery": "Gamleh and leaf-like moths",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-jhaval-feeding",
+      "entityId": "world-jhaval",
+      "claimType": "ecology",
+      "claimSummary": "Small carrion birds called jhaval use pointed beaks to pierce and drink. The scene includes attacks on weakened ribbers and other scavengers, including one another. The resemblance in size to sparrows is descriptive, not a taxonomic identity.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Jhaval — feeding",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Jhaval",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-jhaval-scope",
+      "entityId": "world-jhaval",
+      "claimType": "ecology",
+      "claimSummary": "Jhaval belong to the observed scavenger community around the children’s route. No domestication, ordinary diet outside the crisis or supernatural identity is established by this passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Jhaval — scope",
+          "evidenceSummary": "Preserve attribution: bounded ecological description.",
+          "searchQuery": "Jhaval",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-flow-worms-body-shade",
+      "entityId": "world-flow-worms",
+      "claimType": "ecology",
+      "claimSummary": "Flow-worms gather beneath a resting body, bite and exploit moisture-softened ground to burrow. The passage links them to the immediate danger of stopping on the route; it supplies no medical diagnosis for all later illness.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Flow-worms — body_shade",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Flow-worms",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-flow-worms-identity-limit",
+      "entityId": "world-flow-worms",
+      "claimType": "ecology",
+      "claimSummary": "These external, ground-associated worms are not identified as the internal worm associated with Satra Riders. Shared worm imagery alone is insufficient to merge their biology or magical effects.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Flow-worms — identity_limit",
+          "evidenceSummary": "Preserve attribution: explicit scope limit.",
+          "searchQuery": "Flow-worms",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-ribbers-packs",
+      "entityId": "world-ribbers",
+      "claimType": "ecology",
+      "claimSummary": "Ribbers are gaunt, fearless dog packs encountered along the refugees’ route. Their predation belongs to the collapse of human and animal subsistence; the name does not itself establish a separate magical species.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Ribbers — packs",
+          "evidenceSummary": "Preserve attribution: Visto journey.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Ribbers — packs",
+          "evidenceSummary": "Preserve attribution: Visto journey.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Ribbers — packs",
+          "evidenceSummary": "Preserve attribution: Visto journey.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-ribbers-dogs-and-hunger",
+      "entityId": "world-ribbers",
+      "claimType": "ecology",
+      "claimSummary": "Saddic’s comparison with a former pet connects the packs to remembered domestic dogs. At the Glass Desert the packs cease accompanying the children; this does not establish their extinction or a supernatural barrier that all dogs must obey.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 507,
+          "sceneContext": "Ribbers — dogs_and_hunger",
+          "evidenceSummary": "Preserve attribution: Saddic recollection and route observation.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0507.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 508,
+          "sceneContext": "Ribbers — dogs_and_hunger",
+          "evidenceSummary": "Preserve attribution: Saddic recollection and route observation.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0508.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 511,
+          "sceneContext": "Ribbers — dogs_and_hunger",
+          "evidenceSummary": "Preserve attribution: Saddic recollection and route observation.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0511.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 512,
+          "sceneContext": "Ribbers — dogs_and_hunger",
+          "evidenceSummary": "Preserve attribution: Saddic recollection and route observation.",
+          "searchQuery": "Ribbers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0512.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-glass-desert-scavengers-children-names",
+      "entityId": "world-glass-desert-scavengers",
+      "claimType": "ecology",
+      "claimSummary": "Opals, diamonds, rubies and Shards are names and changing visual descriptions in the children’s account: fat carrion beetles, spiked blood-feeding lizards and glitter-winged locusts. Engorged lizards appear ruby-like. These are not loose gemstones or a mineral resource inventory.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 507,
+          "sceneContext": "Glass Desert scavengers — children_names",
+          "evidenceSummary": "Preserve attribution: Badalle and journey vocabulary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0507.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 508,
+          "sceneContext": "Glass Desert scavengers — children_names",
+          "evidenceSummary": "Preserve attribution: Badalle and journey vocabulary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0508.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 509,
+          "sceneContext": "Glass Desert scavengers — children_names",
+          "evidenceSummary": "Preserve attribution: Badalle and journey vocabulary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0509.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 510,
+          "sceneContext": "Glass Desert scavengers — children_names",
+          "evidenceSummary": "Preserve attribution: Badalle and journey vocabulary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0510.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-glass-desert-scavengers-predation-and-food",
+      "entityId": "world-glass-desert-scavengers",
+      "claimType": "ecology",
+      "claimSummary": "Locust clouds consume vulnerable bodies. Later Rutt uses remains as traps to obtain locusts as food. The predator–scavenger relationship reverses under starvation; the scene is not evidence that the route normally sustains a population.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 281,
+          "sceneContext": "Glass Desert scavengers — predation_and_food",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0281.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1163,
+          "sceneContext": "Glass Desert scavengers — predation_and_food",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1163.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1164,
+          "sceneContext": "Glass Desert scavengers — predation_and_food",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1164.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-glass-desert-scavengers-later-identity-boundary",
+      "entityId": "world-glass-desert-scavengers",
+      "claimType": "ecology",
+      "claimSummary": "The early animal descriptions do not yet disclose the later account of a fragmented god. Keep that identity on the separately gated Shards dossier rather than silently inserting it into a DoD-only ecological description.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 507,
+          "sceneContext": "Glass Desert scavengers — later_identity_boundary",
+          "evidenceSummary": "Preserve attribution: cross-book identity boundary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0507.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 508,
+          "sceneContext": "Glass Desert scavengers — later_identity_boundary",
+          "evidenceSummary": "Preserve attribution: cross-book identity boundary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0508.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 568,
+          "sceneContext": "Glass Desert scavengers — later_identity_boundary",
+          "evidenceSummary": "Preserve attribution: cross-book identity boundary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0568.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 569,
+          "sceneContext": "Glass Desert scavengers — later_identity_boundary",
+          "evidenceSummary": "Preserve attribution: cross-book identity boundary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0569.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1220,
+          "sceneContext": "Glass Desert scavengers — later_identity_boundary",
+          "evidenceSummary": "Preserve attribution: cross-book identity boundary.",
+          "searchQuery": "Glass Desert scavengers",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1220.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-elan-herds-and-crossings-livelihood-and-conflict",
+      "entityId": "world-elan-herds",
+      "claimType": "ecology",
+      "claimSummary": "Kalyth recalls keeping myrid and rodara and hunting wild herds. Disputes at crossings could end with defeated clans poisoning herds or destroying crossings so animals drowned. Her self-critical account must not become an idyllic universal picture of pastoral life.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 111,
+          "sceneContext": "Elan herds and crossings — livelihood_and_conflict",
+          "evidenceSummary": "Preserve attribution: Kalyth retrospective testimony.",
+          "searchQuery": "Elan herds and crossings",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0111.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 112,
+          "sceneContext": "Elan herds and crossings — livelihood_and_conflict",
+          "evidenceSummary": "Preserve attribution: Kalyth retrospective testimony.",
+          "searchQuery": "Elan herds and crossings",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0112.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-elan-herds-and-crossings-military-supply-limit",
+      "entityId": "world-elan-herds",
+      "claimType": "ecology",
+      "claimSummary": "Army discussions distinguish the greater tolerance of myrid and rodara for dead ground from the vulnerability of sheep and cattle. Even the hardier animals still require food; herds are a declining resource during the crossing, not self-renewing provisions.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1493,
+          "sceneContext": "Elan herds and crossings — military_supply_limit",
+          "evidenceSummary": "Preserve attribution: army logistics discussion.",
+          "searchQuery": "Elan herds and crossings",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1493.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1494,
+          "sceneContext": "Elan herds and crossings — military_supply_limit",
+          "evidenceSummary": "Preserve attribution: army logistics discussion.",
+          "searchQuery": "Elan herds and crossings",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1494.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1495,
+          "sceneContext": "Elan herds and crossings — military_supply_limit",
+          "evidenceSummary": "Preserve attribution: army logistics discussion.",
+          "searchQuery": "Elan herds and crossings",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1495.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-snake-food-and-water-water-failure",
+      "entityId": "world-snake-subsistence",
+      "claimType": "peopleCulture",
+      "claimSummary": "Crowded muddy water holes become sites of collapse, contamination and further deaths. The unsuccessful southern detour adds another source of harmful water. These scenes establish outcomes and conditions, not a named pathogen or proof that every sickness has one cause.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 280,
+          "sceneContext": "Snake food and water — water_failure",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0280.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 507,
+          "sceneContext": "Snake food and water — water_failure",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0507.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 508,
+          "sceneContext": "Snake food and water — water_failure",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0508.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 509,
+          "sceneContext": "Snake food and water — water_failure",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0509.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-snake-food-and-water-temporary-refuge",
+      "entityId": "world-snake-subsistence",
+      "claimType": "peopleCulture",
+      "claimSummary": "Icarias offers fruit and water after starvation, while the treatment of the dead still reflects the children’s refusal to waste food. Shelter and full bellies do not restore security or remove the later need to leave.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1388,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1388.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1389,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1389.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1390,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1390.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 121,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0121.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 122,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0122.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 123,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0123.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 124,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0124.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 125,
+          "sceneContext": "Snake food and water — temporary_refuge",
+          "evidenceSummary": "Preserve attribution: children’s occupation and Badalle judgment.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0125.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b86-snake-food-and-water-joining-the-army",
+      "entityId": "world-snake-subsistence",
+      "claimType": "peopleCulture",
+      "claimSummary": "Tavore orders reserved water released and arranges food when the children reach the Bonehunters. The meeting changes their access to supplies but occurs inside the army’s own desperate shortage. Later dagger-produced water is a separate event.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 686,
+          "sceneContext": "Snake food and water — joining_the_army",
+          "evidenceSummary": "Preserve attribution: meeting with Tavore.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0686.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 687,
+          "sceneContext": "Snake food and water — joining_the_army",
+          "evidenceSummary": "Preserve attribution: meeting with Tavore.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0687.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 688,
+          "sceneContext": "Snake food and water — joining_the_army",
+          "evidenceSummary": "Preserve attribution: meeting with Tavore.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0688.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 689,
+          "sceneContext": "Snake food and water — joining_the_army",
+          "evidenceSummary": "Preserve attribution: meeting with Tavore.",
+          "searchQuery": "Snake food and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0689.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_86.md"
+      ],
+      "auditNotes": [
+        "New B86 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-elan-people-family-and-death",
+      "entityId": "world-elan-people",
+      "claimType": "peopleCulture",
+      "claimSummary": "Kalyth recalls marriage, three children and a life she once regarded as ordinary. Her account of ageing, solitude and judgment after death expresses inherited expectations and personal fear; it does not prove a universal or objectively verified afterlife.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 24,
+          "sceneContext": "Elan people — family_and_death",
+          "evidenceSummary": "Preserve attribution: Kalyth recollection and belief.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0024.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 25,
+          "sceneContext": "Elan people — family_and_death",
+          "evidenceSummary": "Preserve attribution: Kalyth recollection and belief.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0025.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 26,
+          "sceneContext": "Elan people — family_and_death",
+          "evidenceSummary": "Preserve attribution: Kalyth recollection and belief.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0026.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "Elan people — family_and_death",
+          "evidenceSummary": "Preserve attribution: Kalyth recollection and belief.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 28,
+          "sceneContext": "Elan people — family_and_death",
+          "evidenceSummary": "Preserve attribution: Kalyth recollection and belief.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0028.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-elan-people-language-and-care",
+      "entityId": "world-elan-people",
+      "claimType": "peopleCulture",
+      "claimSummary": "Kalyth uses her own language while soothing Bent and recalls children keeping dogs. Gesler reads the animal’s response as relief. The scene supports a care practice and shared history with dogs, not a generally demonstrated healing spell.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 545,
+          "sceneContext": "Elan people — language_and_care",
+          "evidenceSummary": "Preserve attribution: Kalyth action and Gesler interpretation.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0545.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 546,
+          "sceneContext": "Elan people — language_and_care",
+          "evidenceSummary": "Preserve attribution: Kalyth action and Gesler interpretation.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0546.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-elan-people-survival-boundary",
+      "entityId": "world-elan-people",
+      "claimType": "peopleCulture",
+      "claimSummary": "Kalyth calls herself the last of her people, distinguishes northern and southern kin, and is challenged on the certainty of total loss. Abrastal later reports remote Elan kin north of Estobanse. Preserve the difference between clan loss, a survivor’s belief and evidence about a wider people.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 545,
+          "sceneContext": "Elan people — survival_boundary",
+          "evidenceSummary": "Preserve attribution: conflicting scope of testimony.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0545.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 546,
+          "sceneContext": "Elan people — survival_boundary",
+          "evidenceSummary": "Preserve attribution: conflicting scope of testimony.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0546.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1283,
+          "sceneContext": "Elan people — survival_boundary",
+          "evidenceSummary": "Preserve attribution: conflicting scope of testimony.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1283.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1284,
+          "sceneContext": "Elan people — survival_boundary",
+          "evidenceSummary": "Preserve attribution: conflicting scope of testimony.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1284.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1285,
+          "sceneContext": "Elan people — survival_boundary",
+          "evidenceSummary": "Preserve attribution: conflicting scope of testimony.",
+          "searchQuery": "Elan people",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1285.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-snake-and-chal-managal-formation",
+      "entityId": "world-snake-chal-managal",
+      "claimType": "peopleCulture",
+      "claimSummary": "The Snake joins children displaced from multiple regions rather than an intact tribe or military unit. Chal Managal is rendered through the Elan image of a snake of ribs. Rutt’s practical authority grows around care and following, even when he does not know the route.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 17,
+          "sceneContext": "Snake and Chal Managal — formation",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0017.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 20,
+          "sceneContext": "Snake and Chal Managal — formation",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0020.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 23,
+          "sceneContext": "Snake and Chal Managal — formation",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0023.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 24,
+          "sceneContext": "Snake and Chal Managal — formation",
+          "evidenceSummary": "Preserve attribution: journey narration.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0024.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-snake-and-chal-managal-substitute-families",
+      "entityId": "world-snake-chal-managal",
+      "claimType": "peopleCulture",
+      "claimSummary": "In Icarias older children take parental roles and younger ones alternate play with fearful returns. Badalle sees a danger in remaining despite food and shelter. Her judgment about the city is not a law that comfort necessarily harms survivors.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 121,
+          "sceneContext": "Snake and Chal Managal — substitute_families",
+          "evidenceSummary": "Preserve attribution: observed play and Badalle perspective.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0121.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 122,
+          "sceneContext": "Snake and Chal Managal — substitute_families",
+          "evidenceSummary": "Preserve attribution: observed play and Badalle perspective.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0122.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 123,
+          "sceneContext": "Snake and Chal Managal — substitute_families",
+          "evidenceSummary": "Preserve attribution: observed play and Badalle perspective.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0123.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 124,
+          "sceneContext": "Snake and Chal Managal — substitute_families",
+          "evidenceSummary": "Preserve attribution: observed play and Badalle perspective.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0124.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 125,
+          "sceneContext": "Snake and Chal Managal — substitute_families",
+          "evidenceSummary": "Preserve attribution: observed play and Badalle perspective.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0125.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-snake-and-chal-managal-recognizing-childhood",
+      "entityId": "world-snake-chal-managal",
+      "claimType": "peopleCulture",
+      "claimSummary": "Saddic’s collected scraps are recognized as toys during the encounter with Ruthan Gudd. Badalle and Saddic’s reaction marks an interrupted capacity for play and memory, not proof that the objects are enchanted equipment.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 715,
+          "sceneContext": "Snake and Chal Managal — recognizing_childhood",
+          "evidenceSummary": "Preserve attribution: dialogue and recognition scene.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0715.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 716,
+          "sceneContext": "Snake and Chal Managal — recognizing_childhood",
+          "evidenceSummary": "Preserve attribution: dialogue and recognition scene.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0716.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 717,
+          "sceneContext": "Snake and Chal Managal — recognizing_childhood",
+          "evidenceSummary": "Preserve attribution: dialogue and recognition scene.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0717.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-snake-and-chal-managal-new-care-roles",
+      "entityId": "world-snake-chal-managal",
+      "claimType": "peopleCulture",
+      "claimSummary": "Badalle addresses Tavore and Fiddler through parental roles at the meeting. These forms of address establish a request and expectation of care, not biological descent or a formal transfer of citizenship.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 686,
+          "sceneContext": "Snake and Chal Managal — new_care_roles",
+          "evidenceSummary": "Preserve attribution: Badalle speech at the meeting.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0686.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 687,
+          "sceneContext": "Snake and Chal Managal — new_care_roles",
+          "evidenceSummary": "Preserve attribution: Badalle speech at the meeting.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0687.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 688,
+          "sceneContext": "Snake and Chal Managal — new_care_roles",
+          "evidenceSummary": "Preserve attribution: Badalle speech at the meeting.",
+          "searchQuery": "Snake and Chal Managal",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0688.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-adjudicator-regime-in-kolanse-reported-arrival",
+      "entityId": "world-adjudicator-regime",
+      "claimType": "peopleCulture",
+      "claimSummary": "Kalyth recounts foreign priests arriving by bone vessels decades earlier, a first temple at the Spire, confrontation with a king and subsequent domination. She distinguishes Pures from the human-blooded Watered. Her chronology is secondhand and approximate; she explicitly lacks direct acquaintance with the Adjudicators.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 112,
+          "sceneContext": "Adjudicator regime in Kolanse — reported_arrival",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand history.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0112.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 113,
+          "sceneContext": "Adjudicator regime in Kolanse — reported_arrival",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand history.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 114,
+          "sceneContext": "Adjudicator regime in Kolanse — reported_arrival",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand history.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0114.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 115,
+          "sceneContext": "Adjudicator regime in Kolanse — reported_arrival",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand history.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0115.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 116,
+          "sceneContext": "Adjudicator regime in Kolanse — reported_arrival",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand history.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0116.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-adjudicator-regime-in-kolanse-rule-and-environment",
+      "entityId": "world-adjudicator-regime",
+      "claimType": "peopleCulture",
+      "claimSummary": "Her account connects the proclaimed age of justice with drought, abandonment and killing. It does not fix a precise beginning for the drought or independently demonstrate a single cause for every ecological change. The child refugees provide separate evidence of persecution and destruction.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 113,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 114,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0114.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 115,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0115.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 116,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0116.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 20,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0020.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 21,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 22,
+          "sceneContext": "Adjudicator regime in Kolanse — rule_and_environment",
+          "evidenceSummary": "Preserve attribution: Kalyth history and refugee experience.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0022.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b87-adjudicator-regime-in-kolanse-voice-as-coercion",
+      "entityId": "world-adjudicator-regime",
+      "claimType": "peopleCulture",
+      "claimSummary": "Reverence compels the Perish to their knees through her voice. This supplies a direct scene of domination within an ostensible alliance, distinct from Kalyth’s historical report. Diligence’s general assessment remains his perspective, not a tested rule covering every human.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 756,
+          "sceneContext": "Adjudicator regime in Kolanse — voice_as_coercion",
+          "evidenceSummary": "Preserve attribution: Reverence action and Diligence perspective.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0756.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 757,
+          "sceneContext": "Adjudicator regime in Kolanse — voice_as_coercion",
+          "evidenceSummary": "Preserve attribution: Reverence action and Diligence perspective.",
+          "searchQuery": "Adjudicator regime in Kolanse",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0757.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_87.md"
+      ],
+      "auditNotes": [
+        "New B87 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-icarias-memory-engine-observed-past",
+      "entityId": "world-icarias-memory-engine",
+      "claimType": "magic",
+      "claimSummary": "Saddic witnesses images of Jaghut inhabitants and K’Chain beings in the underground crystal complex. His discovery contradicts the children’s earlier simple story of giants finding an empty sacred city. The scenes he sees do not provide a complete history or explain the city’s fall.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1165,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1165.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1166,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1166.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1391,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1391.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1392,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1392.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1393,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1393.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1394,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1394.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1395,
+          "sceneContext": "Icarias memory engine — observed_past",
+          "evidenceSummary": "Preserve attribution: Saddic experience versus earlier interpretation.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1395.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-icarias-memory-engine-maker-and-purpose",
+      "entityId": "world-icarias-memory-engine",
+      "claimType": "magic",
+      "claimSummary": "The exploration associates the city with a half-Jaghut maker and memory; Mappo later recognizes Icarium’s work. Keep the creator attribution anchored to those scenes, not to an assumption that all crystal structures in the series share a maker.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1393,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1393.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1394,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1394.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1395,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1395.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 665,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0665.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 666,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0666.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 667,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0667.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 668,
+          "sceneContext": "Icarias memory engine — maker_and_purpose",
+          "evidenceSummary": "Preserve attribution: Saddic experience and Mappo recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0668.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-icarias-memory-engine-later-encounters",
+      "entityId": "world-icarias-memory-engine",
+      "claimType": "magic",
+      "claimSummary": "Mappo encounters images of the departed children which seem to address him. He first treats them as memory but becomes unsettled by the exchange. Later Saddic recognizes Ruthan Gudd from the city’s images. These episodes demonstrate retained representations without settling the mechanism or proving unrestricted omniscience.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 665,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0665.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 666,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0666.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 667,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0667.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 668,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0668.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 715,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0715.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 716,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0716.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 717,
+          "sceneContext": "Icarias memory engine — later_encounters",
+          "evidenceSummary": "Preserve attribution: Mappo experience and Saddic recognition.",
+          "searchQuery": "Icarias memory engine",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0717.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-spotted-horse-rite-inherited-teaching",
+      "entityId": "world-spotted-horse",
+      "claimType": "magic",
+      "claimSummary": "Kalyth recalls a restricted visionary preparation and teachings about ancestors, unborn lives and the threads binding them. Its promised insight and dangers are transmitted doctrine, not a verified general system of fate. The account does not supply an independently reproducible recipe.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 226,
+          "sceneContext": "Spotted Horse rite — inherited_teaching",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited teaching.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0226.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 227,
+          "sceneContext": "Spotted Horse rite — inherited_teaching",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited teaching.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0227.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 228,
+          "sceneContext": "Spotted Horse rite — inherited_teaching",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited teaching.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0228.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 229,
+          "sceneContext": "Spotted Horse rite — inherited_teaching",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited teaching.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0229.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 230,
+          "sceneContext": "Spotted Horse rite — inherited_teaching",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited teaching.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0230.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-spotted-horse-rite-performed-vision",
+      "entityId": "world-spotted-horse",
+      "claimType": "magic",
+      "claimSummary": "After taking the preparation, Kalyth experiences overlapping landscapes and approaches a tattooed man beside a finger-shaped jade monolith. Their conversation includes his explanation of altered awareness. This is an experienced encounter with attributed dialogue; it does not validate every earlier doctrinal claim or identify the figure solely from this excerpt.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 230,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0230.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 233,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0233.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 234,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0234.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 235,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0235.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 236,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0236.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 237,
+          "sceneContext": "Spotted Horse rite — performed_vision",
+          "evidenceSummary": "Preserve attribution: Kalyth visionary encounter.",
+          "searchQuery": "Spotted Horse rite",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0237.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-elan-clay-figurines-birth-and-kin",
+      "entityId": "world-elan-clay-figurines",
+      "claimType": "peopleCulture",
+      "claimSummary": "Kalyth recalls faceless clay figures made by maternal relatives and bound to a newborn through a birth rite. The associated Fire Brother/Husband and Water Sister/Wife language belongs to Elan teaching in her recollection.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 576,
+          "sceneContext": "Elan clay figurines — birth_and_kin",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited practice.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0576.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 577,
+          "sceneContext": "Elan clay figurines — birth_and_kin",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited practice.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0577.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 578,
+          "sceneContext": "Elan clay figurines — birth_and_kin",
+          "evidenceSummary": "Preserve attribution: Kalyth inherited practice.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0578.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-elan-clay-figurines-death-and-exclusion",
+      "entityId": "world-elan-clay-figurines",
+      "claimType": "peopleCulture",
+      "claimSummary": "In the described funeral practice a figure breaking in the hearth signifies acceptance; failure to break leads to rejection and erasure from communal memory. Kalyth fears the loss of her own figure. This fear does not establish her actual damnation, death or the unseen fate of her missing object.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 577,
+          "sceneContext": "Elan clay figurines — death_and_exclusion",
+          "evidenceSummary": "Preserve attribution: reported funeral interpretation and Kalyth fear.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0577.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 578,
+          "sceneContext": "Elan clay figurines — death_and_exclusion",
+          "evidenceSummary": "Preserve attribution: reported funeral interpretation and Kalyth fear.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0578.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 579,
+          "sceneContext": "Elan clay figurines — death_and_exclusion",
+          "evidenceSummary": "Preserve attribution: reported funeral interpretation and Kalyth fear.",
+          "searchQuery": "Elan clay figurines",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0579.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-bugg-dagger-and-water-gift",
+      "entityId": "world-bugg-dagger",
+      "claimType": "magic",
+      "claimSummary": "Bugg presents Tavore with a plain, water-etched dagger in a polished wooden case at Tehol’s court. He frames its use around dire necessity, blood and survival. Lostara observes Tavore’s reaction but cannot know all that Tavore anticipates.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 695,
+          "sceneContext": "Bugg dagger and water — gift",
+          "evidenceSummary": "Preserve attribution: court scene and Lostara interpretation.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0695.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 696,
+          "sceneContext": "Bugg dagger and water — gift",
+          "evidenceSummary": "Preserve attribution: court scene and Lostara interpretation.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0696.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 697,
+          "sceneContext": "Bugg dagger and water — gift",
+          "evidenceSummary": "Preserve attribution: court scene and Lostara interpretation.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0697.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-bugg-dagger-and-water-activation-and-result",
+      "entityId": "world-bugg-dagger",
+      "claimType": "magic",
+      "claimSummary": "During the desert crisis Banaschar retrieves the box from Lostara’s kit. Tavore uses her own blood and plants the blade in the ground; cold water rises and the army fills its containers, then withdraws to higher ground as the water continues spreading. This is a particular observed intervention.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 869,
+          "sceneContext": "Bugg dagger and water — activation_and_result",
+          "evidenceSummary": "Preserve attribution: desert water scene.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0869.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 870,
+          "sceneContext": "Bugg dagger and water — activation_and_result",
+          "evidenceSummary": "Preserve attribution: desert water scene.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0870.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 871,
+          "sceneContext": "Bugg dagger and water — activation_and_result",
+          "evidenceSummary": "Preserve attribution: desert water scene.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0871.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 872,
+          "sceneContext": "Bugg dagger and water — activation_and_result",
+          "evidenceSummary": "Preserve attribution: desert water scene.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0872.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 873,
+          "sceneContext": "Bugg dagger and water — activation_and_result",
+          "evidenceSummary": "Preserve attribution: desert water scene.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0873.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-bugg-dagger-and-water-limits",
+      "entityId": "world-bugg-dagger",
+      "claimType": "magic",
+      "claimSummary": "The scene does not establish a final lake size, a permanent sea, an unlimited number of uses or a general spell anybody can reproduce. The earlier survival condition and later result remain separate book-gated claims.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 871,
+          "sceneContext": "Bugg dagger and water — limits",
+          "evidenceSummary": "Preserve attribution: explicit outcome boundary.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0871.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 872,
+          "sceneContext": "Bugg dagger and water — limits",
+          "evidenceSummary": "Preserve attribution: explicit outcome boundary.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0872.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 873,
+          "sceneContext": "Bugg dagger and water — limits",
+          "evidenceSummary": "Preserve attribution: explicit outcome boundary.",
+          "searchQuery": "Bugg dagger and water",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0873.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-shards-and-the-fragmented-god-mappo-identification",
+      "entityId": "world-shards-fragmented-god",
+      "claimType": "magic",
+      "claimSummary": "Mappo understands the surrounding flies, butterflies and locusts as one fragmented D’ivers presence and speaks of a god torn apart. His account concerns this desert encounter; it does not identify all insects everywhere as one being. Badalle’s intervention disperses the attack.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 566,
+          "sceneContext": "Shards and the fragmented god — mappo_identification",
+          "evidenceSummary": "Preserve attribution: Mappo perception and interpretation; observed dispersal.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0566.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 567,
+          "sceneContext": "Shards and the fragmented god — mappo_identification",
+          "evidenceSummary": "Preserve attribution: Mappo perception and interpretation; observed dispersal.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0567.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 568,
+          "sceneContext": "Shards and the fragmented god — mappo_identification",
+          "evidenceSummary": "Preserve attribution: Mappo perception and interpretation; observed dispersal.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0568.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 569,
+          "sceneContext": "Shards and the fragmented god — mappo_identification",
+          "evidenceSummary": "Preserve attribution: Mappo perception and interpretation; observed dispersal.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0569.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-shards-and-the-fragmented-god-song-account",
+      "entityId": "world-shards-fragmented-god",
+      "claimType": "magic",
+      "claimSummary": "Badalle explains the god’s death through the Song of the Shards: followers rejected its final gift and killed it. At this stage she also says her own power may be gone. This is her account and temporary assessment, not an immutable limit on her later action.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 715,
+          "sceneContext": "Shards and the fragmented god — song_account",
+          "evidenceSummary": "Preserve attribution: Badalle testimony.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0715.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 716,
+          "sceneContext": "Shards and the fragmented god — song_account",
+          "evidenceSummary": "Preserve attribution: Badalle testimony.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0716.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b88-shards-and-the-fragmented-god-summoning-and-limit",
+      "entityId": "world-shards-fragmented-god",
+      "claimType": "magic",
+      "claimSummary": "Facing Brother Aloft, Badalle brings the fragments together and the swarm devours him; narration identifies the returning god of the Forkrul Assail. Armoured Kolansii resist behind shields. Badalle must disperse the swarm before control is lost and others are consumed. Her concluding threat is not another completed attack.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1218,
+          "sceneContext": "Shards and the fragmented god — summoning_and_limit",
+          "evidenceSummary": "Preserve attribution: battle narration and Badalle control limit.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1218.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1219,
+          "sceneContext": "Shards and the fragmented god — summoning_and_limit",
+          "evidenceSummary": "Preserve attribution: battle narration and Badalle control limit.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1219.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1220,
+          "sceneContext": "Shards and the fragmented god — summoning_and_limit",
+          "evidenceSummary": "Preserve attribution: battle narration and Badalle control limit.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1220.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1221,
+          "sceneContext": "Shards and the fragmented god — summoning_and_limit",
+          "evidenceSummary": "Preserve attribution: battle narration and Badalle control limit.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1221.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1222,
+          "sceneContext": "Shards and the fragmented god — summoning_and_limit",
+          "evidenceSummary": "Preserve attribution: battle narration and Badalle control limit.",
+          "searchQuery": "Shards and the fragmented god",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1222.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_88.md"
+      ],
+      "auditNotes": [
+        "New B88 expansion; complete text pages read and corpus-matched, no visual PDF check claimed.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b89-ampelas-rooted-vertical-structure",
+      "entityId": "place-ampelas-rooted",
+      "claimType": "location",
+      "claimSummary": "The opening places Ampelas Rooted in the Wastelands. Kalyth moves from machinery in Root through Feed, Womb and Heart to Eyes, the inner keep and Acyl Nest. This is a traversed vertical sequence, not a complete floor plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 24,
+          "sceneContext": "Ampelas Rooted — vertical_structure",
+          "evidenceSummary": "Preserve Kalyth route through the hive.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0024.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 25,
+          "sceneContext": "Ampelas Rooted — vertical_structure",
+          "evidenceSummary": "Preserve Kalyth route through the hive.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0025.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 26,
+          "sceneContext": "Ampelas Rooted — vertical_structure",
+          "evidenceSummary": "Preserve Kalyth route through the hive.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0026.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "Ampelas Rooted — vertical_structure",
+          "evidenceSummary": "Preserve Kalyth route through the hive.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 28,
+          "sceneContext": "Ampelas Rooted — vertical_structure",
+          "evidenceSummary": "Preserve Kalyth route through the hive.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0028.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_89.md"
+      ],
+      "auditNotes": [
+        "New B89 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b89-ampelas-rooted-circulation",
+      "entityId": "place-ampelas-rooted",
+      "claimType": "location",
+      "claimSummary": "Broad shallow stairs are awkward for a human. Counterweighted ramps serve vertical shafts; claw-hold holes and cold airflow occur on the ascent to Eyes. The suggestion that cooling quiets K’Chain fear belongs to the account of this mechanism, not a universal physiological rule.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 26,
+          "sceneContext": "Ampelas Rooted — circulation",
+          "evidenceSummary": "Preserve observed architecture and explanatory qualification.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0026.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "Ampelas Rooted — circulation",
+          "evidenceSummary": "Preserve observed architecture and explanatory qualification.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 28,
+          "sceneContext": "Ampelas Rooted — circulation",
+          "evidenceSummary": "Preserve observed architecture and explanatory qualification.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0028.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_89.md"
+      ],
+      "auditNotes": [
+        "New B89 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b89-ampelas-rooted-womb-and-guards",
+      "entityId": "place-ampelas-rooted",
+      "claimType": "location",
+      "claimSummary": "Womb contains young undergoing painful surgeries, while Ve’Gath guard the Heart ramp and J’an Sentinels guard access to the Matron. The account places reproduction, bodily modification and military security inside the same complex; it does not enumerate every possible caste.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "location",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "Ampelas Rooted — womb_and_guards",
+          "evidenceSummary": "Preserve Kalyth traversal.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 28,
+          "sceneContext": "Ampelas Rooted — womb_and_guards",
+          "evidenceSummary": "Preserve Kalyth traversal.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0028.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 29,
+          "sceneContext": "Ampelas Rooted — womb_and_guards",
+          "evidenceSummary": "Preserve Kalyth traversal.",
+          "searchQuery": "Ampelas Rooted",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0029.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_89.md"
+      ],
+      "auditNotes": [
+        "New B89 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b89-k-chain-food-production-fixed-hive",
+      "entityId": "world-kchain-food-production",
+      "claimType": "ecology",
+      "claimSummary": "Feed contains vats of fungi and stacked pens of orthen and grishol. Their placement is directly described, but detailed animal morphology, yields and a full dietary system are not supplied by this passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "ecology",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 26,
+          "sceneContext": "K’Chain food production — fixed_hive",
+          "evidenceSummary": "Preserve Kalyth traversal of Feed.",
+          "searchQuery": "K’Chain food production",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0026.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "K’Chain food production — fixed_hive",
+          "evidenceSummary": "Preserve Kalyth traversal of Feed.",
+          "searchQuery": "K’Chain food production",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_89.md"
+      ],
+      "auditNotes": [
+        "New B89 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b89-k-chain-food-production-mobile-provisioning",
+      "entityId": "world-kchain-food-production",
+      "claimType": "ecology",
+      "claimSummary": "Kalyth explains that drones and wagon beds grow food under Gunth Mach’s preparations for a wandering host. Gesler and Stormy later eat a fungus-based meal; their complaints about its production are banter, not reliable anatomical evidence. The scenes establish mobile cultivation without proving unlimited supply.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "ecology",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 111,
+          "sceneContext": "K’Chain food production — mobile_provisioning",
+          "evidenceSummary": "Preserve Kalyth logistics account and soldiers’ meal.",
+          "searchQuery": "K’Chain food production",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0111.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 121,
+          "sceneContext": "K’Chain food production — mobile_provisioning",
+          "evidenceSummary": "Preserve Kalyth logistics account and soldiers’ meal.",
+          "searchQuery": "K’Chain food production",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0121.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 122,
+          "sceneContext": "K’Chain food production — mobile_provisioning",
+          "evidenceSummary": "Preserve Kalyth logistics account and soldiers’ meal.",
+          "searchQuery": "K’Chain food production",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0122.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_89.md"
+      ],
+      "auditNotes": [
+        "New B89 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-mental-and-chemical-signals-matron-to-human",
+      "entityId": "world-kchain-signals",
+      "claimType": "peopleCulture",
+      "claimSummary": "Gunth’an Acyl imposes knowledge and meaning in Kalyth’s mind; narration distinguishes this from ordinary speech. Kalyth’s judgment of the Matron’s madness is her interpretation of a painful encounter, not an independent clinical description.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 29,
+          "sceneContext": "K’Chain mental and chemical signals — matron_to_human",
+          "evidenceSummary": "Preserve Kalyth experience and judgment.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0029.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 30,
+          "sceneContext": "K’Chain mental and chemical signals — matron_to_human",
+          "evidenceSummary": "Preserve Kalyth experience and judgment.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0030.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 31,
+          "sceneContext": "K’Chain mental and chemical signals — matron_to_human",
+          "evidenceSummary": "Preserve Kalyth experience and judgment.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0031.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-mental-and-chemical-signals-sendings-and-privacy",
+      "entityId": "world-kchain-signals",
+      "claimType": "peopleCulture",
+      "claimSummary": "Gu’Rull sends information to Sag’Churok strongly enough for Gunth Mach to catch the overflow. Gunth Mach also communicates privately with her guardian. Unequal force, leakage and deliberate concealment are observed; universal privacy or perfect hive-wide knowledge is not demonstrated.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 231,
+          "sceneContext": "K’Chain mental and chemical signals — sendings_and_privacy",
+          "evidenceSummary": "Preserve K’Chain dialogue and perspective.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0231.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 232,
+          "sceneContext": "K’Chain mental and chemical signals — sendings_and_privacy",
+          "evidenceSummary": "Preserve K’Chain dialogue and perspective.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0232.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 233,
+          "sceneContext": "K’Chain mental and chemical signals — sendings_and_privacy",
+          "evidenceSummary": "Preserve K’Chain dialogue and perspective.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0233.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-mental-and-chemical-signals-chemical-response",
+      "entityId": "world-kchain-signals",
+      "claimType": "peopleCulture",
+      "claimSummary": "Sag’Churok’s threat response releases oil and changes his visual perception, revealing residual heat and living bodies. Rythok and Kor Thuran detect the oil’s signature and ready themselves, even though they lack his specific warning. This scene differentiates a bodily signal from the content of a mental sending.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 231,
+          "sceneContext": "K’Chain mental and chemical signals — chemical_response",
+          "evidenceSummary": "Preserve Sag’Churok action and companions’ response.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0231.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 232,
+          "sceneContext": "K’Chain mental and chemical signals — chemical_response",
+          "evidenceSummary": "Preserve Sag’Churok action and companions’ response.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0232.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 233,
+          "sceneContext": "K’Chain mental and chemical signals — chemical_response",
+          "evidenceSummary": "Preserve Sag’Churok action and companions’ response.",
+          "searchQuery": "K’Chain mental and chemical signals",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0233.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-differentiated-roles-soldiers-and-sentinels",
+      "entityId": "world-kchain-roles",
+      "claimType": "peopleCulture",
+      "claimSummary": "The opening distinguishes Ve’Gath soldiers, J’an sentinels, K’ell hunters and a Shi’gal assassin. Kalyth sees heavily armoured Ve’Gath and a sentinel’s unusually long ceramic blade. A particular guard’s equipment and age do not establish uniform attributes for every member of its role.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 27,
+          "sceneContext": "K’Chain differentiated roles — soldiers_and_sentinels",
+          "evidenceSummary": "Preserve Kalyth observation and named assignments.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 28,
+          "sceneContext": "K’Chain differentiated roles — soldiers_and_sentinels",
+          "evidenceSummary": "Preserve Kalyth observation and named assignments.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0028.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 29,
+          "sceneContext": "K’Chain differentiated roles — soldiers_and_sentinels",
+          "evidenceSummary": "Preserve Kalyth observation and named assignments.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0029.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 30,
+          "sceneContext": "K’Chain differentiated roles — soldiers_and_sentinels",
+          "evidenceSummary": "Preserve Kalyth observation and named assignments.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0030.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 31,
+          "sceneContext": "K’Chain differentiated roles — soldiers_and_sentinels",
+          "evidenceSummary": "Preserve Kalyth observation and named assignments.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0031.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-differentiated-roles-changing-daughter",
+      "entityId": "world-kchain-roles",
+      "claimType": "peopleCulture",
+      "claimSummary": "Gunth Mach tells Sag’Churok she is concealing her growth from others and doubts Gu’Rull understands it. Her earlier presentation as One Daughter and this hidden development show that a role label does not freeze an individual’s capacities at one point in time.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 29,
+          "sceneContext": "K’Chain differentiated roles — changing_daughter",
+          "evidenceSummary": "Preserve Gunth Mach private testimony.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0029.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 30,
+          "sceneContext": "K’Chain differentiated roles — changing_daughter",
+          "evidenceSummary": "Preserve Gunth Mach private testimony.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0030.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 232,
+          "sceneContext": "K’Chain differentiated roles — changing_daughter",
+          "evidenceSummary": "Preserve Gunth Mach private testimony.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0232.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 233,
+          "sceneContext": "K’Chain differentiated roles — changing_daughter",
+          "evidenceSummary": "Preserve Gunth Mach private testimony.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0233.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-k-chain-differentiated-roles-relations-within-roles",
+      "entityId": "world-kchain-roles",
+      "claimType": "peopleCulture",
+      "claimSummary": "Sag’Churok interprets Gu’Rull’s contempt and Gunth Mach interprets his respect differently. The hunters’ readiness for violence also differs from their leader’s response. These disagreements prevent treating the hive as a set of interchangeable personalities.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 231,
+          "sceneContext": "K’Chain differentiated roles — relations_within_roles",
+          "evidenceSummary": "Preserve contrasting K’Chain perspectives.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0231.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 232,
+          "sceneContext": "K’Chain differentiated roles — relations_within_roles",
+          "evidenceSummary": "Preserve contrasting K’Chain perspectives.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0232.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 233,
+          "sceneContext": "K’Chain differentiated roles — relations_within_roles",
+          "evidenceSummary": "Preserve contrasting K’Chain perspectives.",
+          "searchQuery": "K’Chain differentiated roles",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0233.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-human-champions-of-the-k-chain-commission",
+      "entityId": "world-kchain-human-champions",
+      "claimType": "peopleCulture",
+      "claimSummary": "Acyl appoints Kalyth as Destriant and orders a search among humans for a Mortal Sword and Shield Anvil. Kalyth doubts her own fitness; the Matron argues that her children have failed to recognize what is needed. The offices are part of this commission, not proof that Kalyth has every ability associated with a human priesthood.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 29,
+          "sceneContext": "Human champions of the K’Chain — commission",
+          "evidenceSummary": "Preserve Matron instruction and Kalyth response.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0029.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 30,
+          "sceneContext": "Human champions of the K’Chain — commission",
+          "evidenceSummary": "Preserve Matron instruction and Kalyth response.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0030.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 31,
+          "sceneContext": "Human champions of the K’Chain — commission",
+          "evidenceSummary": "Preserve Matron instruction and Kalyth response.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0031.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-human-champions-of-the-k-chain-guardians-and-fear",
+      "entityId": "world-kchain-human-champions",
+      "claimType": "peopleCulture",
+      "claimSummary": "The assigned party includes Sag’Churok, Rythok, Kor Thuran, Gu’Rull and Gunth Mach. Kalyth interprets the assassin’s presence as a threat of punishment if the mission fails. Her fear is distinct from an explicitly issued execution order in these pages.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 30,
+          "sceneContext": "Human champions of the K’Chain — guardians_and_fear",
+          "evidenceSummary": "Preserve assigned membership and Kalyth inference.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0030.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 31,
+          "sceneContext": "Human champions of the K’Chain — guardians_and_fear",
+          "evidenceSummary": "Preserve assigned membership and Kalyth inference.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0031.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b90-human-champions-of-the-k-chain-later-officeholders",
+      "entityId": "world-kchain-human-champions",
+      "claimType": "peopleCulture",
+      "claimSummary": "Later Kalyth addresses Stormy as Shield Anvil, and his exchange with Gesler retains that office while both men struggle with new responsibilities. This later state does not belong in the earlier search scene; the intervening appointment events are outside this dossier’s reviewed scope.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later role or capability withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 111,
+          "sceneContext": "Human champions of the K’Chain — later_officeholders",
+          "evidenceSummary": "Preserve later dialogue and chronology boundary.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0111.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 121,
+          "sceneContext": "Human champions of the K’Chain — later_officeholders",
+          "evidenceSummary": "Preserve later dialogue and chronology boundary.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0121.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 122,
+          "sceneContext": "Human champions of the K’Chain — later_officeholders",
+          "evidenceSummary": "Preserve later dialogue and chronology boundary.",
+          "searchQuery": "Human champions of the K’Chain",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0122.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_90.md"
+      ],
+      "auditNotes": [
+        "New B90 content; complete cited text pages read and corpus-matched.",
+        "No automatic scene or perspective admission."
+      ]
     }
   ],
   "validatorRules": [

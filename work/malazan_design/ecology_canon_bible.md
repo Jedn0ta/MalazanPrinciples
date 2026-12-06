@@ -890,4 +890,20 @@ First prototype-friendly ecology set:
 New scene-linked dossiers complement the earlier bounded closure; they do not declare whole-series completeness.
 
 - [Satra Riders and the Snake](whole_bible_expansion_batch_84.md#satra-riders-and-the-snake): Visto’s abdomen carries the worms called Satra Riders, alongside arrested growth and bodily deformation. At his corpse Badalle observes the aftermath: the large worms have gone and eggs remain at his mouth. These are observations associated with one dying child; an exhaustive parasite lifecycle is not supplied.
-- [Bottle’s rat bond](whole_bible_expansion_batch_84.md#bottle-s-rat-bond): Bottle takes control of a living rat’s awareness beneath Y’Ghatan, reads through her senses and later recovers the connection after an interruption. At a critical shaft she resists his direction, helping him recognize a route. The account combines control, perception and an animal’s own responses; it does not turn the rat into an interchangeable summoned construct.
+- [Bottle’s rat bond](whole_bible_expansion_batch_84.md#bottles-rat-bond): Bottle takes control of a living rat’s awareness beneath Y’Ghatan, reads through her senses and later recovers the connection after an interruption. At a critical shaft she resists his direction, helping him recognize a route. The account combines control, perception and an animal’s own responses; it does not turn the rat into an interchangeable summoned construct.
+
+## New world expansion B85–B88
+
+- [Gamleh and leaf-like moths](whole_bible_expansion_batch_86.md#gamleh-and-leaf-like-moths): A lone gamleh appears to bear grey leaves which disappear overnight; Rutt explains the change as the anger of trees. That explanation belongs to him, not to an established botanical mechanism.
+- [Jhaval](whole_bible_expansion_batch_86.md#jhaval): Small carrion birds called jhaval use pointed beaks to pierce and drink. The scene includes attacks on weakened ribbers and other scavengers, including one another. The resemblance in size to sparrows is descriptive, not a taxonomic identity.
+- [Flow-worms](whole_bible_expansion_batch_86.md#flow-worms): Flow-worms gather beneath a resting body, bite and exploit moisture-softened ground to burrow. The passage links them to the immediate danger of stopping on the route; it supplies no medical diagnosis for all later illness.
+- [Ribbers](whole_bible_expansion_batch_86.md#ribbers): Ribbers are gaunt, fearless dog packs encountered along the refugees’ route. Their predation belongs to the collapse of human and animal subsistence; the name does not itself establish a separate magical species.
+- [Glass Desert scavengers](whole_bible_expansion_batch_86.md#glass-desert-scavengers): Opals, diamonds, rubies and Shards are names and changing visual descriptions in the children’s account: fat carrion beetles, spiked blood-feeding lizards and glitter-winged locusts. Engorged lizards appear ruby-like. These are not loose gemstones or a mineral resource inventory.
+- [Elan herds and crossings](whole_bible_expansion_batch_86.md#elan-herds-and-crossings): Kalyth recalls keeping myrid and rodara and hunting wild herds. Disputes at crossings could end with defeated clans poisoning herds or destroying crossings so animals drowned. Her self-critical account must not become an idyllic universal picture of pastoral life.
+- [Snake food and water](whole_bible_expansion_batch_86.md#snake-food-and-water): Crowded muddy water holes become sites of collapse, contamination and further deaths. The unsuccessful southern detour adds another source of harmful water. These scenes establish outcomes and conditions, not a named pathogen or proof that every sickness has one cause.
+
+These entries extend the listed scenes and retain their individual book boundaries.
+
+## K’Chain world expansion B89–B90
+
+- [K’Chain food production](whole_bible_expansion_batch_89.md#kchain-food-production): Feed contains vats of fungi and stacked pens of orthen and grishol. Their placement is directly described, but detailed animal morphology, yields and a full dietary system are not supplied by this passage.
