@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "status": "NÁVRH",
+  "unit": "prototype_metre",
+  "up": "+Z",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "reference": [
+    {
+      "book": "Gardens of the Moon",
+      "projectPdfPages": [
+        176,
+        177,
+        178,
+        179
+      ],
+      "scope": "Střechy jako trasy, úzké uličky, provazy a plynové světlo. Dřevěné přechody jsou herní návrh."
+    }
+  ],
+  "assets": {
+    "daru_plank_single": {
+      "name": "Položené samostatné prkno",
+      "category": "crossing",
+      "mesh": "models/daru_plank_single.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "deck": {
+          "min": [
+            -0.21649999999999991,
+            -0.1598,
+            -0.065
+          ],
+          "max": [
+            2.4165,
+            0.1598,
+            -0.057
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -0.21999999999999997,
+            -0.17,
+            2.42,
+            0.17
+          ]
+        }
+      },
+      "routes": {
+        "crossing": {
+          "action": "balance",
+          "points": [
+            [
+              -0.18039999999999998,
+              0,
+              -0.0
+            ],
+            [
+              2.3804000000000003,
+              0,
+              0.0
+            ]
+          ],
+          "clearWidth": 0.34,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 2.2,
+      "clearWidth": 0.34,
+      "rise": 0,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "flat_strip",
+        "height": 0,
+        "width": 0.34
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        },
+        {
+          "position": [
+            2.2,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        }
+      ]
+    },
+    "daru_plank_pair": {
+      "name": "Dvojice prken přes uličku",
+      "category": "crossing",
+      "mesh": "models/daru_plank_pair.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "deck": {
+          "min": [
+            -0.21649999999999991,
+            -0.282,
+            -0.065
+          ],
+          "max": [
+            3.4165,
+            0.282,
+            -0.057
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -0.21999999999999997,
+            -0.3,
+            3.42,
+            0.3
+          ]
+        }
+      },
+      "routes": {
+        "crossing": {
+          "action": "balance",
+          "points": [
+            [
+              -0.18039999999999998,
+              0,
+              -0.0
+            ],
+            [
+              3.3804000000000003,
+              0,
+              0.0
+            ]
+          ],
+          "clearWidth": 0.6,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 3.2,
+      "clearWidth": 0.6,
+      "rise": 0,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "flat_strip",
+        "height": 0,
+        "width": 0.6
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        },
+        {
+          "position": [
+            3.2,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        }
+      ]
+    },
+    "daru_planks_offset": {
+      "name": "Tři nepravidelně položená prkna",
+      "category": "crossing",
+      "mesh": "models/daru_planks_offset.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "deck": {
+          "min": [
+            -0.21650000000000014,
+            -0.41359999999999997,
+            -0.065
+          ],
+          "max": [
+            4.0665000000000004,
+            0.41359999999999997,
+            -0.057
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -0.21999999999999997,
+            -0.44,
+            4.07,
+            0.44
+          ]
+        }
+      },
+      "routes": {
+        "crossing": {
+          "action": "walk",
+          "points": [
+            [
+              -0.18039999999999998,
+              0,
+              -0.0
+            ],
+            [
+              4.0304,
+              0,
+              0.0
+            ]
+          ],
+          "clearWidth": 0.88,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 3.85,
+      "clearWidth": 0.88,
+      "rise": 0,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "flat_strip",
+        "height": 0,
+        "width": 0.88
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        },
+        {
+          "position": [
+            3.85,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.22
+        }
+      ]
+    },
+    "daru_bridge_railed": {
+      "name": "Široká lávka se zábradlím",
+      "category": "crossing",
+      "mesh": "models/daru_bridge_railed.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "guard_-0.6157": {
+          "min": [
+            0.08,
+            -0.6607000000000001,
+            0.12
+          ],
+          "max": [
+            4.52,
+            -0.5707,
+            0.75
+          ]
+        },
+        "guard_0.6157": {
+          "min": [
+            0.08,
+            0.5707,
+            0.12
+          ],
+          "max": [
+            4.52,
+            0.6607000000000001,
+            0.75
+          ]
+        },
+        "deck": {
+          "min": [
+            -0.2765000000000004,
+            -0.6157,
+            -0.065
+          ],
+          "max": [
+            4.8765,
+            0.6157,
+            -0.057
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -0.28000000000000025,
+            -0.655,
+            4.88,
+            0.655
+          ]
+        }
+      },
+      "routes": {
+        "crossing": {
+          "action": "walk",
+          "points": [
+            [
+              -0.2296,
+              0,
+              -0.0
+            ],
+            [
+              4.829599999999999,
+              0,
+              0.0
+            ]
+          ],
+          "clearWidth": 1.31,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 4.6,
+      "clearWidth": 1.31,
+      "rise": 0,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "flat_strip",
+        "height": 0,
+        "width": 1.31
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        },
+        {
+          "position": [
+            4.6,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        }
+      ]
+    },
+    "daru_bridge_service": {
+      "name": "Servisní lávka s jednostranným madlem",
+      "category": "crossing",
+      "mesh": "models/daru_bridge_service.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "deck": {
+          "min": [
+            -0.27649999999999997,
+            -0.45119999999999993,
+            -0.065
+          ],
+          "max": [
+            3.4765,
+            0.45119999999999993,
+            -0.057
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            -0.28,
+            -0.48,
+            3.4800000000000004,
+            0.48
+          ]
+        }
+      },
+      "routes": {
+        "crossing": {
+          "action": "walk",
+          "points": [
+            [
+              -0.2296,
+              0,
+              -0.0
+            ],
+            [
+              3.4296,
+              0,
+              0.0
+            ]
+          ],
+          "clearWidth": 0.96,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 3.2,
+      "clearWidth": 0.96,
+      "rise": 0,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "flat_strip",
+        "height": 0,
+        "width": 0.96
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        },
+        {
+          "position": [
+            3.2,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        }
+      ]
+    },
+    "daru_bridge_ramp": {
+      "name": "Šikmá lávka mezi různými patry",
+      "category": "crossing",
+      "mesh": "models/daru_bridge_ramp.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {},
+      "walkable": {},
+      "routes": {
+        "crossing": {
+          "action": "walk",
+          "points": [
+            [
+              -0.2296,
+              0,
+              -0.033005
+            ],
+            [
+              3.4296,
+              0,
+              0.493005
+            ]
+          ],
+          "clearWidth": 1.04,
+          "bidirectional": true
+        }
+      },
+      "nominalGap": 3.2,
+      "clearWidth": 1.04,
+      "rise": 0.46,
+      "mounting": "wall_to_wall",
+      "deckSurface": {
+        "kind": "inclined_strip",
+        "points": [
+          [
+            -0.28,
+            0,
+            -0.04025000000000001
+          ],
+          [
+            3.4800000000000004,
+            0,
+            0.5002500000000001
+          ]
+        ],
+        "width": 1.04
+      },
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        },
+        {
+          "position": [
+            3.2,
+            0,
+            0.46
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "bearing": 0.28
+        }
+      ]
+    },
+    "daru_bracket_timber": {
+      "name": "Dřevěná nástěnná konzola",
+      "category": "support",
+      "mesh": "models/daru_bracket_timber.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "seat": {
+          "min": [
+            -0.03999999999999998,
+            -0.36,
+            -0.068
+          ],
+          "max": [
+            0.53,
+            0.36,
+            0.0
+          ]
+        }
+      },
+      "walkable": {},
+      "routes": {},
+      "mounting": "wall_face",
+      "socket": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        1,
+        0,
+        0
+      ]
+    },
+    "daru_bracket_stone": {
+      "name": "Kamenný krakorec pod lávkou",
+      "category": "support",
+      "mesh": "models/daru_bracket_stone.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "seat": {
+          "min": [
+            -0.03999999999999998,
+            -0.405,
+            -0.098
+          ],
+          "max": [
+            0.53,
+            0.405,
+            0.0
+          ]
+        }
+      },
+      "walkable": {},
+      "routes": {},
+      "mounting": "wall_face",
+      "socket": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        1,
+        0,
+        0
+      ]
+    },
+    "daru_bridgeend_iron": {
+      "name": "Železné sedlo pro konec prkna",
+      "category": "support",
+      "mesh": "models/daru_bridgeend_iron.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "seat": {
+          "min": [
+            -0.04999999999999999,
+            -0.26,
+            -0.079
+          ],
+          "max": [
+            0.3,
+            0.26,
+            0.0
+          ]
+        }
+      },
+      "walkable": {},
+      "routes": {},
+      "mounting": "wall_face",
+      "socket": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        1,
+        0,
+        0
+      ]
+    },
+    "daru_roof_gallery": {
+      "name": "Vysunutý dřevěný ochoz pod římsou",
+      "category": "landing",
+      "mesh": "models/daru_roof_gallery.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "walk_deck": {
+          "min": [
+            0.0,
+            -1.16,
+            -0.115
+          ],
+          "max": [
+            0.96,
+            1.16,
+            -0.101
+          ]
+        }
+      },
+      "walkable": {
+        "deck": {
+          "height": 0,
+          "bounds": [
+            0.0,
+            -1.16,
+            0.96,
+            1.16
+          ]
+        }
+      },
+      "routes": {
+        "walk_along_wall": {
+          "action": "walk",
+          "points": [
+            [
+              0.53,
+              -1.05,
+              0
+            ],
+            [
+              0.53,
+              1.05,
+              0
+            ]
+          ],
+          "clearWidth": 0.96
+        }
+      },
+      "mounting": "wall_face",
+      "outward": [
+        1,
+        0,
+        0
+      ]
+    },
+    "daru_underside_beam": {
+      "name": "Podvěšený trám s ručkovacími příčkami",
+      "category": "crossing",
+      "mesh": "models/daru_underside_beam.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {
+        "beam": {
+          "min": [
+            -0.16999999999999993,
+            -0.1,
+            0
+          ],
+          "max": [
+            3.37,
+            0.1,
+            0.205
+          ]
+        }
+      },
+      "walkable": {},
+      "routes": {
+        "hands": {
+          "action": "hand_over_hand",
+          "points": [
+            [
+              0.26,
+              -0.174,
+              -0.097
+            ],
+            [
+              2.94,
+              -0.174,
+              -0.097
+            ]
+          ],
+          "startStand": [
+            0.18,
+            -0.12,
+            -1.85
+          ],
+          "endStand": [
+            3.02,
+            -0.12,
+            -1.85
+          ],
+          "bidirectional": true
+        }
+      },
+      "mounting": "overhead",
+      "nominalGap": 3.2,
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "position": [
+            3.2,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "daru_alley_shade": {
+      "name": "Plátěné zastínění uličky",
+      "category": "detail",
+      "mesh": "models/daru_alley_shade.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {},
+      "walkable": {},
+      "routes": {},
+      "mounting": "wall_to_wall",
+      "nominalGap": 3.2,
+      "mounts": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "position": [
+            3.2,
+            0,
+            0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "daru_roof_hatch_open": {
+      "name": "Otevřený střešní poklop",
+      "category": "detail",
+      "mesh": "models/daru_roof_hatch_open.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-018",
+      "colliders": {},
+      "walkable": {},
+      "routes": {},
+      "mounting": "replace_floor_hole",
+      "opening": [
+        0.97,
+        1.01
+      ]
+    }
+  },
+  "example": {
+    "placements": {
+      "planks": {
+        "module": "daru_plank_pair",
+        "position": [
+          -1.6,
+          -1.7,
+          4.35
+        ],
+        "quarterTurnsZ": 0
+      },
+      "planks_west_seat": {
+        "module": "daru_bridgeend_iron",
+        "position": [
+          -1.6,
+          -1.7,
+          4.277
+        ],
+        "quarterTurnsZ": 0
+      },
+      "planks_east_seat": {
+        "module": "daru_bridgeend_iron",
+        "position": [
+          1.6,
+          -1.7,
+          4.277
+        ],
+        "quarterTurnsZ": 2
+      },
+      "west_gallery": {
+        "module": "daru_roof_gallery",
+        "position": [
+          -1.6,
+          -1.7,
+          4.332
+        ],
+        "quarterTurnsZ": 0
+      },
+      "east_gallery": {
+        "module": "daru_roof_gallery",
+        "position": [
+          1.6,
+          -1.7,
+          4.332
+        ],
+        "quarterTurnsZ": 2
+      },
+      "ramp": {
+        "module": "daru_bridge_ramp",
+        "position": [
+          -1.6,
+          2.1,
+          7.19
+        ],
+        "quarterTurnsZ": 0
+      },
+      "ramp_west_seat": {
+        "module": "daru_bracket_timber",
+        "position": [
+          -1.6,
+          2.1,
+          7.09
+        ],
+        "quarterTurnsZ": 0
+      },
+      "ramp_east_seat": {
+        "module": "daru_bracket_stone",
+        "position": [
+          1.6,
+          2.1,
+          7.56
+        ],
+        "quarterTurnsZ": 2
+      },
+      "ramp_west_gallery": {
+        "module": "daru_roof_gallery",
+        "position": [
+          -1.6,
+          2.1,
+          7.172
+        ],
+        "quarterTurnsZ": 0
+      },
+      "ramp_east_gallery": {
+        "module": "daru_roof_gallery",
+        "position": [
+          1.6,
+          2.1,
+          7.632
+        ],
+        "quarterTurnsZ": 2
+      },
+      "roof_bridge": {
+        "module": "daru_bridge_railed",
+        "position": [
+          -2.3,
+          0.22,
+          10.245
+        ],
+        "quarterTurnsZ": 0
+      },
+      "beam": {
+        "module": "daru_underside_beam",
+        "position": [
+          -1.6,
+          0.33,
+          6.2
+        ],
+        "quarterTurnsZ": 0
+      },
+      "beam_west_landing": {
+        "module": "daru_roof_gallery",
+        "position": [
+          -1.6,
+          0.75,
+          4.35
+        ],
+        "quarterTurnsZ": 0
+      },
+      "beam_east_landing": {
+        "module": "daru_roof_gallery",
+        "position": [
+          1.6,
+          0.75,
+          4.35
+        ],
+        "quarterTurnsZ": 2
+      },
+      "shade": {
+        "module": "daru_alley_shade",
+        "position": [
+          -1.6,
+          -4.55,
+          3.54
+        ],
+        "quarterTurnsZ": 0
+      },
+      "hatch": {
+        "module": "daru_roof_hatch_open",
+        "position": [
+          4.695,
+          1.67,
+          10.22
+        ],
+        "quarterTurnsZ": 0
+      }
+    },
+    "walkableLinks": {
+      "planks": {
+        "from": "west_gallery",
+        "to": "east_gallery"
+      },
+      "ramp": {
+        "from": "ramp_west_gallery",
+        "to": "ramp_east_gallery"
+      },
+      "roof_bridge": {
+        "from": "west_roof",
+        "to": "east_roof"
+      }
+    },
+    "roofAnchors": [
+      [
+        -2.3,
+        0.22,
+        10.22
+      ],
+      [
+        2.3,
+        0.22,
+        10.22
+      ]
+    ],
+    "handLinks": {
+      "beam": {
+        "from": "beam_west_landing",
+        "to": "beam_east_landing"
+      }
+    }
+  }
+}

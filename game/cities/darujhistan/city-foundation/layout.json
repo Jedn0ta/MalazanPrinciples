@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "status": "NÁVRH",
+  "period": null,
+  "modelTransform": {"originPx": [805,850], "modelUnitsPerPixel": 0.21, "north": "+Y", "unit": "arbitrary-model-unit", "metricCalibration": null},
+  "sourceTrace": "../maps/trace-tth-page06.json",
+  "supplementalTrace": "../maps/trace-darujhistan-online.json",
+  "landmarkProxies": [
+    {"pointId":"map-poi-04","module":"courtyard_house","angle":-20,"scale":1.1},
+    {"pointId":"map-poi-06","module":"civic_terraces","angle":28,"scale":1.45},
+    {"pointId":"map-poi-08","module":"belfry","angle":19,"scale":1.35},
+    {"pointId":"map-poi-10","module":"civic_terraces","angle":27,"scale":0.86},
+    {"pointId":"map-poi-11","module":"courtyard_house","angle":26,"scale":0.85},
+    {"pointId":"map-poi-13","module":"lookout","angle":16,"scale":1.13},
+    {"pointId":"lighthouse","module":"lighthouse","angle":0,"scale":0.90}
+  ],
+  "districtLabels": [
+    {"id":"gadrobi","name":"Gadrobi District","point":[480,856]},
+    {"id":"marsh","name":"Marsh District","point":[543,968]},
+    {"id":"lakefront","name":"Lakefront District","point":[746,813]},
+    {"id":"estates","name":"Estate District","point":[1057,817]}
+  ],
+  "bazaar": {
+    "id":"gadrobi_bazaar_demo","status":"NÁVRH","centrePx":[473,862],"angleDegreesPage":35,
+    "program":["street_entry","roofed_aisle","open_square","side_alley","service_court","roof_passage"],
+    "description":"Pracovní parcela poblíž křižovatky ve čtvrti Gadrobi. Půdorys a poloha bazaru jsou herní návrh."
+  }
+}

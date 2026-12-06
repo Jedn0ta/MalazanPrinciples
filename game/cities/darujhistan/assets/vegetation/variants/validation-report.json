@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "assets": 18,
+  "lod_meshes": 36,
+  "library_files": 2,
+  "checks": [
+    "GLB buffer validity",
+    "named nodes",
+    "finite positions and unit normals",
+    "nondegenerate indexed triangles",
+    "counts and bounds vs manifest",
+    "LOD budget",
+    "byte vertex colours",
+    "no textures",
+    "catalogue transforms",
+    "module sockets"
+  ],
+  "results": [
+    {
+      "asset": "tree_young",
+      "lod0": 1694,
+      "lod1": 986,
+      "PASS": true
+    },
+    {
+      "asset": "tree_umbrella",
+      "lod0": 3360,
+      "lod1": 1904,
+      "PASS": true
+    },
+    {
+      "asset": "tree_wind",
+      "lod0": 2914,
+      "lod1": 1662,
+      "PASS": true
+    },
+    {
+      "asset": "tree_pollard",
+      "lod0": 3304,
+      "lod1": 1800,
+      "PASS": true
+    },
+    {
+      "asset": "tree_half_dry",
+      "lod0": 1618,
+      "lod1": 1014,
+      "PASS": true
+    },
+    {
+      "asset": "tree_dead",
+      "lod0": 798,
+      "lod1": 566,
+      "PASS": true
+    },
+    {
+      "asset": "tree_twin",
+      "lod0": 4620,
+      "lod1": 2644,
+      "PASS": true
+    },
+    {
+      "asset": "bush_hedge",
+      "lod0": 1530,
+      "lod1": 828,
+      "PASS": true
+    },
+    {
+      "asset": "bush_sparse",
+      "lod0": 758,
+      "lod1": 428,
+      "PASS": true
+    },
+    {
+      "asset": "bush_dry",
+      "lod0": 1190,
+      "lod1": 644,
+      "PASS": true
+    },
+    {
+      "asset": "ivy_corner",
+      "lod0": 4032,
+      "lod1": 2184,
+      "PASS": true
+    },
+    {
+      "asset": "ivy_window",
+      "lod0": 1992,
+      "lod1": 1052,
+      "PASS": true
+    },
+    {
+      "asset": "ivy_patch",
+      "lod0": 990,
+      "lod1": 552,
+      "PASS": true
+    },
+    {
+      "asset": "ground_green",
+      "lod0": 72,
+      "lod1": 48,
+      "PASS": true
+    },
+    {
+      "asset": "ground_dry",
+      "lod0": 72,
+      "lod1": 48,
+      "PASS": true
+    },
+    {
+      "asset": "ground_moss",
+      "lod0": 648,
+      "lod1": 324,
+      "PASS": true
+    },
+    {
+      "asset": "planter_tree",
+      "lod0": 2102,
+      "lod1": 1154,
+      "PASS": true
+    },
+    {
+      "asset": "planter_bush",
+      "lod0": 1166,
+      "lod1": 596,
+      "PASS": true
+    }
+  ]
+}
