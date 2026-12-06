@@ -11,10 +11,12 @@
 - Katalog se generuje pouze z jeho explicitních vstupů. Nepřidávejte rekurzivní import celého repozitáře. Při změnách generátoru spusťte `node --test tools/bible.test.mjs` a `node tools/check-bible.mjs`.
 - V lokálním projektovém mirroru jsou synchronizované soubory a `sources/` pouze ke čtení. Úpravy připravujte v izolovaném checkoutu a před publikací ověřte aktuální vzdálenou větev.
 
-## Hranice čtenářské bible
+## Knižní hranice podkladů pro hru
 
-- Úplná redakční bible zachovává všechny knihy. Výchozí `catalog/index.html` ukazuje pouze prověřené záznamy do poslední celé dočtené knihy; `catalog/editor.html` je výslovně neomezený editor.
-- První výskyt postavy není hranice odhalení její identity, vztahů, podoby či osudu. Souhrn používající několik knih se konzervativně odemyká až po nejpozdější z nich. Dřívější část lze uvolnit jen jako samostatně prověřené tvrzení.
-- Čtenářská projekce se nesmí plnit plnými profily, všemi aliasy, kanonickými názvy z census, redakčními poznámkami ani odkazy na úplné podklady. Hledání, počty i odkazy pracují jen s již dostupným textem.
-- Přijetí do čtenářské projekce má v `production/reader-claim-review.json` otisk přesného zdrojového tvrzení a prověřený samostatný text. Změnu zdroje znovu posuďte; neobnovujte otisky mechanicky. Neprověřené údaje zůstávají jen v editoru.
-- Po změně čtenářské projekce spusťte generátor, `node --test tools/bible.test.mjs` a `node tools/check-bible.mjs`. Testujte i návrat k dřívější knize, staré aliasové odkazy a doběhnutí opožděného načítání.
+- Bible je úplná autorita všech knih. Její odvozené podklady slouží tvorbě hry, ne řízení četby uživatele. Každé zadání má explicitní cílovou knihu `targetBook`, konkrétní scénu a perspektivu či znalosti postavy.
+- Příběh podle první knihy smí čerpat pouze z informací odhalených v první knize. Pozdější identita, vztah, schopnost, vzhled, stav nebo osud nesmí prosáknout do dialogů, questů, modelů, názvů, aliasů ani promptů. To platí i pro pozdější popis události, která se ve světě odehrála dávno před první knihou.
+- Souhrn s několika knihami se konzervativně omezuje podle nejpozdějšího dokladu. Dřívější část lze uvolnit jen jako samostatně prověřené tvrzení. První výskyt jména neodemyká celý profil.
+- `catalog/index.html` vybírá zdrojové kandidáty podle cílové knihy. `catalog/book-sources/<book>.json` je stejný výběr pro nástroje; není hotovým kontextem pro generování. Úplný `catalog/editor.html` zůstává jen redakční autoritou.
+- Před generováním ověřte u každého použitého tvrzení zvlášť platnost v konkrétní scéně a dostupnost dané perspektivě. Knižní hranice nenahrazuje chronologii scény ani znalosti NPC. Použijte `tools/export-game-context.mjs --request ... --out game/...`; neodesílejte celý profil ani celý knižní soubor.
+- Kontrola textu a hranice zůstává v `work/malazan_design/production/reader-claim-review.json`; název je historický. Otisky po změně zdroje neobnovujte bez nové obsahové kontroly. Neprověřené údaje zůstávají mimo herní kontext; chybějící detail lze označit za návrh adaptace, nikoli dohledat v budoucím dílu.
+- Spusťte `node tools/build-bible.mjs`, `node --test tools/bible.test.mjs` a `node tools/check-bible.mjs`. Kontrolujte i chybějící hranici, neplatnou scénu, znalost NPC, budoucí alias a zastaralou revizi.

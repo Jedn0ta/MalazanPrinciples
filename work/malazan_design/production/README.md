@@ -1,4 +1,4 @@
-> **Redakční dokument: spoilery všech deseti knih.** Pro čtení podle poslední dočtené knihy použijte [čtenářský prohlížeč](../../../catalog/index.html). HTML funguje po stažení repozitáře; GitHub jej přímo nespouští.
+> **Redakční dokument: spoilery všech deseti knih.** Pro tvorbu hry podle konkrétní knihy použijte [výběr herních podkladů](../../../catalog/index.html). HTML funguje po stažení repozitáře; GitHub jej přímo nespouští.
 
 # Použitelná bible: katalog, produkce a opravy
 

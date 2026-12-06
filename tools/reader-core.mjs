@@ -9,7 +9,7 @@ export function claimGate(claim) {
 }
 const categories={magic:'Magie',identity:'Postavy',alias:'Jména',visual:'Vzhled',speechRegister:'Řeč',relationship:'Vztahy',faction:'Společenství',place:'Místa',language:'Jazyky',item:'Předměty',ecology:'Příroda',speciesRace:'Národy a bytosti',peopleCulture:'Kultura',missionEra:'Dějové souvislosti'};
 export function buildReaderPack(index,admissions,book) {
- if(!books.includes(book))throw Error('Unknown completed book');
+ if(!books.includes(book))throw Error('Unknown target book');
  const claims=new Map(index.claims.map(c=>[c.claimId,c]));
  const cards=[];
  for(const a of admissions.entries){

@@ -55,8 +55,8 @@ test('new or changed content fails closed and explicit future gates cannot be we
 });
 
 function browser(){
- class Element {constructor(){this.children=[];this.value='';this.textContent='';this.hidden=false;this.selectedOptions=[{textContent:'Test book'}];}append(...n){this.children.push(...n);}replaceChildren(...n){this.children=n;}remove(){this.removed=true;}}
- const ids=Object.fromEntries(['book','load','status','workspace','search','count','list','detail'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
+ class Element {constructor(){this.children=[];this.value='';this.textContent='';this.hidden=false;this.selectedOptions=[{textContent:'Test book'}];}append(...n){this.children.push(...n);}replaceChildren(...n){this.children=n;}remove(){this.removed=true;}removeAttribute(name){delete this[name];}}
+ const ids=Object.fromEntries(['book','load','status','workspace','search','count','list','detail','source-export'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
  const head=new Element(),events={},context={window:{addEventListener:(name,fn)=>events[name]=fn},location:{hash:''},document:{getElementById:id=>ids[id],createElement:()=>new Element(),head}};
  vm.createContext(context);vm.runInContext(read('catalog/reader.js'),context);
  const finish=(script,book)=>{vm.runInContext(read('catalog/reader/'+book+'.js'),context);script.onload();};
@@ -68,6 +68,7 @@ test('reader starts empty; unknown hashes and search never resolve global aliase
  ids.load.onclick();assert.equal(head.children.length,0);
  ids.book.value='gotm';ids.load.onclick();finish(head.children.at(-1),'gotm');
  assert.equal(ids.workspace.hidden,false);assert.equal(ids.list.children.length,pack('gotm').cards.length);
+ assert.equal(ids['source-export'].href,'book-sources/gotm.json');assert.equal(ids['source-export'].hidden,false);
  context.location.hash='#character-turudal-brizad';events.hashchange();
  assert.equal(ids.detail.children.length,1);assert.match(ids.detail.children[0].textContent,/Vyberte/);
  ids.search.value='Rucket';ids.search.oninput();assert.equal(ids.list.children.length,0);
@@ -81,6 +82,7 @@ test('downgrade clears details, counts and search immediately; stale loads canno
  context.location.hash='#'+late.id;events.hashchange();assert.ok(ids.detail.children.some(n=>n.textContent.includes('Eye of Abnegation')));
  ids.search.value='Korabas';ids.book.value='gotm';ids.book.onchange();
  assert.equal(ids.workspace.hidden,true);assert.equal(ids.detail.children.length,0);assert.equal(ids.count.textContent,'');assert.equal(ids.search.value,'');
+ assert.equal(ids['source-export'].hidden,true);assert.equal(ids['source-export'].href,undefined);
  ids.book.value='tcg';ids.load.onclick();const stale=head.children.at(-1);
  ids.book.value='gotm';ids.load.onclick();const current=head.children.at(-1);
  finish(current,'gotm');finish(stale,'tcg');

@@ -41,12 +41,14 @@ export function impact(root, briefs, changed=[]) {
 export function validateBrief(b) {
  const errors=[];
  for(const k of ['id','entity','scene','profile','status'])if(!b[k])errors.push('missing '+k);
- if(!books.includes(b.readerBook))errors.push('invalid readerBook');
+ const targetBook=b.targetBook??b.readerBook;
+ if(!books.includes(targetBook))errors.push('invalid targetBook');
+ if(b.targetBook&&b.readerBook&&b.targetBook!==b.readerBook)errors.push('conflicting book boundaries');
  if(!['draft','ready','blocked','created','checked','requires-review'].includes(b.status))errors.push('invalid status');
  if(!['postcard-photoreal','darujhistan-detailed-3d','rpg-bg2-inspired','legacy-pixelart'].includes(b.profile))errors.push('invalid profile');
  for(const k of ['facts','unknowns','choices','requiredElements','dependencies','assets'])if(!Array.isArray(b[k]))errors.push('missing array '+k);
  for(const f of b.facts||[]) {
-  if(!books.includes(f.book)||books.indexOf(f.book)>books.indexOf(b.readerBook))errors.push('unsafe book '+f.id);
+  if(!books.includes(f.book)||books.indexOf(f.book)>books.indexOf(targetBook))errors.push('unsafe book '+f.id);
   if(!f.source||!f.locator||!f.evidenceType||!f.perspective)errors.push('incomplete evidence '+f.id);
   if(!['direct-scene-review','existing-audit'].includes(f.verification))errors.push('invalid verification '+f.id);
   if(!(b.dependencies||[]).some(d=>d.path===f.source))errors.push('untracked source '+f.id);

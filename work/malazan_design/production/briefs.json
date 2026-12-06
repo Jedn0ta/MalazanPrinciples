@@ -1,11 +1,11 @@
 [
   {
-    "version": 1,
-    "readerBook": "gotm",
+    "version": 2,
     "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
     "assets": [],
     "revisionNotes": [
-      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu.",
+      "Knižní hranice přejmenována na targetBook pro tvorbu hry. Stávající scénové doklady a obsah karty beze změny; revidována kompatibilita s doplněným postupem exportu, bez nové tvorby assetů."
     ],
     "id": "street-repairs",
     "title": "Whiskeyjack: oprava ulice před Barukovým domem",
@@ -92,17 +92,18 @@
       },
       {
         "path": "work/malazan_design/PRODUCTION_BRIEF.md",
-        "sha256": "28aca0ecec6bde99d3526f74f116b3e5f9c72cfadc6d3474c9bc60ffbed8374b"
+        "sha256": "c6bbd4942b51ccfe02de104da5f4b0ec9157c48441788a1f48b0cba67f9cb70b"
       }
-    ]
+    ],
+    "targetBook": "gotm"
   },
   {
-    "version": 1,
-    "readerBook": "gotm",
+    "version": 2,
     "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
     "assets": [],
     "revisionNotes": [
-      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu.",
+      "Knižní hranice přejmenována na targetBook pro tvorbu hry. Stávající scénové doklady a obsah karty beze změny; revidována kompatibilita s doplněným postupem exportu, bez nové tvorby assetů."
     ],
     "id": "darujhistan-postcard",
     "title": "Darujhistan: noční pohlednice",
@@ -164,15 +165,16 @@
         "path": "work/malazan_design/VISUAL_PROFILES.md",
         "sha256": "09b70780d33a1e2577373a763f4bdad5b8eeb20529b7867cff9c03d72420462c"
       }
-    ]
+    ],
+    "targetBook": "gotm"
   },
   {
-    "version": 1,
-    "readerBook": "gotm",
+    "version": 2,
     "sourceRevision": "56e38169b0125264cc70eac609f2b2b10450ca83",
     "assets": [],
     "revisionNotes": [
-      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu."
+      "První vyplněná karta; přímá kontrola omezených scén 2026-12-05, bez tvorby assetu.",
+      "Knižní hranice přejmenována na targetBook pro tvorbu hry. Stávající scénové doklady a obsah karty beze změny; revidována kompatibilita s doplněným postupem exportu, bez nové tvorby assetů."
     ],
     "id": "darujhistan-block",
     "title": "Darujhistan: podklad pro městský blok podle mapy",
@@ -239,6 +241,7 @@
         "path": "work/malazan_design/geography_settlements_routes_canon_closure.md",
         "sha256": "a9d1c917505a99c187538f53b0c634ed5d8a1603a8bbd291452ce62efbcf0ce7"
       }
-    ]
+    ],
+    "targetBook": "gotm"
   }
 ]

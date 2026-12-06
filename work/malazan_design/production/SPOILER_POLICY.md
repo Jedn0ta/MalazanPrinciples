@@ -1,23 +1,66 @@
-# Bible podle dočtené knihy
+# Knižní hranice podkladů pro hru
 
-Úplná bible zachovává všechny podklady. Čtenářská projekce odemyká informace podle pořadí vydání deseti hlavních románů, nikoli podle chronologie událostí ve světě. Vybraná kniha musí být celá dočtená. Při čtení druhého dílu se proto používá hranice prvního. Kapitolové hranice tato verze neřeší.
+Bible obsahuje všechny knihy. Pro tvorbu příběhu, dialogů, questů, modelů a dalších herních výstupů se z ní vybírají pouze informace dovolené **cílovou knihou příběhu**. Nejde o čtenářský režim ani údaj o tom, co uživatel dočetl.
 
-Po stažení repozitáře otevřete [čtenářský prohlížeč](../../../catalog/index.html). Zpočátku se nenačítají žádná dějová data. Každá kniha má vlastní datový soubor; prohlížeč nečte úplnou redakční databázi. Počty, hledání, texty a odkazy vznikají pouze z dostupných tvrzení. Starý odkaz na kanonickou postavu ani alias se zde automaticky nepřesměruje a neodhalí identitu. Návrat k dřívější hranici okamžitě vymaže předchozí výsledky; opožděné načítání vyšší hranice je nemůže obnovit. Volba se neukládá mezi návštěvami.
+Příběh podle prvního dílu má `targetBook: "gotm"`. Nesmí přebírat odhalení z druhé ani jakékoli pozdější knihy. U dalších dílů jsou povoleny dosavadní zdroje, ale jejich stav musí odpovídat konkrétní scéně. Pořadí zdrojů je `gotm, dhg, moi, hoc, mt, bh, rg, tth, dod, tcg`; není to chronologické pořadí událostí ve světě.
 
-[Úplný editor](../../../catalog/editor.html), Markdown indexy a zdrojové soubory obsahují spoilery celé série. Nejsou čtenářským výstupem. Veřejný repozitář zůstává veřejným zdrojem úplné bible; čtenářský filtr není kontrola přístupu k souborům.
+## Dvě samostatné kontroly
 
-## Hranice tvrzení
+| Kontrola | Co musí platit |
+| --- | --- |
+| Knižní zdroj a odhalení | Celý předávaný údaj, včetně jména, identity, vztahu, schopnosti, vzhledu a osudu, je doložen nejpozději cílovou knihou. Pozdější zpráva o dávné minulosti zůstává pozdějším odhalením. |
+| Scéna a znalosti | Údaj už platí v konkrétním okamžiku a daná perspektiva jej zná nebo přímo pozoruje. Událost z konce první knihy se nepřenáší na její začátek; vědomost autora není automaticky vědomostí NPC. |
 
-První výskyt jména není okamžik odhalení celé identity, příbuzenství, původu nebo osudu. U složeného tvrzení se použije nejpozdější z jeho explicitních hranic a všech citovaných knih. Původní časný fakt lze zpřístupnit samostatně až po oddělení a kontrole jeho textu i dokladů. Pozdější korekce nesmí přepsat tehdejší omezenou znalost postav na vševědoucí vysvětlení.
+První výskyt postavy nikdy neodemyká její celý profil. Souhrn používající více knih se konzervativně omezuje podle nejpozdějšího dokladu. Dřívější část lze uvolnit jen jako samostatně prověřené tvrzení. Nevyřešený detail se nepřevádí na jistotu; vlastní návrh hry musí být označen jako adaptace.
 
-Do čtenářské projekce vstupují pouze výslovně přijatá tvrzení se stavem `scene-audited`. [Registr kontroly textů](reader-claim-review.json) váže samostatnou parafrázi na otisk přesného zdrojového tvrzení a knižní hranici. Změna zdroje zastaví generátor do nové obsahové kontroly. Automaticky se nepřebírají názvy z census, aliasy, celá dossier, redakční poznámky, náznaky budoucích odhalení, souhrnné počty ani odkazy na neomezené dokumenty. Čtenářské identifikátory jsou neprůhledné otisky; náhledy pocházejí jen z již zpřístupněného textu.
+## Výběr zdrojů a export pro tvorbu
 
-## Rozsah kontroly 6. prosince 2026
+[Prohlížeč herních podkladů](../../../catalog/index.html) zvolí knihu a nabídne odpovídající JSON. Stejné soubory jsou v `catalog/book-sources/<book>.json`. Obsahují **zdrojové kandidáty**, nikoli hotové zadání scény. Hledání a odkazy pracují jen s povoleným výběrem. Globální aliasy, neomezené profily a redakční poznámky se automaticky nepřebírají.
 
-- U 102 složených tvrzení byla příliš časná hranice posunuta podle nejpozdějšího použitého dokladu. Tvrzení ani první výskyty nebyly vymazány; změny zachycuje [protokol hranic](spoiler-gate-review.json).
-- Do první čtenářské projekce bylo přijato 268 již scénově auditovaných tvrzení. Kontrola se týkala jejich samostatného textu, knižních hranic a redakčních narážek, nikoli nové četby všech původních scén.
-- Jde o neúplný výběr z úplné bible. V raných hranicích zůstává pokrytí řídké; chybějící výsledek není tvrzení o neexistenci postavy ani události. Další profily je nutné rozdělit a prověřit, nikoli mechanicky zveřejnit podle prvního výskytu postavy.
-- Samostatné balíčky obsahují postupně 17, 34, 65, 92, 109, 141, 183, 203, 222 a 268 tvrzení. Úplný editor zachovává 1 271 postav a 23 míst včetně B78/B79.
-- Prošlo 30 testů a kontrola 3 069 katalogových cest a odkazů. Testy zahrnují skutečná pozdní odhalení, budoucí doklady ve složených tvrzeních, změnu zdroje, hledání, neznámé i aliasové odkazy, návrat k první knize, chybu načítání a opožděnou odpověď. Technické testy nenahrazují obsahovou kontrolu zbývající bible.
+Celý knižní soubor nepředávejte generátoru příběhu. Vyberte potřebná tvrzení a posuďte každé vzhledem ke scéně a perspektivě. Příprava zdrojového souboru z kořene repozitáře:
 
-Obnova: `node tools/build-bible.mjs`, `node --test tools/bible.test.mjs`, `node tools/check-bible.mjs`. Generátor úplného katalogu vytváří současně čtenářské balíčky. [Manifest](reader-manifest.json) umožňuje ověřit jejich aktuálnost.
+```sh
+node tools/export-game-context.mjs --book gotm --out game/generated/gotm-sources.json
+```
+
+Pro vlastní generování použijte scénové zadání. Níže je nevyplněná šablona, kterou nástroj záměrně odmítne, dokud není doplněna skutečná kontrola:
+
+```json
+{
+  "targetBook": "gotm",
+  "scene": "Konkrétní místo a okamžik příběhu",
+  "viewpoint": "Konkrétní NPC nebo perspektiva scény",
+  "selections": [{
+    "id": "ID vybraného povoleného tvrzení",
+    "sceneReview": {
+      "factDigest": "Otisk z aktuálního knižního souboru",
+      "scene": "Stejné vymezení scény",
+      "viewpoint": "Stejná perspektiva",
+      "worldState": "needs-review",
+      "knowledge": "needs-review",
+      "reviewedBy": "",
+      "reason": ""
+    }
+  }]
+}
+```
+
+Po skutečném posouzení se `worldState` nastaví na `valid-in-scene` a `knowledge` na `known-to-viewpoint` nebo `observable-in-scene`; doplní se kontrolující a konkrétní důvod. Otisk váže rozhodnutí na přesný text a doklady. Změna scény, perspektivy nebo textu vyžaduje novou kontrolu.
+
+```sh
+node tools/export-game-context.mjs --request game/scene-request.json --out game/generated/scene-context.json
+```
+
+Export odmítá chybějící hranici, budoucí nebo neznámé tvrzení, chybějící scénovou kontrolu, neplatný stav světa, nedostupnou znalost NPC a zastaralý otisk. Přidaný vlastní text či alias v požadavku nemůže přepsat ověřený zdrojový text. Do výsledku vstupují pouze vybraná tvrzení, povolené lokátory a zadání scény; ani redakční odůvodnění kontrol se neposílají do generování. Výstupní soubor musí být nový JSON uvnitř `game/`.
+
+Kontrola programu ověří hranice a konzistenci záznamů, **neprokazuje sama správnost lidského či agentního posouzení scény**. Formulář nelze vyplňovat mechanicky. Existující produkční karty používají nyní `targetBook`; staré `readerBook` je podporováno pouze pro kompatibilitu a nesmí být v rozporu s cílovou knihou.
+
+## Úplná autorita a současné pokrytí
+
+[Úplný editor](../../../catalog/editor.html), Markdown indexy a zdrojové soubory zachovávají všechny podklady. Slouží redakční práci, nikoli neomezenému vstupu do herního generování. Veřejný repozitář není systémem řízení přístupu hráčů.
+
+Registr `reader-claim-review.json` a některé názvy nástrojů si kvůli kompatibilitě ponechávají historické jméno. Významem jde o kontrolu textu a knižní hranice pro herní podklady. Změna zdrojového tvrzení zastaví export do nové obsahové kontroly; otisky se neobnovují bez posouzení.
+
+V předchozí revizi bylo konzervativně opraveno 102 hranic složených tvrzení a přijato 268 scénově auditovaných tvrzení. Tato revize mění jejich použití pro hru; nepředstírá novou četbu všech scén ani úplné pokrytí bible. Knižní výběry zatím obsahují postupně 17, 34, 65, 92, 109, 141, 183, 203, 222 a 268 tvrzení. Úplná autorita zachovává 1 271 postav a 23 míst. Chybějící herní podklad se musí doplnit z povolených zdrojů, nikoli obejít filtrování.
+
+Obnova a kontrola: `node tools/build-bible.mjs`, `node --test tools/bible.test.mjs`, `node tools/check-bible.mjs`. Kontrola ověřuje i shodu všech deseti knižních JSON souborů s prověřenými vstupy. Změny hranic zachycuje [protokol](spoiler-gate-review.json); aktuální vstupy a počty [manifest](reader-manifest.json).

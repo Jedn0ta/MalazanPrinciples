@@ -9,7 +9,7 @@ Vyplněná karta je odvozený pohled na stávající autority, nikoli další ne
 | Pole | Co zaznamenat |
 | --- | --- |
 | ID, verze, účel | Stabilní ID karty, verze, cílový výstup a aktuální stav: návrh / připraveno / vytvořeno / zkontrolováno / vyžaduje revizi. |
-| Entita a scéna | ID z registru, místo, období a konkrétní situace; čtenářská knižní hranice a znalosti postav jsou oddělené. |
+| Entita a scéna | ID z registru, místo, období a konkrétní situace; cílová kniha herního příběhu a znalosti postav jsou oddělené. |
 | Zdroje | Revize repozitáře, přesný dokument a oddíl, claimId pokud existuje; kniha, lokální strana a scéna. Kapitolu doplnit jen pokud byla ověřena. |
 | Dostupnost | Zdroj přečten přímo / převzato z existujícího auditu / zdroj nyní nedostupný. Tyto stavy neměnit podle toho, zda funguje odkaz. |
 | Doložené rysy | Každý rys má vlastní oporu, typ důkazu, perspektivu a časovou platnost. Oddělit stabilní vzhled od stavu jedné scény. |
@@ -18,6 +18,12 @@ Vyplněná karta je odvozený pohled na stávající autority, nikoli další ne
 | Povinné prvky | Postavy, předměty, dominanty, vzájemné polohy a činnosti vyžadované zadáním. |
 | Zakázané odchylky | Konkrétní rozpory se scénou, pozdějšími stavy, zdroji nebo schváleným směrem. |
 | Výstup a kontrola | Odkaz na asset a verzi, posouzení jednotlivých povinných prvků, zjištěné vady a skutečně provedené opravy. |
+
+## Knižní hranice při tvorbě hry
+
+`targetBook` určuje nejpozdější povolený knižní zdroj, nikoli čtenářský postup. Pro příběh první knihy se nepoužívají žádná odhalení z dalších dílů, ani zpětně popsané dávné události. Pravidlo platí pro všechny podklady předané tvorbě, včetně názvů, identity, dialogů, questů, vzhledu a schopností.
+
+[Výběr a export podkladů](production/SPOILER_POLICY.md) odděluje knižní soubor kandidátů od kontextu konkrétní scény. Export scény vyžaduje u každého vybraného tvrzení kontrolu jeho aktuálního textu, platnosti v dané scéně a dostupnosti dané perspektivě. Automatická kontrola ověří úplnost a shodu těchto záznamů; sémantické posouzení musí být skutečně provedeno. Do generování vstupují pouze schválené texty a jejich lokátory, bez celých profilů a redakčních poznámek.
 
 ## Před tvorbou
 

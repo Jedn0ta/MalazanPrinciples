@@ -1,4 +1,4 @@
-> **Čtenářské hranice — 6. prosince 2026:** výchozí prohlížeč nyní načítá pouze samostatně prověřená tvrzení do poslední dočtené knihy. Úplný editor a tento stavový dokument obsahují spoilery celé série. [Rozsah, pravidla a validace](production/SPOILER_POLICY.md).
+> **Knižní hranice herních podkladů — 6. prosince 2026:** výchozí prohlížeč nyní načítá pouze samostatně prověřená tvrzení do cílové knihy příběhu; použitelnost pro konkrétní scénu a znalosti NPC vyžaduje samostatnou kontrolu. Úplný editor a tento stavový dokument obsahují spoilery celé série. [Rozsah, pravidla a validace](production/SPOILER_POLICY.md).
 
 # Aktuální přehled bible
 

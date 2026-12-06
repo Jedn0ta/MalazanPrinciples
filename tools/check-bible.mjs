@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import {gunzipSync} from 'node:zlib';
 import {hash,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {buildReaderPack} from './reader-core.mjs';
+import {buildBookSources} from './game-context.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
@@ -17,6 +18,7 @@ for(const [book,count] of Object.entries(readerManifest.counts)){
  const context={window:{}};vm.runInNewContext(read('catalog/reader/'+book+'.js'),context);
  const actual=context.window.MALAZ_READER_PACK,expected=buildReaderPack(readerIndex,readerReview,book);
  if(JSON.stringify(actual)!==JSON.stringify(expected)||count!==actual.cards.length)errors.push('Stale reader pack: '+book);
+ if(JSON.stringify(JSON.parse(read('catalog/book-sources/'+book+'.json')))!==JSON.stringify(buildBookSources(readerIndex,readerReview,book)))errors.push('Stale game source pool: '+book);
 }
 for(const [p,h] of Object.entries(manifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale catalog: '+p);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)errors.push('Duplicate ID');

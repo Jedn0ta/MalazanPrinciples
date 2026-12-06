@@ -1,6 +1,6 @@
 # Malazan Principles
 
-**Čtení bez pozdějších odhalení:** [prohlížeč podle dočtené knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.
+**Podklady pro herní příběh:** [výběr podle cílové knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.
 
 ## Dvě oddělené části projektu
 
@@ -11,7 +11,7 @@ Hra může čerpat z bible; herní návrhy se do bible nepřebírají jako fakta
 
 ## Nově integrovaná pracovní vrstva
 
-[Jednotný katalog postav a míst](catalog/INDEX.md) propojuje všechny položky stávajícího informačního katalogu s podklady. Pro offline čtenářský prohlížeč stáhněte repozitář a otevřete `catalog/index.html`, kde zvolíte poslední celou dočtenou knihu. Úplný editor `catalog/editor.html` i Markdown katalog obsahují spoilery všech knih. [Návod, testy a kontrola dopadu oprav](work/malazan_design/production/README.md) vysvětluje aktualizaci a hranice pokrytí.
+[Jednotný katalog postav a míst](catalog/INDEX.md) propojuje všechny položky stávajícího informačního katalogu s podklady. Pro offline výběr herních podkladů stáhněte repozitář a otevřete `catalog/index.html`, kde zvolíte knihu, podle které tvoříte příběh. Úplný editor `catalog/editor.html` i Markdown katalog obsahují spoilery všech knih. [Návod, testy a kontrola dopadu oprav](work/malazan_design/production/README.md) vysvětluje aktualizaci a hranice pokrytí.
 
 Zdrojově ukotvená bible Malazu a pravidla pro její použití při psaní, tvorbě obrazů, modelů a hry.
 
@@ -25,7 +25,7 @@ Zdrojově ukotvená bible Malazu a pravidla pro její použití při psaní, tvo
 
 ## Jak číst podklady
 
-Interní bible a její index obsahují spoilery napříč deseti knihami. Označení knižní hranice v Markdownu samo obsah neskrývá. Před sdílením nebo generováním sestavte kartu pro konkrétní knihu a scénu; neodesílejte celý interní profil do čtenářského výstupu.
+Interní bible a její index obsahují spoilery napříč deseti knihami. Označení knižní hranice v Markdownu samo obsah neskrývá. Před sdílením nebo generováním sestavte kartu pro konkrétní knihu a scénu; neodesílejte celý interní profil do zadání herní scény.
 
 Knižní fakt, interpretace, výtvarná volba a herní adaptace mají odlišný status. Technická validace ani počet odkazů nejsou důkazem úplnosti nebo správnosti interpretace.
 
