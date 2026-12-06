@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": 2,
+  "status": "NAVRH",
+  "unit": "prototype_unit_not_map_calibrated",
+  "up": "+Z",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "geometry": "clustered foliage; no individual leaves or textures",
+  "delivery": "Each GLB is a named-node asset library. Instantiate mesh in local space; catalogue node translations are display-only.",
+  "assets": {
+    "tree_young": {
+      "name": "Mladý úzký strom",
+      "status": "NAVRH",
+      "seed": 201,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_young",
+          "triangles": 1694,
+          "bounds": {
+            "min": [
+              -1.7460079193115234,
+              -1.5849640369415283,
+              -0.013065623119473457
+            ],
+            "max": [
+              1.1924676895141602,
+              1.7097673416137695,
+              3.5877716541290283
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            0,
+            0
+          ],
+          "clusters": 14
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_young_LOD1",
+          "triangles": 986,
+          "bounds": {
+            "min": [
+              -1.7201414108276367,
+              -1.6204421520233154,
+              -0.011213863268494606
+            ],
+            "max": [
+              1.2386837005615234,
+              1.7744536399841309,
+              3.5877716541290283
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            0,
+            0
+          ],
+          "clusters": 14
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_umbrella": {
+      "name": "Široká plochá koruna",
+      "status": "NAVRH",
+      "seed": 202,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_umbrella",
+          "triangles": 3360,
+          "bounds": {
+            "min": [
+              -3.666708469390869,
+              -3.1101348400115967,
+              -0.016652217134833336
+            ],
+            "max": [
+              3.3539533615112305,
+              3.3847873210906982,
+              5.137562274932861
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            0,
+            0
+          ],
+          "clusters": 32
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_umbrella_LOD1",
+          "triangles": 1904,
+          "bounds": {
+            "min": [
+              -3.618790626525879,
+              -3.003922462463379,
+              -0.014512518420815468
+            ],
+            "max": [
+              3.388317346572876,
+              3.2647669315338135,
+              5.137562274932861
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            0,
+            0
+          ],
+          "clusters": 32
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_wind": {
+      "name": "Strom ohnutý větrem",
+      "status": "NAVRH",
+      "seed": 203,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_wind",
+          "triangles": 2914,
+          "bounds": {
+            "min": [
+              -1.8170523643493652,
+              -2.7763478755950928,
+              -0.045833244919776917
+            ],
+            "max": [
+              4.142611503601074,
+              2.7081212997436523,
+              5.080458641052246
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            0,
+            0
+          ],
+          "clusters": 27
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_wind_LOD1",
+          "triangles": 1662,
+          "bounds": {
+            "min": [
+              -2.055610179901123,
+              -2.640200614929199,
+              -0.041377462446689606
+            ],
+            "max": [
+              4.18179988861084,
+              2.661095142364502,
+              5.080458641052246
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            0,
+            0
+          ],
+          "clusters": 27
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_pollard": {
+      "name": "Prořezaný dvorní strom",
+      "status": "NAVRH",
+      "seed": 204,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_pollard",
+          "triangles": 3304,
+          "bounds": {
+            "min": [
+              -2.0145041942596436,
+              -1.6395866870880127,
+              -0.02013436332345009
+            ],
+            "max": [
+              1.5825272798538208,
+              1.4733420610427856,
+              3.509465456008911
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            0,
+            0
+          ],
+          "clusters": 36
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_pollard_LOD1",
+          "triangles": 1800,
+          "bounds": {
+            "min": [
+              -2.0124008655548096,
+              -1.6567285060882568,
+              -0.018517930060625076
+            ],
+            "max": [
+              1.430050253868103,
+              1.600328803062439,
+              3.509394645690918
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            0,
+            0
+          ],
+          "clusters": 36
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_half_dry": {
+      "name": "Částečně suchý strom",
+      "status": "NAVRH",
+      "seed": 205,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_half_dry",
+          "triangles": 1618,
+          "bounds": {
+            "min": [
+              -2.5232956409454346,
+              -2.0243053436279297,
+              -0.016687165945768356
+            ],
+            "max": [
+              2.413930892944336,
+              2.7888588905334473,
+              5.432930946350098
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            0,
+            0
+          ],
+          "clusters": 9
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_half_dry_LOD1",
+          "triangles": 1014,
+          "bounds": {
+            "min": [
+              -2.5232956409454346,
+              -2.0244646072387695,
+              -0.014544662088155746
+            ],
+            "max": [
+              2.5773041248321533,
+              2.8671035766601562,
+              5.432930946350098
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            0,
+            0
+          ],
+          "clusters": 9
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_dead": {
+      "name": "Suchý rozvětvený strom",
+      "status": "NAVRH",
+      "seed": 206,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_dead",
+          "triangles": 798,
+          "bounds": {
+            "min": [
+              -2.3207826614379883,
+              -1.9511548280715942,
+              -0.01679753139615059
+            ],
+            "max": [
+              1.3932089805603027,
+              1.9702080488204956,
+              5.000361919403076
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_dead_LOD1",
+          "triangles": 566,
+          "bounds": {
+            "min": [
+              -2.3207826614379883,
+              -1.9512848854064941,
+              -0.014646166935563087
+            ],
+            "max": [
+              1.3936030864715576,
+              1.9707424640655518,
+              5.000046253204346
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "tree_twin": {
+      "name": "Dvojkmen",
+      "status": "NAVRH",
+      "seed": 207,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "tree_twin",
+          "triangles": 4620,
+          "bounds": {
+            "min": [
+              -2.9142723083496094,
+              -2.483435869216919,
+              -0.016068920493125916
+            ],
+            "max": [
+              2.9489798545837402,
+              2.5377516746520996,
+              4.842743396759033
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            7,
+            0
+          ],
+          "clusters": 42
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "tree_twin_LOD1",
+          "triangles": 2644,
+          "bounds": {
+            "min": [
+              -2.76516056060791,
+              -2.3653478622436523,
+              -0.013976050540804863
+            ],
+            "max": [
+              3.073909044265747,
+              2.541647434234619,
+              4.842743396759033
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            7,
+            0
+          ],
+          "clusters": 42
+        }
+      ],
+      "category": "tree",
+      "placement": "ground",
+      "collision": "trunk_only_manual"
+    },
+    "bush_hedge": {
+      "name": "Zastřižený dlouhý keř",
+      "status": "NAVRH",
+      "seed": 220,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "bush_hedge",
+          "triangles": 1530,
+          "bounds": {
+            "min": [
+              -1.4849600791931152,
+              -0.5485193729400635,
+              -0.019484829157590866
+            ],
+            "max": [
+              1.5160651206970215,
+              0.45738041400909424,
+              1.3809765577316284
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            7,
+            0
+          ],
+          "clusters": 18
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "bush_hedge_LOD1",
+          "triangles": 828,
+          "bounds": {
+            "min": [
+              -1.4961153268814087,
+              -0.48591524362564087,
+              -0.019484829157590866
+            ],
+            "max": [
+              1.523532509803772,
+              0.48510849475860596,
+              1.3802999258041382
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            7,
+            0
+          ],
+          "clusters": 18
+        }
+      ],
+      "category": "bush",
+      "collision": null
+    },
+    "bush_sparse": {
+      "name": "Řídký nepravidelný keř",
+      "status": "NAVRH",
+      "seed": 221,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "bush_sparse",
+          "triangles": 758,
+          "bounds": {
+            "min": [
+              -0.731151819229126,
+              -0.7783552408218384,
+              -0.012990516610443592
+            ],
+            "max": [
+              0.8648949861526489,
+              1.0718045234680176,
+              1.467903733253479
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            7,
+            0
+          ],
+          "clusters": 8
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "bush_sparse_LOD1",
+          "triangles": 428,
+          "bounds": {
+            "min": [
+              -0.7123218774795532,
+              -0.7683658599853516,
+              -0.01403881423175335
+            ],
+            "max": [
+              0.7927111387252808,
+              1.1440203189849854,
+              1.467903733253479
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            7,
+            0
+          ],
+          "clusters": 8
+        }
+      ],
+      "category": "bush",
+      "collision": null
+    },
+    "bush_dry": {
+      "name": "Suchý keř",
+      "status": "NAVRH",
+      "seed": 222,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "bush_dry",
+          "triangles": 1190,
+          "bounds": {
+            "min": [
+              -1.1334753036499023,
+              -0.9124046564102173,
+              -0.021588267758488655
+            ],
+            "max": [
+              1.052593469619751,
+              0.8715529441833496,
+              1.4870201349258423
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            7,
+            0
+          ],
+          "clusters": 14
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "bush_dry_LOD1",
+          "triangles": 644,
+          "bounds": {
+            "min": [
+              -1.15121591091156,
+              -0.9405027627944946,
+              -0.021588267758488655
+            ],
+            "max": [
+              1.0580437183380127,
+              0.92720627784729,
+              1.4860347509384155
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            7,
+            0
+          ],
+          "clusters": 14
+        }
+      ],
+      "category": "bush",
+      "collision": null
+    },
+    "ivy_corner": {
+      "name": "Porost vnějšího nároží",
+      "status": "NAVRH",
+      "seed": 230,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ivy_corner",
+          "triangles": 4032,
+          "bounds": {
+            "min": [
+              -1.2684420347213745,
+              -0.23548024892807007,
+              -0.004898533690720797
+            ],
+            "max": [
+              0.19165092706680298,
+              1.2124261856079102,
+              3.0174999237060547
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            7,
+            0
+          ],
+          "clusters": 48
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ivy_corner_LOD1",
+          "triangles": 2184,
+          "bounds": {
+            "min": [
+              -1.3007715940475464,
+              -0.2434987872838974,
+              -0.00515062315389514
+            ],
+            "max": [
+              0.17123255133628845,
+              1.271209716796875,
+              3.0174999237060547
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            7,
+            0
+          ],
+          "clusters": 48
+        }
+      ],
+      "category": "vine",
+      "wallFace": "-Y",
+      "collision": null
+    },
+    "ivy_window": {
+      "name": "Porost kolem okna",
+      "status": "NAVRH",
+      "seed": 231,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ivy_window",
+          "triangles": 1992,
+          "bounds": {
+            "min": [
+              -1.2090367078781128,
+              -0.28244298696517944,
+              0.11595623195171356
+            ],
+            "max": [
+              1.218781590461731,
+              0.07407235354185104,
+              2.7597975730895996
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            7,
+            0
+          ],
+          "clusters": 25
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ivy_window_LOD1",
+          "triangles": 1052,
+          "bounds": {
+            "min": [
+              -1.2276861667633057,
+              -0.25987952947616577,
+              0.11595623195171356
+            ],
+            "max": [
+              1.1968202590942383,
+              0.08340855687856674,
+              2.7592999935150146
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            7,
+            0
+          ],
+          "clusters": 25
+        }
+      ],
+      "category": "vine",
+      "wallFace": "-Y",
+      "collision": null
+    },
+    "ivy_patch": {
+      "name": "Nepravidelný ostrůvek porostu",
+      "status": "NAVRH",
+      "seed": 232,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ivy_patch",
+          "triangles": 990,
+          "bounds": {
+            "min": [
+              -0.7573906779289246,
+              -0.17984844744205475,
+              -0.006956152617931366
+            ],
+            "max": [
+              0.5580435991287231,
+              0.03691653162240982,
+              1.5423123836517334
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            14,
+            0
+          ],
+          "clusters": 11
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ivy_patch_LOD1",
+          "triangles": 552,
+          "bounds": {
+            "min": [
+              -0.7453802824020386,
+              -0.18614326417446136,
+              -0.00698637031018734
+            ],
+            "max": [
+              0.5207500457763672,
+              0.035806991159915924,
+              1.5423123836517334
+            ]
+          },
+          "cataloguePosition": [
+            -17.5,
+            14,
+            0
+          ],
+          "clusters": 11
+        }
+      ],
+      "category": "vine",
+      "wallFace": "-Y",
+      "collision": null
+    },
+    "ground_green": {
+      "name": "Zelené trsy u zdi",
+      "status": "NAVRH",
+      "seed": 240,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ground_green",
+          "triangles": 72,
+          "bounds": {
+            "min": [
+              -0.38429713249206543,
+              -0.3885716497898102,
+              0.0
+            ],
+            "max": [
+              0.4700000286102295,
+              0.3488173186779022,
+              0.47371581196784973
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            14,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ground_green_LOD1",
+          "triangles": 48,
+          "bounds": {
+            "min": [
+              -0.28731995820999146,
+              -0.3885716497898102,
+              0.0
+            ],
+            "max": [
+              0.4700000286102295,
+              0.3488173186779022,
+              0.47371581196784973
+            ]
+          },
+          "cataloguePosition": [
+            -10.5,
+            14,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "ground_cover",
+      "collision": null
+    },
+    "ground_dry": {
+      "name": "Suché trsy",
+      "status": "NAVRH",
+      "seed": 241,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ground_dry",
+          "triangles": 72,
+          "bounds": {
+            "min": [
+              -0.38429713249206543,
+              -0.3885716497898102,
+              0.0
+            ],
+            "max": [
+              0.4700000286102295,
+              0.3488173186779022,
+              0.4653172791004181
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            14,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ground_dry_LOD1",
+          "triangles": 48,
+          "bounds": {
+            "min": [
+              -0.28731995820999146,
+              -0.3885716497898102,
+              0.0
+            ],
+            "max": [
+              0.4700000286102295,
+              0.3488173186779022,
+              0.4653172791004181
+            ]
+          },
+          "cataloguePosition": [
+            -3.5,
+            14,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "ground_cover",
+      "collision": null
+    },
+    "ground_moss": {
+      "name": "Nízké ostrůvky mechu",
+      "status": "NAVRH",
+      "seed": 242,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "ground_moss",
+          "triangles": 648,
+          "bounds": {
+            "min": [
+              -0.7586772441864014,
+              -0.5381711721420288,
+              -0.025222672149538994
+            ],
+            "max": [
+              0.6197506785392761,
+              0.41247642040252686,
+              0.07506618648767471
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            14,
+            0
+          ],
+          "clusters": 9
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "ground_moss_LOD1",
+          "triangles": 324,
+          "bounds": {
+            "min": [
+              -0.7202864289283752,
+              -0.590718686580658,
+              -0.022299999371170998
+            ],
+            "max": [
+              0.583196222782135,
+              0.39620280265808105,
+              0.0750500038266182
+            ]
+          },
+          "cataloguePosition": [
+            3.5,
+            14,
+            0
+          ],
+          "clusters": 9
+        }
+      ],
+      "category": "ground_cover",
+      "collision": null
+    },
+    "planter_tree": {
+      "name": "Stromek v nádobě",
+      "status": "NAVRH",
+      "seed": 250,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "planter_tree",
+          "triangles": 2102,
+          "bounds": {
+            "min": [
+              -1.0726490020751953,
+              -0.9402464628219604,
+              0.0
+            ],
+            "max": [
+              0.9400147199630737,
+              1.0021538734436035,
+              3.0924580097198486
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            14,
+            0
+          ],
+          "clusters": 14
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "planter_tree_LOD1",
+          "triangles": 1154,
+          "bounds": {
+            "min": [
+              -1.0938217639923096,
+              -0.9416375756263733,
+              0.0
+            ],
+            "max": [
+              0.8535377979278564,
+              0.9850055575370789,
+              3.0918824672698975
+            ]
+          },
+          "cataloguePosition": [
+            10.5,
+            14,
+            0
+          ],
+          "clusters": 14
+        }
+      ],
+      "category": "planter",
+      "collision": "pot_only_manual"
+    },
+    "planter_bush": {
+      "name": "Keř v hliněné nádobě",
+      "status": "NAVRH",
+      "seed": 251,
+      "lods": [
+        {
+          "file": "vegetation_variants_lod0.glb",
+          "node": "planter_bush",
+          "triangles": 1166,
+          "bounds": {
+            "min": [
+              -0.4709046483039856,
+              -0.5063875317573547,
+              0.0
+            ],
+            "max": [
+              0.4987645745277405,
+              0.4709046483039856,
+              1.254333734512329
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            14,
+            0
+          ],
+          "clusters": 8
+        },
+        {
+          "file": "vegetation_variants_lod1.glb",
+          "node": "planter_bush_LOD1",
+          "triangles": 596,
+          "bounds": {
+            "min": [
+              -0.4740125834941864,
+              -0.4829845428466797,
+              0.0
+            ],
+            "max": [
+              0.5072901248931885,
+              0.47524887323379517,
+              1.254333734512329
+            ]
+          },
+          "cataloguePosition": [
+            17.5,
+            14,
+            0
+          ],
+          "clusters": 8
+        }
+      ],
+      "category": "planter",
+      "collision": "pot_only_manual"
+    }
+  }
+}

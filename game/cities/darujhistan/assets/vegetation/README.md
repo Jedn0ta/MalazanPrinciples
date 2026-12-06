@@ -1,5 +1,8 @@
 # Vegetace pro Darujhistan
 
+Nově: [18 dalších variant vegetace](variants/README.md) a [23 modelů nábřeží a pobřeží](../waterfront/README.md).
+Varianty doplňují základ na 10 siluet stromů a 6 keřů; obě nové sady mají samostatné GLB v ZIPu a dvě úrovně detailu.
+
 Herní návrh. Modely nereprezentují ověřené botanické druhy ani konkrétní knižní dvůr.
 Podle upřesnění zadání neobsahují jednotlivé listy. Koruny, keře a popínavky tvoří
 nepravidelné objemy olistění s členitou siluetou, větvemi a barvami vrcholů.

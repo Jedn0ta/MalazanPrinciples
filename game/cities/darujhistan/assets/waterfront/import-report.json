@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "application": "Blender 4.0.2",
+  "libraries": [
+    {
+      "file": "waterfront_lod0.glb",
+      "imported_meshes": 23,
+      "status": "PASS"
+    },
+    {
+      "file": "waterfront_lod1.glb",
+      "imported_meshes": 23,
+      "status": "PASS"
+    }
+  ],
+  "standalone_families_checked": [
+    "boat",
+    "pier",
+    "prop",
+    "quay",
+    "shore"
+  ]
+}
