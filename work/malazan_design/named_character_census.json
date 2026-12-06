@@ -162729,6 +162729,30 @@
           "page": 276,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0276.txt",
           "matchedAlias": "Tiserra"
+        },
+        {
+          "bookId": "tth",
+          "page": 900,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0900.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tth",
+          "page": 1369,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1369.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tth",
+          "page": 1493,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1493.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "directContextAnchors": [
@@ -162736,19 +162760,41 @@
           "bookId": "tth",
           "page": 275,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt",
-          "matchedAlias": "Tiserra"
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
         {
           "bookId": "tth",
           "page": 276,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0276.txt",
-          "matchedAlias": "Tiserra"
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
         {
           "bookId": "tth",
-          "page": 277,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0277.txt",
-          "matchedAlias": "Tiserra"
+          "page": 900,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0900.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tth",
+          "page": 1369,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1369.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tth",
+          "page": 1493,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1493.txt",
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "locallyAttestedBooks": [
@@ -162763,7 +162809,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "compact-profile-reviewed-scenes",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -162790,13 +162836,88 @@
           "bookId": "tth",
           "page": 275,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt",
-          "matchedAlias": "Tiserra"
+          "contextSubject": "Tiserra",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
-        "selectedDirectAnchorCount": 3,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "selectedDirectAnchorCount": 5,
+        "visualInformationStatus": "Reviewed within B76 scene scope; see profile for positive facts and limitations.",
+        "speechProfileStatus": "Attributed to speakers and scene context in B76.",
+        "knowledgeAndStateRouteStatus": "Scene-reviewed with explicit conflict and later-reference boundaries.",
         "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preB76Evidence": {
+        "entityType": "named-person-potter-and-witch",
+        "sourceAnchors": [
+          {
+            "bookId": "tth",
+            "page": 10,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0010.txt",
+            "matchedAlias": "Tiserra"
+          },
+          {
+            "bookId": "tth",
+            "page": 275,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt",
+            "matchedAlias": "Tiserra"
+          },
+          {
+            "bookId": "tth",
+            "page": 276,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0276.txt",
+            "matchedAlias": "Tiserra"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "tth",
+            "page": 275,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt",
+            "matchedAlias": "Tiserra"
+          },
+          {
+            "bookId": "tth",
+            "page": 276,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0276.txt",
+            "matchedAlias": "Tiserra"
+          },
+          {
+            "bookId": "tth",
+            "page": 277,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0277.txt",
+            "matchedAlias": "Tiserra"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Tiserra",
+          "entityType": "named-person-potter-and-witch",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 275,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt",
+            "matchedAlias": "Tiserra"
+          },
+          "selectedDirectAnchorCount": 3,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "profileDepth": "census-only-needs-full-dossier"
+      },
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+        "evidenceSource": "work/malazan_design/production/b76-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "Selected complete scenes and later references; not a claim of exhaustive biography.",
+        "preserveBookGates": true
       }
     },
     {
@@ -163406,7 +163527,7 @@
       "characterId": "toc_the_elder",
       "displayName": "Toc the Elder",
       "disposition": "named-character",
-      "entityType": "named-person-imperial-veteran",
+      "entityType": "named-person-imperial-commander-and-bowman",
       "status": "verified-local-source",
       "confidence": "high",
       "searchAliases": [
@@ -163437,18 +163558,61 @@
           "page": 1187,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1187.txt",
           "matchedAlias": "Toc the Elder"
+        },
+        {
+          "bookId": "gotm",
+          "page": 271,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0271.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 876,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0876.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "directContextAnchors": [
         {
           "bookId": "gotm",
+          "page": 271,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0271.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "gotm",
           "page": 302,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt",
-          "matchedAlias": "Toc the Elder"
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 876,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0876.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1187,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1187.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "locallyAttestedBooks": [
-        "gotm"
+        "gotm",
+        "dod"
       ],
       "characterContextEvidence": {
         "strongReasonCount": 1,
@@ -163458,7 +163622,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "compact-profile-reviewed-scenes",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -163476,22 +163640,80 @@
       ],
       "minimumInformation": {
         "identity": "Toc the Elder",
-        "entityType": "named-person-imperial-veteran",
+        "entityType": "named-person-imperial-commander-and-bowman",
         "attestedBooks": [
-          "gotm"
+          "gotm",
+          "dod"
         ],
         "appearanceStatus": "local character-context signals present",
         "firstDirectSourceAnchor": {
           "bookId": "gotm",
-          "page": 302,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt",
-          "matchedAlias": "Toc the Elder"
+          "page": 271,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0271.txt",
+          "contextSubject": "Toc the Elder",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
-        "selectedDirectAnchorCount": 1,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "selectedDirectAnchorCount": 4,
+        "visualInformationStatus": "Reviewed within B76 scene scope; see profile for positive facts and limitations.",
+        "speechProfileStatus": "Attributed to speakers and scene context in B76.",
+        "knowledgeAndStateRouteStatus": "Scene-reviewed with explicit conflict and later-reference boundaries.",
         "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preB76Evidence": {
+        "entityType": "named-person-imperial-veteran",
+        "sourceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 302,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt",
+            "matchedAlias": "Toc the Elder"
+          },
+          {
+            "bookId": "dod",
+            "page": 1187,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1187.txt",
+            "matchedAlias": "Toc the Elder"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 302,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt",
+            "matchedAlias": "Toc the Elder"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "gotm"
+        ],
+        "minimumInformation": {
+          "identity": "Toc the Elder",
+          "entityType": "named-person-imperial-veteran",
+          "attestedBooks": [
+            "gotm"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "gotm",
+            "page": 302,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt",
+            "matchedAlias": "Toc the Elder"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "profileDepth": "census-only-needs-full-dossier"
+      },
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+        "evidenceSource": "work/malazan_design/production/b76-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "Selected complete scenes and later references; not a claim of exhaustive biography.",
+        "preserveBookGates": true
       }
     },
     {
@@ -163705,7 +163927,7 @@
       "characterId": "toes",
       "displayName": "Toes",
       "disposition": "named-character",
-      "entityType": "named-person-malazan-soldier",
+      "entityType": "named-person-bridgeburner-squad-mage",
       "status": "verified-local-source",
       "confidence": "high",
       "searchAliases": [
@@ -163721,6 +163943,387 @@
       ],
       "mentionedOnlyMarkerInAtLeastOneBook": true,
       "sourceAnchors": [
+        {
+          "bookId": "moi",
+          "page": 930,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0930.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 958,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0958.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1023,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1023.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1024,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1024.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1143,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1143.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "hoc",
+          "page": 278,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "hoc",
+          "page": 346,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0346.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 603,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0603.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        }
+      ],
+      "directContextAnchors": [
+        {
+          "bookId": "moi",
+          "page": 930,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0930.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 958,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0958.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1023,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1023.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1024,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1024.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1143,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1143.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "hoc",
+          "page": 278,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "hoc",
+          "page": 346,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0346.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 603,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0603.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        }
+      ],
+      "locallyAttestedBooks": [
+        "moi",
+        "hoc",
+        "bh"
+      ],
+      "characterContextEvidence": {
+        "strongReasonCount": 3,
+        "reasonCounts": {
+          "addressed": 3
+        }
+      },
+      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+      "profileDepth": "compact-profile-reviewed-scenes",
+      "gameAdaptation": {
+        "status": "not-derived-in-census",
+        "rule": "Keep adaptation proposals separate from book facts."
+      },
+      "manualAdjudication": {
+        "batchId": "ULT-01-B26",
+        "status": "confirmed-named-identity",
+        "rule": "Curated context overrides lexical occurrence noise."
+      },
+      "importanceTier": "tier_3_supporting_recurring",
+      "importanceBasis": [
+        "attested in 1 book(s)",
+        "3 local character-context signals",
+        "4 discovery-list occurrence(s), used only for prioritization"
+      ],
+      "minimumInformation": {
+        "identity": "Toes",
+        "entityType": "named-person-bridgeburner-squad-mage",
+        "attestedBooks": [
+          "moi",
+          "hoc",
+          "bh"
+        ],
+        "appearanceStatus": "local character-context signals present",
+        "firstDirectSourceAnchor": {
+          "bookId": "moi",
+          "page": 930,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0930.txt",
+          "contextSubject": "Toes",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        "selectedDirectAnchorCount": 8,
+        "visualInformationStatus": "Reviewed within B76 scene scope; see profile for positive facts and limitations.",
+        "speechProfileStatus": "Attributed to speakers and scene context in B76.",
+        "knowledgeAndStateRouteStatus": "Scene-reviewed with explicit conflict and later-reference boundaries.",
+        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preB76Evidence": {
+        "entityType": "named-person-malazan-soldier",
+        "sourceAnchors": [
+          {
+            "bookId": "gotm",
+            "page": 176,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "gotm",
+            "page": 382,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0382.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "gotm",
+            "page": 551,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0551.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dhg",
+            "page": 388,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0388.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dhg",
+            "page": 403,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0403.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dhg",
+            "page": 513,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0513.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "moi",
+            "page": 258,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0258.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "moi",
+            "page": 599,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0599.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "moi",
+            "page": 600,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0600.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "hoc",
+            "page": 63,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0063.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "hoc",
+            "page": 278,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "hoc",
+            "page": 346,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0346.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "mt",
+            "page": 85,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0085.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "mt",
+            "page": 537,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0537.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "mt",
+            "page": 610,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0610.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "bh",
+            "page": 318,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0318.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "bh",
+            "page": 603,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0603.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "rg",
+            "page": 658,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0658.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "rg",
+            "page": 800,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0800.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "rg",
+            "page": 1285,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1285.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "tth",
+            "page": 151,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0151.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "tth",
+            "page": 739,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0739.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "tth",
+            "page": 745,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0745.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dod",
+            "page": 134,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0134.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dod",
+            "page": 367,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0367.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "dod",
+            "page": 585,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0585.txt",
+            "matchedAlias": "Toes"
+          },
+          {
+            "bookId": "tcg",
+            "page": 1118,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1118.txt",
+            "matchedAlias": "Toes"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "moi",
+            "page": 992,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0992.txt",
+            "matchedAlias": "Toes"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Toes",
+          "entityType": "named-person-malazan-soldier",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 992,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0992.txt",
+            "matchedAlias": "Toes"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "profileDepth": "census-only-needs-full-dossier"
+      },
+      "lexicalDiscoveryAnchors": [
         {
           "bookId": "gotm",
           "page": 176,
@@ -163884,65 +164487,21 @@
           "matchedAlias": "Toes"
         }
       ],
-      "directContextAnchors": [
-        {
-          "bookId": "moi",
-          "page": 992,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0992.txt",
-          "matchedAlias": "Toes"
-        }
-      ],
-      "locallyAttestedBooks": [
-        "moi"
-      ],
-      "characterContextEvidence": {
-        "strongReasonCount": 3,
-        "reasonCounts": {
-          "addressed": 3
-        }
+      "lexicalExclusionNote": "Original broad word matches preserved only as discovery; anatomical toes and Fent exclamations are not character evidence.",
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+        "evidenceSource": "work/malazan_design/production/b76-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "Selected complete scenes and later references; not a claim of exhaustive biography.",
+        "preserveBookGates": true
       },
-      "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
-      "gameAdaptation": {
-        "status": "not-derived-in-census",
-        "rule": "Keep adaptation proposals separate from book facts."
-      },
-      "manualAdjudication": {
-        "batchId": "ULT-01-B26",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
-      },
-      "importanceTier": "tier_3_supporting_recurring",
-      "importanceBasis": [
-        "attested in 1 book(s)",
-        "3 local character-context signals",
-        "4 discovery-list occurrence(s), used only for prioritization"
-      ],
-      "minimumInformation": {
-        "identity": "Toes",
-        "entityType": "named-person-malazan-soldier",
-        "attestedBooks": [
-          "moi"
-        ],
-        "appearanceStatus": "local character-context signals present",
-        "firstDirectSourceAnchor": {
-          "bookId": "moi",
-          "page": 992,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0992.txt",
-          "matchedAlias": "Toes"
-        },
-        "selectedDirectAnchorCount": 1,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
-        "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
-      }
+      "stateEvidenceNote": "MoI burial and BH death recollection conflict with a HoC survival report; preserve the discrepancy, do not silently substitute another name."
     },
     {
       "characterId": "togg",
       "displayName": "Togg",
       "disposition": "named-character",
-      "entityType": "deity-or-ascendant",
+      "entityType": "deity-wolf-of-winter",
       "status": "verified-local-source",
       "confidence": "high",
       "searchAliases": [
@@ -164087,6 +164646,30 @@
           "page": 770,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0770.txt",
           "matchedAlias": "Togg"
+        },
+        {
+          "bookId": "moi",
+          "page": 1081,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1081.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1107,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1107.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1034,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1034.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "directContextAnchors": [
@@ -164094,17 +164677,100 @@
           "bookId": "dhg",
           "page": 118,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt",
-          "matchedAlias": "Togg"
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
         {
-          "bookId": "dhg",
-          "page": 206,
-          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0206.txt",
-          "matchedAlias": "Togg"
+          "bookId": "moi",
+          "page": 770,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0770.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1081,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1081.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "moi",
+          "page": 1107,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1107.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "hoc",
+          "page": 344,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0344.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1241,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1241.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 416,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0416.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tth",
+          "page": 1077,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1077.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "dod",
+          "page": 1280,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1280.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 770,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0770.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1034,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1034.txt",
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "locallyAttestedBooks": [
-        "dhg"
+        "dhg",
+        "moi",
+        "hoc",
+        "bh",
+        "rg",
+        "tth",
+        "dod",
+        "tcg"
       ],
       "characterContextEvidence": {
         "strongReasonCount": 19,
@@ -164114,7 +164780,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "compact-profile-reviewed-scenes",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -164132,23 +164798,208 @@
       ],
       "minimumInformation": {
         "identity": "Togg",
-        "entityType": "deity-or-ascendant",
+        "entityType": "deity-wolf-of-winter",
         "attestedBooks": [
-          "dhg"
+          "dhg",
+          "moi",
+          "hoc",
+          "bh",
+          "rg",
+          "tth",
+          "dod",
+          "tcg"
         ],
         "appearanceStatus": "local character-context signals present",
         "firstDirectSourceAnchor": {
           "bookId": "dhg",
           "page": 118,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt",
-          "matchedAlias": "Togg"
+          "contextSubject": "Togg",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
-        "selectedDirectAnchorCount": 2,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "selectedDirectAnchorCount": 11,
+        "visualInformationStatus": "Reviewed within B76 scene scope; see profile for positive facts and limitations.",
+        "speechProfileStatus": "Attributed to speakers and scene context in B76.",
+        "knowledgeAndStateRouteStatus": "Scene-reviewed with explicit conflict and later-reference boundaries.",
         "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
-      }
+      },
+      "preB76Evidence": {
+        "entityType": "deity-or-ascendant",
+        "sourceAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 118,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dhg",
+            "page": 206,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0206.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dhg",
+            "page": 301,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0301.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "moi",
+            "page": 58,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0058.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "moi",
+            "page": 123,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0123.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "moi",
+            "page": 770,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0770.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "hoc",
+            "page": 344,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0344.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "hoc",
+            "page": 988,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0988.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "bh",
+            "page": 10,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0010.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "bh",
+            "page": 1241,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1241.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "bh",
+            "page": 1265,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1265.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "rg",
+            "page": 293,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0293.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "rg",
+            "page": 415,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0415.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "rg",
+            "page": 416,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0416.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "tth",
+            "page": 1077,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1077.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dod",
+            "page": 269,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0269.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dod",
+            "page": 295,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0295.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dod",
+            "page": 1280,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1280.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 173,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0173.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 768,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0768.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "tcg",
+            "page": 770,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0770.txt",
+            "matchedAlias": "Togg"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "dhg",
+            "page": 118,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt",
+            "matchedAlias": "Togg"
+          },
+          {
+            "bookId": "dhg",
+            "page": 206,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0206.txt",
+            "matchedAlias": "Togg"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "dhg"
+        ],
+        "minimumInformation": {
+          "identity": "Togg",
+          "entityType": "deity-or-ascendant",
+          "attestedBooks": [
+            "dhg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 118,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt",
+            "matchedAlias": "Togg"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "profileDepth": "census-only-needs-full-dossier"
+      },
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+        "evidenceSource": "work/malazan_design/production/b76-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "Selected complete scenes and later references; not a claim of exhaustive biography.",
+        "preserveBookGates": true
+      },
+      "identityEvidenceNote": "DHG invocation does not establish a conch patron; wolf-god identification and manifestation are gated to later books. The TCG terminal inference does not name which god."
     },
     {
       "characterId": "toles",
@@ -164305,6 +165156,70 @@
           "page": 198,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0198.txt",
           "matchedAlias": "Tomad Sengar"
+        },
+        {
+          "bookId": "mt",
+          "page": 35,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0035.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 36,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0036.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 1069,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1069.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1256,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1256.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 892,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0892.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 894,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0894.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 902,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0902.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1701,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1701.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "directContextAnchors": [
@@ -164312,11 +165227,95 @@
           "bookId": "mt",
           "page": 26,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt",
-          "matchedAlias": "Tomad Sengar"
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 34,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0034.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 35,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0035.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 36,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0036.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "mt",
+          "page": 1069,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1069.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1052,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1052.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "bh",
+          "page": 1256,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1256.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 892,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0892.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 894,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0894.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 902,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0902.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
+        },
+        {
+          "bookId": "rg",
+          "page": 1701,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1701.txt",
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         }
       ],
       "locallyAttestedBooks": [
-        "mt"
+        "mt",
+        "bh",
+        "rg"
       ],
       "characterContextEvidence": {
         "strongReasonCount": 11,
@@ -164328,7 +165327,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "compact-profile-reviewed-scenes",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -164348,20 +165347,121 @@
         "identity": "Tomad Sengar",
         "entityType": "named-person-tiste-edur-patriarch-and-warrior",
         "attestedBooks": [
-          "mt"
+          "mt",
+          "bh",
+          "rg"
         ],
         "appearanceStatus": "local character-context signals present",
         "firstDirectSourceAnchor": {
           "bookId": "mt",
           "page": 26,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt",
-          "matchedAlias": "Tomad Sengar"
+          "contextSubject": "Tomad Sengar",
+          "verification": "reviewed-scene-context",
+          "reviewSource": "work/malazan_design/character_tier3_profile_batch_76.md"
         },
-        "selectedDirectAnchorCount": 1,
-        "visualInformationStatus": "not yet audited; do not invent",
-        "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "selectedDirectAnchorCount": 11,
+        "visualInformationStatus": "Reviewed within B76 scene scope; see profile for positive facts and limitations.",
+        "speechProfileStatus": "Attributed to speakers and scene context in B76.",
+        "knowledgeAndStateRouteStatus": "Scene-reviewed with explicit conflict and later-reference boundaries.",
         "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+      },
+      "preB76Evidence": {
+        "entityType": "named-person-tiste-edur-patriarch-and-warrior",
+        "sourceAnchors": [
+          {
+            "bookId": "mt",
+            "page": 3,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0003.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "mt",
+            "page": 26,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "mt",
+            "page": 34,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0034.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "bh",
+            "page": 1052,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1052.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "bh",
+            "page": 1054,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1054.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "bh",
+            "page": 1083,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1083.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "rg",
+            "page": 15,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0015.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "rg",
+            "page": 16,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0016.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          {
+            "bookId": "rg",
+            "page": 198,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0198.txt",
+            "matchedAlias": "Tomad Sengar"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "mt",
+            "page": 26,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt",
+            "matchedAlias": "Tomad Sengar"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "mt"
+        ],
+        "minimumInformation": {
+          "identity": "Tomad Sengar",
+          "entityType": "named-person-tiste-edur-patriarch-and-warrior",
+          "attestedBooks": [
+            "mt"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "mt",
+            "page": 26,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt",
+            "matchedAlias": "Tomad Sengar"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "compact source-grounded profile; expand when used by a scene, faction or quest"
+        },
+        "profileDepth": "census-only-needs-full-dossier"
+      },
+      "reviewedProfile": {
+        "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+        "evidenceSource": "work/malazan_design/production/b76-evidence-review.json",
+        "reviewedOn": "2026-12-06",
+        "scope": "Selected complete scenes and later references; not a claim of exhaustive biography.",
+        "preserveBookGates": true
       }
     },
     {

@@ -1,8 +1,92 @@
 {
   "schemaVersion": 1,
   "method": "Deterministic wording screen across tier-3 profile sections, not a semantic or corpus audit. A flag can be a false positive; no record is changed by this tool.",
+  "sourceFingerprints": {
+    "work/malazan_design/character_tier3_profile_batch_01.md": "6aba96161613685676e1424672d447162358dc9d5de45c112a41a4bd7f51aae1",
+    "work/malazan_design/character_tier3_profile_batch_02.md": "9adc4caee8c471d1926968c8042d23816d801e6b2c6018b2ae606346561c0ea2",
+    "work/malazan_design/character_tier3_profile_batch_03.md": "7fd2cf3b53eb314a97342d1b4945ab674469a377578b740299f2f66c508faf63",
+    "work/malazan_design/character_tier3_profile_batch_04.md": "befc59fe41f9e0045435f861e7cace11fb06d95749e09c1ac90d118df429c261",
+    "work/malazan_design/character_tier3_profile_batch_05.md": "c02cbe03460f148bfa0e04ae8812e7d3b7adb8c625c706f3da4b3185971a3ecb",
+    "work/malazan_design/character_tier3_profile_batch_06.md": "974db907f8c8fa091491952a0fdfcfabbaf497cfdb68055f59728c2700d85e8d",
+    "work/malazan_design/character_tier3_profile_batch_07.md": "590204f8eb14ccc0817179e5cc49f06847051c0a2618e1072edcbfc1322004ea",
+    "work/malazan_design/character_tier3_profile_batch_08.md": "d999b21762aacdbd6cde2846479ec41e01221ea2936527ad88b7458b9d81a949",
+    "work/malazan_design/character_tier3_profile_batch_09.md": "f3b51811bf18bebda4982192339cca5f7772ec3b1cb15c947f59aa7c5764e0ac",
+    "work/malazan_design/character_tier3_profile_batch_10.md": "6858e09913816d1ac8b725c04702eef6178233c09a798926eb52ad0a07ddd853",
+    "work/malazan_design/character_tier3_profile_batch_11.md": "7a36c1110e11ecfd12918e2e2dae716ce8fafa074e1f6ea1f926c6af410a68b6",
+    "work/malazan_design/character_tier3_profile_batch_12.md": "db83133b570ebf278d669e36020416656fdc5cd74f7bf54421dba6cf4cc9d5b3",
+    "work/malazan_design/character_tier3_profile_batch_13.md": "8dcd89fe9e41afa931ca1614dbaae80478ade6dde2118d8b309d469b49ed01f0",
+    "work/malazan_design/character_tier3_profile_batch_14.md": "5a4883899597f8921256da0195462520a541d167d44bc43e63483b3eeede02fe",
+    "work/malazan_design/character_tier3_profile_batch_15.md": "9ba66db086f136e7e649ae4f9dcd2fc888f40474bfcf03f68f42002638cfbf92",
+    "work/malazan_design/character_tier3_profile_batch_16.md": "7f7418ac2b3610025c15d6b213745554ccb579ae15c161494d539b7eb4a20c7d",
+    "work/malazan_design/character_tier3_profile_batch_17.md": "af87c725f8a78761143e8e32bb07ded5be2c4c210b299b5a411ebff2591cb7f8",
+    "work/malazan_design/character_tier3_profile_batch_18.md": "4a047562bab4501602992484e764c34ff811f44bc71fdcf43276e78fd2cb17e9",
+    "work/malazan_design/character_tier3_profile_batch_19.md": "376e8495da87a963871537a2685ca55c7af8db05258bbd5a3a193e8d08ee8ee4",
+    "work/malazan_design/character_tier3_profile_batch_20.md": "3db720eb9856dd2274e1b0e58464964cfb2be23117c9d78e7546b5b4b32754f0",
+    "work/malazan_design/character_tier3_profile_batch_21.md": "34421f3457ac335a09460f1baeb583cdb049b27810050f2ba68ad1aaca4cb234",
+    "work/malazan_design/character_tier3_profile_batch_22.md": "5754b01ebd4e3b7a3638498242ee0d88bea475590e3c3e7b1840296db83dec39",
+    "work/malazan_design/character_tier3_profile_batch_23.md": "5c38eda3fed9bfb459dd8767611ffe5e0775b6c62041b685cf559f83934751bd",
+    "work/malazan_design/character_tier3_profile_batch_24.md": "f4cab52a976de9443da4d44da8238435ec9c86588ada3dca5d32cd1c3debb69e",
+    "work/malazan_design/character_tier3_profile_batch_25.md": "eff969564912629c83e1156423487a0c2934b4aa190cc949a1eb7007986cc78c",
+    "work/malazan_design/character_tier3_profile_batch_26.md": "98d40d1e17f6999c304b251fcc93bd3e45bb57e97f6118375d10e1e28905b747",
+    "work/malazan_design/character_tier3_profile_batch_27.md": "1c7738ad7c6b8c435b88b1055dfc473a43a08df6a5cca13e382bf42d1b9aca6c",
+    "work/malazan_design/character_tier3_profile_batch_28.md": "0fec9cc8cdb28af5ed7334eaf0274f46c52b4d67d77f4ecf33845f828998bc98",
+    "work/malazan_design/character_tier3_profile_batch_29.md": "b7e7916807d288df7caea0bce19dad09db9bcbf4331b6cdabf3f990b9499e802",
+    "work/malazan_design/character_tier3_profile_batch_30.md": "c9c93eedd541b794a6aa508ab3221af6ef827bb53f3a1a91f122cc3ca18b6c5e",
+    "work/malazan_design/character_tier3_profile_batch_31.md": "92b4dc7096c82ebacba47b8790fa942f315449e563384de0c867874c7fd25f5d",
+    "work/malazan_design/character_tier3_profile_batch_32.md": "f0c7d4c513f1780cdc9e718de56f51a1c21eed28785e7e9e2ff792abbf079efc",
+    "work/malazan_design/character_tier3_profile_batch_33.md": "ff548411f1920a7714599a430373776960cd952a2029235bc3530ae984e25fe5",
+    "work/malazan_design/character_tier3_profile_batch_34.md": "cc4b416ec12d8429601a1be09934b661f3cb9e3eb8247bfadc41754bc6c9feb5",
+    "work/malazan_design/character_tier3_profile_batch_35.md": "71f24a01d3b2466582961c8a0650639e12144b58fbf5822d25a0aca4ff6f96c9",
+    "work/malazan_design/character_tier3_profile_batch_36.md": "cb963231e222820b6777f92708d59cc2a8a2c025fdb9e74832ff49cb1dfaca32",
+    "work/malazan_design/character_tier3_profile_batch_37.md": "1d332b73a0fea8137885b7617589258489739e6402f0849cd5826d7541564292",
+    "work/malazan_design/character_tier3_profile_batch_38.md": "00887fb7cf13332820f5f342192817c71b0925f5b43eec0bc9a6fec3b6ac97ba",
+    "work/malazan_design/character_tier3_profile_batch_39.md": "60139561f2fd263611447b2afd218b0a9a50d4b2c338e47e0ce052c8b6b3590c",
+    "work/malazan_design/character_tier3_profile_batch_40.md": "4505f334ea85f4a8ff971d72fa86c20c6201f6f292cea409c3432b828cf7dfc0",
+    "work/malazan_design/character_tier3_profile_batch_41.md": "5040fc1ced166a9bb98a1f5f5ad798420f345243212db89460f472a40435662d",
+    "work/malazan_design/character_tier3_profile_batch_42.md": "8dc580939459b22b5d2e81f6528e92d4dfe0e9b27e5174a551113fa911134cce",
+    "work/malazan_design/character_tier3_profile_batch_43.md": "825a3875b2697b87cebf824e71f9cf94c8daab40dae9823b5c507a23a4c40625",
+    "work/malazan_design/character_tier3_profile_batch_44.md": "579df5cad137ba19f2222843ff0660b247e65103222ec7685fd918f344aab3c1",
+    "work/malazan_design/character_tier3_profile_batch_45.md": "28c1d7e0c7c71771df1b7341b5385ac8ff8e772c9dcf61cddf7894b1879cb838",
+    "work/malazan_design/character_tier3_profile_batch_46.md": "eaf20d922313db9725495262ff82658bd2072ff0e387e4f78e529ed5ae90c8dc",
+    "work/malazan_design/character_tier3_profile_batch_47.md": "abfa66c4bdef48d6fb6c752f97aa91427c3590e221f8134651f872d02b66df0c",
+    "work/malazan_design/character_tier3_profile_batch_48.md": "9641bc33255d4d4ff8dcf30b0aabfae7eb2d0396ca66e091b22d7d191ade4b3f",
+    "work/malazan_design/character_tier3_profile_batch_49.md": "e042a90c2d66c19a1bf7356c8117a1d9952d8d63b45ad445d7df4f83510ffac5",
+    "work/malazan_design/character_tier3_profile_batch_50.md": "e1e9e1828c7636b8bda0e0bc4176d6cefefba9ff7d8a74080970f5a23c467a70",
+    "work/malazan_design/character_tier3_profile_batch_51.md": "cd240f4ab22832728965083d143c1d29db9fc5b519de4a6da1752fd81206b3aa",
+    "work/malazan_design/character_tier3_profile_batch_52.md": "87b15483a5731599794c82760edaefbba53765661b9576cf426df44fb60342cb",
+    "work/malazan_design/character_tier3_profile_batch_53.md": "2ba466331356a9d137389a336714bd8e205006e0a6663d1f07928b48909f3a78",
+    "work/malazan_design/character_tier3_profile_batch_54.md": "f5dbb8d05ca384dc758d9cd97fd8b544507b24426783077e051ffaba98db3e80",
+    "work/malazan_design/character_tier3_profile_batch_55.md": "7c1c427f34bbae44b6af7b9cff9dd770646312959ea202e2e75889ae8708de29",
+    "work/malazan_design/character_tier3_profile_batch_56.md": "a12988819fae1d381d7bc712d92d241b5b250a0d7afbd4b570fbbfdeace077cf",
+    "work/malazan_design/character_tier3_profile_batch_57.md": "98f1d7fe0197a03ecd73c0409e0870d607337aba3c7930dd3357fec591dcdda9",
+    "work/malazan_design/character_tier3_profile_batch_58.md": "168d2b6b6f3c756e7e2b4e54cf59850e220dbe2afb397bc7082840aae601ec86",
+    "work/malazan_design/character_tier3_profile_batch_59.md": "27107ba79afce1cf7d2e4abb935917a147aab6e14930447167192e8972111b46",
+    "work/malazan_design/character_tier3_profile_batch_60.md": "2347ad2c082c98d0fac4143ab7f83b497e0693b5df35155864d061629e7ce361",
+    "work/malazan_design/character_tier3_profile_batch_61.md": "78e23cb9216ad4aea060ae6833202ff44a6a40d4eee598ba098f0ca3057e7e74",
+    "work/malazan_design/character_tier3_profile_batch_62.md": "5e243f3c68b0843c1938ea501c576d0dbf8b03bd393c8475ac61707f4f474723",
+    "work/malazan_design/character_tier3_profile_batch_63.md": "71eee6a26d0a654ba40fb6a20d51f75b0d8b0a1b3e1f5f5488c0253ad4c5119b",
+    "work/malazan_design/character_tier3_profile_batch_64.md": "5267fd4ecc1f9a10ec80d252434cf5dc4d5059e013ea50f07b3bba857a4b9b39",
+    "work/malazan_design/character_tier3_profile_batch_65.md": "0d618663fb24af34540824e522cf81dccbf3e5404f1b2ac6c20f56f5ca2bf411",
+    "work/malazan_design/character_tier3_profile_batch_66.md": "9137328c96c6cbee5a3c737906d080656fbecc2250dcd15ee054ba33bcb27ba6",
+    "work/malazan_design/character_tier3_profile_batch_67.md": "f17219beffdfeb5a92d9498e622aaa2e2f210daaf8e066a1d3ad2a50c9bfed2a",
+    "work/malazan_design/character_tier3_profile_batch_68.md": "f5f2f5245354b8917831e5c2a546f29a6bb5992ce4fca6094602c8268226f874",
+    "work/malazan_design/character_tier3_profile_batch_69.md": "b64ed62270dc393d741718a806c5cba263aa9916ccc294e7073983c0488f8113",
+    "work/malazan_design/character_tier3_profile_batch_70.md": "06d034ac1329650aaab5933217d953632b462783295b8d07e68570a5cf31f5ba",
+    "work/malazan_design/character_tier3_profile_batch_71.md": "11d812a050fbd7c0742e97c6133c62aab06c9b390c6ebe1e614f83e9e793e36e",
+    "work/malazan_design/character_tier3_profile_batch_72.md": "e223e0c4023b66e7982e2229e1eedb4cf7f0322ef5ce63fbb69dacd56c71ad4e",
+    "work/malazan_design/character_tier3_profile_batch_73.md": "2c740f59ab07b71394efc0e3bea6d16d81468e2725d4f24b3f0430aa84b22da6",
+    "work/malazan_design/character_tier3_profile_batch_74.md": "2c374c6e07fa35cfd84540e07b6ef439a4edb202f36aeeb20c3b4b217c8a6272",
+    "work/malazan_design/character_tier3_profile_batch_75.md": "4c05f817486729c634e449793574be2d4cb33447da1b1bb5eea78402933dedf4",
+    "work/malazan_design/character_tier3_profile_batch_76.md": "02779e906908b5950d12b10994344cf8d85aa3d6e0533a1b5eb0acecd484b57a",
+    "work/malazan_design/character_tier3_profile_batch_77.md": "6b349e415874a749f6cd13c89258533012f343a28bbb745d196293ba993bc8dd",
+    "work/malazan_design/character_tier3_profile_batch_78.md": "f3d9c69478746cef9800c80ea3dd5450ff3bba2d88cc3967e088db52b8673498",
+    "work/malazan_design/character_tier3_profile_batch_79.md": "dcd7b30cee3c1b845c3bbc7b2de04202ec156b39f2e1c1932d047097b2a40998",
+    "work/malazan_design/character_tier3_profile_batch_80.md": "8a72ee33417184d7967feff989e1f9468887f407f3ecd7f0ae5b6529bac8fa96",
+    "work/malazan_design/character_tier3_profile_batch_81.md": "a24e1885952480662a71fa3abc64a95b964d4892351ae387f7a41869be8237c8",
+    "work/malazan_design/character_tier3_profile_batch_82.md": "b6d393c058ac572c6c4415c9f7ed73e59ab1c0f29d4d8c0a14b560f88827020e"
+  },
   "sectionsScreened": 409,
-  "flaggedSections": 314,
+  "flaggedSections": 309,
   "flaggedDeclaredClosed": 289,
   "rows": [
     {
@@ -4244,67 +4328,6 @@
         "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0017.txt",
         "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0009.txt",
         "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0022.txt"
-      ]
-    },
-    {
-      "name": "Tiserra",
-      "source": "work/malazan_design/character_tier3_profile_batch_76.md",
-      "declaredStatus": "open; first direct contexts read with evidence guardrails",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0275.txt"
-      ]
-    },
-    {
-      "name": "Toc the Elder",
-      "source": "work/malazan_design/character_tier3_profile_batch_76.md",
-      "declaredStatus": "open; first direct contexts read with evidence guardrails",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0302.txt"
-      ]
-    },
-    {
-      "name": "Toes",
-      "source": "work/malazan_design/character_tier3_profile_batch_76.md",
-      "declaredStatus": "open; first direct contexts read with evidence guardrails",
-      "signals": [
-        "unknowns-without-explicit-review-scope",
-        "outcome-may-stop-at-first-extract"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0992.txt"
-      ]
-    },
-    {
-      "name": "Togg",
-      "source": "work/malazan_design/character_tier3_profile_batch_76.md",
-      "declaredStatus": "open; first direct contexts read with evidence guardrails",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt"
-      ]
-    },
-    {
-      "name": "Tomad Sengar",
-      "source": "work/malazan_design/character_tier3_profile_batch_76.md",
-      "declaredStatus": "open; first direct contexts read with evidence guardrails",
-      "signals": [
-        "unknowns-without-explicit-review-scope"
-      ],
-      "evidenceRequired": "Read source scene through its end and inspect later-name contexts; do not treat this heuristic as proof of error.",
-      "sourceLinks": [
-        "../source_cache/malazan_text_pages/malazan_5_midnight_tides/p0026.txt"
       ]
     },
     {

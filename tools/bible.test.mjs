@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 import {gunzipSync} from 'node:zlib';
 import {hash,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
+import {attachReviewCandidates} from './profile-review.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const briefs=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/production/briefs.json')));
 test('real scene carries correct participants and does not quietly include Sorry',()=>{
@@ -81,7 +82,7 @@ test('B74 correction survives identity reconciliation and preserves physical age
 });
 test('browser interaction opens gated view, searches and routes a card',()=>{
  class Element {constructor(){this.children=[];this.hidden=false;this.value='';this.textContent='';}append(...n){this.children.push(...n);}replaceChildren(...n){this.children=n;}}
- const ids=Object.fromEntries(['gate','workspace','open','search','kind','count','list','detail'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
+ const ids=Object.fromEntries(['gate','workspace','open','search','kind','review','count','list','detail'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
  const window={addEventListener:()=>{}};const context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#character-whiskeyjack'}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);assert.equal(ids.workspace.hidden,true);
@@ -92,6 +93,42 @@ test('browser interaction opens gated view, searches and routes a card',()=>{
  context.location.hash='#character-the-seer';ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Pannion Seer');
  ids.search.value='Thorn Tissy';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-thom-tissy');
  context.location.hash='#character-thorn-tissy';ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Thom Tissy');
+ ids.search.value='';ids.review.value='candidates';ids.review.onchange();
+ assert.equal(ids.list.children.length,window.BIBLE_DATA.manifest.reviewScreen.cardsWithCandidates);
+ assert.match(ids.count.textContent,/nikoli potvrzené chyby/);
+ const flagged=window.BIBLE_DATA.cards.find(c=>c.reviewCandidates.length);context.location.hash='#'+flagged.id;ids.open.onclick();
+ assert.ok(ids.detail.children.some(n=>n.textContent.includes('nikoli potvrzenou chybu')));
+ ids.search.value='Tiserra';ids.search.oninput();assert.equal(ids.list.children.length,0);
+ ids.review.value='';ids.review.onchange();assert.equal(ids.list.children.length,1);
+});
+
+test('review candidates preserve provenance and never imply a confirmed semantic error',()=>{
+ const text='profile text',source='work/malazan_design/character_tier3_profile_batch_01.md';
+ const row={name:'Example',source,signals:['unknowns-without-explicit-review-scope']};
+ const screen={sourceFingerprints:{[source]:hash(text)},rows:[row],sectionsScreened:1,flaggedSections:1,flaggedDeclaredClosed:1};
+ const cards=[{name:'Example',bodySource:source,routes:[{path:source}],issues:[],body:'unchanged'}, {name:'Other',routes:[]}];
+ assert.throws(()=>attachReviewCandidates(cards,screen,()=>text+'changed'),/Stale profile screen/);
+ const summary=attachReviewCandidates(cards,screen,()=>text);assert.equal(summary.cardsWithCandidates,1);
+ assert.equal(cards[0].reviewCandidates[0].appliesToSelectedBody,true);assert.equal(cards[0].body,'unchanged');assert.deepEqual(cards[0].issues,[]);assert.deepEqual(cards[1].reviewCandidates,[]);
+ cards[0].bodySource='new-reviewed-profile.md';attachReviewCandidates(cards,screen,()=>text);assert.equal(cards[0].reviewCandidates[0].appliesToSelectedBody,false);
+ assert.throws(()=>attachReviewCandidates(cards,{...screen,rows:[{...row,source:'untracked.md'}]},()=>text),/Invalid review-screen/);
+});
+
+test('B76 preserves disappearing versus dying and conflicting survival testimony',()=>{
+ const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
+ const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));const card=id=>cards.find(c=>c.id==='character-'+id);
+ for(const id of ['tiserra','toc-the-elder','toes','togg','tomad-sengar'])assert.equal(card(id).bodySource,'work/malazan_design/character_tier3_profile_batch_76.md');
+ assert.match(card('tiserra').body,/Torvald Nom's wife/);assert.match(card('tiserra').body,/p1493\.txt/);
+ assert.match(card('toc-the-elder').body,/death unconfirmed/);assert.match(card('toc-the-elder').body,/p0271\.txt/);
+ assert.match(card('toes').body,/Moon's Spawn burial/);assert.match(card('toes').body,/conflicting report/);assert.match(card('toes').body,/p0346\.txt/);
+ assert.match(card('togg').body,/does not identify which one/);assert.match(card('togg').body,/not make Togg the source or patron of that conch/);
+ assert.match(card('tomad-sengar').body,/witnessed imprisonment/);assert.match(card('tomad-sengar').body,/Neither passage establishes their escape/);
+ const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'))),toes=census.records.find(r=>r.characterId==='toes');
+ assert.equal(toes.entityType,'named-person-bridgeburner-squad-mage');assert.ok(toes.lexicalDiscoveryAnchors.some(a=>a.bookId==='gotm'));assert.ok(!toes.sourceAnchors.some(a=>a.bookId==='gotm'));
+ const evidence=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/production/b76-evidence-review.json')));
+ assert.equal(evidence.pages.length,evidence.reviewedPageCount);assert.equal(evidence.pdfInspections.length,2);
+ for(const claim of evidence.claimSourceMap)for(const source of claim.sourcePages)assert.ok(evidence.pages.some(p=>p.path===source),'Unread page '+source);
+ assert.ok(manifest.sourceFingerprints['work/malazan_design/production/b76-evidence-review.json']);
 });
 
 test('Tissy merge retains evidence and the reviewed profile resolves from the retired spelling',()=>{

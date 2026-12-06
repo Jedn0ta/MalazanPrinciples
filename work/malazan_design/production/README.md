@@ -1,5 +1,16 @@
 # Použitelná bible: katalog, produkce a opravy
 
+## Revize B76
+
+[Pět rozšířených profilů](../character_tier3_profile_batch_76.md) vychází ze [178 přečtených stran a dvou kontrol PDF](b76-evidence-review.json). Původní záznamy census jsou zachované; jmenné počty se nezměnily. Rozpory ve svědectví a domněnky postav se nevydávají za jisté konce životopisů.
+
+
+## Fronta přímo v katalogu
+
+Katalog nyní nabízí filtr **Podklady k prověrce** a odkazy na konkrétní důvody. Screening eviduje 309 kandidátních oddílů ze 409, z nich 289 ve dříve uzavřených dávkách; nejde o 309 potvrzených chyb. Upozornění rozlišuje zobrazený profil od jiného podkladu téže postavy a generátor odmítá zastaralý screening. Toesův rozpor a nepojmenovaný vlčí bůh jsou samostatně vedené jako doložené nejednoznačnosti.
+
+Po úpravě kteréhokoli tier-3 profilu nejprve spusťte `node tools/audit-profile-review-candidates.mjs`, potom `node tools/build-bible.mjs`. Kontroly: `node --test tools/bible.test.mjs` a `node tools/check-bible.mjs`. V aktuálním průchodu prošlo 19 testů a 3 054 katalogových cest/odkazů; nejsou to metriky úplnosti knih.
+
 ## Rozšíření B74/B75 - 6. prosince 2026
 
 Osm profilů je rozšířeno na základě [92 stran a dvou vizuálních kontrol dodaných PDF](b74-b75-evidence-review.json). [Thom/Thorn Tissy](../character_canon_tissy_reconciliation.md) je sjednocen v census i katalogu; starší adresa funguje přes přesměrování. Katalog nyní obsahuje 1 273 postav a 23 míst; dřívější počty níže patří předchozím průchodům.

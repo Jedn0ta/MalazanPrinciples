@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gzipSync} from 'node:zlib';
 import {hash,slug,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
+import {attachReviewCandidates} from './profile-review.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const write=(p,t)=>{fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true});fs.writeFileSync(path.join(root,p),t);};
@@ -20,6 +21,8 @@ const redirectsPath=dir+'production/identity-redirects.json';const redirects=JSO
 const censusPath=dir+'named_character_census.json';const census=JSON.parse(read(censusPath));inputs.set(censusPath,hash(read(censusPath)));
 const evidencePath=dir+'production/pannion-evidence-review.json';inputs.set(evidencePath,hash(read(evidencePath)));
 const expansionEvidencePath=dir+'production/b74-b75-evidence-review.json';inputs.set(expansionEvidencePath,hash(read(expansionEvidencePath)));
+const b76EvidencePath=dir+'production/b76-evidence-review.json';inputs.set(b76EvidencePath,hash(read(b76EvidencePath)));
+const screenPath=dir+'production/profile-review-candidates.json';const screen=JSON.parse(read(screenPath));inputs.set(screenPath,hash(read(screenPath)));
 const accepted=census.records.filter(r=>r.disposition==='named-character');
 if(accepted.length!==characters.length||accepted.some(r=>!characters.some(c=>c.id==='character-'+slug(r.displayName))))throw Error('Census and catalog identity mismatch');
 for(const r of redirects){
@@ -55,8 +58,9 @@ for(const b of briefs){
  const c=cards.find(c=>c.id===b.entity);if(!c)throw Error('Unknown brief entity '+b.entity);
  (c.briefs??=[]).push(b);
 }
-for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>q.status==='open'&&q.entities.includes(c.id));c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
-const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),briefs:results};
+for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>['open','documented-ambiguity'].includes(q.status)&&q.entities.includes(c.id));c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
+const reviewScreen=attachReviewCandidates(cards,screen,read);
+const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
 const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });

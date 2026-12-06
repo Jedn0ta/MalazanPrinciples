@@ -5,13 +5,15 @@
   "placeCount": 23,
   "substantiveCharacterViews": 639,
   "sourceFingerprints": {
-    "work/malazan_design/production/reviewed-profile-overrides.json": "e8ca24209ce9f9fb6d12dc209bab39b4e7a62a19aee8af90bf1173c10dc83e80",
-    "work/malazan_design/production/semantic-review-queue.json": "cef490fdd1ac10aef5ff9f1db24e8f3c2182aa8fb183daefe66a71fc5e124e6c",
+    "work/malazan_design/production/reviewed-profile-overrides.json": "cf807ac2389365fc615587b144f6f486594554b3163cfce3bfd4b433d5eaed5f",
+    "work/malazan_design/production/semantic-review-queue.json": "16a30d25f7c932c13b6852b65c545cbf909cb158b405e6bcb9810b70806fa98b",
     "work/malazan_design/production/identity-redirects.json": "55a4f3a5c17119c8707cd48800eb9e17288eb34fef5a2cfbea3547f4cb464fc2",
-    "work/malazan_design/named_character_census.json": "e7b2cd6a97fd013ad9ac7064937ac46939af70066e8ad9b3ac062ecdd9b7c2a2",
+    "work/malazan_design/named_character_census.json": "8a7c696942f74b11d6b752e6077da49e01fd5fe0313510d2bc02a7155b775058",
     "work/malazan_design/production/pannion-evidence-review.json": "9024939069cff6cf51268a5bb6f20b3d7fef31ced74df7175701e27c0a56a937",
     "work/malazan_design/production/b74-b75-evidence-review.json": "3f8be02e9a31853c09f0561f8426b85c19b43698f32f9b5b1981f442c58c1b4f",
-    "work/malazan_design/named_character_information_catalog.md": "2b62887f07043912987869e81c4ff87e84a08786f2e2870355fff62e72d14409",
+    "work/malazan_design/production/b76-evidence-review.json": "60f90782248ec65b4f2433ee21f5a3b6421d9f886d395506b4e410440afced28",
+    "work/malazan_design/production/profile-review-candidates.json": "5b88634fb8ce9ed2aa1f95be635d4ce23c8de8b74ab9bef15a3ef2135633ec53",
+    "work/malazan_design/named_character_information_catalog.md": "25d8aecaabb854bf72b8ef33c1161c1bb1e5215a95c04866a575eb07224ba352",
     "work/malazan_design/places_geography_canon_bible.md": "6a005f2791071c1ac6afdd9af8bf63556171a502af769b4eacbffd4c1eeb38e7",
     "work/malazan_design/character_audit_all_remaining_closure.md": "ea0036725f65cabd9659f32eac74ce003a8ba6591d50c8f638fc267cdfd4f31c",
     "work/malazan_design/character_audit_control_log.md": "cdfda935edfaebe5046cf7c75c186573cff499714cecfb545c5a64e16f45943a",
@@ -148,7 +150,7 @@
     "work/malazan_design/character_tier3_profile_batch_73.md": "2c740f59ab07b71394efc0e3bea6d16d81468e2725d4f24b3f0430aa84b22da6",
     "work/malazan_design/character_tier3_profile_batch_74.md": "2c374c6e07fa35cfd84540e07b6ef439a4edb202f36aeeb20c3b4b217c8a6272",
     "work/malazan_design/character_tier3_profile_batch_75.md": "4c05f817486729c634e449793574be2d4cb33447da1b1bb5eea78402933dedf4",
-    "work/malazan_design/character_tier3_profile_batch_76.md": "4e55c688e7c1c2069bca76c94f571e01a8f048ae695320283e55b898dd252292",
+    "work/malazan_design/character_tier3_profile_batch_76.md": "02779e906908b5950d12b10994344cf8d85aa3d6e0533a1b5eb0acecd484b57a",
     "work/malazan_design/character_tier3_profile_batch_77.md": "6b349e415874a749f6cd13c89258533012f343a28bbb745d196293ba993bc8dd",
     "work/malazan_design/character_tier3_profile_batch_78.md": "f3d9c69478746cef9800c80ea3dd5450ff3bba2d88cc3967e088db52b8673498",
     "work/malazan_design/character_tier3_profile_batch_79.md": "dcd7b30cee3c1b845c3bbc7b2de04202ec156b39f2e1c1932d047097b2a40998",
@@ -242,6 +244,13 @@
     "work/malazan_design/character_tier4_summary_batch_85.md": "523361f39c6b264319a127f5dc89b49b98efe6a11e80e78e0d28ae357fbf6c68",
     "work/malazan_design/character_tier4_summary_batch_86.md": "1b7aa6731c6ec0ec964782a1a7d712b2377a15341e04b043b225e4e0ad772e0a",
     "work/malazan_design/character_tier4_summary_batch_87.md": "9b4d52717f8b67226962e878ba9779b307602cacdaba9c8ca201a2fd636cc03a"
+  },
+  "reviewScreen": {
+    "sectionsScreened": 409,
+    "flaggedSections": 309,
+    "flaggedDeclaredClosed": 289,
+    "cardsWithCandidates": 309,
+    "meaning": "Wording candidates for reading, not confirmed factual errors or completeness scores."
   },
   "briefs": [
     {

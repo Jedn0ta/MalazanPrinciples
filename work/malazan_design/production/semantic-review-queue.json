@@ -29,5 +29,32 @@
     "resolutionSource": "work/malazan_design/character_canon_tissy_reconciliation.md",
     "resolution": "Retained thom_tissy; thorn_tissy is a preserved orthographic alias. PDF comparison confirms variation in the supplied source itself; original cause unestablished.",
     "impact": "1,273 accepted identities; 89 aliases. Exact-edition spelling and HoC squad-number discrepancy remain editorial limitations."
+  },
+  {
+    "id": "toes-survival-testimony-conflict",
+    "priority": "high",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-toes"
+    ],
+    "finding": "MoI 1143 includes Toes in the burial procession and BH 603 recalls him among the dead, but HoC 346 names him among reported survivors.",
+    "impact": "Preserve both evidence routes; neither silently substitute another name nor infer a separately witnessed resurrection. Origin of the contradiction remains unresolved.",
+    "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+    "reviewedOn": "2026-12-06",
+    "evidenceSource": "work/malazan_design/production/b76-evidence-review.json"
+  },
+  {
+    "id": "wolf-god-terminal-identity-unresolved",
+    "priority": "high",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-togg",
+      "character-fanderay"
+    ],
+    "finding": "In TCG 1034 Krughava thinks Tanakalian killed one of the wolf gods; the examined passage does not identify which one.",
+    "impact": "Do not assign a certain individual death or guaranteed survival to either Togg or Fanderay from this passage alone. Setoc's physical death is a separate event.",
+    "source": "work/malazan_design/character_tier3_profile_batch_76.md",
+    "reviewedOn": "2026-12-06",
+    "evidenceSource": "work/malazan_design/production/b76-evidence-review.json"
   }
 ]

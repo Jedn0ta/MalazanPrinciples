@@ -23,6 +23,10 @@ A discovery-list occurrence is never treated as canon proof. `verified-local-sou
 
 - [Thom/Thorn Tissy reconciliation](character_canon_tissy_reconciliation.md) additionally retires one duplicate spelling; old counts are historical.
 
+## Scene-evidence expansion: B76
+
+[Five profiles](character_tier3_profile_batch_76.md) have updated scene anchors, attested-book scopes and reviewed types. The earlier evidence is retained in each record; broad anatomical word matches for Toes are separated from accepted character evidence. Counts and tier assignments are unchanged. This does not re-audit the other 1,268 accepted identities.
+
 ## Completion meaning
 
 The census is complete only when the unresolved count is zero and every accepted identity has at least one local page anchor. A census-only record is not yet a full fifteen-field character dossier.

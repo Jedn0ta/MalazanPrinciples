@@ -1,21 +1,16 @@
-# Screening dalších profilů po revizi B74/B75
+# Podklady k další obsahové prověrce
 
-6. prosince 2026. **Jde o výběr kandidátů k četbě, nikoli o seznam prokázaných chyb.**
+**Jde o kandidáty k četbě, nikoli o seznam prokázaných chyb.** Tento přehled a jeho počty vytváří stejný nástroj jako [strojovou frontu](profile-review-candidates.json).
 
-Nástroj `node tools/audit-profile-review-candidates.mjs` prošel 409 profilových oddílů v 82 dávkách tier-3. U 314 našel alespoň jednu ze dvou formulací: neznámé údaje bez výslovného vymezení rozsahu prověrky, nebo závěr o osudu omezený na první výňatek. Z těchto oddílů je 289 v dávkách označených jako uzavřené. Uzavírací štítek proto není dostatečný důvod vyřadit profil z další revize. Počty zahrnují historické profilové oddíly, nikoli nové nezávislé identity.
+Nástroj prošel 409 profilových oddílů v 82 dávkách. U 309 našel neznámé údaje bez výslovného rozsahu prověrky nebo závěr o osudu omezený na první výňatek. 289 takových oddílů pochází z dávek označených jako uzavřené. Počty se týkají podkladů, nikoli nezávisle znovu ověřených identit.
 
-[Strojový výsledek](profile-review-candidates.json) u každého kandidáta uvádí důvod, původní dávku a zdrojové odkazy. Některé nálezy mohou být oprávněným omezením profilu nebo falešně pozitivním výsledkem; automatická kontrola nemění kanonická tvrzení ani stavy úkolů.
+## Použití
 
-## Další postup
+V interním katalogu lze vybrat **Podklady k prověrce**. Karta uvádí konkrétní důvod i původní dokument a rozlišuje současný souvislý profil od jiného podkladu téže postavy. Upozornění není kanonickým tvrzením ani potvrzenou chybou. Chybějící upozornění není důkazem úplnosti nebo správnosti profilu.
 
-1. Pokračovat otevřenou [B76](../character_tier3_profile_batch_76.md), potom B77–B82. Nezvyšovat počet dokončených životopisů jen podle existence polí.
-2. Následně procházet kandidáty ze starších uzavřených dávek podle závažnosti: identita, smrt/přežití, záměna nositele vlastnosti, vzhled a časový stav.
-3. U každého kandidáta dočíst konec scény a prověřit relevantní pozdější výskyty. Rozlišit přímý děj, promluvu, domněnku postavy a redakční závěr. „Nenalezeno v této scéně“ nepřepisovat jako „v knihách neznámé“.
-4. Opravit autoritativní profil, případně census, a výslovnou prioritu profilu v katalogu. Přidat rozsah, zdrojové otisky a kontrolu návazností. Identitu slučovat jen na základě kontextu, nikoli podobnosti jmen.
+1. Pokračovat otevřenými dávkami podle [aktuálního stavu](../CURRENT_STATUS.md); potom revidovat starší kandidáty podle rizika záměny identity, smrti/přežití, nositele vlastnosti a časového stavu.
+2. Dočíst celé scény a relevantní pozdější výskyty. Rozlišit děj, promluvu, domněnku a redakční závěr. Nenalezeno v jednom výňatku neznamená neznámé ve všech knihách.
+3. Upravit autoritativní profil, návazné registry, rozsah důkazů a prioritu katalogu. Zaznamenat neřešené rozpory.
+4. Spustit `node tools/audit-profile-review-candidates.mjs`, potom `node tools/build-bible.mjs` a validace. Generátor odmítne screening, jehož zdrojové otisky už neodpovídají profilům.
 
-## Co tento průchod skutečně opravil
-
-- B75: individuální portrét a pozdější rozhodnutí Thenika; Theradasův zjizvený obličej, jednání a doloženou smrt; jednotnou identitu Thom/Thorn Tissy; Thuruleovu porážku, zranění, léčení a příbuzenský kontext.
-- B74: oddělení Tarkulfa od machinací jeho podřízených; Tavosův doložený Meanas a časový sled zranění/přesunu/smrti; Temperovy skutečné pozdější scény a výzbroj; Mhybino spící tělo a stav ve snovém světě.
-
-Tyto opravy vycházejí z [92 přečtených stran a dvou vizuálních kontrol PDF](b74-b75-evidence-review.json). Neopravují automaticky zbývajících 314 kandidátů. Počty a stav generovaných karet se vedou v aktuálním manifestu katalogu.
+Předchozí přímé revize: [B74/B75](b74-b75-evidence-review.json), [B76](b76-evidence-review.json). Samotný screening tyto audity nenahrazuje a žádný životopis automaticky nepřepisuje.

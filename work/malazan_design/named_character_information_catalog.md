@@ -648,11 +648,11 @@
 | Theradas Buhn | named-person-tiste-edur-raider | mt | mt p.272 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
 | Thom Tissy | named-person-malazan-sergeant | hoc, bh, rg, dod (scene-gated) | hoc p.820 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
 | Thurule | named-person-seguleh-warrior | moi | moi p.164 | [Expanded scene-reviewed profile](character_tier3_profile_batch_75.md) |
-| Tiserra | named-person-potter-and-witch | tth | tth p.275 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
-| Toc the Elder | named-person-imperial-veteran | gotm | gotm p.302 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
-| Toes | named-person-malazan-soldier | moi | moi p.992 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
-| Togg | deity-or-ascendant | dhg | dhg p.118 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
-| Tomad Sengar | named-person-tiste-edur-patriarch-and-warrior | mt | mt p.26 | [ULT-05-B76 compact profile](character_tier3_profile_batch_76.md) |
+| Tiserra | named-person-potter-and-witch | tth (scene-gated) | tth p.275 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
+| Toc the Elder | named-person-imperial-commander-and-bowman | gotm, dod (scene-gated) | gotm p.271 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
+| Toes | named-person-bridgeburner-squad-mage | moi, hoc, bh (scene-gated) | moi p.930 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
+| Togg | deity-wolf-of-winter | dhg, moi, hoc, bh, rg, tth, dod, tcg (scene-gated) | dhg p.118 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
+| Tomad Sengar | named-person-tiste-edur-patriarch-and-warrior | mt, bh, rg (scene-gated) | mt p.26 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
 | Touchy | named-person-malazan-soldier | bh | bh p.294 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
 | Travale | named-person-torrud-cabal-mage | gotm | gotm p.671 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
 | Tufty | named-undead-cat | tth, tcg | tth p.1384 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |

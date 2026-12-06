@@ -1,5 +1,14 @@
 # Malazan RPG Bible Index
 
+## Rozšíření B76 - 6. prosince 2026
+
+[B76](character_tier3_profile_batch_76.md) nově rozlišuje Tiserřinu rodinu, řemeslo a výklad balíčku; Tocovo zmizení od tvrzení o smrti; Toesovu magii a rozpornou zprávu o přežití; Toggovu podobu, kult a nejednoznačný závěr; Tomadovo velení, násilí a uvěznění. Podkladem je **178 kompletně přečtených stran a dvě vizuální kontroly PDF**. [Manifest](production/b76-evidence-review.json) eviduje rozsah a původ každého věcného oddílu.
+
+Pět záznamů census má aktualizovanou klasifikaci nebo scénové kotvy a zachované původní údaje. Počty se nemění: 1 273 přijatých identit, 89 aliasů, 1 600 řádků celkem. Revize je uzavřená pro uvedené scény, nikoli pro celou bibli. Následuje B77 a zbytek otevřené fronty; starší datumované přehledy níže jsou historie.
+
+
+Katalog nyní nabízí filtr **Podklady k prověrce** a odkazy na konkrétní důvody. Screening eviduje 309 kandidátních oddílů ze 409, z nich 289 ve dříve uzavřených dávkách; nejde o 309 potvrzených chyb. Upozornění rozlišuje zobrazený profil od jiného podkladu téže postavy a generátor odmítá zastaralý screening. Toesův rozpor a nepojmenovaný vlčí bůh jsou samostatně vedené jako doložené nejednoznačnosti.
+
 ## Rozšíření B74/B75 - 6. prosince 2026
 
 Přímo zkontrolováno **92 stran** a vizuálně dvě stránky dodaných PDF. [B75](character_tier3_profile_batch_75.md) rozšiřuje Thenika, Theradase, Tissyho a Thurula; [B74](character_tier3_profile_batch_74.md) Tarkulfa, Tavose, Tempera a Mhybe. Doplněny jsou konkrétní vzhled, pozdější jednání a doložené stavy, včetně odlišení svědectví od vypravěčského děje.
