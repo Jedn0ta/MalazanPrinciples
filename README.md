@@ -1,5 +1,7 @@
 # Malazan Principles
 
+Aktuálně: [dokončeno všech 15 dávek B151–B165](work/malazan_design/production/STAV_BIBLE_PO_B165.md). Všech 1 260 přijatých záznamů má čitelný text; dosavadní konkrétní fronta je uzavřena. Starší datované přehledy níže jsou historie.
+
 Aktuálně: [dokončeno B141–B150](work/malazan_design/production/STAV_BIBLE_PO_B150.md), 49 nových souhrnů a pět kapitol světa. Další fronta: B151–B160. Starší datované přehledy níže jsou historie.
 
 Aktuálně: [dokončeno B131–B140](work/malazan_design/production/STAV_BIBLE_PO_B140.md), 47 nových souhrnů a pět kapitol světa. Další fronta: B141–B150. Starší datované přehledy níže jsou historie.

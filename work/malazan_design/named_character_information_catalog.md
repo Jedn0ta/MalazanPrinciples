@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B150: 1,263 accepted named records, 99 linked aliases and all 1,600 provenance rows retained. Tenag Ilbaie / Haran'alle is explicitly reconciled with a House of Chains disclosure boundary. Records are not a count of unique natural persons.
+> 2026-12-06, B165: 1,260 accepted named records, 102 linked aliases and all 1,600 provenance rows retained. All current accepted records have readable bodies; this is not exhaustive novel coverage or a count of unique natural persons.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -683,7 +683,7 @@
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
-## tier_4_incidental_or_mentioned (606)
+## tier_4_incidental_or_mentioned (603)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -794,7 +794,7 @@
 | Chud | named-person-cook | tth | tth p.1175 | name locally attested; scene function not yet deeply audited |
 | Cobra God | named-deity-or-spirit | tcg | tcg p.977 | local character-context signals present |
 | Commander Alardis | named-person-malazan-commander | hoc | hoc p.255 | local character-context signals present |
-| Coop | named-person-innkeeper | bh | bh p.1490 | name locally attested; scene function not yet deeply audited |
+| Coop | named-person-innkeeper | bh | bh p.1490 | Bounded summary: [B160](whole_bible_expansion_batch_160.md#coop). Mention, identity and fate limits remain explicit. |
 | Corit | named-person-barghast-warrior | dod | dod p.932 | local character-context signals present |
 | Could Howl | named-person-soldier | tcg | tcg p.1210 | name locally attested; scene function not yet deeply audited |
 | Coutre | named-person | tth | tth p.1104 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
@@ -811,7 +811,6 @@
 | Dashtal | named-person-tiste-andii | gotm | gotm p.423 | name locally attested; scene function not yet deeply audited |
 | Dathenar Fandoris | named-person-tiste-andii-soletaken | tcg | tcg p.796 | name locally attested; scene function not yet deeply audited |
 | Dayliss | named-person-teblor | hoc | hoc p.15 | local character-context signals present |
-| Dead Ash Tree | named-undead-tlan-imass | hoc | hoc p.15 | name locally attested; scene function not yet deeply audited |
 | Delish | named-person-daru-highborn | tth | tth p.52 | local character-context signals present |
 | Delisp | named-person-matron-and-proprietor | mt | mt p.485 | local character-context signals present |
 | Den-Ratha K'risnan | named-person-k-risnan-warlock | rg | rg p.664 | name locally attested; scene function not yet deeply audited |
@@ -1251,46 +1250,44 @@
 | Treval | named-person-finadd | rg | rg p.1446 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#treval). Mention, identity and fate limits remain explicit. |
 | Trissin | named-forkrul-assail-lesser-watered | tcg | tcg p.1224 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trissin). Mention, identity and fate limits remain explicit. |
 | Trope | named-person-shake-sergeant | dod | dod p.627 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trope). Mention, identity and fate limits remain explicit. |
-| Trynigarr | named-person-trell-warleader | bh | bh p.891 | local character-context signals present |
-| Turble | named-person-bookmaker | mt | mt p.202 | local character-context signals present |
-| Twit | named-person-soldier-nickname | dod | dod p.565 | name locally attested; scene function not yet deeply audited |
-| Uhandahl | named-person-tiste-liosan | tcg | tcg p.28 | local character-context signals present |
-| Ullan | named-person-soletaken-priestess-of-soliel | moi | moi p.337 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Ulpan Nodost | named-tlan-imass-bonecaster | hoc | hoc p.752 | local character-context signals present |
-| Ultama | named-supernatural-hound-of-light | tth | tth p.1394 | local character-context signals present |
-| Uludan | named-person-troop-leader | tth | tth p.419 | local character-context signals present |
-| Untilly Rum | named-person-military-captain | dod | dod p.671 | name locally attested; scene function not yet deeply audited |
-| Urdan | named-person-worker | bh | bh p.764 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Urger | named-person-half-nerek-mage | mt | mt p.1039 | local character-context signals present |
-| Urudat | named-person-kings-champion | mt | mt p.637 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Urul | named-person-chief-server | mt | mt p.96 | local character-context signals present |
-| Urum | named-person-moneylender | mt | mt p.185 | local character-context signals present |
-| Urusan | named-person-letherii-civilian | mt | mt p.325 | local character-context signals present |
-| Uruth Sengar | named-person-tiste-edur-matriarch-and-sorceress | mt | mt p.349 | local character-context signals present |
-| Uster Taran | named-person-consign-member-and-debt-holder | rg | rg p.496 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Vaderon | named-animal-warhorse | tth | tth p.1070 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Vanut Degalla | named-person-historical-tiste-figure | tth | tth p.187 | local character-context signals present |
-| Velbara | named-person-grey-sword-soldier | moi | moi p.668 | local character-context signals present |
-| Venasara | named-supernatural-hound | tth | tth p.1394 | name locally attested; scene function not yet deeply audited |
-| Ventrala | named-person-letherii-krisnan-mage | rg | rg p.193 | local character-context signals present |
-| Vered | named-person-sailor | dhg | dhg p.203 | local character-context signals present |
-| Vildron | named-person-darujhistan-guard | gotm | gotm p.528 | local character-context signals present |
-| Vole | named-person-shipboard-lookout | dhg | dhg p.689 | local character-context signals present |
-| Vorlock Duven | named-person-military-commander | rg | rg p.877 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Vrager | named-person-civilian | rg | rg p.553 | local character-context signals present |
-| Water (Elan god) | named-elan-spirit-god-of-water | dod | dod p.577 | local character-context signals present |
-| Whirlwind Goddess | named-deity-or-spirit-of-the-whirlwind | dhg | dhg p.112 | local character-context signals present |
-| White-Haired Empress | titled-minor-demon | tth | tth p.1298 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Widow Lebbil | named-person-civilian | tth | tth p.1297 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Windlow | named-person-business-proprietor | mt | mt p.327 | local character-context signals present |
-| Wreck-Eye | named-person-soldier | tcg | tcg p.1209 | name locally attested; scene function not yet deeply audited |
-| Xaranthos Hivanar | named-person-letherii-financier | dod | dod p.489 | local character-context signals present |
-| Yedin | named-person-child | dod | dod p.913 | name locally attested; scene function not yet deeply audited |
-| Yelk | named-person-soldier | dod | dod p.840 | local character-context signals present |
-| Yorad | named-person-civilian | bh | bh p.678 | local character-context signals present |
-| Zaravow | named-person-barghast-warrior | dod | dod p.584 | local character-context signals present |
-| Zavast | named-person-mercenary-warleader | dod | dod p.635 | local character-context signals present |
-| Zechan Throw | named-person-assassin | tth | tth p.40 | name locally attested; scene function not yet deeply audited |
-| Zevgan Drouls | named-person-civilian-rebel-and-defender | tcg | tcg p.816 | name locally attested; scene function not yet deeply audited |
-| Zorala Snicker | named-folkloric-person | rg | rg p.815 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
+| Trynigarr | named-person-trell-warleader | bh | bh p.891 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#trynigarr). Mention, identity and fate limits remain explicit. |
+| Turble | named-person-bookmaker | mt | mt p.202 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#turble). Mention, identity and fate limits remain explicit. |
+| Uhandahl | named-person-tiste-liosan | tcg | tcg p.28 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#uhandahl). Mention, identity and fate limits remain explicit. |
+| Ullan | named-person-soletaken-priestess-of-soliel | moi | moi p.337 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#ullan). Mention, identity and fate limits remain explicit. |
+| Ulpan Nodost | named-tlan-imass-bonecaster | hoc | hoc p.752 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#ulpan-nodost). Mention, identity and fate limits remain explicit. |
+| Ultama | named-supernatural-hound-of-light | tth | tth p.1394 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#ultama). Mention, identity and fate limits remain explicit. |
+| Uludan | named-person-troop-leader | tth | tth p.419 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#uludan). Mention, identity and fate limits remain explicit. |
+| Untilly Rum | named-person-military-captain | dod | dod p.671 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#untilly-rum). Mention, identity and fate limits remain explicit. |
+| Urdan | named-person-worker | bh | bh p.764 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#urdan). Mention, identity and fate limits remain explicit. |
+| Urger | named-person-half-nerek-mage | mt | mt p.1039 | Bounded summary: [B152](whole_bible_expansion_batch_152.md#urger). Mention, identity and fate limits remain explicit. |
+| Urudat | named-person-kings-champion | mt | mt p.637 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#urudat). Mention, identity and fate limits remain explicit. |
+| Urul | named-person-chief-server | mt | mt p.96 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#urul). Mention, identity and fate limits remain explicit. |
+| Urum | named-person-moneylender | mt | mt p.185 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#urum). Mention, identity and fate limits remain explicit. |
+| Urusan | named-person-letherii-civilian | mt | mt p.325 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#urusan). Mention, identity and fate limits remain explicit. |
+| Uster Taran | named-person-consign-member-and-debt-holder | rg | rg p.496 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#uster-taran). Mention, identity and fate limits remain explicit. |
+| Vaderon | named-animal-warhorse | tth | tth p.1070 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#vaderon). Mention, identity and fate limits remain explicit. |
+| Vanut Degalla | named-person-historical-tiste-figure | tth | tth p.187 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#vanut-degalla). Mention, identity and fate limits remain explicit. |
+| Velbara | named-person-grey-sword-soldier | moi | moi p.668 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#velbara). Mention, identity and fate limits remain explicit. |
+| Venasara | named-supernatural-hound | tth | tth p.1394 | Bounded summary: [B154](whole_bible_expansion_batch_154.md#venasara). Mention, identity and fate limits remain explicit. |
+| Ventrala | named-person-letherii-krisnan-mage | rg | rg p.193 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#ventrala). Mention, identity and fate limits remain explicit. |
+| Vered | named-person-sailor | dhg | dhg p.203 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#vered). Mention, identity and fate limits remain explicit. |
+| Vildron | named-person-darujhistan-guard | gotm | gotm p.528 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#vildron). Mention, identity and fate limits remain explicit. |
+| Vole | named-person-shipboard-lookout | dhg | dhg p.689 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#vole). Mention, identity and fate limits remain explicit. |
+| Vorlock Duven | named-person-military-commander | rg | rg p.877 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#vorlock-duven). Mention, identity and fate limits remain explicit. |
+| Vrager | named-person-civilian | rg | rg p.553 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#vrager). Mention, identity and fate limits remain explicit. |
+| Water (Elan god) | named-elan-spirit-god-of-water | dod | dod p.577 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#water-elan-god). Mention, identity and fate limits remain explicit. |
+| Whirlwind Goddess | named-deity-or-spirit-of-the-whirlwind | dhg | dhg p.112 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#whirlwind-goddess). Mention, identity and fate limits remain explicit. |
+| White-Haired Empress | titled-minor-demon | tth | tth p.1298 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#white-haired-empress). Mention, identity and fate limits remain explicit. |
+| Widow Lebbil | named-person-civilian | tth | tth p.1297 | Bounded summary: [B156](whole_bible_expansion_batch_156.md#widow-lebbil). Mention, identity and fate limits remain explicit. |
+| Windlow | named-person-business-proprietor | mt | mt p.327 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#windlow). Mention, identity and fate limits remain explicit. |
+| Wreck-Eye | named-person-soldier | tcg | tcg p.1209 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#wreck-eye). Mention, identity and fate limits remain explicit. |
+| Xaranthos Hivanar | named-person-letherii-financier | dod | dod p.489 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#xaranthos-hivanar). Mention, identity and fate limits remain explicit. |
+| Yedin | named-person-child | dod | dod p.913 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#yedin). Mention, identity and fate limits remain explicit. |
+| Yelk | named-person-soldier | dod | dod p.840 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#yelk). Mention, identity and fate limits remain explicit. |
+| Yorad | named-person-civilian | bh | bh p.678 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#yorad). Mention, identity and fate limits remain explicit. |
+| Zaravow | named-person-barghast-warrior | dod | dod p.584 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#zaravow). Mention, identity and fate limits remain explicit. |
+| Zavast | named-person-mercenary-warleader | dod | dod p.635 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#zavast). Mention, identity and fate limits remain explicit. |
+| Zechan Throw | named-person-assassin | tth | tth p.40 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#zechan-throw). Mention, identity and fate limits remain explicit. |
+| Zevgan Drouls | named-person-civilian-rebel-and-defender | tcg | tcg p.816 | Bounded summary: [B158](whole_bible_expansion_batch_158.md#zevgan-drouls). Mention, identity and fate limits remain explicit. |
+| Zorala Snicker | in-world-literary-persona | rg | rg p.815 | Bounded summary: [B160](whole_bible_expansion_batch_160.md#zorala-snicker). Mention, identity and fate limits remain explicit. |
 

@@ -100,6 +100,36 @@
         "Exact calendar date of the contemporary engagement",
         "Complete individual casualty list"
       ]
+    },
+    {
+      "eventId": "historical-bayen-eckar",
+      "name": "Trynigarr defeats the Nemil at Bayen Eckar",
+      "bookId": "bh",
+      "dossierId": "world-bayen-eckar-historical-engagement",
+      "source": "work/malazan_design/whole_bible_expansion_batch_164.md",
+      "claimIds": [
+        "expansion-b164-bayen-eckar-trynigarr-s-historical-victory-setting",
+        "expansion-b164-bayen-eckar-trynigarr-s-historical-victory-outcome"
+      ],
+      "summary": "Mappo remembers standing on Orstanz Ridge above the Bayen Eckar valley and its shallow north-flowing river, facing Saylan'mathas's Nemil army. The thousand visible Trell are not the total Trell force: the later account explicitly reveals concealed clans and misleading rumours of disunity. This independent historical engagement is sourced to The Bonehunters, although it continues the event-register task previously queued under House of Chains. No exact year is supplied.",
+      "evidenceState": "historical-recollection-with-reported-later-outcomes",
+      "participants": [
+        "Trynigarr",
+        "Mappo Runt",
+        "Saylan'mathas",
+        "Trell clans",
+        "Nemil army"
+      ],
+      "outcome": "The account describes the Nemil general trampled by his own soldiers and the cataphracts destroyed. Trynigarr wins six further battles and obtains a treaty yielding claims to the Trell steppes and hills. Later destruction of the bhederin herds causes starvation and the clans' surrender. Thus battlefield victory and the treaty do not establish lasting strategic independence. Mappo's information about Trynigarr's talkative final years is explicitly hearsay.",
+      "chronology": {
+        "calendarYear": null,
+        "relativeDescription": "Long before Mappo recalls it while travelling with Iskaral Pust; before six further victories, the treaty and subsequent starvation-induced surrender.",
+        "contextsAreSeparateEvents": true
+      },
+      "unresolved": [
+        "Exact calendar date",
+        "Complete casualty totals"
+      ]
     }
   ]
 }

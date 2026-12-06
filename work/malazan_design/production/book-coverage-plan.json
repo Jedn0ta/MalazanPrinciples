@@ -1,21 +1,14 @@
 {
   "schemaVersion": 1,
-  "scope": "All ten books; explicit-source inventories with B141-B150 continuations, two separately registered events and one former-name reconciliation.",
+  "scope": "All ten selected-source inventories; all ten previously queued world continuation tasks completed within explicitly evidenced limits. This is not exhaustive novel coverage.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B141",
-      "dossierId": "world-coll-restoration-council",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_141.md",
-      "followups": [
-        {
-          "id": "gotm-world-continuation-after-b150",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Extend the Council succession and nomination sequence beyond the conspirators' stated plan; retain Coll's unknown reinstatement procedure and Simtal's unresolved child separately."
-        }
-      ],
+      "batch": "B161",
+      "dossierId": "world-council-procedure-contested-succession",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_161.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B101",
@@ -26,6 +19,11 @@
           "batch": "B121",
           "dossierId": "world-fete-duel-outcome",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_121.md"
+        },
+        {
+          "batch": "B141",
+          "dossierId": "world-coll-restoration-council",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_141.md"
         }
       ],
       "completedFollowups": [
@@ -42,23 +40,23 @@
           "scope": "new-content",
           "description": "Trace Coll's restoration and subsequent civic role; Simtal's later reported suicide is reviewed in B136, while the possible child remains unresolved.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_141.md"
+        },
+        {
+          "id": "gotm-world-continuation-after-b150",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Extend the Council succession and nomination sequence beyond the conspirators' stated plan; retain Coll's unknown reinstatement procedure and Simtal's unresolved child separately.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_161.md"
         }
       ]
     },
     {
       "book": "dhg",
       "title": "Deadhouse Gates",
-      "batch": "B143",
-      "dossierId": "world-ragstopper-malaz-arrival",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_143.md",
-      "followups": [
-        {
-          "id": "dhg-world-continuation-after-b150",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Trace later explicit evidence for Ragstopper and its crew after the evacuation order; distinguish rescue, sinking, salvage and replacement hulls."
-        }
-      ],
+      "batch": "B162",
+      "dossierId": "world-ragstopper-drowned-rat-continuity",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_162.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B103",
@@ -69,6 +67,11 @@
           "batch": "B123",
           "dossierId": "world-ragstopper-pirate-command",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_123.md"
+        },
+        {
+          "batch": "B143",
+          "dossierId": "world-ragstopper-malaz-arrival",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_143.md"
         }
       ],
       "completedFollowups": [
@@ -85,23 +88,23 @@
           "scope": "new-content",
           "description": "Extend Ragstopper beyond the pirate encounter to arrival and the later evacuation order; distinguish orders from the final fate of the hull.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_143.md"
+        },
+        {
+          "id": "dhg-world-continuation-after-b150",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Trace later explicit evidence for Ragstopper and its crew after the evacuation order; distinguish rescue, sinking, salvage and replacement hulls.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_162.md"
         }
       ]
     },
     {
       "book": "moi",
       "title": "Memories of Ice",
-      "batch": "B145",
-      "dossierId": "world-caravan-ford-local-route",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_145.md",
-      "followups": [
-        {
-          "id": "moi-world-continuation-after-b150",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Follow the caravan's onward movement to Saltoan and seek an explicit river identification; local proximity to the barrow is not a map coordinate or sufficient identity proof."
-        }
-      ],
+      "batch": "B163",
+      "dossierId": "world-caravan-saltoan-onward",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_163.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B105",
@@ -112,6 +115,11 @@
           "batch": "B125",
           "dossierId": "world-catlin-crossings-supply",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_125.md"
+        },
+        {
+          "batch": "B145",
+          "dossierId": "world-caravan-ford-local-route",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_145.md"
         }
       ],
       "completedFollowups": [
@@ -128,23 +136,23 @@
           "scope": "new-content",
           "description": "Resolve the precise identity and location of the early caravan crossing only with continuous route evidence; keep the Catlin and Korselan canal distinct.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_145.md"
+        },
+        {
+          "id": "moi-world-continuation-after-b150",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Follow the caravan's onward movement to Saltoan and seek an explicit river identification; local proximity to the barrow is not a map coordinate or sufficient identity proof.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_163.md"
         }
       ]
     },
     {
       "book": "hoc",
       "title": "House of Chains",
-      "batch": "B147",
-      "dossierId": "world-dassem-precedent-tavore-night-ambush",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_147.md",
-      "followups": [
-        {
-          "id": "hoc-world-continuation-after-b150",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Add another independently sourced historical engagement to the event register; preserve Dassem's 1147 precedent and Tavore's later ambush as separate events."
-        }
-      ],
+      "batch": "B164",
+      "dossierId": "world-bayen-eckar-historical-engagement",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_164.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B107",
@@ -155,6 +163,11 @@
           "batch": "B127",
           "dossierId": "world-ibilar-historical-event",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_127.md"
+        },
+        {
+          "batch": "B147",
+          "dossierId": "world-dassem-precedent-tavore-night-ambush",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_147.md"
         }
       ],
       "completedFollowups": [
@@ -171,23 +184,23 @@
           "scope": "new-content",
           "description": "Extend the event register with separately evidenced historical engagements; retain relative dating where no explicit calendar year is supplied.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_147.md"
+        },
+        {
+          "id": "hoc-world-continuation-after-b150",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Add another independently sourced historical engagement to the event register; preserve Dassem's 1147 precedent and Tavore's later ambush as separate events.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_164.md"
         }
       ]
     },
     {
       "book": "mt",
       "title": "Midnight Tides",
-      "batch": "B149",
-      "dossierId": "world-tehol-collapse-execution",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_149.md",
-      "followups": [
-        {
-          "id": "mt-world-continuation-after-b150",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Follow concrete reforms and their results under Tehol after accession; the three-week palace scene is not evidence of full financial recovery."
-        }
-      ],
+      "batch": "B165",
+      "dossierId": "world-tehol-government-concrete-changes",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_165.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B109",
@@ -198,6 +211,11 @@
           "batch": "B129",
           "dossierId": "world-letherii-share-outcomes",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_129.md"
+        },
+        {
+          "batch": "B149",
+          "dossierId": "world-tehol-collapse-execution",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_149.md"
         }
       ],
       "completedFollowups": [
@@ -214,28 +232,33 @@
           "scope": "new-content",
           "description": "Trace the later-book execution of Tehol's resumed financial plan with new evidence and later disclosure gates; do not backdate completion to MT.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_149.md"
+        },
+        {
+          "id": "mt-world-continuation-after-b150",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Follow concrete reforms and their results under Tehol after accession; the three-week palace scene is not evidence of full financial recovery.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_165.md"
         }
       ]
     },
     {
       "book": "bh",
       "title": "The Bonehunters",
-      "batch": "B131",
-      "dossierId": "world-olphara-sepik-outcomes",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_131.md",
-      "followups": [
-        {
-          "id": "bh-world-continuation-after-b140",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Trace the Malazan fleet after the Nemil resupply order; distinguish sightings, intended landfalls and completed resupply."
-        }
-      ],
+      "batch": "B151",
+      "dossierId": "world-nemil-resupply-catal-crossing",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_151.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B111",
           "dossierId": "world-northern-maps-sepik",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_111.md"
+        },
+        {
+          "batch": "B131",
+          "dossierId": "world-olphara-sepik-outcomes",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_131.md"
         }
       ],
       "completedFollowups": [
@@ -245,28 +268,33 @@
           "scope": "new-content",
           "description": "Trace later travel and map use before marking the Sepik proposal as completed; preserve map age and informant limits.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_131.md"
+        },
+        {
+          "id": "bh-world-continuation-after-b140",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Trace the Malazan fleet after the Nemil resupply order; distinguish sightings, intended landfalls and completed resupply.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_151.md"
         }
       ]
     },
     {
       "book": "rg",
       "title": "Reaper’s Gale",
-      "batch": "B133",
-      "dossierId": "world-adventure-alley-operations",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_133.md",
-      "followups": [
-        {
-          "id": "rg-world-continuation-after-b140",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Follow individually evidenced outcomes for the Guild refugees and organizers after the collapse reviewed in B149; distinguish group escape reports from named survivors."
-        }
-      ],
+      "batch": "B153",
+      "dossierId": "world-guild-organizers-collapse-aftermath",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_153.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B113",
           "dossierId": "world-adventure-alley-barter",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_113.md"
+        },
+        {
+          "batch": "B133",
+          "dossierId": "world-adventure-alley-operations",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_133.md"
         }
       ],
       "completedFollowups": [
@@ -276,28 +304,33 @@
           "scope": "new-content",
           "description": "Extend the refugee chamber route to its later use and evacuation; keep barter prices local to the shown exchanges.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_133.md"
+        },
+        {
+          "id": "rg-world-continuation-after-b140",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Follow individually evidenced outcomes for the Guild refugees and organizers after the collapse reviewed in B149; distinguish group escape reports from named survivors.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_153.md"
         }
       ]
     },
     {
       "book": "tth",
       "title": "Toll the Hounds",
-      "batch": "B135",
-      "dossierId": "world-binding-release-cases",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_135.md",
-      "followups": [
-        {
-          "id": "tth-world-continuation-after-b140",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Extend the binding comparison with separately evidenced outcomes after Dragnipur; do not infer a final destination solely from a broken chain."
-        }
-      ],
+      "batch": "B155",
+      "dossierId": "world-dragnipur-later-exits",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_155.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B115",
           "dossierId": "world-household-pest-geas",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_115.md"
+        },
+        {
+          "batch": "B135",
+          "dossierId": "world-binding-release-cases",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_135.md"
         }
       ],
       "completedFollowups": [
@@ -307,28 +340,33 @@
           "scope": "new-content",
           "description": "Compare other explicitly shown bindings and releases before proposing shared rules; the withdrawn Cockroach Kings destination remains excluded.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_135.md"
+        },
+        {
+          "id": "tth-world-continuation-after-b140",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Extend the binding comparison with separately evidenced outcomes after Dragnipur; do not infer a final destination solely from a broken chain.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_155.md"
         }
       ]
     },
     {
       "book": "dod",
       "title": "Dust of Dreams",
-      "batch": "B137",
-      "dossierId": "world-wastelands-intelligence-decisions",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_137.md",
-      "followups": [
-        {
-          "id": "dod-world-continuation-after-b140",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Follow the Wastelands intelligence into subsequent encounters, testing the earlier identifications and causal hypotheses against later evidence."
-        }
-      ],
+      "batch": "B157",
+      "dossierId": "world-wastelands-encounter-identification",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_157.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B117",
           "dossierId": "world-wastelands-interviews",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_117.md"
+        },
+        {
+          "batch": "B137",
+          "dossierId": "world-wastelands-intelligence-decisions",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_137.md"
         }
       ],
       "completedFollowups": [
@@ -338,28 +376,33 @@
           "scope": "new-content",
           "description": "Connect named informant reports to later decisions and outcomes without turning collected rumours into verified geography.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_137.md"
+        },
+        {
+          "id": "dod-world-continuation-after-b140",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Follow the Wastelands intelligence into subsequent encounters, testing the earlier identifications and causal hypotheses against later evidence.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_157.md"
         }
       ]
     },
     {
       "book": "tcg",
       "title": "The Crippled God",
-      "batch": "B139",
-      "dossierId": "world-first-shore-relief",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_139.md",
-      "followups": [
-        {
-          "id": "tcg-world-continuation-after-b140",
-          "status": "open",
-          "scope": "new-content",
-          "description": "Extend the First Shore aftermath into later settlement and political arrangements only where explicitly narrated; keep the fighting-survivor estimate separate from the refugee population."
-        }
-      ],
+      "batch": "B159",
+      "dossierId": "world-shake-postbattle-offices",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_159.md",
+      "followups": [],
       "priorDossiers": [
         {
           "batch": "B119",
           "dossierId": "world-first-shore-childrens-guard",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_119.md"
+        },
+        {
+          "batch": "B139",
+          "dossierId": "world-first-shore-relief",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_139.md"
         }
       ],
       "completedFollowups": [
@@ -369,9 +412,16 @@
           "scope": "new-content",
           "description": "Trace refuge and relief after the Andii arrival; settle individual defenders’ fates only from later explicit evidence.",
           "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_139.md"
+        },
+        {
+          "id": "tcg-world-continuation-after-b140",
+          "status": "completed-bounded-research; evidence-limits-retained",
+          "scope": "new-content",
+          "description": "Extend the First Shore aftermath into later settlement and political arrangements only where explicitly narrated; keep the fighting-survivor estimate separate from the refugee population.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_159.md"
         }
       ]
     }
   ],
-  "package": "B141-B150"
+  "package": "B151-B165"
 }

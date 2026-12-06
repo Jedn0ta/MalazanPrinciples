@@ -1,0 +1,3187 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-06",
+  "baseCommit": "68d6a024275a9fb864fad351d0eef52a098aecda",
+  "batches": [
+    "B151",
+    "B152",
+    "B153",
+    "B154",
+    "B155",
+    "B156",
+    "B157",
+    "B158",
+    "B159",
+    "B160",
+    "B161",
+    "B162",
+    "B163",
+    "B164",
+    "B165"
+  ],
+  "scope": "Ten world continuations, forty-one bounded summaries and three provenance-preserving alias reconciliations.",
+  "publicFullTextIncluded": false,
+  "pagination": "Supplied PDF extraction indices; not printed pagination.",
+  "verification": "Complete cited text pages read and matched to corpus after CRLF/trailing-space normalization. No visual PDF inspection claimed.",
+  "reviewedPageCount": 200,
+  "pages": [
+    {
+      "book": "gotm",
+      "page": 528,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0528.txt",
+      "sha256": "0c83ba997d3d44ee1eb2522fce70981f4a224b4c130812ab502e42ff161c009d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "gotm",
+      "page": 530,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0530.txt",
+      "sha256": "8ad8dd2b71f5b064b57255b3f25b4adec669eeee786b45ea18a8b9c017e32bbb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 203,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0203.txt",
+      "sha256": "47499a8955b7f1b321971cf873b159c8b1cea64e306ccb7ffb3eec9bda6fda64",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 209,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0209.txt",
+      "sha256": "49291df722b70a90c56649309321fe0cb7c34e4ca919b84154f4ebe185e29bf3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 689,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+      "sha256": "b875387c06addc37f5dd7b4d8a815db132b98d06b997f76dd8a99ba1f99b99d7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 184,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0184.txt",
+      "sha256": "6f6ae291cbbebf46c038969bd94571f7dbe4b06a33b93685b951d77608c93196",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 185,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0185.txt",
+      "sha256": "78d08804477167a98a09a1fd383d36f4a559b8cb7b61976a05a5df0c5aa562a6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 224,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0224.txt",
+      "sha256": "f8a1bec7ff3c4aa3ae4142f7f60d1e0bad6cd7ce9bfc0c818143c2b701485e5e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 225,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0225.txt",
+      "sha256": "653cf69cd25fbf339b000cc7d62abb1905162d33ed10abac6205136efbb5ae9d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 226,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0226.txt",
+      "sha256": "d9a4524ddca424faae41ecd19a7c1372a45aa9054ff9938ad1be61258dfcd243",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 227,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0227.txt",
+      "sha256": "8bd818debf73230ab0026c8bc6e9ee490f6bc12da1dfcef4f57962c7d687eaeb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 228,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0228.txt",
+      "sha256": "c6e3566a66f9e40bd95e97848098a56f699e7e4fcb9e3642eff8c0e1383aaf24",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 337,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt",
+      "sha256": "13e9da783c1c0408ff8aa0153b9e62f541f7bcbba14175bcc203d1c351a315d5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 668,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0668.txt",
+      "sha256": "ac2fdc2bda2e0e18e87fef27dcb8f08efdfe73392acf9c77840566f129cc817e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 676,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0676.txt",
+      "sha256": "f8ddc04254c7d75cc17c5a171305daaef2bdc61f66bc5d12647cfd453c4851d3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 15,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt",
+      "sha256": "fcae96fd835f5ef4828641621072e52bf411ab785aa37a8b1eb48ed68b4cd1be",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 16,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0016.txt",
+      "sha256": "1142541e411f58c772c08843d4a71068744eb9d4960de1df05e00933b7a1889a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 752,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt",
+      "sha256": "5c4828133786444030fa24750e5539a7588b8cccbbf55793b4d1239d586ff9ed",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 944,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0944.txt",
+      "sha256": "09b80b650e984f81d27c0370ce054f896621493e79b8ca91b823a128ee868a41",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 945,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0945.txt",
+      "sha256": "11dc741dadb223e3f83590d5ac11e589229eb1fbf2fb438a3a6d735137b2116a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 949,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0949.txt",
+      "sha256": "6139c20ec4e02c39b28cc4bab3e40ad970d8834c43a0b2a13bef02ef2b6025d0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 950,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0950.txt",
+      "sha256": "9faf6d159c784e39b6a3655822aaeff0c95c3c37494d98edacbabc8b34e94f3e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 953,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0953.txt",
+      "sha256": "3e1c22717b90f815994aac54f329d7ed6c552182986e03902abf13b1f1d65810",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 954,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0954.txt",
+      "sha256": "072374cdbec54509a7b0c6fb7b982330992a402a1d21a834f2e978f92c589c83",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 955,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0955.txt",
+      "sha256": "34d286db15355a698136c1f70b80ed0ccd9ff00bd9b2cd968e94f261c96c415e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 956,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0956.txt",
+      "sha256": "800ff565487e04c5935fc008696487c0eb888fe4205cc5361b02fbd61d4884f7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 34,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0034.txt",
+      "sha256": "e7c24b3b43fcac7c3645ccc3694fbd63610aa172033b55f146bd347491bed33d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 96,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0096.txt",
+      "sha256": "1518754211bbf79f7abc997ef9c8ae086448f2cd091176f0ea8295472068ff63",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 185,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0185.txt",
+      "sha256": "71ac7a3a459b2c29ef7fd35ae05331a310969c5c25291e5427fa467d7bf93119",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 186,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0186.txt",
+      "sha256": "525e9e8198cd2c13e805b50b0803bbeb8144fb506309018875916f47adae29be",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 187,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0187.txt",
+      "sha256": "eed2081e491a2f1e7b085de694d860161c105b731771af759b28c9b10a28ec97",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 188,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0188.txt",
+      "sha256": "7299d70683baf8a31e03f64c16f48f4db9121765e479564ec26d9aa0c4606d32",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 202,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0202.txt",
+      "sha256": "bc8ba961b81fc87d86a6f8563ade5a190b656c61ae5613eed6d1614410172652",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 203,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0203.txt",
+      "sha256": "50c5032d53c1b59070fdf550ed597527fd144081bb33f304f1e349cba9fb7f9c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 204,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0204.txt",
+      "sha256": "581fe6431acd75a02454ffc979bc8bb9ed993edefd77447d8feee0ef09461524",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 324,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0324.txt",
+      "sha256": "dbca5ebc376938ae8dc61de1e5d8aa56ae99f24fb15c01e359ccb7d33d9b9eb4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 325,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0325.txt",
+      "sha256": "53c11294989c40564554874b9a0da02312d98ca4780110bbadd2127ba3a3ca58",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 327,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0327.txt",
+      "sha256": "ef06f5b01344baca63f461b3cb6190887944ed13258f7050005c6d815ae3838c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 349,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0349.txt",
+      "sha256": "6c30ea33b168673ee561ea824aee80b0bd5023efc501ee5e2bd3a54d3b75aadd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 350,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0350.txt",
+      "sha256": "82f373e90f8f74a023df938444bedf08eb530ebfe69f1e74defd567121f9f7a1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 637,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0637.txt",
+      "sha256": "b07734d1de4c007e7d9d0da3b9db2c91d7ce84fee0fa89ee3ba1b97da4e21f25",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 638,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0638.txt",
+      "sha256": "0a826cf985cacd27c676790010a956c3ab4615fefddce2d368f94c2f3825bef6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 1039,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1039.txt",
+      "sha256": "5580a89d8cfa8549426eac547994ecf0126e2010d499d3c42067ef1e25c4aeb1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 1040,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1040.txt",
+      "sha256": "57a542d5259f862e4314614f2a80a7f5aa4facdb686f0ee1f5db5b2c8f38a874",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 678,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0678.txt",
+      "sha256": "8d5b05b8709fbc28871a4ee8da6dfb8fe5a993cbc3bc367b037cfbe34a23b29f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 763,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0763.txt",
+      "sha256": "5f0e4da5e0171fb1e3cb072f64ddb1c5b220f8d5aaafa309014d77de09ffdd3b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 764,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0764.txt",
+      "sha256": "badd159882fe746d68b656cf936a30b054f37bdaa692ce875a3ac3cd55f55432",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 766,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0766.txt",
+      "sha256": "aa15b1da1a2b2dba83a43ab40339bdc075dcbf65a9f10367aa6b9ff312476840",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 848,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0848.txt",
+      "sha256": "3530cb494f1bd267973d56cbb24ea5f5a6058750ac501730f51a425774d9c8ed",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 854,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0854.txt",
+      "sha256": "ad67f1b98120a48a162489e8fba0ad5b71fa601d92dd8649f6f98dc698cfd8c3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 885,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0885.txt",
+      "sha256": "e1952964f1d7a1739eea8d5f82002839174c454d0c69d297ad45927675653530",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 886,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0886.txt",
+      "sha256": "2e6be12f67d5edbdc048de56fd06fc0a7a8b4b2e4de5637d2f5bbb991dae4bf0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 887,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0887.txt",
+      "sha256": "82237e3366bacba7828a66abeb8617f07646796f60eccb1f0e002aa2b17f7f4c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 888,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0888.txt",
+      "sha256": "8c9a28305b2d859788bee536918f372e89fc0938058910f497577cfdfb098287",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 889,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0889.txt",
+      "sha256": "7e8a7b302b1a0573ac71685a35c5bd80509e4cf866291514f9130d6f52a83efc",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 890,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0890.txt",
+      "sha256": "ce810d3d72012486a72a2f575a0b8a44ef5bd10cafa78d67650d2c7633ed7152",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 891,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0891.txt",
+      "sha256": "9f7598e03847cf1eeb3224970a3c9f3958f9b01c2b74846045c888225ac1e6d0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 892,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0892.txt",
+      "sha256": "d42129dd6ac64d4f981cca2b93b8c93d0dcd06940c3b1fc6e72e3747a0b469f5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 893,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0893.txt",
+      "sha256": "f333f1711101af5d6c30d616dd2ff914baaf468b2f7eee5d33c49b82db426f7b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 894,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0894.txt",
+      "sha256": "388fa4402ab34a4584a0a29f7c0b7ee4e0e0cb261fc9988f67b39106b6709c0b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 895,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0895.txt",
+      "sha256": "d9203367a5e8ec9c1248a113f05f5d1bfa58eb7ad1ec351322176ad4660a678d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1036,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1036.txt",
+      "sha256": "8fb527a3feb74211969d9be2ba107a577781c1e38b60d36240c67ce1ec4dd684",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1199,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1199.txt",
+      "sha256": "237f997d0edbda4f2f9069abfcf4412007e6d33a4cd343167696046629441b16",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1200,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1200.txt",
+      "sha256": "f5f0bdfd44ddeadecf0ed870d669ab27c4103a11309ecae3c2b37d0a97242cea",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1223,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1223.txt",
+      "sha256": "dbbd3340906503a1d13c1b26a45d951510cff437028079aff507f9e99382213b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1224,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1224.txt",
+      "sha256": "6dac4a9484cb8040828b2bfae26c3cc65b7ef23470bbddf608487ee7df1696a0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1225,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1225.txt",
+      "sha256": "10fd19fa83e3ad4b1fca1a3ecc1e2675f67449a2bb5a76cc6fc019fd9133e2b9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1226,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1226.txt",
+      "sha256": "6bca239f99a282a89bf0d2ec5910b8492487ca7527159c930131e9bf16a71505",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1278,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1278.txt",
+      "sha256": "8d2ae48dfd08f0b22479357f10e4c08a1bde0bdfd7899fa0ba25ff8c448115bb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1279,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt",
+      "sha256": "a77900f692a70f6d35bd390d3bf99d2a475c36c1d808afc39766635a1555ccbf",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1280,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1280.txt",
+      "sha256": "b1f4362324f360f285a02e46f2752ab69d7726020a7d69cf36568d36f7ab7b3c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1281,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1281.txt",
+      "sha256": "1eb1d0eebaaba118af8bb78a89023c1301fcf938707852cbd7375445614c7c93",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1482,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1482.txt",
+      "sha256": "b6e9223e726e07fedcc8ef95765d3bd2ac6140b6519a2781e5b23084c413ed4d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1483,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1483.txt",
+      "sha256": "65ef0fe9adc8ac9b1ec3110bc306cc72fbf656773a20dac73b6818c4acfaa4d0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1484,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1484.txt",
+      "sha256": "4c41da54bd90525405ff92c0751b25bc3b50950cd0ff32d51ac36576562dc52c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 1490,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1490.txt",
+      "sha256": "fddaca7948fa1a26f0602091ada70d277945f66b37fe201b85170a19b1979bf1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 193,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0193.txt",
+      "sha256": "6b41f3849f0786c3fa980d2d8cefa892cf954026c14a18a6d13432c5580a4861",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 194,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0194.txt",
+      "sha256": "509351af87073fd30bf33006cf0b1a7bc2916159571e5ce15d23d9526976d82c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 195,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0195.txt",
+      "sha256": "ad7d12dc56b82523cdcc713a62a8dc65e802b4ab869896c8be619b8f2a8dbb6a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 198,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0198.txt",
+      "sha256": "401b81bfdc35cfa5d1bab7b0a903fe5094554a07659904e520bac269ab7d9b19",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 199,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0199.txt",
+      "sha256": "326817c8c83a0e29dcef294ece99f715c22fa16bb67a5aa5b96989536f11fc26",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 200,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0200.txt",
+      "sha256": "c940d0cf7cab14b1c80a0026557852e710ba76b4a8765197807767dcf2aaa5d8",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 201,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0201.txt",
+      "sha256": "0dbd3d39266cd0f3dbdd657921811aabf4a16ee799bc37dc3eb51d2cf04210a5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 202,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0202.txt",
+      "sha256": "5b376906b3d82f48590b7ca7997c00494735391673d306e008923eebdc190224",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 496,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0496.txt",
+      "sha256": "5269835e5085202f19bbab5f00596a82a3132db94ad69e69d760af32f61e7475",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 497,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0497.txt",
+      "sha256": "efba7568f3874c95006c527684568cc0b8cc58ccf3b399cd73ebaf227b93abcd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 498,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0498.txt",
+      "sha256": "6a5826d77a810efec0dfc5b3916b8a4978ac477c77472d1f24a062c87f6a01b8",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 499,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0499.txt",
+      "sha256": "21a7056ba44efd40b33a9e699f0b3874abb687ace2ff69988f3e1ef60c9cb544",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 552,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0552.txt",
+      "sha256": "7eeb3e1b2a54d9b7f6ef888b90d91846631b2bd7114353b1fef24dafb80b5be5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 553,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0553.txt",
+      "sha256": "dc385cbcb2774d8dfc4d8434d8fcd3efd6d7cd8fa63bcef558dec1e3d36c9b2b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 554,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0554.txt",
+      "sha256": "a135e0f939bc7367e79e72013619b53460c3ddcd823a73efc75688b04027f23c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 815,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0815.txt",
+      "sha256": "7db3517e39cc24280fcd1b5cf0c5d355f409361f20775e6f36e4ddfd66b7c5b7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 846,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0846.txt",
+      "sha256": "f361dfe282d2365982ddadbb9aa44224b87ca4bf4983eeaced50c8828794ec42",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 847,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0847.txt",
+      "sha256": "2b3b54fa56b8c582e0e018e59c9a6bb18240f9a67e8f9204d50d097894c4f8a8",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 848,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0848.txt",
+      "sha256": "b21e2ff49f2d5fc5ac45f85dbc32290a1412adf00e696ac3070da5df5496e712",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 849,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0849.txt",
+      "sha256": "651f8f33fa58035ab8bafefc611df4253308a9fc613bf6163748f129e3439fca",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 850,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0850.txt",
+      "sha256": "0d93174af72c034deb3f92779964c70732eac125116b5b8cc14094208e77a093",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 851,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0851.txt",
+      "sha256": "ea221b52d836c633cdc395c49f8946fa5a44420c82e376b0dbcd2890794325da",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 877,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0877.txt",
+      "sha256": "9b9e43e4e3e99374aa29f6d2a9ccf30a3101b34898e8a2224a8e4d80ea8a8da2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 891,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0891.txt",
+      "sha256": "83b9a4ee54b6a043fd25cf6ee003b2c9a7e42a4b703c35f136987860baf54d3f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 892,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0892.txt",
+      "sha256": "fcffcb57fd1a163d6ab3ea181ffec3fe0f4b93c3df81dd097833081f0dae4bc2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 893,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0893.txt",
+      "sha256": "8647fa0ea848e6b30a3c493c352b7f5d85462018e492cba9133cdf4cdd796d68",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 894,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0894.txt",
+      "sha256": "69a01f2593b9abe906d8b2d1c6519f912200ab36078bfbd031b7a105a3c9a730",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 895,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0895.txt",
+      "sha256": "5484b3fe88df454533281fb03b7c8023970a960d83179e021e8c54c49c3f83a9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 900,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0900.txt",
+      "sha256": "d4d047fd3b2d64612765fa2e92d7b6790be349ed97a0a058155385e0e217f63a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 901,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0901.txt",
+      "sha256": "14b27429bbec7c588313986a21aee005b5d0d248b22c25a4c78216a67c4b8299",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 902,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0902.txt",
+      "sha256": "66354517819db92d64924ab08862cdc1899af7433ce365b2375c84537622eca2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 903,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0903.txt",
+      "sha256": "1a48e0d49d4a121486c59dff48e4724db6db578fb3e3281987f59e9feb64c678",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 904,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0904.txt",
+      "sha256": "5e4ca4636f4c21416603954e89931b5d4e467b405edd25b120e6355473061d71",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1579,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1579.txt",
+      "sha256": "9bea274b86f2f16b39a792367143df798020d749a11e91aa8655f56f5e12d777",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1580,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1580.txt",
+      "sha256": "0b84d02474fb6a41ff6392e5d7774ac76017a40fa81289a41cfa6a5f12c3679d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1637,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1637.txt",
+      "sha256": "a76946365b556b29e73e38aae324991613198dc3c16da313839428b46e491684",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1638,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1638.txt",
+      "sha256": "17ff92edabad0a1702dc8d849442c678849881a39c05f60e78541f6352fdd1a7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1639,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1639.txt",
+      "sha256": "2370473313d8f1976b247e3f0a2960a23c3899e73b0ef16274c28908d185a465",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1640,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1640.txt",
+      "sha256": "f1fd2b0c3c837b5c705da8ba3d70ed3420462a6f6d3c640a632fcb9b7ed7ba65",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1674,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1674.txt",
+      "sha256": "1eef6f43d2c04134f7f49e40f2696c2028c3b4be038175df0d64920dd91c8834",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1690,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1690.txt",
+      "sha256": "bdccd8964b9aa256ad89bc72899374bae0a493564fe149922f6944ddf61c1eb6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1695,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1695.txt",
+      "sha256": "5d2c158861bea0aca8cb6cf70b50c00217770e632439d9552deefe743a9c7fae",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 1731,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1731.txt",
+      "sha256": "c57cf9b8d4e8871a949b9b9ec9b239f95208bed7ce9fd446557158b65603bea5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 40,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0040.txt",
+      "sha256": "05cace6cadbd05cf042fc154e4e514cc90a1c6ca822614c16b69ec742d5d44d1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 42,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0042.txt",
+      "sha256": "21d526561bf4746c154011b3838566ea5e67a1c4c8888c7fdd0d959e4331babd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 43,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0043.txt",
+      "sha256": "65f45abe51e032655056d75d6b8f38b78820a46e20e7d90e56ac77c3221846b9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 186,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0186.txt",
+      "sha256": "6c73283773ac5cac2b9b5dbe6c8e5bac82f0557f3260d7a923b012fb98b23e45",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 187,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0187.txt",
+      "sha256": "1b8e4b8a3534f6da3a8c933825e4bc69419583a397de23c6451756d9af64365f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 419,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0419.txt",
+      "sha256": "4d5dad8dede906f22e2cad9dac7ea9aa052ea85af074ff6fd79a44ae89b9a8f9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 420,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0420.txt",
+      "sha256": "5c46ce276251743130fb9d94f4f43c1e769bc0566a425318e780221d0ede6ff3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 677,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0677.txt",
+      "sha256": "5c2cc844ef2c2aa23e2b03cd8bd8370b724331da44fc979de5c88a0d99c57002",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 991,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0991.txt",
+      "sha256": "cddc8181fc6670d855c477c1a0c8fe228d571272b6bc9b35b9ab88987238ee62",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 992,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0992.txt",
+      "sha256": "3270f358b7c27ac64de6dd98b6ddd742eeb5ef194b4f77a7c490b6d2a528cd29",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 993,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0993.txt",
+      "sha256": "f10066b19379d2bbda327fb0c57534b7b0f982de25c0d2cda87c9aa3d0dd8138",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 994,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0994.txt",
+      "sha256": "16b858721ee901c562eada710b5e76fa8a850bd09dc122ff9a5f0f4f0064bdd5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 995,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0995.txt",
+      "sha256": "453f64e93b88ec28f2daf76022050705fa679173f7b86e81c9ab8ef130294459",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 996,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0996.txt",
+      "sha256": "0387676d7e5dfec2ae3829badb35a925079036c764b88fd7634dbbf8df000e76",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1070,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1070.txt",
+      "sha256": "13a67d7b60eae103048576b4b4e9282c78ff78fd9c2d116c4127637fc2afdf5d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1071,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1071.txt",
+      "sha256": "11954bf13760ff6e98d7cc01df53febfb7645c7ea99b521dd834606020d03857",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1284,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1284.txt",
+      "sha256": "90771f4453396b18af2a45a0d1690757731ba3c30a832234afb944e6e389ebc5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1297,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1297.txt",
+      "sha256": "bec5cbb42da691f35842d6199fb6f7c4fa63ef4685548054a0d6b03d5998bde5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1298,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1298.txt",
+      "sha256": "b6c809673078133bad495e36e9572c679ba732baaaa561dc8a7b323b50f2852a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1299,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1299.txt",
+      "sha256": "b1e470b37e908a67e08ec6145d49f11911cde098639879b37fba8264a8b1510d",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1394,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1394.txt",
+      "sha256": "dac3fe9ec06b5b392e315b75314bb5d26eb234dff9fa620e8a8126541d6268a4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1499,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+      "sha256": "306e9e6311fb1d4d0e749f6db6bfc03ed0dbf7b5df30f7cf1463bf588f3b1ca1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1500,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1500.txt",
+      "sha256": "c70673dc0998dc1cc240d57a6391989a2896d2a6c41fc00fad968d8f85627768",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 1501,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1501.txt",
+      "sha256": "19013d31521d36682bf1dcde13ebd84af4d2a23fe1c631e8f553343101f891dd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 70,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0070.txt",
+      "sha256": "0b073558767d49c301ad766f27cf38ca74520754d65be5d5687710189b15df41",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 71,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0071.txt",
+      "sha256": "a52cfba2b76b904918adea68f93177fd2076ce092289ad10cbb3be74c56990d6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 321,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0321.txt",
+      "sha256": "335d58dbe47045c1da06926d1c4228fb0c8159e8a3ece78af33326f8cc67dbda",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 489,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0489.txt",
+      "sha256": "5c9badf713963a6ec3f80fac4e3c5458b348a48e8085740ba8c64bb7aa13d653",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 561,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0561.txt",
+      "sha256": "6c1ccfb2e6c9e83f0e6d74be5296a1063bda26c701a15dcc527969da92bad204",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 565,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0565.txt",
+      "sha256": "ebe6ef8703308e0195d11a9fe48184459e35568cc507ce83dbb0273170a72462",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 566,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0566.txt",
+      "sha256": "c0b1aa277be433db53baa3a72978b43122f552b4f4863c5580bcb5a0d2ef4e5e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 569,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0569.txt",
+      "sha256": "6f66802b5fdc734c1febbbcfffbea065db1a40cb4a4fa90c4b9872210a1cf80b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 570,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0570.txt",
+      "sha256": "142c4c4613da5903a4a63e12cabfacee199a2a99651820d41bbb200477563921",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 571,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0571.txt",
+      "sha256": "009b09519bcc464bb9f3ab1c58c98ac6bfb615d2305e0428e255e2a0eca87da3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 572,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0572.txt",
+      "sha256": "e6b7b900c28d7b977bba10e8096835db347fccb6673d921aebd4ad87fcfc444b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 573,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0573.txt",
+      "sha256": "0cc1d085c166f8f179f58d94108713c3a74397bf6d83c2f085831a8c83914fcb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 577,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0577.txt",
+      "sha256": "7377656362a97c8dc32b3d548505a3c16dfe7715c733988d2aff1cc26323b236",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 584,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0584.txt",
+      "sha256": "8e83073e868c95c0282f3da8623928e1b03cbda6fdf15086bb696ae1beb8af1a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 585,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0585.txt",
+      "sha256": "7a9adb7291e196759a0a4d05c4f915719540ab9ffe69c99eb727a6bffbc7d6cf",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 586,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0586.txt",
+      "sha256": "d29d9e6ece2aa295e3648b70df0f7784bb3a8a7f72e8f23fcee3a3c94eddb4bf",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 587,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0587.txt",
+      "sha256": "eb72122372c11bd73971bca44a2b76297bbb7392ca233b64cf20cefe3d7b7697",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 635,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0635.txt",
+      "sha256": "9ad247fbea309fc793bd741a9a55080eb3cec7eed2b4c09a347e95a6abcb90a7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 671,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0671.txt",
+      "sha256": "00dbb416bb304e06b63ec294b2f965952c90a4b40f709ea69e7982be60886541",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 704,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0704.txt",
+      "sha256": "926a761bdbb074806ac035fff15a9951ea2a0709075ee1762cbb1df39acfeccf",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 839,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0839.txt",
+      "sha256": "819770befac2daa02332caabd259baa164321b9779ee616aa5b5e77282e68ba8",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 840,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0840.txt",
+      "sha256": "3904673c469a38f66cd70e0cb5ca4e2257e6c6219ed9081351da9b2e1910146a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 841,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0841.txt",
+      "sha256": "85731c1e0dad46fe23daf4f8a200ed6afa7523a788636eec33f77b280d2b373e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 842,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0842.txt",
+      "sha256": "24d176d60ed8ed7004e86ab31a3aba381778b94a42a2594d88da4940f9a28c6a",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 843,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0843.txt",
+      "sha256": "fdfd5fad76bcc257a5a8d094e1953fa17f0fe3c99d9587fb7feebf6cacd172d2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 913,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0913.txt",
+      "sha256": "2abfd53f83b6ca2449b7b35c17fd1b6f3f54590be3d62d9a81858729f6c5c60b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 917,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0917.txt",
+      "sha256": "5b90de738b10dfdaf332c684bcfb78c7f00ef1e4bdae135778e286db1a5353be",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 930,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0930.txt",
+      "sha256": "80a58c6b039042f3e829cb28ca1cee5f972d175f93d83a5c15572e1d2ddf4e03",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 931,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0931.txt",
+      "sha256": "01f0058964560a4a4c0893d9517ab1be8306e614f75ef4719437da56b7cbdca3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1144,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1144.txt",
+      "sha256": "8764fd536bfe4e3b4b96d52a16c97007db55a69e1d9188236c83396c4bf56af9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1145,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1145.txt",
+      "sha256": "3223f81b82aa788425c837e1529a1b0ac4d95f3ec1750a212d5a65704bc29562",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1146,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1146.txt",
+      "sha256": "d62e04d25e25a92540850445fd5424b914dfe3b8de4e3c4fa9b9f39ee6677048",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1432,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1432.txt",
+      "sha256": "1161d717379ec9adfed36662e12a5bee5ac9798f54d76253641e7b930329a8fb",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1433,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1433.txt",
+      "sha256": "a870bc386ed0acf0e3f30afbb40a22ed1734ed6bc37fc9c3cf08983dc9780c80",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1502,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1502.txt",
+      "sha256": "857b25f0a17ae2a57e97bdf57a327d3eb1adeedc65f3a47c0551890bdb77cc00",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1503,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1503.txt",
+      "sha256": "236164727fdbe5002e0b40348e6383cef573732ff4e2fc46ad908a0f716e6853",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1572,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1572.txt",
+      "sha256": "c90891354de89f6925054f7bbda4811b57a20d8ded22e9e12ff271db661504ef",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1573,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1573.txt",
+      "sha256": "ba6cc8a4690ce3857c695b0c65b69b6568263722a9b4d6f701c0d5b143ef59c5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1574,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1574.txt",
+      "sha256": "9a85783350acc9f38799adfdc825e2958d72eb816353a0e5011d603be5c3b654",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1585,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1585.txt",
+      "sha256": "7d0ec4bef519f6a8c76f8d891aed92130d97717167df4c331f0a1678b9b03cda",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 1586,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1586.txt",
+      "sha256": "e53f8ac14040df1278bec38920cbc5b23e3afd7a358f240fe33130587c5699a1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 28,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0028.txt",
+      "sha256": "2b932bd2eabc9d68ac09e612cf9ecafaf48a74cd007d7aca055c0e4c91f54a01",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 816,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0816.txt",
+      "sha256": "9086fe93ce1db77d748d7233c355b41ea066302fb897eaa64a87fe4785746630",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 817,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt",
+      "sha256": "79318663984eadea5d6b428f855e3e6f95d6d41edd743a7d3d058c8471ca2055",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 821,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0821.txt",
+      "sha256": "ee2bda50c81363231859811aa4176b177ff645860667403fdef4c0c3f6f9a947",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 822,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0822.txt",
+      "sha256": "ed9308c17c5089db37136823480f5bd48fa0a0f1e26b06a19eac5df2d16a8966",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 823,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0823.txt",
+      "sha256": "46ca2aff6207bb3f8f448dd83bbc71700174f3ae9b1abdc8793f81523b66a836",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 824,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0824.txt",
+      "sha256": "e1e85ef12549f22f56f82e43618557f8718710d092f9f596b35c968a541a59cf",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1209,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1209.txt",
+      "sha256": "b1fa077a24a1505590a03e9207af75973d2cdca44e3f4ef7503ec4955c3c2da2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1251,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1251.txt",
+      "sha256": "882fa3c145b1376d12bcfef7aaecd8db558eee38f793e1b176ce1ee047272578",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1252,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1252.txt",
+      "sha256": "0d466cdf8664d27ba07e7cf1289c7c4c6a53d7b22b0b44847d68cd62bbbc92c4",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1253,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1253.txt",
+      "sha256": "a8e6f9f8cfca65b99bca8a4a57975fce3299ed781b621e165312517196b4b7e2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1261,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1261.txt",
+      "sha256": "44a11086376f3e33406730c39d906f7356f06cc28352a2ba2a9bcc75abd21ea5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1275,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt",
+      "sha256": "009fd2c54c16d12b29d80be99618cccaecf0863bbc7bac912bb426f602f5dffd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1276,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1276.txt",
+      "sha256": "d030b2c9aadf7cf1bb5ae8655c8fc0a83e061b95f920251bc31c50112c4928c1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1277,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1277.txt",
+      "sha256": "a79b27b941b875542e35903f234c935720249997b37f78a2ca04892680bc43f8",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 1278,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1278.txt",
+      "sha256": "6b9d39712d47e50de591fce7c7a41af29051af4174bd11f581b981db05af0897",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    }
+  ],
+  "claimSourceMap": [
+    {
+      "claimId": "expansion-b151-nemil-resupply-and-the-catal-crossing-interrupted-supply",
+      "subject": "Nemil resupply and the Catal crossing",
+      "entityId": "world-nemil-resupply-catal-crossing",
+      "field": "interrupted_supply",
+      "summary": "The later shipboard scene shows Nemil war biremes and supply transports withdrawing, some transports still half-loaded: the resupply has been abandoned. Hellian's Nemil brandy establishes that at least one commodity reached a Malazan soldier, not that every ship completed provisioning. Keneb subsequently recalls traders coming out from the harbours and an active exchange interrupted by the eastern sky's eruption. This resolves the earlier order into a begun but interrupted offshore operation, not a narrated landfall.",
+      "evidenceType": "Bottle's observation, Hellian's possession and Keneb's retrospective account",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_151.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1199.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1200.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1223.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B151",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b151-nemil-resupply-and-the-catal-crossing-onward-course",
+      "subject": "Nemil resupply and the Catal crossing",
+      "entityId": "world-nemil-resupply-catal-crossing",
+      "field": "onward_course",
+      "summary": "After leaving the Nemil coast, the fleet crosses the mouth of the Catal Inlet. The four-day crossing is the Nemil captain's estimate under ideal conditions, while the lead ships have already covered roughly a quarter of the distance under the extraordinary wind. The report of damaged Edur ships is second-hand; Nether's proposed clash with the Perish and Keneb's explanation of Nemil silence remain hypotheses. Neither is a witnessed Perish battle or completed arrival.",
+      "evidenceType": "narrated sailing, reported sailing time and competing inferences",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_151.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1224.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1225.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1226.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B151",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b152-trynigarr-summary",
+      "subject": "Trynigarr",
+      "entityId": "trynigarr",
+      "field": "summary",
+      "summary": "Trynigarr is the quiet Trell elder who commands at Bayen Eckar after the other elders are incapacitated by a poisoned ritual brew. In Mappo's historical recollection he defeats Saylan'mathas's larger Nemil force through concealed detachments, attacks on the baggage camp and cavalry, and a missile assault culminating in sacks of scorpions. This is his first battle, not evidence that he had never exercised leadership before.",
+      "evidenceType": "Mappo historical recollection and narrated battle",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0886.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0887.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0888.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0889.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0890.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0891.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0892.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0893.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0894.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-trynigarr-later-years",
+      "subject": "Trynigarr",
+      "entityId": "trynigarr",
+      "field": "later_years",
+      "summary": "The account credits Trynigarr with six further successful battles and a treaty conceding the Trell steppes and hills. Later Nemil destruction of the bhederin herds forces the clans' surrender; Trynigarr dies drunk in an alley years after his military victories. Mappo's account of his final talkative years is explicitly something he heard. No exact calendar year is supplied.",
+      "evidenceType": "historical outcome and Mappo's reported later information",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0894.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0895.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-turble-summary",
+      "subject": "Turble",
+      "entityId": "turble",
+      "field": "summary",
+      "summary": "Bugg identifies Turble as the holder of Gerun's betting tiles. Tehol says he owns Turble and devises a false suicide: a substitute corpse, Turble's blood, a fire and escape through the usual smuggling route. These pages establish the plan and the threatened debt, not a narrated completed substitution or Turble's actual death. Later lower-case turble in dialect speech is not a new appearance of this man.",
+      "evidenceType": "Tehol and Bugg planning dialogue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0202.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0203.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0204.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-uhandahl-summary",
+      "subject": "Uhandahl",
+      "entityId": "uhandahl",
+      "field": "summary",
+      "summary": "Iparth Erule reports to Kadagar that Uhandahl, the last to drink, has died after tearing out his own throat. The exchange identifies Kadagar as First of Thirteen and discusses Kessobahn's still-flowing blood. Uhandahl's death and manner of dying are Iparth's immediate report; the page does not narrate his individual act or supply a longer biography.",
+      "evidenceType": "Iparth Erule death report",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0028.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-ullan-summary",
+      "subject": "Ullan",
+      "entityId": "ullan",
+      "field": "summary",
+      "summary": "In Whiskeyjack's account of the pursuit through Raraku, Kalam identifies Ullan among the desiccated bodies encountered along the trail. She is described as a Soletaken priestess of Soliel. This establishes the attributed identification and religious role, without specifying her animal form or separately narrating how she died.",
+      "evidenceType": "Whiskeyjack retrospective account of Kalam's identifications",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-ulpan-nodost-summary",
+      "subject": "Ulpan Nodost",
+      "entityId": "ulpan_nodost",
+      "field": "summary",
+      "summary": "Onrack names Ulpan Nodost among the Logros bonecasters and then says Ulpan and Benasto remain with Logros while considering who the renegade bonecaster might be. This is Onrack's account of affiliation and whereabouts in that discussion; Ulpan is not identified as one of the six renegades or given an individual action here.",
+      "evidenceType": "Onrack assessment of known bonecasters",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-ultama-summary",
+      "subject": "Ultama",
+      "entityId": "ultama",
+      "field": "summary",
+      "summary": "Ultama joins the ten-member pack of pale Hounds approaching to claim Dragnipur. The narrator describes a sleek, long-limbed animal, a broad head held low, a sinewy neck and exposed upper canines of dagger length. The pack's purpose and its comparison with the Hounds of Shadow do not independently establish Ultama's later individual fate.",
+      "evidenceType": "pack arrival and physical description",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1394.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-uludan-summary",
+      "subject": "Uludan",
+      "entityId": "uludan",
+      "field": "summary",
+      "summary": "Uludan leads the Skathandi Fourth Troop. A messenger attributes to him the judgement that nearby Kindaru could not have killed the raiding party. The messenger's suggestion of sorcery is his own, not Uludan's. The Captain sends twenty knights to reinforce the troop and enforce the search for the killers; this is an order, not proof of its eventual success or Uludan's punishment.",
+      "evidenceType": "messenger report and Captain's orders",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0419.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0420.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-untilly-rum-summary",
+      "subject": "Untilly Rum",
+      "entityId": "untilly_rum",
+      "field": "summary",
+      "summary": "Ruthan Gudd's assessment places Untilly Rum among the field-promoted officers, commanding the light lancers. He is described as island-born, an accomplished rider, and transferred from the marines after his soldiers put a deathmark on him. The reasons for that deathmark remain explicitly unknown outside the soldiers concerned.",
+      "evidenceType": "Ruthan Gudd's assessment of fellow officers",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0671.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-urdan-summary",
+      "subject": "Urdan",
+      "entityId": "urdan",
+      "field": "summary",
+      "summary": "Urdan helps Chaur and Fenar strip the dead horses after the attack outside Barathol's village. The later scene confirms that he butchered the animals but left the remains unburned despite instructions. He also joins those pressuring Scillara to accept her baby; the narration presents that pressure through Barathol's disapproving viewpoint. These are separate practical and social actions, not a medical qualification.",
+      "evidenceType": "observed village work and Barathol's assessment",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0763.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0764.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0766.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0848.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0854.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b152-urger-summary",
+      "subject": "Urger",
+      "entityId": "urger",
+      "field": "summary",
+      "summary": "Urger is the half-Nerek mage accompanying Finadd Arlidas when the latter tries to requisition Seren's escort. Urger recognizes Corlo as a mage and warns that he could kill the troop. Corlo then alerts him that the demon in the barrow is escaping; Urger rides back urgently. The exchange establishes the warning and departure, not a completed binding or a demonstrated attack by Corlo.",
+      "evidenceType": "encounter, threat assessment and departure",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_152.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1039.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1040.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B152",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b153-guild-organizers-after-the-letherii-collapse-continued-operations",
+      "subject": "Guild organizers after the Letherii collapse",
+      "entityId": "world-guild-organizers-collapse-aftermath",
+      "field": "continued_operations",
+      "summary": "Rucket and Ormly remain active in a hidden chamber during the riots. They discuss operatives in position and the danger that Tehol's rescue may fail. Later Ormly hires criers in Creeper District and brings the recovered finger to Brys as he emerges from Settle Lake. These are individually shown actions, not merely a collective assertion that the Guild escaped.",
+      "evidenceType": "organizers' dialogue and narrated operations",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_153.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1579.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1580.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1637.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1638.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1639.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1640.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B153",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b153-guild-organizers-after-the-letherii-collapse-named-outcomes",
+      "subject": "Guild organizers after the Letherii collapse",
+      "entityId": "world-guild-organizers-collapse-aftermath",
+      "field": "named_outcomes",
+      "summary": "Ormly is present when Brys tends the injured Tehol, who then speaks. Bugg attributes the public acclaim to Ormly and Rucket's spending on criers, and Rucket subsequently converses with Tehol in the public procession scene. Both organizers therefore survive to those points. None of these scenes supplies an individual roll or destination for the unnamed refugees previously housed beneath Adventure Alley; their earlier group shipment report cannot be converted into named survival certificates.",
+      "evidenceType": "observed survivors and Bugg's account of publicity",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_153.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1674.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1690.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1695.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B153",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b154-urudat-summary",
+      "subject": "Urudat",
+      "entityId": "urudat",
+      "field": "summary",
+      "summary": "Brys identifies Urudat as the earlier King's Champion associated with Sarat Wept; Kuru Qan confirms the identification. The sword is roughly four generations old, one of the last in the Blue Style. Brys knows images of the large man in frescos and tapestries, while Kuru Qan calls him reputedly quick. The weapon's left-handed balance is observed, but its failed death-triggered shattering enchantment does not date or narrate Urudat's death.",
+      "evidenceType": "Brys and Kuru Qan's historical identification and weapon examination",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0637.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0638.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-urul-summary",
+      "subject": "Urul",
+      "entityId": "urul",
+      "field": "summary",
+      "summary": "Urul is Huldo's chief server. He beckons Tehol over, reports that Huldo is at the Drownings, and says the three waiting women frighten him. The narrator describes the effect of his poor hygiene on customers. This is a brief workplace encounter, with no later fate established.",
+      "evidenceType": "narrated tavern encounter and Urul's report",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0096.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-urum-summary",
+      "subject": "Urum",
+      "entityId": "urum",
+      "field": "summary",
+      "summary": "Urum's Lenders is named as the place of Ublala Pung's violent disturbance. Tehol subsequently calls Urum an extortionist who deserved the damage. These references establish the lending-business name and Tehol's judgement, not an independently narrated appearance, a complete ownership history or proof that Urum was among the people killed.",
+      "evidenceType": "Brys and Gerun's conversation; Tehol's judgement",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0185.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0186.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0187.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0188.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-urusan-summary",
+      "subject": "Urusan",
+      "entityId": "urusan",
+      "field": "summary",
+      "summary": "Urusan of the Owl Clan is the grandmother whose corpse Bugg attends among six grandchildren. The children report that an armed master's entourage killed her after she begged for coin; Bugg recognizes the implied Gerun Eberict. Bugg identifies her name and clan while touching her forehead and offers Nerek interment. The killing is reported, while the corpse and preparations are directly encountered.",
+      "evidenceType": "children's account, Bugg's identification and funerary preparation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0324.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0325.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-uruth-sengar-identity",
+      "subject": "Uruth Sengar",
+      "entityId": "uruth",
+      "field": "identity",
+      "summary": "Uruth Sengar and the existing Uruth record refer to the same Sengar matriarch: the sons pass their mother at the household tapestry, and Mayen sends Feather Witch to Uruth Sengar in the same household sequence where Udinaas immediately calls her Uruth. Preserve the existing Uruth profile and both provenance rows; the longer name is an alias, not a second woman.",
+      "evidenceType": "continuous household context and explicit full-name/short-name usage",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0034.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0349.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0350.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B154",
+      "domain": "alias"
+    },
+    {
+      "claimId": "expansion-b154-uruth-sengar-political-choice",
+      "subject": "Uruth Sengar",
+      "entityId": "uruth",
+      "field": "political_choice",
+      "summary": "After returning from the fleets, Uruth presses Tomad to seek an alliance with Hannan Mosag for the survival of the Edur. Her account of the K'risnan's manipulation and her assessment of Bruthen Trana's disappearance remain her deductions. She and Tomad retain mementos of their sons, including the forbidden Trull.",
+      "evidenceType": "Uruth and Tomad's private debate",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0846.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0847.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0848.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0849.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0850.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0851.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B154",
+      "domain": "alias"
+    },
+    {
+      "claimId": "expansion-b154-uruth-sengar-imprisonment",
+      "subject": "Uruth Sengar",
+      "entityId": "uruth",
+      "field": "imprisonment",
+      "summary": "Rhulad condemns his parents for keeping their liberated Sepik kin in chains and orders two months in the Fifth Wing dungeon crypts. Uruth and Tomad are escorted to opposite cells. In the ensuing conversation Uruth acknowledges that their treatment of the captives had been vengeance against their own kin. The order and confinement are established; these pages do not establish later release or death.",
+      "evidenceType": "throne-room judgement, narrated confinement and conversation overheard by Feather Witch",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0891.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0892.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0893.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0894.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0895.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0900.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0901.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0902.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0903.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0904.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B154",
+      "domain": "alias"
+    },
+    {
+      "claimId": "expansion-b154-uster-taran-summary",
+      "subject": "Uster Taran",
+      "entityId": "uster_taran",
+      "field": "summary",
+      "summary": "Uster Taran attends Rautos Hivanar's council and challenges his continued leadership over the currency shortage. He speculates about an external financial attack, then apologizes after Rautos explains his inquiries and preparations. Unlike a name present only in Tehol's partly invented list, Uster is independently encountered in this scene. The meeting does not settle his later financial or personal fate.",
+      "evidenceType": "narrated council meeting and competing economic assessments",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0496.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0497.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0498.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0499.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-vaderon-summary",
+      "subject": "Vaderon",
+      "entityId": "vaderon",
+      "field": "summary",
+      "summary": "Vaderon is Kallor's war horse in a remembered battlefield scene. The horse has taken a spear thrust meant for Kallor and is dying as Kallor kneels beside it. The scene links the animal's mortal wound to its protection of its rider; Kallor's bitter judgement of the horse and himself is not an objective account of the animal's understanding. No named battle or calendar date is supplied.",
+      "evidenceType": "Kallor's memory and self-condemnation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1070.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1071.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-vanut-degalla-summary",
+      "subject": "Vanut Degalla",
+      "entityId": "vanut_degalla",
+      "field": "summary",
+      "summary": "Vanut Degalla is named among the Andii faction leaders in Endest Silann's memories of Kharkanas. Andarist says the conflict between Drethdenan and Vanut is nearing its end; another memory names Vanut's followers among the dead near the temple. These references do not identify Vanut's personal corpse or establish that a faction's defeat necessarily meant its leader's death.",
+      "evidenceType": "Endest's recollections and Andarist's report",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0186.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0187.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0677.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-velbara-summary",
+      "subject": "Velbara",
+      "entityId": "velbara",
+      "field": "summary",
+      "summary": "Velbara is a Capan recruit who has survived the defence of Capustan and earned her place among the Grey Swords. She stands beside Itkovian as he orders the Great Hall yielded and later accompanies him onto the concourse with another woman. The passage distinguishes her from the woman who had been training recruits; it does not transfer that duty or a later title to Velbara.",
+      "evidenceType": "Itkovian's assessment and narrated movements",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0668.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0676.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b154-venasara-summary",
+      "subject": "Venasara",
+      "entityId": "venasara",
+      "field": "summary",
+      "summary": "Venasara joins Pallid, Lock and Cast as the pale Hounds gather. She still bears physical signs of having raised young; the narrator then describes the ten-member pack's approach to claim Dragnipur. No father, litter count, offspring names or individual later outcome for Venasara is established by this passage.",
+      "evidenceType": "pack arrival and physical observation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_154.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1394.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B154",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b155-after-dragnipur-individually-witnessed-returns-sword-breaking",
+      "subject": "After Dragnipur: individually witnessed returns",
+      "entityId": "world-dragnipur-later-exits",
+      "field": "sword_breaking",
+      "summary": "Brood places Dragnipur across two anvils and brings his hammer down. Vorcan explicitly says she does not know where its prisoners will emerge; Brood offers no reassurance. Envy then reports that her father has returned. This sequence supports breaking the prison and an immediate reported return, without a common destination for everyone it held.",
+      "evidenceType": "narrated act, admitted uncertainty and Envy's report",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_155.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1500.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1501.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B155",
+      "domain": "magic"
+    },
+    {
+      "claimId": "expansion-b155-after-dragnipur-individually-witnessed-returns-draconus-return",
+      "subject": "After Dragnipur: individually witnessed returns",
+      "entityId": "world-dragnipur-later-exits",
+      "field": "draconus_return",
+      "summary": "A later scene directly names Draconus as the figure emerging onto a devastated battlefield after darkness and freezing destruction. He forms and sheathes a sword and walks away. This is separate positive evidence of his return to the world, not a location deduced solely from a broken binding or Envy's announcement.",
+      "evidenceType": "direct narrated manifestation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_155.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1144.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1145.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1146.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B155",
+      "domain": "magic"
+    },
+    {
+      "claimId": "expansion-b155-after-dragnipur-individually-witnessed-returns-apsalara-later",
+      "subject": "After Dragnipur: individually witnessed returns",
+      "entityId": "world-dragnipur-later-exits",
+      "field": "apsalara_later",
+      "summary": "Apsal'ara later opens a path for Nimander and his companions and emerges near the dragon battle, then reaches Kalam at the barrow and names herself. The subsequent coastal journey explicitly includes her with Nimander's party and Fiddler's troops. These later encounters establish survival and movement outside Dragnipur; they do not supply a step-by-step account of her immediate exit when the sword broke.",
+      "evidenceType": "Apsal'ara viewpoint, self-identification and later party inventory",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_155.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1251.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1252.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1253.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1261.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B155",
+      "domain": "magic"
+    },
+    {
+      "claimId": "expansion-b156-ventrala-summary",
+      "subject": "Ventrala",
+      "entityId": "ventrala",
+      "field": "summary",
+      "summary": "Ventrala is the K'risnan sent with Merude warriors in pursuit of Fear Sengar. At the mountain fort he feels his chaotic power withdraw before Silchas Ruin. Ruin spares him to carry a warning to Hannan Mosag; Ventrala intends to seek an escort back to Letheras. His survival of this encounter is explicit, but the delivery of the warning is not shown here. His explanation of the Crippled God's withdrawal is his interpretation.",
+      "evidenceType": "narrated confrontation and Ventrala's interpretation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0193.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0194.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0195.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0198.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0199.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0200.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0201.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0202.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-vered-summary",
+      "subject": "Vered",
+      "entityId": "vered",
+      "field": "summary",
+      "summary": "Vered speaks for the sailors urging Gesler to save Ripath from the mob. During the escape he dies from a harpoon wound in his chest and Gesler rolls his body overboard. He is distinct from the unnamed sailor subsequently dying of a cut artery.",
+      "evidenceType": "narrated attack and escape",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0203.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0209.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-vildron-summary",
+      "subject": "Vildron",
+      "entityId": "vildron",
+      "field": "summary",
+      "summary": "Vildron is the gate guard whose companion recognizes the wounded Coll Jhamin. At that companion's request Vildron fetches a still-hitched wagon, returning on its seat behind two horses. The recognition and claim to have served Coll belong to the other guard, not Vildron.",
+      "evidenceType": "Paran's arrival and guard dialogue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0528.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0530.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-vole-summary",
+      "subject": "Vole",
+      "entityId": "vole",
+      "field": "summary",
+      "summary": "Vole is Ragstopper's lookout, reporting a fleet's bearing to the First Mate during Kalam's voyage. In the later Malaz harbour scene he is aloft on Cartheron Crust's Drowned Rat and reports four approaching dromons with silver glints at their mastheads. Crust trusts the report and orders urgent loading. This continuity of a named crewman does not prove that the two named vessels share one hull.",
+      "evidenceType": "lookout reports and captain's response",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0689.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1280.txt"
+      ],
+      "bookGates": [
+        "dhg",
+        "bh"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-vorlock-duven-summary",
+      "subject": "Vorlock Duven",
+      "entityId": "vorlock_duven",
+      "field": "summary",
+      "summary": "In the Gral legend recalled by Taralack Veed, Vorlock Duven commands the Karasch Legion and sends seventy-four Gral warriors into the Tasse Hills to provoke a campaign of subjugation. The account places this two months before the Great Fall. This is a relative historical placement within a remembered legend, not an independently dated calendar entry or a narrated personal fate.",
+      "evidenceType": "Taralack Veed's recollection of Gral tradition",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0877.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-vrager-summary",
+      "subject": "Vrager",
+      "entityId": "vrager",
+      "field": "summary",
+      "summary": "The Factor suggests Vrager as the arsonist at Arbat's home. Arbat accepts the suggestion aloud and describes Vrager's earlier harassment, but refuses a formal complaint after the Factor explains the burdens of proceedings. Arbat later anticipates only minor trouble for Vrager. Suspicion, accusation and expected punishment are not an observed ignition or a completed legal judgement.",
+      "evidenceType": "Factor and Arbat dialogue; Arbat's expectation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0552.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0553.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0554.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-water-elan-god-summary",
+      "subject": "Water (Elan god)",
+      "entityId": "water_elan_god",
+      "field": "summary",
+      "summary": "In the account of Elan funerary belief, Water is Sister and Wife Life-Giver, paired with Fire as Brother and Husband. A clay figurine is bound to the newborn and later committed to the family hearth; its breaking signifies the joining of the spirit-gods and acceptance of the soul. This describes the Elan religious model and Kalyth's inherited fears, not a directly encountered deity or a demonstrated universal law of souls.",
+      "evidenceType": "Elan religious account in Kalyth's context",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0577.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-whirlwind-goddess-summary",
+      "subject": "Whirlwind Goddess",
+      "entityId": "whirlwind_goddess",
+      "field": "summary",
+      "summary": "The Whirlwind Goddess's power contracts from the surrounding storm into Sha'ik, the woman formerly named Felisin Paran. Felisin experiences the goddess's visions as fear and personal hatred. The goddess remembers a betrayed marriage, the Ritual and consuming approaching spirits; her claims about the parentage of all the children she hates remain her own account.",
+      "evidenceType": "Felisin's experience and the goddess's memories",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0944.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0945.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0949.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0950.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-whirlwind-goddess-death",
+      "subject": "Whirlwind Goddess",
+      "entityId": "whirlwind_goddess",
+      "field": "death",
+      "summary": "L'oric sees the goddess as an Imass bearing the shattered Ritual's chains. He offers himself instead of Sha'ik, but is stabbed. He watches Korbolo's Talons kill the goddess as chains restrain her and accumulated spirits escape; his explanation of the conspirators' assistance is attributed to his understanding. Felisin then feels the goddess gone before meeting Tavore. This separates the goddess's killing from Felisin's subsequent death.",
+      "evidenceType": "L'oric's observation and attribution; Felisin's immediate experience",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0953.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0954.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0955.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0956.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-white-haired-empress-summary",
+      "subject": "White-Haired Empress",
+      "entityId": "white_haired_empress",
+      "field": "summary",
+      "summary": "The White-Haired Empress is a minor demon bound by a long-dead witch to kill cockroaches in one tenement room. She guides Saborgan's dancing feet onto the insects. When the floor collapses, killing Saborgan and Widow Lebbil, her geas breaks and she departs. The narrator explicitly withdraws the proposed realm of the Cockroach Kings: her destination remains unknown.",
+      "evidenceType": "narrated binding and release with explicit narrative retraction",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1298.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1299.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b156-widow-lebbil-summary",
+      "subject": "Widow Lebbil",
+      "entityId": "widow_lebbil",
+      "field": "summary",
+      "summary": "Widow Lebbil lives below Saborgan and pounds the ceiling with a cane in anger at his nightly dancing. The failing floor drops its wreckage onto her, killing her instantly through shock and weight. She is not the witch who bound his dancing companion, and her irritation does not give her knowledge of the demon's task.",
+      "evidenceType": "narrated tenement incident",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_156.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1297.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1298.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1299.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B156",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b157-wastelands-reports-tested-by-the-k-chain-encounter-enemy-identification",
+      "subject": "Wastelands reports tested by the K’Chain encounter",
+      "entityId": "world-wastelands-encounter-identification",
+      "field": "enemy_identification",
+      "summary": "When Sinter reaches Tavore amid the approaching phalanxes, Tavore identifies the enemy as K'Chain Nah'ruk. Sinter insists the army is in their way; Tavore states that they intend to engage. The retreat is obstructed by the Letherii deployment and supply movement, and a rider has already been sent to Brys. The direct encounter must not be relabelled as Che'Malle merely because earlier intelligence described Redmask's two reptilian guards.",
+      "evidenceType": "observed deployment, Tavore's identification and Sinter's interpretation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_157.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1502.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1503.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B157",
+      "domain": "events"
+    },
+    {
+      "claimId": "expansion-b157-wastelands-reports-tested-by-the-k-chain-encounter-opposed-forces",
+      "subject": "Wastelands reports tested by the K’Chain encounter",
+      "entityId": "world-wastelands-encounter-identification",
+      "field": "opposed_forces",
+      "summary": "Gesler and Stormy direct Ve'Gath and K'ell Hunters against the Nah'ruk; Ampelas Rooted exchanges fire with Nah'ruk sky keeps. The Hunters attack the enemy's engaged flanks. Afterward Stormy pursues fleeing Nah'ruk, while Gesler meets Kalyth, Sag'Churok and Gunth Mach. The opposed forces demonstrate why a general report of reptilian soldiers cannot settle allegiance. These battle observations do not independently establish that Ahkrast Korvalain originally created the Wastelands.",
+      "evidenceType": "battle narration and immediate aftermath",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_157.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1572.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1573.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1574.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1585.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1586.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B157",
+      "domain": "events"
+    },
+    {
+      "claimId": "expansion-b158-windlow-summary",
+      "subject": "Windlow",
+      "entityId": "windlow",
+      "field": "summary",
+      "summary": "Selush locates Shurq's drowning downstream of Windlow's Meatgrinders on the Quillas Canal, then comments on Windlow's likely business in Betrayer's Month. The passage establishes a business-associated name and a conversational reference, not a directly shown appearance, confirmed trade volume or responsibility for the drowning.",
+      "evidenceType": "Selush and Shurq's conversation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0327.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-wreck-eye-summary",
+      "subject": "Wreck-Eye",
+      "entityId": "wreck_eye",
+      "field": "summary",
+      "summary": "Tavore calls for Wreck-Eye during her address to the regulars and receives an answer from the ranks. She credits him with leading his squad to recover herself, Henar Vygulf and the unconscious Lostara Yil during the Nah'ruk battle, and says he lost a brother. The rescue and private grief are reported in Tavore's address rather than replayed as a new battle scene.",
+      "evidenceType": "Tavore's public recognition and a soldier's response",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1209.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-xaranthos-hivanar-summary",
+      "subject": "Xaranthos Hivanar",
+      "entityId": "xaranthos_hivanar",
+      "field": "summary",
+      "summary": "Sheb names Xaranthos Hivanar in his private vow to return, steal the rest of his wealth and use secret knowledge against him. Sheb recalls Hivanar agents' embezzlement charges and his sentence to labour camps. This is Sheb's hostile retrospective account and intended revenge, not proof of a later successful theft or Xaranthos's death.",
+      "evidenceType": "Sheb's retrospective thoughts and intentions",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0489.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-yedin-summary",
+      "subject": "Yedin",
+      "entityId": "yedin",
+      "field": "summary",
+      "summary": "Nine-year-old Yedin is made to cauterize Hetan's mutilated feet. Later, beside Hega's corpse, she remembers Hega's coercion and Hetan's kindness, including friendship with Stavi and Storii. Sagal rejects his companion's hesitation and kills Yedin by breaking her neck. Her coerced participation and her subsequent murder are both shown; Hetan's earlier fear that her own children were dead is not corroboration of their deaths.",
+      "evidenceType": "narrated coercion, Yedin's recollection and observed killing",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0913.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0917.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0930.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0931.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-yelk-summary",
+      "subject": "Yelk",
+      "entityId": "yelk",
+      "field": "summary",
+      "summary": "Yelk is a Khundryl Tear Runner accompanying Gall and Ganap to the Bolkando parley. He reports Barghast on the opposing left and answers Gall's tactical exercise with a proposed night manoeuvre and repeated attacks on the baggage and retreat. Gall praises the answer. The attack sequence is a hypothetical plan, not a battle Yelk is shown winning.",
+      "evidenceType": "scout report and Gall's tactical questioning",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0839.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0840.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0841.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0842.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0843.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-yorad-summary",
+      "subject": "Yorad",
+      "entityId": "yorad",
+      "field": "summary",
+      "summary": "Yorad is addressed during the Trygalle carriage discussion after Stebar falls and earns the spike. The exchange concerns Thyrss's prognosis and the absence of kin to benefit from such a reward. It identifies Yorad as a participant in the exchange; it does not make him the dying Stebar or establish a healing qualification.",
+      "evidenceType": "carriage dialogue after the bridge rescue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0678.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-zaravow-summary",
+      "subject": "Zaravow",
+      "entityId": "zaravow",
+      "field": "summary",
+      "summary": "Zaravow is a twenty-four-year-old Snakehunter warrior of the Gadra. His embittered recollections connect his mother's death in war with the Malazans to his father's decline and his own killing of that father. Suspecting Benden Ledag and his wife, he prepares a challenge and imagines brutal punishment, but approaching storm columns interrupt him. Later Benden admits the affair. Neither the imagined punishment nor Zaravow's individual death is directly shown in these cited passages.",
+      "evidenceType": "Zaravow viewpoint and Benden's later confession",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0584.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0585.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0586.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0587.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0704.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-zavast-summary",
+      "subject": "Zavast",
+      "entityId": "zavast",
+      "field": "summary",
+      "summary": "The emissary at Tehol's court names Zavast as the Kryn's mercenary Warleader when describing Irkullas's calls for allies against the Barghast. This establishes the reported office and appeal for support, not Zavast's acceptance, troop numbers or participation in a completed campaign.",
+      "evidenceType": "emissary's diplomatic account",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0635.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-zechan-throw-summary",
+      "subject": "Zechan Throw",
+      "entityId": "zechan_throw",
+      "field": "summary",
+      "summary": "Zechan Throw and Giddyn the Quick prepare an ambush of the two men they followed from K'rul's Bar. Zechan strikes what he takes for a vulnerable target, but Antsy kills him with a short sword through the neck. Antsy and Bluepearl's conversation reveals their use of an illusion ahead of them. Zechan's apparent successful stabbing is therefore not a mortal wound inflicted on Antsy.",
+      "evidenceType": "assassin's mistaken viewpoint followed by revealed counter-ambush",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0040.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0042.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0043.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b158-zevgan-drouls-summary",
+      "subject": "Zevgan Drouls",
+      "entityId": "zevgan_drouls",
+      "field": "summary",
+      "summary": "Zevgan Drouls spent twenty-one years on the prison islands before the exodus. At the First Shore he serves in the Children's Guard, too old for the fighting ranks, and confesses to killing his debt-holder's family and burning financial records. Mixter Frill challenges his justification. The scene places him among the defenders of the children and other vulnerable refugees, but the expectation of dying next does not establish his individual death.",
+      "evidenceType": "narrated history, confession and defence position",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_158.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0816.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B158",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b159-shake-offices-after-the-first-shore-political-recognition",
+      "subject": "Shake offices after the First Shore",
+      "entityId": "world-shake-postbattle-offices",
+      "field": "political_recognition",
+      "summary": "After the relief, Nimander identifies Sandalath as the queen on Kharkanas's throne. Korlat declines to go to her and instead asks Yan Tovis to receive her as Sister of Night. Yan Tovis explicitly welcomes her into the House of the Shake. This is an enacted personal and institutional affiliation, not a merger of the two queens' polities or a narrated allocation of land to the refugees.",
+      "evidenceType": "postbattle dialogue and explicit acceptance",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_159.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0823.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0824.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B159",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b159-shake-offices-after-the-first-shore-later-representation",
+      "subject": "Shake offices after the First Shore",
+      "entityId": "world-shake-postbattle-offices",
+      "field": "later_representation",
+      "summary": "During the later coastal aftermath, Nimander asks Korlat, addressed as Sister of Cold Nights, to represent their group at the burial ceremony. Korlat continues to recognize both Queen Yan Tovis and Lord Nimander in her private thoughts. This supplies later use of her status and an assigned representative role; it does not establish a permanent refugee settlement, population total or new constitution. The earlier few-hundred estimate remains a battlefield survivor estimate, not the size of the whole Shake people.",
+      "evidenceType": "later diplomatic instruction and Korlat's thoughts; earlier count context",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_159.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0821.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0822.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1276.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1277.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1278.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B159",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b160-zorala-snicker-summary",
+      "subject": "Zorala Snicker",
+      "entityId": "zorala_snicker",
+      "field": "summary",
+      "summary": "Zorala Snicker belongs to the comic tales recalled in the soldiers' conversation: Smiles remembers a boy stranded in a tree who grew up there until a woodsman came. The glossary identifies Zorala Snicker as a comic poem. Keep this as an in-world literary persona/title, not a verified historical brigand or a literal explanation of Drift Avalii's movement.",
+      "evidenceType": "soldiers' recollection and glossary classification",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_160.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0815.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1731.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B160",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b160-dead-ash-tree-identity",
+      "subject": "Dead Ash Tree",
+      "entityId": "ber_ok",
+      "field": "identity",
+      "summary": "Urual addresses Ber'ok's immediately preceding speech as the words of Dead Ash Tree; the continuous conversation then uses Dead Ash Tree again. The translated name refers to the same speaker, not an additional member of the seven. Retain the existing Ber'ok body and the Dead Ash Tree provenance row, with the alias disclosed from House of Chains.",
+      "evidenceType": "continuous speaker identification",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_160.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0016.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B160",
+      "domain": "alias"
+    },
+    {
+      "claimId": "expansion-b160-coop-summary",
+      "subject": "Coop",
+      "entityId": "coop",
+      "field": "summary",
+      "summary": "Coop is the tavern keeper associated with the Hanged Man Inn in Malaz City's Docks Quarter. In the pre-dawn scene he searches out a bottle of Kanese rice wine for the arriving woman. The business, its drinks and references to its clientele must be distinguished from direct appearances of Coop; ordinary chicken-coop references in other books are not appearances of this person.",
+      "evidenceType": "tavern description and observed service",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_160.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1036.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1490.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B160",
+      "domain": "characters"
+    },
+    {
+      "claimId": "expansion-b160-twit-identity",
+      "subject": "Twit",
+      "entityId": "sunrise",
+      "field": "identity",
+      "summary": "Pores names the recruit Twit and appoints him an acting sergeant. In the subsequent continuous conversation the recruit recounts losing his lamp-making fortune through construction investments, becoming Indebted and joining the army for a new beginning. Ruffle proposes Sunrise and he embraces her in thanks. Twit is therefore an earlier nickname of the existing Sunrise identity, not a separate soldier; the drowned-brother story is a joke within the exchange.",
+      "evidenceType": "explicit naming and renaming in continuous dialogue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_160.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0565.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0566.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0569.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0570.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0571.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0572.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B160",
+      "domain": "alias"
+    },
+    {
+      "claimId": "expansion-b161-darujhistan-council-procedure-and-contested-succession-nomination-limits",
+      "subject": "Darujhistan Council: procedure and contested succession",
+      "entityId": "world-council-procedure-contested-succession",
+      "field": "nomination_limits",
+      "summary": "Seba Krafar describes sponsorship or bloodline claims and financial assessment as steps toward Council membership. Humble Measure rejects the assumption that buying a seat explains his assassination commission. Later Shardan Lim says there is no available seat for the ironmonger, while Gorlas values their business partnership. These are procedural descriptions and competing intentions, not a recorded successful nomination or election.",
+      "evidenceType": "Krafar's explanation and conspirators' dialogue",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_161.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0991.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0992.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0996.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B161",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b161-darujhistan-council-procedure-and-contested-succession-coll-action",
+      "subject": "Darujhistan Council: procedure and contested succession",
+      "entityId": "world-council-procedure-contested-succession",
+      "field": "coll_action",
+      "summary": "After a Council meeting Coll confronts Hanut Orr's suggestion of bribery and describes censure through an independent inquiry, examination of both parties' finances, advocates and the Council Judiciary. Orr retracts and apologizes before a censure is shown commencing. Coll and Estraysian then discuss committee assignments used to contain the younger faction. This demonstrates active Council politics without inventing a completed trial or Coll's earlier reinstatement paperwork.",
+      "evidenceType": "observed exchange and Coll's account of procedure",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_161.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0993.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0994.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0995.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B161",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b161-darujhistan-council-procedure-and-contested-succession-later-vacancy-limit",
+      "subject": "Darujhistan Council: procedure and contested succession",
+      "entityId": "world-council-procedure-contested-succession",
+      "field": "later_vacancy_limit",
+      "summary": "Coll and Kruppe later accompany a guard to Hanut Orr's corpse. The death changes the personnel involved in the earlier contest, but this scene neither elects Humble Measure nor names a successor. Simtal's possible child remains a separate question, unaffected by this political sequence.",
+      "evidenceType": "observed aftermath and explicit scope boundary",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_161.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1284.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B161",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b162-ragstopper-loss-and-the-drowned-rat-crew-loss-and-survivors",
+      "subject": "Ragstopper loss and the Drowned Rat crew",
+      "entityId": "world-ragstopper-drowned-rat-continuity",
+      "field": "loss_and_survivors",
+      "summary": "The Bonehunters directly names Cartheron Crust as captain in the Drowned Rat scene, with Palet as First Mate and Vole in the lookout. Crust remembers Ragstopper going down and four sailors lost that night while diving into the shark-filled bay. This adds an explicit retrospective sinking and casualty account to the earlier evacuation orders and confirms these three crewmen alive later. The passage does not establish salvage, acquisition history or physical continuity of the two named hulls.",
+      "evidenceType": "narrated crew scene and Crust's recollection",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_162.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1278.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1279.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1280.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1281.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B162",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b162-ragstopper-loss-and-the-drowned-rat-crew-later-service",
+      "subject": "Ragstopper loss and the Drowned Rat crew",
+      "entityId": "world-ragstopper-drowned-rat-continuity",
+      "field": "later_service",
+      "summary": "Crust delivers Bottle's party to Tavore's ship and demands payment. Tavore orders two hundred gold imperials, and Crust is later seen accepting the chest after an unheard argument. Tavore tells Nil and Nether that the captain can carry the Wickans but not their horses. Delivery and payment are shown; the onward Wickan transport is an arrangement here, not a completed voyage.",
+      "evidenceType": "observed arrival and payment; transport instructions",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_162.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1482.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1483.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1484.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B162",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b163-caravan-onward-to-saltoan-and-the-named-waterways-river-evidence",
+      "subject": "Caravan onward to Saltoan and the named waterways",
+      "entityId": "world-caravan-saltoan-onward",
+      "field": "river_evidence",
+      "summary": "Estraysian D'Arle explicitly connects the destroyed stone bridge west of Darujhistan with the Catlin River and attributes its loss to the Jaghut Tyrant. Dujek and Brood distinguish that southern crossing problem from their planned route north of the river and well north of Saltoan. This strengthens the named-river context of the caravan problem, but is a councillor's logistical account rather than a surveyed coordinate or proof that every mentioned old ford is the same crossing.",
+      "evidenceType": "D'Arle's logistical report and army route planning",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_163.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0184.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0185.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B163",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b163-caravan-onward-to-saltoan-and-the-named-waterways-canal-distinction",
+      "subject": "Caravan onward to Saltoan and the named waterways",
+      "entityId": "world-caravan-saltoan-onward",
+      "field": "canal_distinction",
+      "summary": "At Saltoan the narration explains that the Catlin changed course and Korselan's Canal was built to reconnect the city and four mooring lakes to river trade. Gruntle's party approaches Sunset Gate over the canal causeway. The canal and its gate bridge are thus explicitly distinct from the Catlin's former course and cannot simply inherit the identity of the earlier ruined river bridge.",
+      "evidenceType": "narrated urban and waterway history and actual approach",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_163.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0224.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B163",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b163-caravan-onward-to-saltoan-and-the-named-waterways-city-route",
+      "subject": "Caravan onward to Saltoan and the named waterways",
+      "entityId": "world-caravan-saltoan-onward",
+      "field": "city_route",
+      "summary": "The carriage passes Sunset Gate, clears Twistface Passage, reaches Wu's Closet Square and turns into Mucosin Street. Nektara offers an escort within Garno's holdings, and Keruli explains a negotiated meeting with the hold-masters and mistresses; the following scene shows him addressing them. Stonny's desired immediate passage to Sunrise Gate is superseded by this stop. The sequence establishes onward travel and the meeting, not an uninterrupted transit or its eventual political success.",
+      "evidenceType": "continuous narrated route and meeting",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_163.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0225.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0226.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0227.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0228.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B163",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b164-bayen-eckar-trynigarr-s-historical-victory-setting",
+      "subject": "Bayen Eckar: Trynigarr’s historical victory",
+      "entityId": "world-bayen-eckar-historical-engagement",
+      "field": "setting",
+      "summary": "Mappo remembers standing on Orstanz Ridge above the Bayen Eckar valley and its shallow north-flowing river, facing Saylan'mathas's Nemil army. The thousand visible Trell are not the total Trell force: the later account explicitly reveals concealed clans and misleading rumours of disunity. This independent historical engagement is sourced to The Bonehunters, although it continues the event-register task previously queued under House of Chains. No exact year is supplied.",
+      "evidenceType": "Mappo's historical recollection and later clarification of force disposition",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_164.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0885.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0886.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0894.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B164",
+      "domain": "events"
+    },
+    {
+      "claimId": "expansion-b164-bayen-eckar-trynigarr-s-historical-victory-outcome",
+      "subject": "Bayen Eckar: Trynigarr’s historical victory",
+      "entityId": "world-bayen-eckar-historical-engagement",
+      "field": "outcome",
+      "summary": "The account describes the Nemil general trampled by his own soldiers and the cataphracts destroyed. Trynigarr wins six further battles and obtains a treaty yielding claims to the Trell steppes and hills. Later destruction of the bhederin herds causes starvation and the clans' surrender. Thus battlefield victory and the treaty do not establish lasting strategic independence. Mappo's information about Trynigarr's talkative final years is explicitly hearsay.",
+      "evidenceType": "historical outcome with marked reported later information",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_164.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0894.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0895.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B164",
+      "domain": "events"
+    },
+    {
+      "claimId": "expansion-b165-tehol-s-government-changes-and-remaining-limits-military-training",
+      "subject": "Tehol’s government: changes and remaining limits",
+      "entityId": "world-tehol-government-concrete-changes",
+      "field": "military_training",
+      "summary": "Tehol authorizes the money Brys requests to hire Malazan sergeants and redesign Letherii training; Brys reports Tavore's agreement. Later Tarr and Cuttle are actively drilling soldiers, and Fiddler refers to other brigades and battalions already being trained by the marines while recommending field exercises. This distinguishes approval, begun implementation and further advice, without claiming the entire army has completed reform.",
+      "evidenceType": "royal authorization and observed instruction",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_165.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0070.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0321.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B165",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b165-tehol-s-government-changes-and-remaining-limits-administrative-measures",
+      "subject": "Tehol’s government: changes and remaining limits",
+      "entityId": "world-tehol-government-concrete-changes",
+      "field": "administrative_measures",
+      "summary": "Brys reports an imperial well using Bugg's pump and promises five hundred casks and military healers for the ailing Malazans; preventative benefit is explicitly unproven. Separately he orders Henar's staff appointment and promotion and a written policy of equal advancement regardless of origin, overruling the Bluerose ceiling. Infrastructure, aid instructions and a promotion-policy order are distinct levels of implementation, not evidence that every promised delivery or army-wide reform is finished.",
+      "evidenceType": "Brys's infrastructure report and direct administrative orders",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_165.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0572.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0573.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1432.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1433.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B165",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b165-tehol-s-government-changes-and-remaining-limits-economic-boundary",
+      "subject": "Tehol’s government: changes and remaining limits",
+      "entityId": "world-tehol-government-concrete-changes",
+      "field": "economic_boundary",
+      "summary": "The continued recruitment of Letherii Indebted and the future Sunrise's account of ruin show that personal debt and the collapse's consequences have not simply vanished with Tehol's accession. Bugg's guild-tax suggestion occurs in comic court banter and is not shown becoming a tax statute. These concrete later scenes do not support a blanket claim of complete financial recovery, universal debt abolition or an implemented tax rise.",
+      "evidenceType": "recruitment scene, personal economic testimony and court banter",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_165.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0071.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0561.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0570.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0571.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B165",
+      "domain": "institutions"
+    }
+  ],
+  "domainSubjects": [
+    {
+      "name": "Nemil resupply and the Catal crossing",
+      "id": "world-nemil-resupply-catal-crossing",
+      "domain": "geography",
+      "batch": "B151",
+      "source": "work/malazan_design/whole_bible_expansion_batch_151.md"
+    },
+    {
+      "name": "Trynigarr",
+      "id": "trynigarr",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Turble",
+      "id": "turble",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Uhandahl",
+      "id": "uhandahl",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Ullan",
+      "id": "ullan",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Ulpan Nodost",
+      "id": "ulpan_nodost",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Ultama",
+      "id": "ultama",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Uludan",
+      "id": "uludan",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Untilly Rum",
+      "id": "untilly_rum",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Urdan",
+      "id": "urdan",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Urger",
+      "id": "urger",
+      "domain": "characters",
+      "batch": "B152",
+      "source": "work/malazan_design/whole_bible_expansion_batch_152.md"
+    },
+    {
+      "name": "Guild organizers after the Letherii collapse",
+      "id": "world-guild-organizers-collapse-aftermath",
+      "domain": "organizations",
+      "batch": "B153",
+      "source": "work/malazan_design/whole_bible_expansion_batch_153.md"
+    },
+    {
+      "name": "Urudat",
+      "id": "urudat",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Urul",
+      "id": "urul",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Urum",
+      "id": "urum",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Urusan",
+      "id": "urusan",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Uruth Sengar",
+      "id": "uruth_sengar",
+      "domain": "alias",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Uster Taran",
+      "id": "uster_taran",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Vaderon",
+      "id": "vaderon",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Vanut Degalla",
+      "id": "vanut_degalla",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Velbara",
+      "id": "velbara",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "Venasara",
+      "id": "venasara",
+      "domain": "characters",
+      "batch": "B154",
+      "source": "work/malazan_design/whole_bible_expansion_batch_154.md"
+    },
+    {
+      "name": "After Dragnipur: individually witnessed returns",
+      "id": "world-dragnipur-later-exits",
+      "domain": "magic",
+      "batch": "B155",
+      "source": "work/malazan_design/whole_bible_expansion_batch_155.md"
+    },
+    {
+      "name": "Ventrala",
+      "id": "ventrala",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Vered",
+      "id": "vered",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Vildron",
+      "id": "vildron",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Vole",
+      "id": "vole",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Vorlock Duven",
+      "id": "vorlock_duven",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Vrager",
+      "id": "vrager",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Water (Elan god)",
+      "id": "water_elan_god",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Whirlwind Goddess",
+      "id": "whirlwind_goddess",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "White-Haired Empress",
+      "id": "white_haired_empress",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Widow Lebbil",
+      "id": "widow_lebbil",
+      "domain": "characters",
+      "batch": "B156",
+      "source": "work/malazan_design/whole_bible_expansion_batch_156.md"
+    },
+    {
+      "name": "Wastelands reports tested by the K’Chain encounter",
+      "id": "world-wastelands-encounter-identification",
+      "domain": "events",
+      "batch": "B157",
+      "source": "work/malazan_design/whole_bible_expansion_batch_157.md"
+    },
+    {
+      "name": "Windlow",
+      "id": "windlow",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Wreck-Eye",
+      "id": "wreck_eye",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Xaranthos Hivanar",
+      "id": "xaranthos_hivanar",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Yedin",
+      "id": "yedin",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Yelk",
+      "id": "yelk",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Yorad",
+      "id": "yorad",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Zaravow",
+      "id": "zaravow",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Zavast",
+      "id": "zavast",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Zechan Throw",
+      "id": "zechan_throw",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Zevgan Drouls",
+      "id": "zevgan_drouls",
+      "domain": "characters",
+      "batch": "B158",
+      "source": "work/malazan_design/whole_bible_expansion_batch_158.md"
+    },
+    {
+      "name": "Shake offices after the First Shore",
+      "id": "world-shake-postbattle-offices",
+      "domain": "institutions",
+      "batch": "B159",
+      "source": "work/malazan_design/whole_bible_expansion_batch_159.md"
+    },
+    {
+      "name": "Zorala Snicker",
+      "id": "zorala_snicker",
+      "domain": "characters",
+      "batch": "B160",
+      "source": "work/malazan_design/whole_bible_expansion_batch_160.md"
+    },
+    {
+      "name": "Dead Ash Tree",
+      "id": "dead_ash_tree",
+      "domain": "alias",
+      "batch": "B160",
+      "source": "work/malazan_design/whole_bible_expansion_batch_160.md"
+    },
+    {
+      "name": "Coop",
+      "id": "coop",
+      "domain": "characters",
+      "batch": "B160",
+      "source": "work/malazan_design/whole_bible_expansion_batch_160.md"
+    },
+    {
+      "name": "Twit",
+      "id": "twit",
+      "domain": "alias",
+      "batch": "B160",
+      "source": "work/malazan_design/whole_bible_expansion_batch_160.md"
+    },
+    {
+      "name": "Darujhistan Council: procedure and contested succession",
+      "id": "world-council-procedure-contested-succession",
+      "domain": "institutions",
+      "batch": "B161",
+      "source": "work/malazan_design/whole_bible_expansion_batch_161.md"
+    },
+    {
+      "name": "Ragstopper loss and the Drowned Rat crew",
+      "id": "world-ragstopper-drowned-rat-continuity",
+      "domain": "geography",
+      "batch": "B162",
+      "source": "work/malazan_design/whole_bible_expansion_batch_162.md"
+    },
+    {
+      "name": "Caravan onward to Saltoan and the named waterways",
+      "id": "world-caravan-saltoan-onward",
+      "domain": "geography",
+      "batch": "B163",
+      "source": "work/malazan_design/whole_bible_expansion_batch_163.md"
+    },
+    {
+      "name": "Bayen Eckar: Trynigarr’s historical victory",
+      "id": "world-bayen-eckar-historical-engagement",
+      "domain": "events",
+      "batch": "B164",
+      "source": "work/malazan_design/whole_bible_expansion_batch_164.md"
+    },
+    {
+      "name": "Tehol’s government: changes and remaining limits",
+      "id": "world-tehol-government-concrete-changes",
+      "domain": "institutions",
+      "batch": "B165",
+      "source": "work/malazan_design/whole_bible_expansion_batch_165.md"
+    }
+  ],
+  "limits": [
+    "All 44 B150 summary gaps are addressed: 41 own-name summaries and three explicit aliases; all 1,600 provenance rows survive.",
+    "Uruth Sengar maps to Uruth; Dead Ash Tree maps to Ber'ok; Twit maps to Sunrise. Existing canonical bodies are preserved, with separate supplemental identity evidence.",
+    "Literary Zorala Snicker, religious Water and common-word noise remain distinguished from observed people.",
+    "Plans, testimony, personal interpretations, direct action and individually confirmed outcomes retain separate evidence voices.",
+    "Ten existing world follow-ups are closed as bounded research tasks. Unspecified settlements, elections, salvage histories and total economic recovery are not invented to force closure.",
+    "The Bayen Eckar event is sourced to The Bonehunters despite continuing a House of Chains inventory task; it has no invented calendar year.",
+    "Inventories and readable coverage concern the current accepted records and selected sources, not exhaustive novel-wide completeness."
+  ]
+}

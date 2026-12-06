@@ -1,5 +1,11 @@
 # Stav a plan bible Malazu
 
+## Dokončeno B151–B165 — 2026-12-06
+
+**41 nových souhrnů, 10 kapitol světa, 3 sloučení aliasů a 72 tvrzení z 200 úplných textových stran.** Všech 1 260 přijatých záznamů má čitelný text. Dosavadní konkrétní fronta je uzavřena; další dávky nejsou automaticky přidány. Nejde o prohlášení úplnosti celé série.
+
+[Stav po B165](production/STAV_BIBLE_PO_B165.md). [Doklady](production/b151-b165-evidence-review.json). [Uzavřená fronta](production/expansion-backlog.json). [Ověření](production/b151-b165-validation.json). Starší datované plány níže jsou historie.
+
 ## Dokončeno B141–B150 — 2026-12-06
 
 **49 nových souhrnů, pět kapitol světa, jedno sloučení aliasu a 79 tvrzení ze 224 přečtených textových stran.** Vlastní text má 1 219 přijatých záznamů; zbývá 44 chybějících souhrnů.

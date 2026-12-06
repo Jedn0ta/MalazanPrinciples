@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "package": "B151-B165",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "68d6a024275a9fb864fad351d0eef52a098aecda",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 80,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1968,
+    "characters": 1260,
+    "places": 36,
+    "linksChecked": 7320,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 200,
+    "sha256Matched": 200,
+    "completeTextCorpusMatches": 200,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 1128,
+    "priorReadableCardBodies": 1917,
+    "unchangedSceneCatalogs": 6,
+    "unchangedReaderAndGamePoolFiles": 20,
+    "unchangedOtherCensusRows": 1553,
+    "retainedProvenanceRows": 1600,
+    "byteIdenticalHistoricalSnapshots": 87
+  },
+  "newDocumentLinksChecked": 62,
+  "scope": "Editorial expansion only. All 44 known summary gaps and ten world continuations addressed. Not a declaration of exhaustive novel coverage. Existing approved reader/game pools preserved; source full text remains excluded."
+}
