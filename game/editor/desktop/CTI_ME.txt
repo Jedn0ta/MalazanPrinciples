@@ -1,0 +1,32 @@
+MALAZ – EDITOR DARÚDŽHISTÁNU 0.2 / WINDOWS x64
+
+1. Rozbal celý ZIP do běžné složky.
+2. Spusť MalazEditor.exe dvojklikem.
+3. Město a knihovna assetů se načtou automaticky.
+
+Není potřeba Node.js, příkazový řádek, internet ani vlastní server.
+Aplikace otevře vlastní okno. Složka app a přibalené DLL musí zůstat vedle EXE.
+
+Ovládání:
+W – posun; E – rotace; R – velikost; F – přiblížit výběr.
+Ctrl+Z – vrátit krok; Ctrl+Shift+Z – zopakovat; Ctrl+D – kopie.
+Delete – smazat; Ctrl+S – uložit projekt; Home – celé město.
+Asset vyber vlevo a klikni do města. Podržením Shift vložíš více kopií.
+
+Projekt ukládej jako .malaz. Obsahuje scénu i vlastní assety.
+Upravený .malaz lze předat zpět pro navazující práci.
+GLB slouží k exportu viditelné geometrie do Blenderu nebo herního enginu.
+
+Automatická místní záloha je uložená v profilu aplikace:
+%LOCALAPPDATA%\MalazEditor\Profile
+Při přenosu na jiný počítač používej uložený soubor .malaz.
+
+Požadavky: Windows 10/11 x64, .NET Framework 4.8 a Microsoft Edge WebView2 Runtime.
+Na počítači použitelném pro tuto konverzaci byly obě součásti nalezeny.
+Pokud WebView2 chybí, aplikace zobrazí odkaz na oficiální instalátor Microsoftu.
+
+Verze 0.2 upravuje objekty; modelování jednotlivých vrcholů, sculptování
+terénu, hromadný výběr a práce s animovanými postavami zatím nejsou součástí.
+Město je herní adaptace a jednotky nejsou ověřenou kalibrací knižní mapy.
+
+Přibalené licence jsou ve složce licenses a app/vendor/LICENSE.

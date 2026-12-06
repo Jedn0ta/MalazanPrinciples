@@ -5,10 +5,14 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
 import {History,LAYERS,FORMAT,VERSION,transformState,applyTransform,validateDocument,numberValue} from './core.mjs';
 import {classify,cityObjects,checkGLTF} from './scene.mjs';
+import {createDesktopFileSaver} from './desktop-save.mjs';
 
 const $=id=>document.getElementById(id);
 const viewport=$('viewport');
 const status=text=>$('status').textContent=text;
+const nativeHost=window.chrome?.webview;
+const nativeSave=nativeHost?createDesktopFileSaver(nativeHost):null;
+let startupFinished=false,nativeReadySent=false;
 const scene=new THREE.Scene();scene.background=new THREE.Color('#344a55');
 const documentRoot=new THREE.Group();documentRoot.name='MalazDocument';
 let world=new THREE.Group();world.name='World';
@@ -37,7 +41,7 @@ let assetEntries=[],layerVisible=Object.fromEntries(LAYERS.map(x=>[x,true]));
 let autosaveTimer,autosaveRunning=false,pointerStart=null;
 const history=new History(()=>{dirty=true;revision++;refresh();scheduleAutosave();});
 
-function render(){renderPending=false;if(selected&&selected.visible){selectionBox.box.setFromObject(selected);selectionBox.visible=true;}else selectionBox.visible=false;renderer.render(scene,camera);$('stats').textContent=`${world.children.length.toLocaleString('cs')} objektů · ${Math.round(renderer.info.render.triangles/1000).toLocaleString('cs')} tis. trojúhelníků`;}
+function render(){renderPending=false;if(selected&&selected.visible){selectionBox.box.setFromObject(selected);selectionBox.visible=true;}else selectionBox.visible=false;renderer.render(scene,camera);$('stats').textContent=`${world.children.length.toLocaleString('cs')} objektů · ${Math.round(renderer.info.render.triangles/1000).toLocaleString('cs')} tis. trojúhelníků`;if(startupFinished&&nativeHost&&!nativeReadySent){nativeReadySent=true;nativeHost.postMessage({type:'editor-ready',objects:world.children.length,assets:assetEntries.length,triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls});}}
 function invalidate(){if(!renderPending){renderPending=true;requestAnimationFrame(render);}}
 function resize(){const w=viewport.clientWidth,h=viewport.clientHeight;renderer.setSize(w,h);perspective.aspect=w/h;perspective.updateProjectionMatrix();if(camera===ortho){const hh=(ortho.top-ortho.bottom)/2;ortho.left=-hh*w/h;ortho.right=hh*w/h;ortho.updateProjectionMatrix();}invalidate();}
 new ResizeObserver(resize).observe(viewport);orbit.addEventListener('change',invalidate);gizmo.addEventListener('change',invalidate);
@@ -111,11 +115,11 @@ renderer.domElement.addEventListener('dblclick',()=>{if(selected&&!placing)frame
 function projectDocument(){return {format:FORMAT,version:VERSION,savedAt:new Date().toISOString(),scene:documentRoot.toJSON(),view:{camera:camera===ortho?'top':'perspective',position:camera.position.toArray(),target:orbit.target.toArray(),ortho:{top:ortho.top,bottom:ortho.bottom,left:ortho.left,right:ortho.right,zoom:ortho.zoom}},layers:layerVisible,source:{name:'Darujhistan harbour',units:'design units; not calibrated metres',status:'GAME ADAPTATION'}};}
 async function encodeProject(doc){const blob=new Blob([JSON.stringify(doc)],{type:'application/json'});if(typeof CompressionStream==='undefined')return blob;return new Response(blob.stream().pipeThrough(new CompressionStream('gzip'))).blob();}
 async function decodeProject(file){if(file.size>350*1024*1024)throw new Error('Projekt je příliš velký (limit 350 MB).');const signature=new Uint8Array(await file.slice(0,2).arrayBuffer());let input=file;if(signature[0]===31&&signature[1]===139){if(typeof DecompressionStream==='undefined')throw new Error('Pro otevření komprimovaného projektu je potřeba aktuální prohlížeč.');input=await new Response(file.stream().pipeThrough(new DecompressionStream('gzip'))).blob();}if(input.size>750*1024*1024)throw new Error('Rozbalený projekt je příliš velký.');return validateDocument(JSON.parse(await input.text()));}
-function download(blob,name){const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);}
-async function saveProject(){const blob=await encodeProject(projectDocument());download(blob,`Darujhistan-${new Date().toISOString().slice(0,10)}.malaz`);dirty=false;status(`Projekt stažen (${(blob.size/1048576).toFixed(1)} MB), včetně knihovny assetů.`);}
+function download(blob,name){if(nativeSave)return nativeSave(blob,name);const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;setTimeout(()=>URL.revokeObjectURL(url),60000);a.click();return Promise.resolve(true);}
+async function saveProject(){const savedRevision=revision;const blob=await encodeProject(projectDocument());const saved=await download(blob,`Darujhistan-${new Date().toISOString().slice(0,10)}.malaz`);if(saved){if(revision===savedRevision)dirty=false;status(`Projekt uložen (${(blob.size/1048576).toFixed(1)} MB), včetně knihovny assetů.`);}else status('Uložení nebylo dokončeno. Změny zůstávají v editoru.');return saved;}
 function disposeTree(root){const geometries=new Set(),materials=new Set(),textures=new Set();root.traverse(o=>{if(o.geometry)geometries.add(o.geometry);if(o.material)for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);Object.values(m).forEach(v=>{if(v?.isTexture)textures.add(v);});}});geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());textures.forEach(t=>t.dispose());}
 async function loadProject(doc){validateDocument(doc);const parsed=await new THREE.ObjectLoader().parseAsync(doc.scene);const nextWorld=parsed.children.find(c=>c.name==='World'),nextLibrary=parsed.children.find(c=>c.name==='AssetLibrary');if(!nextWorld||!nextLibrary)throw new Error('Chybí obsah projektu.');for(const o of nextWorld.children){o.userData.editor??={layer:classify(o),visible:o.visible,locked:false};if(!LAYERS.includes(o.userData.editor.layer))o.userData.editor.layer='Vlastní';}cancelPlacement();select(null);disposeTree(documentRoot);documentRoot.clear();world=nextWorld;library=nextLibrary;library.visible=false;documentRoot.add(world,library);layerVisible=Object.fromEntries(LAYERS.map(l=>[l,doc.layers?.[l]!==false]));document.querySelectorAll('#layers input').forEach((el,i)=>el.checked=layerVisible[LAYERS[i]]);history.clear();dirty=false;rebuildCatalog();refresh();setView(doc.view?.camera==='top');if(doc.view?.position?.every(Number.isFinite)&&doc.view?.target?.every(Number.isFinite)){camera.position.fromArray(doc.view.position);orbit.target.fromArray(doc.view.target);if(camera===ortho&&doc.view.ortho){for(const key of ['top','bottom','left','right','zoom'])if(Number.isFinite(doc.view.ortho[key]))ortho[key]=doc.view.ortho[key];ortho.updateProjectionMatrix();resize();}orbit.update();}status('Projekt otevřen.');}
-async function exportGLB(){const exportScene=new THREE.Scene();for(const object of world.children)if(object.visible)exportScene.add(object.clone(true));const result=await new GLTFExporter().parseAsync(exportScene,{binary:true,onlyVisible:true,trs:true});download(new Blob([result],{type:'model/gltf-binary'}),'Darujhistan-upraveny.glb');status('GLB s viditelnými objekty je připravený.');}
+async function exportGLB(){const exportScene=new THREE.Scene();for(const object of world.children)if(object.visible)exportScene.add(object.clone(true));const result=await new GLTFExporter().parseAsync(exportScene,{binary:true,onlyVisible:true,trs:true});const saved=await download(new Blob([result],{type:'model/gltf-binary'}),'Darujhistan-upraveny.glb');status(saved?'GLB s viditelnými objekty je uložený.':'Export do souboru nebyl dokončen.');}
 let dbPromise;
 function database(){return dbPromise??=new Promise((resolve,reject)=>{const request=indexedDB.open('malaz-map-editor',1);request.onupgradeneeded=()=>request.result.createObjectStore('projects');request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);});}
 async function saveBackup(){if(autosaveRunning||busy){scheduleAutosave();return;}autosaveRunning=true;const snapshotRevision=revision;try{const data=await encodeProject(projectDocument());const db=await database();await new Promise((resolve,reject)=>{const tx=db.transaction('projects','readwrite');tx.objectStore('projects').put(data,'autosave');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});$('autosave-status').textContent='Záloha '+new Date().toLocaleTimeString('cs',{hour:'2-digit',minute:'2-digit'});if(revision!==snapshotRevision)scheduleAutosave();}catch(e){$('autosave-status').textContent='Záloha selhala – ulož projekt do souboru.';console.warn(e);}finally{autosaveRunning=false;}}
@@ -136,7 +140,8 @@ $('asset-file').onchange=event=>{const files=[...event.target.files];run(async()
 $('import-city').onclick=()=>$('city-file').click();
 $('city-file').onchange=event=>{const file=event.target.files[0];if(!file)return;run(async()=>{if(!confirm('Nahradit město novým GLB? Knihovna zůstane; scénu můžeš vrátit pomocí Zpět.'))return;if(file.size>150*1024*1024)throw new Error('GLB přesahuje 150 MB.');const gltf=await parseGLB(await file.arrayBuffer());const next=[...cityObjects(gltf).children],previous=[...world.children];select(null);history.execute({redo:()=>{world.clear();world.add(...next);},undo:()=>{world.clear();world.add(...previous);}});frame(world,true);status('Nový model načten; původní scénu vrátí Ctrl+Z.');},'Načítám model města…');event.target.value='';};
 window.addEventListener('keydown',event=>{if(event.target.closest('input,textarea,select')||$('help-dialog').open||busy)return;const key=event.key.toLowerCase(),modifier=event.ctrlKey||event.metaKey;if(modifier&&['s','z','y','d','o'].includes(key)){event.preventDefault();if(key==='s')run(saveProject,'Ukládám úplný projekt…');if(key==='z')event.shiftKey?history.redo():history.undo();if(key==='y')history.redo();if(key==='d')duplicate();if(key==='o')$('project-file').click();return;}if(modifier||event.altKey)return;if(key==='w')setMode('translate');if(key==='e')setMode('rotate');if(key==='r')setMode('scale');if(key==='f'&&selected)frame(selected);if(key==='home'){event.preventDefault();frame(world,true);}if(key==='delete'){event.preventDefault();remove();}if(key==='escape'){if(placing)cancelPlacement();else select(null);}});
-window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
+window.malazDesktop=Object.freeze({isDirty:()=>dirty});
+window.addEventListener('beforeunload',event=>{if(dirty&&!nativeHost){event.preventDefault();event.returnValue='';}});
 
 async function initialize(){
  try{
@@ -154,7 +159,12 @@ async function initialize(){
  for(const object of world.children.filter(o=>o.userData.editor.layer==='Dominanty').slice(0,8))registerTemplate(object,object.name,'Dominanty');
  rebuildCatalog();refresh();resize();frame(world,true);status(`Darúdžhistán načten · ${world.children.length.toLocaleString('cs')} objektů · ${assetEntries.length} assetů`);
  $('autosave-status').textContent='Záloha se vytvoří po první úpravě.';
- }catch(error){console.error(error);status('Načtení selhalo: '+error.message);$('busy-text').textContent='Model se nepodařilo načíst. Obnov stránku.';return;}
- lockUI(false);invalidate();
+ }catch(error){console.error(error);nativeHost?.postMessage({type:'editor-error',message:error.message});status('Načtení selhalo: '+error.message);$('busy-text').textContent='Model se nepodařilo načíst. Obnov stránku.';return;}
+ startupFinished=true;lockUI(false);invalidate();
+ if(nativeHost&&new URLSearchParams(location.search).get('diagnostics')==='1'){
+  await new Promise(resolve=>requestAnimationFrame(resolve));
+  try{dirty=true;revision++;const saved=await saveProject();nativeHost.postMessage({type:'editor-io-checked',saved,dirty});}
+  catch(error){nativeHost.postMessage({type:'editor-error',message:error.message});}
+ }
 }
 lockUI(true,'Načítám Darúdžhistán a knihovnu modelů…');initialize();

@@ -1,8 +1,12 @@
-# Malaz · Editor Darúdžhistánu 0.1
+# Malaz · Editor Darúdžhistánu 0.2
 
 HRA / ADAPTACE. Editor pracuje se současným modelem města s přístavem. Geometrie, mapové souřadnice a metadata zdrojových modelů se nemění při importu; objekty dostávají samostatný editační pivot. Jednotky jsou návrhové, bez potvrzené metrické kalibrace mapy.
 
 ## Nejrychlejší spuštění
+
+**Windows aplikace:** rozbalte `MalazEditor-Windows-x64.zip` a dvojklikem spusťte `MalazEditor.exe`. Přibalené DLL a složku `app` ponechte vedle EXE. Aplikace běží ve vlastním okně, má nativní dialog uložení a nevyžaduje Node.js ani HTTP server. Vyžaduje Windows 10/11 x64, .NET Framework 4.8 a WebView2 Runtime. Obě běhové součásti byly na cílovém počítači nalezeny.
+
+Desktopový profil s místní zálohou se ukládá do `%LOCALAPPDATA%/MalazEditor/Profile`. Je oddělený od Chrome i Edge. Při zrušeném nebo selhaném uložení zůstává projekt označený jako neuložený. Zavření okna při neuložených změnách vyžaduje potvrzení.
 
 Stáhněte `Malaz_Editor_Darujhistan.html` a otevřete jej v aktuálním Chrome nebo Edge. V souboru je celé město, knihovna i 3D engine. Není potřeba server, instalace ani internet. Soubor vytvoří `node build-standalone.mjs` do `release/`.
 
@@ -44,6 +48,12 @@ Verze 0.1 upravuje jednotlivé objekty, ne vrcholy jejich sítí. Zatím nemá h
 
 ## Ověření
 
-`node build-standalone.mjs` a `node --test tests/*.test.mjs`: kontrola světových matic, hranic a metadat všech 6 355 objektů; uložení a načtení celého města se změněnou transformací, skrytým objektem a vlastní knihovnou; GLB export a zpětný import; 41 statických assetů; historie a chybové vstupy. Dále se testují vložené moduly, shodné kopie GLB a přítomnost všech ovládacích prvků v samostatném HTML. Všech devět testů prošlo.
+`node build-standalone.mjs` a `node --test tests/*.test.mjs`: kontrola světových matic, hranic a metadat všech 6 355 objektů; uložení a načtení celého města se změněnou transformací, skrytým objektem a vlastní knihovnou; GLB export a zpětný import; 41 statických assetů; historie a chybové vstupy. Dále se testují vložené moduly, shodné kopie GLB, přítomnost všech ovládacích prvků a přenos dat k nativnímu zápisu včetně zrušení dialogu a chyby disku. Všech 12 testů prošlo.
 
-Ruční ověření WebGL a interakcí v prohlížeči nebylo dokončeno: vložený prohlížeč nebyl dostupný a následné ovládání Chrome bylo uživatelem zastaveno. Online nasazení z tohoto prostředí selhalo kvůli nedostupnému síťovému připojení Git; samostatný HTML soubor tuto závislost nemá.
+Windows sestavení se vytvoří pomocí `desktop/build-windows.ps1` s již dostupným NuGet balíčkem `Microsoft.Web.WebView2` 1.0.3719.77. C# kompilátor je součástí .NET Framework. Distribuce obsahuje Microsoft DLL a příslušnou licenci; runtime WebView2 používá systémový Evergreen runtime.
+
+`MalazEditor.exe --check` ověří spuštění skutečného nativního hostitele, navigaci přes virtuální místní doménu, WebGL vykreslení města a uložení úplného projektu nativním zápisem souboru. Data se přenášejí v potvrzovaných blocích po 256 KiB do dočasného souboru vedle cíle; hotový soubor se přejmenuje nebo atomicky nahradí až po úplném zápisu. V testovacím režimu se používá profil vedle EXE, bez dialogu se ukládá `native-check-project.malaz` a vytvoří se `native-check.json`. Před vydáním ZIPu se testovací profil ani projekt nepřibalují. Ruční průchod všemi ovládacími prvky není automatickým testem nahrazen.
+
+Test Windows sestavení prošel: WebView2 158.0.4370.61, 6 355 objektů, 61 assetů, vykresleno 1 221 697 trojúhelníků. Nativně uložený projekt měl přibližně 6,5 MB a jeho následná nezávislá dekomprese potvrdila 6 355 objektů a 61 assetů. Po dokončeném zápisu byl projekt označen jako uložený.
+
+Online nasazení z tohoto prostředí selhalo kvůli nedostupnému síťovému připojení Git. Windows aplikace i samostatné HTML pracují místně bez této závislosti.
