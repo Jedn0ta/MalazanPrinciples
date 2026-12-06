@@ -44452,6 +44452,3699 @@
         "New B110 content; complete cited extraction pages read and corpus-matched.",
         "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
       ]
+    },
+    {
+      "claimId": "expansion-b111-northern-maps-lake-country-and-sepik-reports-map-authority",
+      "entityId": "world-northern-maps-sepik",
+      "claimType": "place",
+      "claimSummary": "Samar Dev attributes a century-old northern map to Othun Dela Farat, reputed reliable, but says she has not personally travelled that direction. Karsa’s expectation of uninterrupted Jhag Odhan is challenged by the map. Neither the old map nor Karsa’s prior belief is an unquestionable modern survey.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "place",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 273,
+          "sceneContext": "Northern maps, lake country and Sepik reports - map_authority",
+          "evidenceSummary": "Preserve attribution: map attribution and disagreement.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0273.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_111.md"
+      ],
+      "auditNotes": [
+        "New B111 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b111-northern-maps-lake-country-and-sepik-reports-terrain",
+      "entityId": "world-northern-maps-sepik",
+      "claimType": "place",
+      "claimSummary": "Reading Dela’s margins, Samar describes exposed folded bedrock, many lakes, mostly impassable rivers, conifer forest and low thickets in the coastal bulge west of Yath Alban. Signs of inhabitants without contact are reported in the notes. Coordinates, an ethnic identity and a verified modern route remain unspecified.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "place",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 273,
+          "sceneContext": "Northern maps, lake country and Sepik reports - terrain",
+          "evidenceSummary": "Preserve attribution: second-hand cartographic notes.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0273.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 274,
+          "sceneContext": "Northern maps, lake country and Sepik reports - terrain",
+          "evidenceSummary": "Preserve attribution: second-hand cartographic notes.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0274.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_111.md"
+      ],
+      "auditNotes": [
+        "New B111 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b111-northern-maps-lake-country-and-sepik-reports-sepik-report",
+      "entityId": "world-northern-maps-sepik",
+      "claimType": "place",
+      "claimSummary": "Samar distinguishes her own information about Sepik from the map: a remote island subject of the Empire after negotiated surrender, with reports of two unequally placed populations. She has exhausted her knowledge after these statements. The political account is attributed and cannot support an invented population history.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "place",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 274,
+          "sceneContext": "Northern maps, lake country and Sepik reports - sepik_report",
+          "evidenceSummary": "Preserve attribution: Samar’s historical account and hearsay.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0274.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_111.md"
+      ],
+      "auditNotes": [
+        "New B111 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b111-northern-maps-lake-country-and-sepik-reports-copy-and-supplies",
+      "entityId": "world-northern-maps-sepik",
+      "claimType": "place",
+      "claimSummary": "Karsa proposes travelling to Sepik and demands travel equipment; Samar refuses to give away the valuable parchment map and offers a hide copy taking several days. These are plans and a proposed copy, not a completed voyage or proof that the supplies have already arrived.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "place",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 274,
+          "sceneContext": "Northern maps, lake country and Sepik reports - copy_and_supplies",
+          "evidenceSummary": "Preserve attribution: travel intentions and material negotiation.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0274.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 275,
+          "sceneContext": "Northern maps, lake country and Sepik reports - copy_and_supplies",
+          "evidenceSummary": "Preserve attribution: travel intentions and material negotiation.",
+          "searchQuery": "Northern maps, lake country and Sepik reports",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0275.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_111.md"
+      ],
+      "auditNotes": [
+        "New B111 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mendalan-summary",
+      "entityId": "mendalan",
+      "claimType": "character",
+      "claimSummary": "One of the eight Rhivi spirits whom the suffering Mhybe names in her plea for release from life. The invocation establishes the name and religious context, without a separate appearance, portfolio or personal history for Mendalan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 344,
+          "sceneContext": "Mendalan - summary",
+          "evidenceSummary": "Preserve attribution: Mhybe’s invocation.",
+          "searchQuery": "Mendalan",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0344.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mew-summary",
+      "entityId": "mew",
+      "claimType": "character",
+      "claimSummary": "Snell’s three-year-old younger sister, living with Myrla, Bedek and the other children. Harllo calls her Cousin Two. Her age belongs to this TtH scene, not a timeless character attribute.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 214,
+          "sceneContext": "Mew - summary",
+          "evidenceSummary": "Preserve attribution: Harllo’s household perspective.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0214.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mew-abuse-and-protection",
+      "entityId": "mew",
+      "claimType": "character",
+      "claimSummary": "Snell has squeezed Mew and Hinty unconscious and is planning to sell them when a visitor interrupts him. Later Bellam Nom takes the girls from the Trench to Stonny’s duelling school and insists she care for them. The proposed sale is not completed in these scenes.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1004,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1004.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1005,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1005.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1006,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1006.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1169,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1169.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1170,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1170.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1171,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1171.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1172,
+          "sceneContext": "Mew - abuse_and_protection",
+          "evidenceSummary": "Preserve attribution: abuse, interrupted intention and direct caregiving.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1172.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mew-later-state",
+      "entityId": "mew",
+      "claimType": "character",
+      "claimSummary": "At the book’s closing reunion Mew and Hinty rush to embrace Harllo at the school. Mew is alive here; the passage does not determine her life after the novel.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1494,
+          "sceneContext": "Mew - later_state",
+          "evidenceSummary": "Preserve attribution: direct reunion.",
+          "searchQuery": "Mew",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1494.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-midik-buhn-summary",
+      "entityId": "midik_buhn",
+      "claimType": "character",
+      "claimSummary": "Rhulad’s childhood companion and sparring partner, selected with Theradas to accompany Fear and the Sengar brothers on Hannan Mosag’s expedition. Rhulad later calls him forward to pledge brotherhood; at conquered Trate Midik is explicitly blooded and leads Rhulad’s escort.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 31,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0031.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 63,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0063.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 551,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0551.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 850,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0850.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 851,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0851.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 852,
+          "sceneContext": "Midik Buhn - summary",
+          "evidenceSummary": "Preserve attribution: observed actions and named commission.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0852.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-midik-buhn-attack-and-inferred-outcome",
+      "entityId": "midik_buhn",
+      "claimType": "character",
+      "claimSummary": "Midik searches Tehol for weapons and later laughs as Chalas tries to shield him during the beating. Bugg subsequently kills thirteen of the fourteen surrounding Edur and removes Theradas, the fourteenth, to a fatal depth. Midik’s death in that group is strongly supported by scene continuity, but he is not separately named among the thirteen at the killing.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 1195,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1195.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1196,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1196.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1199,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1199.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1206,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1206.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1207,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1207.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1208,
+          "sceneContext": "Midik Buhn - attack_and_inferred_outcome",
+          "evidenceSummary": "Preserve attribution: direct assault; collective outcome with an explicit individual inference.",
+          "searchQuery": "Midik Buhn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1208.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-minarala-summary",
+      "entityId": "minarala",
+      "claimType": "character",
+      "claimSummary": "A four-month-old member of the extended family targeted by the ten-year-old Ben Adaephon Delat’s sheep-and-wolf doll magic in Torahaval’s recollection. The memory includes the infant among forty-two relatives; it does not identify a parent, later career or death.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 921,
+          "sceneContext": "Minarala - summary",
+          "evidenceSummary": "Preserve attribution: Torahaval’s childhood recollection.",
+          "searchQuery": "Minarala",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0921.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 922,
+          "sceneContext": "Minarala - summary",
+          "evidenceSummary": "Preserve attribution: Torahaval’s childhood recollection.",
+          "searchQuery": "Minarala",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0922.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 923,
+          "sceneContext": "Minarala - summary",
+          "evidenceSummary": "Preserve attribution: Torahaval’s childhood recollection.",
+          "searchQuery": "Minarala",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0923.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mirrik-the-blunt-summary",
+      "entityId": "mirrik_the_blunt",
+      "claimType": "character",
+      "claimSummary": "Tehol names Mirrik as eldest of the Blunts and owner of Blunt’s Letherii Steel and Blunt Weaponry. His businesses are targets for concealed share purchases, not assassination. The instructions establish a planned acquisition, not its completed result.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 507,
+          "sceneContext": "Mirrik the Blunt - summary",
+          "evidenceSummary": "Preserve attribution: Tehol’s commercial list and instructions.",
+          "searchQuery": "Mirrik the Blunt",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0507.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 508,
+          "sceneContext": "Mirrik the Blunt - summary",
+          "evidenceSummary": "Preserve attribution: Tehol’s commercial list and instructions.",
+          "searchQuery": "Mirrik the Blunt",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0508.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-misery-summary",
+      "entityId": "misery",
+      "claimType": "character",
+      "claimSummary": "The second mate on Shurq Elalle’s ship, who warns the captain that the wreck she and Skorgen are boarding is sinking lower. This is a named shipboard role and warning; ordinary uses of the word misery elsewhere are not additional appearances.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 169,
+          "sceneContext": "Misery - summary",
+          "evidenceSummary": "Preserve attribution: direct shipboard dialogue and lexical boundary.",
+          "searchQuery": "Misery",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0169.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 170,
+          "sceneContext": "Misery - summary",
+          "evidenceSummary": "Preserve attribution: direct shipboard dialogue and lexical boundary.",
+          "searchQuery": "Misery",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0170.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-mixter-frill-summary",
+      "entityId": "mixter_frill",
+      "claimType": "character",
+      "claimSummary": "Mixter stands beside Zevgan Drouls in the Children’s Guard at the First Shore. He challenges Zevgan’s justification for murdering innocents and expects their own turn to fight. He is still shouting as dark-skinned reinforcements pass through the refugee camp; the expectation of death is not a narrated death.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 816,
+          "sceneContext": "Mixter Frill - summary",
+          "evidenceSummary": "Preserve attribution: front-line conversation and observed arrival.",
+          "searchQuery": "Mixter Frill",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0816.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 817,
+          "sceneContext": "Mixter Frill - summary",
+          "evidenceSummary": "Preserve attribution: front-line conversation and observed arrival.",
+          "searchQuery": "Mixter Frill",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 818,
+          "sceneContext": "Mixter Frill - summary",
+          "evidenceSummary": "Preserve attribution: front-line conversation and observed arrival.",
+          "searchQuery": "Mixter Frill",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0818.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-munuga-summary",
+      "entityId": "munuga",
+      "claimType": "character",
+      "claimSummary": "The witch in the Half-Axe’s mudpool exchanges a fat root for Tehol’s vial of capabara roe. She is visibly wrinkled and wears leeches on her tongue; Tehol says she is barely thirty. Her flirtation and his age estimate remain dialogue, not proof of supernatural parentage or an exact birth date.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 154,
+          "sceneContext": "Munuga - summary",
+          "evidenceSummary": "Preserve attribution: appearance, barter and attributed age.",
+          "searchQuery": "Munuga",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0154.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 155,
+          "sceneContext": "Munuga - summary",
+          "evidenceSummary": "Preserve attribution: appearance, barter and attributed age.",
+          "searchQuery": "Munuga",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0155.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 156,
+          "sceneContext": "Munuga - summary",
+          "evidenceSummary": "Preserve attribution: appearance, barter and attributed age.",
+          "searchQuery": "Munuga",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0156.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 157,
+          "sceneContext": "Munuga - summary",
+          "evidenceSummary": "Preserve attribution: appearance, barter and attributed age.",
+          "searchQuery": "Munuga",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0157.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 158,
+          "sceneContext": "Munuga - summary",
+          "evidenceSummary": "Preserve attribution: appearance, barter and attributed age.",
+          "searchQuery": "Munuga",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0158.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-murk-merchant-summary",
+      "entityId": "murk_merchant",
+      "claimType": "character",
+      "claimSummary": "The merchant whose wagon breaks apart at the ford. Buke saves him from the river; loss of the cargo ends Buke’s contract, and the merchant returns toward Darujhistan. The subsequent conversation supplies the name Murk. This is neither a drowned merchant nor evidence about an unrelated bearer of that name.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 118,
+          "sceneContext": "Murk (merchant) - summary",
+          "evidenceSummary": "Preserve attribution: narration followed by explicit identification.",
+          "searchQuery": "Murk (merchant)",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0118.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 119,
+          "sceneContext": "Murk (merchant) - summary",
+          "evidenceSummary": "Preserve attribution: narration followed by explicit identification.",
+          "searchQuery": "Murk (merchant)",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0119.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 120,
+          "sceneContext": "Murk (merchant) - summary",
+          "evidenceSummary": "Preserve attribution: narration followed by explicit identification.",
+          "searchQuery": "Murk (merchant)",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0120.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b112-nakalat-summary",
+      "entityId": "nakalat",
+      "claimType": "character",
+      "claimSummary": "The parent named when Tanakalian addresses Krughava as daughter of Nakalat during his challenge to her leadership. Nakalat is not personally present; the formula alone does not establish gender, profession, appearance or final fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 403,
+          "sceneContext": "Nakalat - summary",
+          "evidenceSummary": "Preserve attribution: kinship address.",
+          "searchQuery": "Nakalat",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0403.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_112.md"
+      ],
+      "auditNotes": [
+        "New B112 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b113-adventure-alley-barter-and-hidden-access-setting",
+      "entityId": "world-adventure-alley-barter",
+      "claimType": "institution",
+      "claimSummary": "After the outlawing of the Rat Catchers’ Guild, Tehol crosses Quillas Canal into the north district and reaches Adventure Alley’s old specialist shops. The narration says the Patriotists arrested illusions at Scale House. Street antiquity and Tehol’s commentary do not fix a surveyed street plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 154,
+          "sceneContext": "Adventure Alley barter and hidden access - setting",
+          "evidenceSummary": "Preserve attribution: narration filtered through Tehol’s walk.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0154.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 155,
+          "sceneContext": "Adventure Alley barter and hidden access - setting",
+          "evidenceSummary": "Preserve attribution: narration filtered through Tehol’s walk.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0155.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 156,
+          "sceneContext": "Adventure Alley barter and hidden access - setting",
+          "evidenceSummary": "Preserve attribution: narration filtered through Tehol’s walk.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0156.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_113.md"
+      ],
+      "auditNotes": [
+        "New B113 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b113-adventure-alley-barter-and-hidden-access-exchange-chain",
+      "entityId": "world-adventure-alley-barter",
+      "claimType": "institution",
+      "claimSummary": "Tehol trades capabara roe for Munuga’s fat root, then a capabara dorsal fin for Grool’s perforated beaker, and brings root and beaker to Beastmonger Shill. The beakers’ controlled leakage supports clock and alchemical uses; Shill uses measured doses in her animal breeding. These are particular transactions, not standard city prices.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 157,
+          "sceneContext": "Adventure Alley barter and hidden access - exchange_chain",
+          "evidenceSummary": "Preserve attribution: observed barter and stated craft uses.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0157.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 158,
+          "sceneContext": "Adventure Alley barter and hidden access - exchange_chain",
+          "evidenceSummary": "Preserve attribution: observed barter and stated craft uses.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0158.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 159,
+          "sceneContext": "Adventure Alley barter and hidden access - exchange_chain",
+          "evidenceSummary": "Preserve attribution: observed barter and stated craft uses.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0159.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 160,
+          "sceneContext": "Adventure Alley barter and hidden access - exchange_chain",
+          "evidenceSummary": "Preserve attribution: observed barter and stated craft uses.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0160.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_113.md"
+      ],
+      "auditNotes": [
+        "New B113 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b113-adventure-alley-barter-and-hidden-access-concealed-route",
+      "entityId": "world-adventure-alley-barter",
+      "claimType": "institution",
+      "claimSummary": "Shill opens a trapdoor to stairs, a corridor and a reused beehive tomb; three breached passages lead onward, two into fatal traps and one to a chamber of refugees where Rucket works. Tehol’s successful passage establishes a hidden access route, not unrestricted public entry.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 160,
+          "sceneContext": "Adventure Alley barter and hidden access - concealed_route",
+          "evidenceSummary": "Preserve attribution: narrated route and meeting.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0160.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 161,
+          "sceneContext": "Adventure Alley barter and hidden access - concealed_route",
+          "evidenceSummary": "Preserve attribution: narrated route and meeting.",
+          "searchQuery": "Adventure Alley barter and hidden access",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0161.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_113.md"
+      ],
+      "auditNotes": [
+        "New B113 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nakalian-summary",
+      "entityId": "nakalian",
+      "claimType": "character",
+      "claimSummary": "A Grey Sword whom Itkovian orders to relieve Sidlis as outrider. He follows the K’Chain hunter’s trail, halts on a rise when the creature is found, and estimates how quickly it could reach the riders. His speed estimate is a soldier’s judgment rather than a measured species-wide statistic.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 274,
+          "sceneContext": "Nakalian - summary",
+          "evidenceSummary": "Preserve attribution: tracking and tactical estimate.",
+          "searchQuery": "Nakalian",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0274.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 275,
+          "sceneContext": "Nakalian - summary",
+          "evidenceSummary": "Preserve attribution: tracking and tactical estimate.",
+          "searchQuery": "Nakalian",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0275.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-narkal-summary",
+      "entityId": "narkal",
+      "claimType": "character",
+      "claimSummary": "A warrior-mage sworn to Fener and aspiring to the office of Mortal Sword, identified among the desiccated bodies encountered during the remembered Raraku pursuit. Aspiration does not establish that he ever held the office; the account supplies no separately witnessed killing.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 337,
+          "sceneContext": "Narkal - summary",
+          "evidenceSummary": "Preserve attribution: retrospective corpse identification and stated aspiration.",
+          "searchQuery": "Narkal",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0337.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nasson-methuda-summary",
+      "entityId": "nasson_methuda",
+      "claimType": "character",
+      "claimSummary": "The mage who disappears with Brans Keep’s collapsing west tower during the assault on the Letherii position. The scene supports a catastrophic, likely fatal outcome, but does not individually show his body or explicitly narrate his death. He must not be assigned the east tower’s fall, which concerns Jirrid Attaract.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 1115,
+          "sceneContext": "Nasson Methuda - summary",
+          "evidenceSummary": "Preserve attribution: Unnutal Hebaz’s battlefield observation.",
+          "searchQuery": "Nasson Methuda",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1115.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1116,
+          "sceneContext": "Nasson Methuda - summary",
+          "evidenceSummary": "Preserve attribution: Unnutal Hebaz’s battlefield observation.",
+          "searchQuery": "Nasson Methuda",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1116.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-naval-d-natha-summary",
+      "entityId": "naval_d_natha",
+      "claimType": "character",
+      "claimSummary": "The girl accompanying Ganoes Paran and Noto Boil when they return to camp. Later she is described as a young G’danii woman following Paran and Hurlochel as part of his entourage. These appearances establish continued presence, not a military rank or a romantic relationship.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 970,
+          "sceneContext": "Naval D'natha - summary",
+          "evidenceSummary": "Preserve attribution: named appearances and entourage observation.",
+          "searchQuery": "Naval D'natha",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0970.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1011,
+          "sceneContext": "Naval D'natha - summary",
+          "evidenceSummary": "Preserve attribution: named appearances and entourage observation.",
+          "searchQuery": "Naval D'natha",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1011.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nawahl-ebur-summary",
+      "entityId": "nawahl_ebur",
+      "claimType": "character",
+      "claimSummary": "The name claimed by a traveller presenting himself as a merchant of Pan’potsun, with four undead bearers, healing salve and protective wards. His insistence that he sells magic without practising it belongs to his self-presentation, not an independently verified occupation.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 549,
+          "sceneContext": "Nawahl Ebur - summary",
+          "evidenceSummary": "Preserve attribution: deceptive introduction and observed equipment.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0549.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "Nawahl Ebur - summary",
+          "evidenceSummary": "Preserve attribution: deceptive introduction and observed equipment.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 551,
+          "sceneContext": "Nawahl Ebur - summary",
+          "evidenceSummary": "Preserve attribution: deceptive introduction and observed equipment.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0551.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 553,
+          "sceneContext": "Nawahl Ebur - summary",
+          "evidenceSummary": "Preserve attribution: deceptive introduction and observed equipment.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0553.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nawahl-ebur-revealed-form",
+      "entityId": "nawahl_ebur",
+      "claimType": "character",
+      "claimSummary": "The merchant transforms directly into a swarm of rats and overwhelms Kulp. Baudin’s fire and the bear Soletaken’s attack let Felisin and Heboric escape; the D’ivers continues speaking into Felisin’s mind. These pages establish a rat D’ivers behind the merchant persona, but do not supply the name Gryllen or show its ultimate fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 554,
+          "sceneContext": "Nawahl Ebur - revealed_form",
+          "evidenceSummary": "Preserve attribution: direct transformation, attack and escape; identity scope.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0554.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 555,
+          "sceneContext": "Nawahl Ebur - revealed_form",
+          "evidenceSummary": "Preserve attribution: direct transformation, attack and escape; identity scope.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0555.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 556,
+          "sceneContext": "Nawahl Ebur - revealed_form",
+          "evidenceSummary": "Preserve attribution: direct transformation, attack and escape; identity scope.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0556.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 557,
+          "sceneContext": "Nawahl Ebur - revealed_form",
+          "evidenceSummary": "Preserve attribution: direct transformation, attack and escape; identity scope.",
+          "searchQuery": "Nawahl Ebur",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0557.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nayrud-summary",
+      "entityId": "nayrud",
+      "claimType": "character",
+      "claimSummary": "The parent named by Masarch when he identifies himself as clan war leader to Redmask. Nayrud is a kinship reference, not the warrior conducting the exchange. The passage does not establish Nayrud’s own rank, gender or survival.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 177,
+          "sceneContext": "Nayrud - summary",
+          "evidenceSummary": "Preserve attribution: Masarch’s self-identification.",
+          "searchQuery": "Nayrud",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0177.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 178,
+          "sceneContext": "Nayrud - summary",
+          "evidenceSummary": "Preserve attribution: Masarch’s self-identification.",
+          "searchQuery": "Nayrud",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0178.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nedurian-summary",
+      "entityId": "nedurian",
+      "claimType": "character",
+      "claimSummary": "Tattersail’s predecessor commanding the mage cadre. Calot remembers saluting him and says Dujek appointed Tattersail after Nedurian died at Mott Wood. The death is reported in dialogue, not staged here; neither a killer nor precise circumstances are supplied.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 59,
+          "sceneContext": "Nedurian - summary",
+          "evidenceSummary": "Preserve attribution: Calot’s recollection and explanation.",
+          "searchQuery": "Nedurian",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0059.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 63,
+          "sceneContext": "Nedurian - summary",
+          "evidenceSummary": "Preserve attribution: Calot’s recollection and explanation.",
+          "searchQuery": "Nedurian",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0063.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-neprool-summary",
+      "entityId": "neprool",
+      "claimType": "character",
+      "claimSummary": "A Rhivi spirit named with seven others in the Mhybe’s plea for death. The prayer is a direct attestation of the name and devotional role, not an appearance of Neprool or proof of a specific divine portfolio.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 344,
+          "sceneContext": "Neprool - summary",
+          "evidenceSummary": "Preserve attribution: invocation.",
+          "searchQuery": "Neprool",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0344.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nissala-summary",
+      "entityId": "nissala",
+      "claimType": "character",
+      "claimSummary": "Avab Tenitt’s wife, who discovers his accidental death and feels released from the burden of their marriage. A week later neighbours remark on Nissala’s renewed vitality. Their suspicions are gossip: the narration describes the fatal accident, not Nissala killing him.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1296,
+          "sceneContext": "Nissala - summary",
+          "evidenceSummary": "Preserve attribution: narrated death and subsequent gossip distinguished.",
+          "searchQuery": "Nissala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1296.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1297,
+          "sceneContext": "Nissala - summary",
+          "evidenceSummary": "Preserve attribution: narrated death and subsequent gossip distinguished.",
+          "searchQuery": "Nissala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1297.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b114-nisstar-summary",
+      "entityId": "nisstar",
+      "claimType": "character",
+      "claimSummary": "One of Karpolan Demesand’s two scarred Pardu female guards, named alongside Artara. He sends them to inspect a hazardous bridge; later they scout a wrecked Trygalle carriage with crossbows ready. The damaged nose of one woman in the later scene is not individually assigned to Nisstar.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 666,
+          "sceneContext": "Nisstar - summary",
+          "evidenceSummary": "Preserve attribution: orders and shared action; unassigned appearance boundary.",
+          "searchQuery": "Nisstar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0666.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 667,
+          "sceneContext": "Nisstar - summary",
+          "evidenceSummary": "Preserve attribution: orders and shared action; unassigned appearance boundary.",
+          "searchQuery": "Nisstar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0667.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 680,
+          "sceneContext": "Nisstar - summary",
+          "evidenceSummary": "Preserve attribution: orders and shared action; unassigned appearance boundary.",
+          "searchQuery": "Nisstar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0680.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 681,
+          "sceneContext": "Nisstar - summary",
+          "evidenceSummary": "Preserve attribution: orders and shared action; unassigned appearance boundary.",
+          "searchQuery": "Nisstar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0681.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_114.md"
+      ],
+      "auditNotes": [
+        "New B114 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b115-household-pest-control-geas-in-darujhistan-binding",
+      "entityId": "world-household-pest-geas",
+      "claimType": "magic",
+      "claimSummary": "The White-Haired Empress is a minor demon bound by a long-dead witch to kill cockroaches in one room of an old tenement at the Gadrobi District’s edge. The restriction persists centuries after the caster; loosening strictures allow the demon to improvise. This is a particular binding, not a universal rule for all summoned beings.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1298,
+          "sceneContext": "Household pest-control geas in Darujhistan - binding",
+          "evidenceSummary": "Preserve attribution: narratorial explanation.",
+          "searchQuery": "Household pest-control geas in Darujhistan",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1298.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_115.md"
+      ],
+      "auditNotes": [
+        "New B115 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b115-household-pest-control-geas-in-darujhistan-practice",
+      "entityId": "world-household-pest-geas",
+      "claimType": "magic",
+      "claimSummary": "She guides Saborgan in a dance that crushes the insects under his large feet. Widow Lebbil below hears the disturbance and strikes the ceiling with her cane. What appears romantic to Saborgan simultaneously serves the demon’s compulsory task.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1297,
+          "sceneContext": "Household pest-control geas in Darujhistan - practice",
+          "evidenceSummary": "Preserve attribution: parallel household perspectives and narrated mechanism.",
+          "searchQuery": "Household pest-control geas in Darujhistan",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1297.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1298,
+          "sceneContext": "Household pest-control geas in Darujhistan - practice",
+          "evidenceSummary": "Preserve attribution: parallel household perspectives and narrated mechanism.",
+          "searchQuery": "Household pest-control geas in Darujhistan",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1298.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1299,
+          "sceneContext": "Household pest-control geas in Darujhistan - practice",
+          "evidenceSummary": "Preserve attribution: parallel household perspectives and narrated mechanism.",
+          "searchQuery": "Household pest-control geas in Darujhistan",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1299.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_115.md"
+      ],
+      "auditNotes": [
+        "New B115 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b115-household-pest-control-geas-in-darujhistan-collapse-and-release",
+      "entityId": "world-household-pest-geas",
+      "claimType": "magic",
+      "claimSummary": "Rotten supports collapse, killing Lebbil and Saborgan; the demon’s geas breaks and she departs. The narrator explicitly withdraws the proposed realm of the Cockroach Kings as an invention. Her actual destination is unknown, and structural collapse here does not prove a general method for breaking geasa.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "magic",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1299,
+          "sceneContext": "Household pest-control geas in Darujhistan - collapse_and_release",
+          "evidenceSummary": "Preserve attribution: narrated deaths and release; explicit narrator retraction.",
+          "searchQuery": "Household pest-control geas in Darujhistan",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1299.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_115.md"
+      ],
+      "auditNotes": [
+        "New B115 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nivvy-summary",
+      "entityId": "nivvy",
+      "claimType": "character",
+      "claimSummary": "A woman whom the injured Glanno Tarp names while rambling about former relationships. He compares another woman with Nivvy, then distinguishes the stall keeper Luft. The neighbouring account of an older woman pretending to be nine must not be assigned to Nivvy as her biography.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1103,
+          "sceneContext": "Nivvy - summary",
+          "evidenceSummary": "Preserve attribution: injured speaker’s recollection and referent boundary.",
+          "searchQuery": "Nivvy",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1103.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nordo-summary",
+      "entityId": "nordo",
+      "claimType": "character",
+      "claimSummary": "A soldier whose companions defend him after two arrow wounds so that he can die without being seized by the Semk. They correct Duiker’s assumption that their stand protected a standard. The death and reason for the stand are the surviving soldier’s account, beside Nordo’s body.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 390,
+          "sceneContext": "Nordo - summary",
+          "evidenceSummary": "Preserve attribution: observed body and veteran testimony.",
+          "searchQuery": "Nordo",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0390.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-norlo-trumb-summary",
+      "entityId": "norlo_trumb",
+      "claimType": "character",
+      "claimSummary": "A Letherii Preda detaining two Malazan prisoners under death sentences awaiting a Royal Advocate’s seal. When Badan Gruk demands release, Norlo orders resistance, but his guards refuse to draw. He then authorizes Spanserd to lead Skulldeath to the cells.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 76,
+          "sceneContext": "Norlo Trumb - summary",
+          "evidenceSummary": "Preserve attribution: detention claim, confrontation and release order.",
+          "searchQuery": "Norlo Trumb",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0076.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 77,
+          "sceneContext": "Norlo Trumb - summary",
+          "evidenceSummary": "Preserve attribution: detention claim, confrontation and release order.",
+          "searchQuery": "Norlo Trumb",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0077.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 78,
+          "sceneContext": "Norlo Trumb - summary",
+          "evidenceSummary": "Preserve attribution: detention claim, confrontation and release order.",
+          "searchQuery": "Norlo Trumb",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0078.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-norlo-trumb-prisoner-condition",
+      "entityId": "norlo_trumb",
+      "claimType": "character",
+      "claimSummary": "The released men are near death from prolonged neglect and reduced rations, not visible beatings. Norlo admits they have waited months for the official. His procedural claims describe this detention; they are not an exhaustive statement of Letherii law.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 79,
+          "sceneContext": "Norlo Trumb - prisoner_condition",
+          "evidenceSummary": "Preserve attribution: narrated condition and official’s explanation.",
+          "searchQuery": "Norlo Trumb",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0079.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nose-stream-summary",
+      "entityId": "nose_stream",
+      "claimType": "character",
+      "claimSummary": "A new recruit introduced by Pores as an acting sergeant, initially assigned with other recruits to the squads under Sinter’s group. Later Bavedict reports taking him and the other recruits into Hedge’s command. Pores supplies the soldier names; the rank is explicitly acting.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 566,
+          "sceneContext": "Nose Stream - summary",
+          "evidenceSummary": "Preserve attribution: recruit assignment and reported transfer.",
+          "searchQuery": "Nose Stream",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0566.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 690,
+          "sceneContext": "Nose Stream - summary",
+          "evidenceSummary": "Preserve attribution: recruit assignment and reported transfer.",
+          "searchQuery": "Nose Stream",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0690.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nose-stream-later-mention",
+      "entityId": "nose_stream",
+      "claimType": "character",
+      "claimSummary": "Sweetlard later asks for Nose Stream and says she has heard he intends to speak to the Boss about new missions. This is a report of intended action, not proof the meeting or a mission occurred.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 993,
+          "sceneContext": "Nose Stream - later_mention",
+          "evidenceSummary": "Preserve attribution: reported intention.",
+          "searchQuery": "Nose Stream",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0993.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nou-summary",
+      "entityId": "nou",
+      "claimType": "character",
+      "claimSummary": "The mangy watchdog in the garden next to Thordy’s. Thordy notices that Nou barks at Gaz on this particular purposeful walk but ignores his drunken returns. Her explanation that dogs smell bad intentions remains her belief, not an established magical power of this dog.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 223,
+          "sceneContext": "Nou - summary",
+          "evidenceSummary": "Preserve attribution: Thordy’s observation and interpretation.",
+          "searchQuery": "Nou",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0223.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nub-summary",
+      "entityId": "nub",
+      "claimType": "character",
+      "claimSummary": "One of the merchant Nawahl’s four undead bearers, named while carrying a chest containing healing salve. The master’s mocking address identifies him; the scene gives no living biography or specific cause of his gnawed condition. Other ordinary uses of nub are not the porter.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 549,
+          "sceneContext": "Nub - summary",
+          "evidenceSummary": "Preserve attribution: observed undead servant and assigned name.",
+          "searchQuery": "Nub",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0549.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "Nub - summary",
+          "evidenceSummary": "Preserve attribution: observed undead servant and assigned name.",
+          "searchQuery": "Nub",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-nubber-summary",
+      "entityId": "nubber",
+      "claimType": "character",
+      "claimSummary": "A sergeant whose death Hedge recalls while defending Fiddler’s warnings during the Raraku pursuit. According to Hedge, Nubber ignored a warning about a jug and choked on a dead lizard inside it. The account explicitly distinguishes choking from poisoning; the incident is not directly shown.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 334,
+          "sceneContext": "Nubber - summary",
+          "evidenceSummary": "Preserve attribution: Hedge’s retrospective anecdote.",
+          "searchQuery": "Nubber",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0334.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 335,
+          "sceneContext": "Nubber - summary",
+          "evidenceSummary": "Preserve attribution: Hedge’s retrospective anecdote.",
+          "searchQuery": "Nubber",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0335.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-oblat-summary",
+      "entityId": "oblat",
+      "claimType": "character",
+      "claimSummary": "The creditor Gesler initially assumes has sent Pearl to collect payment. Lostara offers to settle the debt in exchange for an account of the veterans’ adventures, and Gesler associates it with a recent game of knuckles. The proposed settlement is not a witnessed payment to Oblat.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 374,
+          "sceneContext": "Oblat - summary",
+          "evidenceSummary": "Preserve attribution: debt admission and bargaining.",
+          "searchQuery": "Oblat",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0374.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 375,
+          "sceneContext": "Oblat - summary",
+          "evidenceSummary": "Preserve attribution: debt admission and bargaining.",
+          "searchQuery": "Oblat",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0375.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 376,
+          "sceneContext": "Oblat - summary",
+          "evidenceSummary": "Preserve attribution: debt admission and bargaining.",
+          "searchQuery": "Oblat",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0376.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-odenid-summary",
+      "entityId": "odenid",
+      "claimType": "character",
+      "claimSummary": "A lance corporal serving on Brys Beddict’s staff as message-bearer, tasked with finding soldiers for interviews. He fetches Henar Vygulf, brings him to headquarters and tells him to enter without an announcement. Odenid’s belief that the Beddict brothers are god-touched is his interpretation, not a diagnosis of their nature.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1425,
+          "sceneContext": "Odenid - summary",
+          "evidenceSummary": "Preserve attribution: staff duty and private inference.",
+          "searchQuery": "Odenid",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1425.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1426,
+          "sceneContext": "Odenid - summary",
+          "evidenceSummary": "Preserve attribution: staff duty and private inference.",
+          "searchQuery": "Odenid",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1426.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1427,
+          "sceneContext": "Odenid - summary",
+          "evidenceSummary": "Preserve attribution: staff duty and private inference.",
+          "searchQuery": "Odenid",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1427.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b116-okaros-summary",
+      "entityId": "okaros",
+      "claimType": "character",
+      "claimSummary": "One of the Pure Dragons named by Found while translating Ulshun Pral’s explanation of Starvald Demelain. It is an attributed list, not a direct encounter with Okaros; neither a separate appearance, allegiance nor final fate follows from it.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 793,
+          "sceneContext": "Okaros - summary",
+          "evidenceSummary": "Preserve attribution: translated list of names.",
+          "searchQuery": "Okaros",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0793.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 794,
+          "sceneContext": "Okaros - summary",
+          "evidenceSummary": "Preserve attribution: translated list of names.",
+          "searchQuery": "Okaros",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0794.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_116.md"
+      ],
+      "auditNotes": [
+        "New B116 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b117-brys-beddict-s-wastelands-intelligence-interviews-collection",
+      "entityId": "world-wastelands-interviews",
+      "claimType": "institution",
+      "claimSummary": "Brys’s staff brings soldiers and support personnel to interviews about the Wastelands, collecting rumours, old tales and legends. Odenid is the message-bearer fetching interviewees, including Henar. This is a military collection process, not verification that every reported story is true.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1425,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - collection",
+          "evidenceSummary": "Preserve attribution: staff perspective on an intelligence programme.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1425.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1426,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - collection",
+          "evidenceSummary": "Preserve attribution: staff perspective on an intelligence programme.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1426.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_117.md"
+      ],
+      "auditNotes": [
+        "New B117 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b117-brys-beddict-s-wastelands-intelligence-interviews-records",
+      "entityId": "world-wastelands-interviews",
+      "claimType": "institution",
+      "claimSummary": "Brys later dictates remembered names, ages, origins, service and family details to a scribe, along with what each source knows or believes about the Wastelands. The process preserves informant provenance; Odenid’s god-touched explanation for Brys’s memory is his inference.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1426,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - records",
+          "evidenceSummary": "Preserve attribution: observed practice and attributed interpretation.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1426.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1427,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - records",
+          "evidenceSummary": "Preserve attribution: observed practice and attributed interpretation.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1427.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_117.md"
+      ],
+      "auditNotes": [
+        "New B117 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b117-brys-beddict-s-wastelands-intelligence-interviews-access-boundary",
+      "entityId": "world-wastelands-interviews",
+      "claimType": "institution",
+      "claimSummary": "Odenid cannot remain inside headquarters to hear the private meeting with the Malazan visitor and the Ceda. He fetches Henar on orders; the following scene identifies the visitor as Lostara Yil. The messenger’s guesses must not be promoted into the meeting’s established agenda.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "institution",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1426,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - access_boundary",
+          "evidenceSummary": "Preserve attribution: limited staff knowledge followed by a different viewpoint.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1426.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1427,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - access_boundary",
+          "evidenceSummary": "Preserve attribution: limited staff knowledge followed by a different viewpoint.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1427.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1428,
+          "sceneContext": "Brys Beddict’s Wastelands intelligence interviews - access_boundary",
+          "evidenceSummary": "Preserve attribution: limited staff knowledge followed by a different viewpoint.",
+          "searchQuery": "Brys Beddict’s Wastelands intelligence interviews",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1428.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_117.md"
+      ],
+      "auditNotes": [
+        "New B117 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-okral-lom-summary",
+      "entityId": "okral_lom",
+      "claimType": "character",
+      "claimSummary": "A Kron T’lan Imass Bonecaster who appears with Bek Okhan and Bendal Home before the Grey Swords. Sidlis identifies his plains-bear skin and says their furs correspond to their Soletaken forms. The transformation itself is not performed in this introduction.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 315,
+          "sceneContext": "Okral Lom - summary",
+          "evidenceSummary": "Preserve attribution: appearance and Sidlis’s reported identification.",
+          "searchQuery": "Okral Lom",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0315.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 316,
+          "sceneContext": "Okral Lom - summary",
+          "evidenceSummary": "Preserve attribution: appearance and Sidlis’s reported identification.",
+          "searchQuery": "Okral Lom",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0316.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-okral-lom-later-appearance",
+      "entityId": "okral_lom",
+      "claimType": "character",
+      "claimSummary": "At the Gathering he speaks to Silverfox about Onos T’oolan, the Tellann power involved in her creation and Tool’s expected arrival. These are the Bonecaster’s explanations and predictions, not independently demonstrated cosmological laws.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 775,
+          "sceneContext": "Okral Lom - later_appearance",
+          "evidenceSummary": "Preserve attribution: Bonecaster’s explanation at the Gathering.",
+          "searchQuery": "Okral Lom",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0775.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 776,
+          "sceneContext": "Okral Lom - later_appearance",
+          "evidenceSummary": "Preserve attribution: Bonecaster’s explanation at the Gathering.",
+          "searchQuery": "Okral Lom",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0776.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-olar-summary",
+      "entityId": "olar",
+      "claimType": "character",
+      "claimSummary": "A name at the end of the Pure Dragons list translated by Found from Ulshun Pral’s words. This list entry does not by itself identify Olar with Olar Ethil, Olar Shayn or every later shortened use of Olar. No separate appearance or fate is supplied here.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 793,
+          "sceneContext": "Olar - summary",
+          "evidenceSummary": "Preserve attribution: translated name list; unresolved referent.",
+          "searchQuery": "Olar",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0793.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 794,
+          "sceneContext": "Olar - summary",
+          "evidenceSummary": "Preserve attribution: translated name list; unresolved referent.",
+          "searchQuery": "Olar",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0794.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-olar-shayn-summary",
+      "entityId": "olar_shayn",
+      "claimType": "character",
+      "claimSummary": "A Logros T’lan Imass of Ibra Gholan’s clan, accompanying the group through the Liosan gate into Kurald Thyrllan. Onrack says the three warriors went to kill the Liosan god. Shayn later reports mortal wounds inflicted on a false god; his claim of success must remain attributed.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 533,
+          "sceneContext": "Olar Shayn - summary",
+          "evidenceSummary": "Preserve attribution: observed passage, Onrack’s explanation and Shayn’s report.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0533.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 535,
+          "sceneContext": "Olar Shayn - summary",
+          "evidenceSummary": "Preserve attribution: observed passage, Onrack’s explanation and Shayn’s report.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0535.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 537,
+          "sceneContext": "Olar Shayn - summary",
+          "evidenceSummary": "Preserve attribution: observed passage, Onrack’s explanation and Shayn’s report.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0537.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 547,
+          "sceneContext": "Olar Shayn - summary",
+          "evidenceSummary": "Preserve attribution: observed passage, Onrack’s explanation and Shayn’s report.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0547.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-olar-shayn-bodily-state",
+      "entityId": "olar_shayn",
+      "claimType": "character",
+      "claimSummary": "Pearl carries Shayn’s severed, still-speaking head and promises a suitable resting place. Shayn accepts a ledge overlooking the basin and thanks Pearl. Bodily destruction here does not mean the T’lan Imass consciousness has ceased.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 546,
+          "sceneContext": "Olar Shayn - bodily_state",
+          "evidenceSummary": "Preserve attribution: direct speech after bodily destruction.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0546.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 547,
+          "sceneContext": "Olar Shayn - bodily_state",
+          "evidenceSummary": "Preserve attribution: direct speech after bodily destruction.",
+          "searchQuery": "Olar Shayn",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0547.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-old-yara-summary",
+      "entityId": "old_yara",
+      "claimType": "character",
+      "claimSummary": "The Barghast spokesperson among Irkullas’s prisoners. Gafalk reports Yara’s past fighting near One-Eye Cat and his comparison of the damaged ridge with buried Malazan cussers. This is testimony about a resemblance, not proof that Malazans caused the current destruction.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 894,
+          "sceneContext": "Old Yara - summary",
+          "evidenceSummary": "Preserve attribution: Gafalk’s report of Yara’s comparison.",
+          "searchQuery": "Old Yara",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0894.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-onak-shendok-summary",
+      "entityId": "onak_shendok",
+      "claimType": "character",
+      "claimSummary": "A T’lan Imass named by Tool as having awakened before him, while Galad Ketan awakened after him. Tool relates the order to their kneeling before the Emperor at the First Throne. The sequence supplies no exact date, clan office or subsequent personal history for Shendok.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 316,
+          "sceneContext": "Onak Shendok - summary",
+          "evidenceSummary": "Preserve attribution: Tool’s recollection.",
+          "searchQuery": "Onak Shendok",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0316.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orbyn-truthfinder-summary",
+      "entityId": "orbyn_truthfinder",
+      "claimType": "character",
+      "claimSummary": "The local Patriotist commander in Drene. Brohl Handar describes his appearance and regards him with disgust; the judgment is Brohl’s. Orbyn recognizes Redmask’s return and is treated by Rautos Hivanar as a potentially useful ally for Venitt.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 110,
+          "sceneContext": "Orbyn Truthfinder - summary",
+          "evidenceSummary": "Preserve attribution: office, observation and attributed judgments.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0110.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 120,
+          "sceneContext": "Orbyn Truthfinder - summary",
+          "evidenceSummary": "Preserve attribution: office, observation and attributed judgments.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0120.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 225,
+          "sceneContext": "Orbyn Truthfinder - summary",
+          "evidenceSummary": "Preserve attribution: office, observation and attributed judgments.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0225.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orbyn-truthfinder-raid",
+      "entityId": "orbyn_truthfinder",
+      "claimType": "character",
+      "claimSummary": "Orbyn agrees to guide Letur Anict’s force against the hidden Cult of the Black-Winged Lord. The assault kills the inhabitants, including children; Orbyn personally ensures none remain alive and cleans his dagger afterward. His contemptuous description of the victims is partisan, not a neutral identification of their people.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 939,
+          "sceneContext": "Orbyn Truthfinder - raid",
+          "evidenceSummary": "Preserve attribution: agreement, narrated massacre and partisan interpretation.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0939.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 940,
+          "sceneContext": "Orbyn Truthfinder - raid",
+          "evidenceSummary": "Preserve attribution: agreement, narrated massacre and partisan interpretation.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0940.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 943,
+          "sceneContext": "Orbyn Truthfinder - raid",
+          "evidenceSummary": "Preserve attribution: agreement, narrated massacre and partisan interpretation.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0943.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 944,
+          "sceneContext": "Orbyn Truthfinder - raid",
+          "evidenceSummary": "Preserve attribution: agreement, narrated massacre and partisan interpretation.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0944.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orbyn-truthfinder-later-state",
+      "entityId": "orbyn_truthfinder",
+      "claimType": "character",
+      "claimSummary": "Orbyn negotiates with Venitt Sathad to preserve his own life. Much later the narration credits him with having dealt with Letur Anict’s guards before Venitt kills the Factor. It does not specify Orbyn’s own terminal fate or the precise method used against the guards.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1189,
+          "sceneContext": "Orbyn Truthfinder - later_state",
+          "evidenceSummary": "Preserve attribution: negotiation and later attribution.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1189.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1193,
+          "sceneContext": "Orbyn Truthfinder - later_state",
+          "evidenceSummary": "Preserve attribution: negotiation and later attribution.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1193.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1472,
+          "sceneContext": "Orbyn Truthfinder - later_state",
+          "evidenceSummary": "Preserve attribution: negotiation and later attribution.",
+          "searchQuery": "Orbyn Truthfinder",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1472.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orenas-summary",
+      "entityId": "orenas",
+      "claimType": "character",
+      "claimSummary": "A Tiste Liosan companion ordered to attend the injured Seneschal Jorrude. His ministrations and subsequent approach are shown, but the passage does not define his warren or an unlimited healing power.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 431,
+          "sceneContext": "Orenas - summary",
+          "evidenceSummary": "Preserve attribution: healing request and attendance.",
+          "searchQuery": "Orenas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0431.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 432,
+          "sceneContext": "Orenas - summary",
+          "evidenceSummary": "Preserve attribution: healing request and attendance.",
+          "searchQuery": "Orenas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0432.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orenas-later-state",
+      "entityId": "orenas",
+      "claimType": "character",
+      "claimSummary": "Later Orenas is alive, guarding the horses with a drawn sword while the company camps. Jorrude reports the Guardian’s death and orders Orenas to prepare the mounts for their continuing task. The planned search does not establish its eventual success.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 653,
+          "sceneContext": "Orenas - later_state",
+          "evidenceSummary": "Preserve attribution: camp duties and new orders.",
+          "searchQuery": "Orenas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0653.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 654,
+          "sceneContext": "Orenas - later_state",
+          "evidenceSummary": "Preserve attribution: camp duties and new orders.",
+          "searchQuery": "Orenas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0654.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orto-setral-summary",
+      "entityId": "orto_setral",
+      "claimType": "character",
+      "claimSummary": "The Red Blade commander whom Lostara intends to report to in Aren. A patrol tells her that the Red Blades, including the commander she seeks, are under detention awaiting trial for treason. The accusation is not proof of actual disloyalty or an execution.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 538,
+          "sceneContext": "Orto Setral - summary",
+          "evidenceSummary": "Preserve attribution: Lostara’s intention and patrol’s detention report.",
+          "searchQuery": "Orto Setral",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0538.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 539,
+          "sceneContext": "Orto Setral - summary",
+          "evidenceSummary": "Preserve attribution: Lostara’s intention and patrol’s detention report.",
+          "searchQuery": "Orto Setral",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0539.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 540,
+          "sceneContext": "Orto Setral - summary",
+          "evidenceSummary": "Preserve attribution: Lostara’s intention and patrol’s detention report.",
+          "searchQuery": "Orto Setral",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0540.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-orto-setral-later-service",
+      "entityId": "orto_setral",
+      "claimType": "character",
+      "claimSummary": "In HoC Tavore orders Baralta to contact Orto and have him assemble Red Blades to confiscate intoxicants from the camp followers and establish a picket. This later command reference must not be reduced to the earlier imprisonment, nor confused with another Setral.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 361,
+          "sceneContext": "Orto Setral - later_service",
+          "evidenceSummary": "Preserve attribution: later military order.",
+          "searchQuery": "Orto Setral",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0361.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-oruth-summary",
+      "entityId": "oruth",
+      "claimType": "character",
+      "claimSummary": "The name Sharl uses for one of the boys beside her at the First Shore. Yedan’s Watch draws around Sharl and Oruth and carries them forward into the fighting.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 513,
+          "sceneContext": "Oruth - summary",
+          "evidenceSummary": "Preserve attribution: direct battlefield appearance under the used name.",
+          "searchQuery": "Oruth",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0513.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 516,
+          "sceneContext": "Oruth - summary",
+          "evidenceSummary": "Preserve attribution: direct battlefield appearance under the used name.",
+          "searchQuery": "Oruth",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0516.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-oruth-shared-name-boundary",
+      "entityId": "oruth",
+      "claimType": "character",
+      "claimSummary": "Sharl later recalls that her original brothers died of hunger years earlier, Oruth a month after Casel. She then found two other boys and gave them the same names. The original deceased brother and the later battlefield bearer must not be merged into one continuous life. The HoC use of Oruth for a people is a different referent.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 825,
+          "sceneContext": "Oruth - shared_name_boundary",
+          "evidenceSummary": "Preserve attribution: Sharl’s late disclosure and distinct collective homonym.",
+          "searchQuery": "Oruth",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0825.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 614,
+          "sceneContext": "Oruth - shared_name_boundary",
+          "evidenceSummary": "Preserve attribution: Sharl’s late disclosure and distinct collective homonym.",
+          "searchQuery": "Oruth",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0614.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-otataral-dragon-summary",
+      "entityId": "korabas",
+      "claimType": "character",
+      "claimSummary": "The living, crucified dragon identified by Pearl as otataral-aspected in HoC. Pearl’s assertions about consuming magic and balancing other dragons are his explanation; he does not give her personal name in the reviewed scene.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 542,
+          "sceneContext": "Otataral Dragon - summary",
+          "evidenceSummary": "Preserve attribution: encounter and Pearl’s interpretation.",
+          "searchQuery": "Otataral Dragon",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0542.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 545,
+          "sceneContext": "Otataral Dragon - summary",
+          "evidenceSummary": "Preserve attribution: encounter and Pearl’s interpretation.",
+          "searchQuery": "Otataral Dragon",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0545.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b118-otataral-dragon-identity",
+      "entityId": "korabas",
+      "claimType": "character",
+      "claimSummary": "TCG explicitly refers to the same Otataral Dragon as Korabas in Sechul Lath’s scene. The existing Otataral Dragon census row is therefore retained as an alias of Korabas, with provenance preserved. The late personal-name identification is gated to TCG for this claim; it is not inserted into earlier game contexts.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 207,
+          "sceneContext": "Otataral Dragon - identity",
+          "evidenceSummary": "Preserve attribution: explicit named identity; existing-record reconciliation.",
+          "searchQuery": "Otataral Dragon",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0207.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_118.md"
+      ],
+      "auditNotes": [
+        "New B118 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b119-children-s-guard-and-refuge-at-the-first-shore-defenders",
+      "entityId": "world-first-shore-childrens-guard",
+      "claimType": "faction",
+      "claimSummary": "Older and impaired defenders form the Children’s Guard on the berm above the First Shore, including Zevgan Drouls and Mixter Frill. Their improvised defence reflects who remains available, not a standard military recruitment rule.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "faction",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 816,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - defenders",
+          "evidenceSummary": "Preserve attribution: Zevgan’s position and appraisal.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0816.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 817,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - defenders",
+          "evidenceSummary": "Preserve attribution: Zevgan’s position and appraisal.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_119.md"
+      ],
+      "auditNotes": [
+        "New B119 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b119-children-s-guard-and-refuge-at-the-first-shore-protected-people",
+      "entityId": "world-first-shore-childrens-guard",
+      "claimType": "faction",
+      "claimSummary": "Children of the Shake and Letherii islanders, pregnant women, the elderly and badly wounded shelter at the forest edge behind the guard. Zevgan’s focus on the children gives the unit its immediate purpose; it does not mean every refugee is a child or every guard is a parent.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "faction",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 816,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - protected_people",
+          "evidenceSummary": "Preserve attribution: observed refugee composition and defender motivation.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0816.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 817,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - protected_people",
+          "evidenceSummary": "Preserve attribution: observed refugee composition and defender motivation.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_119.md"
+      ],
+      "auditNotes": [
+        "New B119 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b119-children-s-guard-and-refuge-at-the-first-shore-relief",
+      "entityId": "world-first-shore-childrens-guard",
+      "claimType": "faction",
+      "claimSummary": "Dark-skinned warriors pass through the camp as the guard anticipates being overrun. The subsequent enemy viewpoint identifies the arriving force as Tiste Andii. Their intervention is narrated, while Mixter’s and Zevgan’s individual final fates are not settled by these pages.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "faction",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 817,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - relief",
+          "evidenceSummary": "Preserve attribution: arrival seen from defenders and then Kadagar.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0817.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 818,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - relief",
+          "evidenceSummary": "Preserve attribution: arrival seen from defenders and then Kadagar.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0818.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 819,
+          "sceneContext": "Children’s Guard and refuge at the First Shore - relief",
+          "evidenceSummary": "Preserve attribution: arrival seen from defenders and then Kadagar.",
+          "searchQuery": "Children’s Guard and refuge at the First Shore",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0819.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_119.md"
+      ],
+      "auditNotes": [
+        "New B119 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-othun-dela-farat-summary",
+      "entityId": "othun_dela_farat",
+      "claimType": "character",
+      "claimSummary": "The cartographer credited by Samar Dev with a century-old map of the northern and western lands. She calls his reputation reliable while admitting she has not travelled that direction. His marginal notes describe folded bedrock, lakes, difficult rivers, conifers and signs of inhabitants without contact; these are mediated travel observations, not Samar’s eyewitness survey.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 273,
+          "sceneContext": "Othun Dela Farat - summary",
+          "evidenceSummary": "Preserve attribution: attribution and reading of map notes.",
+          "searchQuery": "Othun Dela Farat",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0273.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 274,
+          "sceneContext": "Othun Dela Farat - summary",
+          "evidenceSummary": "Preserve attribution: attribution and reading of map notes.",
+          "searchQuery": "Othun Dela Farat",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0274.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pahryd-summary",
+      "entityId": "pahryd",
+      "claimType": "character",
+      "claimSummary": "One of the eight Rhivi spirits named by the Mhybe when she prays for release from suffering. The invocation does not independently supply Pahryd’s form, powers or biography, and no individual ornament is assigned to this spirit in the reviewed naming passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 344,
+          "sceneContext": "Pahryd - summary",
+          "evidenceSummary": "Preserve attribution: invocation.",
+          "searchQuery": "Pahryd",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0344.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pahvral-summary",
+      "entityId": "pahvral",
+      "claimType": "character",
+      "claimSummary": "One of Berrach’s four sons introduced when five Khundryl veterans ask to join Hedge after Kindly refuses them. Their account expresses despair about the Burned Tears and a desire to continue fighting. Hedge accepts the group in the following exchange; its members are not individually assigned later deaths here.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 150,
+          "sceneContext": "Pahvral - summary",
+          "evidenceSummary": "Preserve attribution: family introduction and recruitment.",
+          "searchQuery": "Pahvral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0150.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 151,
+          "sceneContext": "Pahvral - summary",
+          "evidenceSummary": "Preserve attribution: family introduction and recruitment.",
+          "searchQuery": "Pahvral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0151.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pallick-summary",
+      "entityId": "pallick",
+      "claimType": "character",
+      "claimSummary": "Rood’s first mate, named when Quick Ben recognizes Doan as their firstborn. Pallick is a genealogical reference, not one of the Hounds directly approaching Quick Ben in this passage. No colour, later fate or identity with Pallid follows from the similar names.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 389,
+          "sceneContext": "Pallick - summary",
+          "evidenceSummary": "Preserve attribution: Quick Ben’s recognition and kinship attribution.",
+          "searchQuery": "Pallick",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0389.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pallid-summary",
+      "entityId": "pallid",
+      "claimType": "character",
+      "claimSummary": "The white Hound named by Shadowthrone alongside the whiter Lock. Cotillion disputes the god’s claim to have summoned them, and Traveller suggests they are Hounds of Light. Pallid and Lock then accompany the Hounds escorting Traveller inland; the disputed summoning is not established fact.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 286,
+          "sceneContext": "Pallid - summary",
+          "evidenceSummary": "Preserve attribution: named appearance and contested explanation.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0286.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 287,
+          "sceneContext": "Pallid - summary",
+          "evidenceSummary": "Preserve attribution: named appearance and contested explanation.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0287.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pallid-city-attack",
+      "entityId": "pallid",
+      "claimType": "character",
+      "claimSummary": "Pallid kills city guards, fights Baran through the gaol and threatens Barathol. Chaur intercepts the charge and is gravely injured; Pallid flees when Baran closes again. Pallid is not killed in that encounter.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1363,
+          "sceneContext": "Pallid - city_attack",
+          "evidenceSummary": "Preserve attribution: direct urban violence and escape.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1363.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1364,
+          "sceneContext": "Pallid - city_attack",
+          "evidenceSummary": "Preserve attribution: direct urban violence and escape.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1364.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1365,
+          "sceneContext": "Pallid - city_attack",
+          "evidenceSummary": "Preserve attribution: direct urban violence and escape.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1365.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1366,
+          "sceneContext": "Pallid - city_attack",
+          "evidenceSummary": "Preserve attribution: direct urban violence and escape.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1366.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pallid-later-pack",
+      "entityId": "pallid",
+      "claimType": "character",
+      "claimSummary": "Later the wounded but mobile Pallid and Lock walk together along an avenue parallel to the lakeshore and are joined by the other Hounds of Light. This is a subsequent living appearance, not an independently established final fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1393,
+          "sceneContext": "Pallid - later_pack",
+          "evidenceSummary": "Preserve attribution: observed pack assembly.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1393.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1394,
+          "sceneContext": "Pallid - later_pack",
+          "evidenceSummary": "Preserve attribution: observed pack assembly.",
+          "searchQuery": "Pallid",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1394.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pamby-doughty-summary",
+      "entityId": "pamby_doughty",
+      "claimType": "character",
+      "claimSummary": "A literary adventurer recalled by soldiers in comic stories, including a feathered hat, the companion Pomolo Paltry and extravagant thefts. The RG glossary explicitly calls Pamby Doughty a comic poem. These feats belong to the tale and do not establish historical actions by a real person in the setting.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 814,
+          "sceneContext": "Pamby Doughty - summary",
+          "evidenceSummary": "Preserve attribution: soldiers’ remembered fiction and glossary classification.",
+          "searchQuery": "Pamby Doughty",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0814.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 815,
+          "sceneContext": "Pamby Doughty - summary",
+          "evidenceSummary": "Preserve attribution: soldiers’ remembered fiction and glossary classification.",
+          "searchQuery": "Pamby Doughty",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0815.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1730,
+          "sceneContext": "Pamby Doughty - summary",
+          "evidenceSummary": "Preserve attribution: soldiers’ remembered fiction and glossary classification.",
+          "searchQuery": "Pamby Doughty",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1730.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-pamby-doughty-later-text",
+      "entityId": "pamby_doughty",
+      "claimType": "character",
+      "claimSummary": "Torvald finds an illustrated work featuring Pamby among purchased scrolls in TtH. This attests to another in-world textual reference, not a physical appearance of the adventurer. The census record is explicitly literary.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 207,
+          "sceneContext": "Pamby Doughty - later_text",
+          "evidenceSummary": "Preserve attribution: observed book title.",
+          "searchQuery": "Pamby Doughty",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0207.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-parsemo-summary",
+      "entityId": "parsemo",
+      "claimType": "character",
+      "claimSummary": "The man Lethro married while Gruntle was away on contract, and, according to Buke’s recollection, one of Gruntle’s former employers. Gruntle’s hostile description belongs to a disappointed romantic rival; it does not prove a criminal conviction or establish Parsemo’s later fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 120,
+          "sceneContext": "Parsemo - summary",
+          "evidenceSummary": "Preserve attribution: conversation and speaker bias.",
+          "searchQuery": "Parsemo",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0120.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 121,
+          "sceneContext": "Parsemo - summary",
+          "evidenceSummary": "Preserve attribution: conversation and speaker bias.",
+          "searchQuery": "Parsemo",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0121.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-penith-vinandas-summary",
+      "entityId": "penith_vinandas",
+      "claimType": "character",
+      "claimSummary": "The Mistress of the Root among the five Onyx Wizards meeting Silchas Ruin. She urges Rin Varalath to calm down and later frames the issue as compassion. Clip’s idea that magical aspects might shape personalities is speculation, not proof that her office controls her temperament.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 396,
+          "sceneContext": "Penith Vinandas - summary",
+          "evidenceSummary": "Preserve attribution: direct dialogue and Clip’s reflection.",
+          "searchQuery": "Penith Vinandas",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0396.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 397,
+          "sceneContext": "Penith Vinandas - summary",
+          "evidenceSummary": "Preserve attribution: direct dialogue and Clip’s reflection.",
+          "searchQuery": "Penith Vinandas",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0397.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 398,
+          "sceneContext": "Penith Vinandas - summary",
+          "evidenceSummary": "Preserve attribution: direct dialogue and Clip’s reflection.",
+          "searchQuery": "Penith Vinandas",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0398.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 399,
+          "sceneContext": "Penith Vinandas - summary",
+          "evidenceSummary": "Preserve attribution: direct dialogue and Clip’s reflection.",
+          "searchQuery": "Penith Vinandas",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0399.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-perryl-of-m-necrae-summary",
+      "entityId": "perryl_of_m_necrae",
+      "claimType": "character",
+      "claimSummary": "One of the younger social rivals named by Murillio as he laments his own ageing. His list is interrupted before he supplies further details about Perryl. Marak’s preceding description as tall and lithe must not be transferred to Perryl.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 580,
+          "sceneContext": "Perryl of M'necrae - summary",
+          "evidenceSummary": "Preserve attribution: incomplete mention and attribute boundary.",
+          "searchQuery": "Perryl of M'necrae",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0580.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b120-placid-summary",
+      "entityId": "placid",
+      "claimType": "character",
+      "claimSummary": "Listed among the Forkrul Assail Lawful Inquisitors in the supplied TCG dramatis personae. The reviewed name search establishes this paratextual entry, not an individual narrative encounter or a particular death. Ordinary adjectival uses of placid are excluded.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 16,
+          "sceneContext": "Placid - summary",
+          "evidenceSummary": "Preserve attribution: dramatis personae; no scene biography established.",
+          "searchQuery": "Placid",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0016.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1303,
+          "sceneContext": "Placid - summary",
+          "evidenceSummary": "Preserve attribution: dramatis personae; no scene biography established.",
+          "searchQuery": "Placid",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1303.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_120.md"
+      ],
+      "auditNotes": [
+        "New B120 content; complete cited extraction pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
     }
   ],
   "validatorRules": [

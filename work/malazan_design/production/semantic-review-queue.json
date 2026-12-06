@@ -290,5 +290,66 @@
     "source": "work/malazan_design/whole_bible_expansion_batch_102.md",
     "requiredResolution": "Retain the bounded paratext summary and investigate only with new evidence.",
     "impact": "Summary coverage is resolved; narrative role and fate remain unknown."
+  },
+  {
+    "id": "oruth-shared-name-boundary",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-oruth"
+    ],
+    "finding": "Sharl’s original brother died; she later gave his name to another boy. The battlefield bearer is not the deceased brother revived.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_118.md",
+    "requiredResolution": "Preserve the two bearers in any future identity split; retain the old record and distinguish the HoC collective.",
+    "impact": "Accepted census records are not a count of unique natural persons."
+  },
+  {
+    "id": "pamby-literary-identity",
+    "priority": "low",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-pamby-doughty"
+    ],
+    "finding": "RG glossary classifies Pamby Doughty as a comic poem; TtH names an illustrated text.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_120.md",
+    "requiredResolution": "Keep fictional feats inside the literary layer; no historical event admission without independent evidence.",
+    "impact": "Accepted named record denotes fiction inside the setting."
+  },
+  {
+    "id": "placid-narrative-identification",
+    "priority": "low",
+    "status": "open",
+    "entities": [
+      "character-placid"
+    ],
+    "finding": "TCG dramatis personae names a Lawful Inquisitor; normalized name search has not established a narrative encounter.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_120.md",
+    "requiredResolution": "Retain the paratext summary; investigate narrative identity only with new contextual evidence.",
+    "impact": "Summary coverage resolved; personal actions and fate unknown."
+  },
+  {
+    "id": "nawahl-persona-identity",
+    "priority": "medium",
+    "status": "open",
+    "entities": [
+      "character-nawahl-ebur",
+      "character-gryllen"
+    ],
+    "finding": "The reviewed merchant encounter shows a rat D’ivers; the selected pages do not explicitly name Gryllen.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_114.md",
+    "requiredResolution": "Require explicit contextual evidence before merging the persona with another named identity.",
+    "impact": "No automatic merger based only on shared rat form."
+  },
+  {
+    "id": "olar-translated-name-referent",
+    "priority": "low",
+    "status": "open",
+    "entities": [
+      "character-olar"
+    ],
+    "finding": "The reviewed Pure Dragons list gives Olar without settling equivalence with other longer names.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_118.md",
+    "requiredResolution": "Resolve the referent with explicit additional context before any merge.",
+    "impact": "List entry does not authorize name-based identity merging."
   }
 ]

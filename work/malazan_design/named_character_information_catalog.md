@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, five-batch review: 1,269 accepted identities, 93 linked aliases, all 1,600 provenance rows retained. B82 plus targeted revisions B01-B04; older dated counts are history.
+> 2026-12-06, B120: 1,268 accepted named records, 94 linked aliases and all 1,600 provenance rows retained. Otataral Dragon routes to Korabas. Shared-name, title and in-world literary records are not a census of unique natural persons.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -683,7 +683,7 @@
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
-## tier_4_incidental_or_mentioned (612)
+## tier_4_incidental_or_mentioned (611)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -1057,56 +1057,55 @@
 | Matra Brith | named-person-tiste-edur-warrior | mt | mt p.679 | Bounded summary: [B110](whole_bible_expansion_batch_110.md#matra-brith). Mention, identity and fate limits remain explicit. |
 | Megara | named-person-bodyguard | dhg | dhg p.572 | Bounded summary: [B110](whole_bible_expansion_batch_110.md#megara). Mention, identity and fate limits remain explicit. |
 | Melest | named-forkrul-assail-watered | tcg | tcg p.16 | name locally attested; scene function not yet deeply audited |
-| Mendalan | named-rhivi-spirit | moi | moi p.344 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Mew | named-person-child | tth | tth p.214 | local character-context signals present |
-| Midik Buhn | named-person-tiste-edur-warrior | mt | mt p.31 | local character-context signals present |
-| Minarala | named-person-child-and-relative | bh | bh p.922 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Mirrik the Blunt | named-person-merchant | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Misery | named-person-second-mate | rg | rg p.169 | local character-context signals present |
-| Mixter Frill | named-person-civilian-defender | tcg | tcg p.817 | name locally attested; scene function not yet deeply audited |
-| Munuga | named-person-witch | rg | rg p.156 | local character-context signals present |
-| Murk (merchant) | named-person-merchant-and-wagoner | moi | moi p.120 | local character-context signals present |
-| Nakalat | named-person-parent | tcg | tcg p.403 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Nakalian | named-person-grey-sword | moi | moi p.274 | local character-context signals present |
-| Narkal | named-person-warrior-mage | moi | moi p.337 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Nasson Methuda | named-person-letherii-mage | mt | mt p.1116 | name locally attested; scene function not yet deeply audited |
-| Naval D'natha | named-person-gdanii-companion | bh | bh p.970 | name locally attested; scene function not yet deeply audited |
-| Nawahl Ebur | named-person-merchant | dhg | dhg p.550 | name locally attested; scene function not yet deeply audited |
-| Nayrud | named-person-parent | rg | rg p.177 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Nedurian | named-person-imperial-cadre-mage | gotm | gotm p.63 | local character-context signals present |
-| Neprool | named-rhivi-spirit | moi | moi p.344 | local character-context signals present |
-| Nissala | named-person-civilian | tth | tth p.1297 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Nisstar | named-person-pardu-guard | bh | bh p.666 | name locally attested; scene function not yet deeply audited |
-| Nivvy | named-person | tth | tth p.1103 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Nordo | named-person-soldier | dhg | dhg p.390 | name locally attested; scene function not yet deeply audited |
-| Norlo Trumb | named-person-letherii-preda | dod | dod p.76 | local character-context signals present |
-| Nose Stream | named-person-soldier-nickname | dod | dod p.566 | name locally attested; scene function not yet deeply audited |
-| Nou | named-animal-dog | tth | tth p.223 | name locally attested; scene function not yet deeply audited |
-| Nub | named-person-servant-and-bearer | dhg | dhg p.549 | local character-context signals present |
-| Nubber | named-person-bridgeburner-sergeant | moi | moi p.335 | local character-context signals present |
-| Oblat | named-person-creditor | hoc | hoc p.374 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Odenid | named-person-letherii-lance-corporal-and-message-bearer | dod | dod p.1425 | local character-context signals present |
-| Okaros | named-eleint | mt | mt p.794 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Okral Lom | named-tlan-imass-bonecaster-and-soletaken | moi | moi p.315 | local character-context signals present |
-| Olar | named-eleint | mt | mt p.794 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Olar Shayn | named-tlan-imass-warrior | hoc | hoc p.533 | local character-context signals present |
-| Old Yara | named-person-barghast-spokesperson | dod | dod p.894 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Onak Shendok | named-tlan-imass | gotm | gotm p.316 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Orbyn Truthfinder | named-person-patriotist-commander | rg | rg p.110 | name locally attested; scene function not yet deeply audited |
-| Orenas | named-person-tiste-liosan-warrior | hoc | hoc p.431 | name locally attested; scene function not yet deeply audited |
-| Orto Setral | named-person-red-blade-commander | dhg | dhg p.540 | local character-context signals present |
-| Oruth | named-person-soldier-and-family-member | tcg | tcg p.513 | local character-context signals present |
-| Otataral Dragon | named-eleint-otataral-dragon | hoc | hoc p.545 | local character-context signals present |
-| Othun Dela Farat | named-person-cartographer | bh | bh p.273 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Pahryd | named-rhivi-spirit | moi | moi p.344 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Pahvral | named-person-letherii-warrior | tcg | tcg p.150 | name locally attested; scene function not yet deeply audited |
-| Pallick | named-supernatural-hound | gotm | gotm p.389 | local character-context signals present |
-| Pallid | named-supernatural-hound-of-light | tth | tth p.1366 | local character-context signals present |
-| Pamby Doughty | named-folkloric-person | rg | rg p.815 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Parsemo | named-person-merchant-and-former-master | moi | moi p.121 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Penith Vinandas | named-person-onyx-wizard-and-reve | rg | rg p.396 | local character-context signals present |
-| Perryl of M'necrae | named-person-darujhistan-civilian | moi | moi p.580 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Placid | named-forkrul-assail | tcg | tcg p.1303 | name locally attested; scene function not yet deeply audited |
+| Mendalan | named-rhivi-spirit | moi | moi p.344 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#mendalan). Mention, identity and fate limits remain explicit. |
+| Mew | named-person-child | tth | tth p.214 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#mew). Mention, identity and fate limits remain explicit. |
+| Midik Buhn | named-person-tiste-edur-warrior | mt | mt p.31 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#midik-buhn). Mention, identity and fate limits remain explicit. |
+| Minarala | named-person-child-and-relative | bh | bh p.922 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#minarala). Mention, identity and fate limits remain explicit. |
+| Mirrik the Blunt | named-person-merchant | mt | mt p.507 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#mirrik-the-blunt). Mention, identity and fate limits remain explicit. |
+| Misery | named-person-second-mate | rg | rg p.169 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#misery). Mention, identity and fate limits remain explicit. |
+| Mixter Frill | named-person-civilian-defender | tcg | tcg p.817 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#mixter-frill). Mention, identity and fate limits remain explicit. |
+| Munuga | named-person-witch | rg | rg p.156 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#munuga). Mention, identity and fate limits remain explicit. |
+| Murk (merchant) | named-person-merchant-and-wagoner | moi | moi p.120 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#murk-merchant). Mention, identity and fate limits remain explicit. |
+| Nakalat | named-person-parent | tcg | tcg p.403 | Bounded summary: [B112](whole_bible_expansion_batch_112.md#nakalat). Mention, identity and fate limits remain explicit. |
+| Nakalian | named-person-grey-sword | moi | moi p.274 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nakalian). Mention, identity and fate limits remain explicit. |
+| Narkal | named-person-warrior-mage | moi | moi p.337 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#narkal). Mention, identity and fate limits remain explicit. |
+| Nasson Methuda | named-person-letherii-mage | mt | mt p.1116 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nasson-methuda). Mention, identity and fate limits remain explicit. |
+| Naval D'natha | named-person-gdanii-companion | bh | bh p.970 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#naval-dnatha). Mention, identity and fate limits remain explicit. |
+| Nawahl Ebur | named-divers-merchant-persona | dhg | dhg p.550 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nawahl-ebur). Mention, identity and fate limits remain explicit. |
+| Nayrud | named-person-parent | rg | rg p.177 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nayrud). Mention, identity and fate limits remain explicit. |
+| Nedurian | named-person-imperial-cadre-mage | gotm | gotm p.63 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nedurian). Mention, identity and fate limits remain explicit. |
+| Neprool | named-rhivi-spirit | moi | moi p.344 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#neprool). Mention, identity and fate limits remain explicit. |
+| Nissala | named-person-civilian | tth | tth p.1297 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nissala). Mention, identity and fate limits remain explicit. |
+| Nisstar | named-person-pardu-guard | bh | bh p.666 | Bounded summary: [B114](whole_bible_expansion_batch_114.md#nisstar). Mention, identity and fate limits remain explicit. |
+| Nivvy | named-person | tth | tth p.1103 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nivvy). Mention, identity and fate limits remain explicit. |
+| Nordo | named-person-soldier | dhg | dhg p.390 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nordo). Mention, identity and fate limits remain explicit. |
+| Norlo Trumb | named-person-letherii-preda | dod | dod p.76 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#norlo-trumb). Mention, identity and fate limits remain explicit. |
+| Nose Stream | named-person-soldier-nickname | dod | dod p.566 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nose-stream). Mention, identity and fate limits remain explicit. |
+| Nou | named-animal-dog | tth | tth p.223 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nou). Mention, identity and fate limits remain explicit. |
+| Nub | named-person-servant-and-bearer | dhg | dhg p.549 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nub). Mention, identity and fate limits remain explicit. |
+| Nubber | named-person-bridgeburner-sergeant | moi | moi p.335 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#nubber). Mention, identity and fate limits remain explicit. |
+| Oblat | named-person-creditor | hoc | hoc p.374 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#oblat). Mention, identity and fate limits remain explicit. |
+| Odenid | named-person-letherii-lance-corporal-and-message-bearer | dod | dod p.1425 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#odenid). Mention, identity and fate limits remain explicit. |
+| Okaros | named-eleint | mt | mt p.794 | Bounded summary: [B116](whole_bible_expansion_batch_116.md#okaros). Mention, identity and fate limits remain explicit. |
+| Okral Lom | named-tlan-imass-bonecaster-and-soletaken | moi | moi p.315 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#okral-lom). Mention, identity and fate limits remain explicit. |
+| Olar | named-eleint | mt | mt p.794 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#olar). Mention, identity and fate limits remain explicit. |
+| Olar Shayn | named-tlan-imass-warrior | hoc | hoc p.533 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#olar-shayn). Mention, identity and fate limits remain explicit. |
+| Old Yara | named-person-barghast-spokesperson | dod | dod p.894 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#old-yara). Mention, identity and fate limits remain explicit. |
+| Onak Shendok | named-tlan-imass | gotm | gotm p.316 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#onak-shendok). Mention, identity and fate limits remain explicit. |
+| Orbyn Truthfinder | named-person-patriotist-commander | rg | rg p.110 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#orbyn-truthfinder). Mention, identity and fate limits remain explicit. |
+| Orenas | named-person-tiste-liosan-warrior | hoc | hoc p.431 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#orenas). Mention, identity and fate limits remain explicit. |
+| Orto Setral | named-person-red-blade-commander | dhg, hoc | dhg p.540 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#orto-setral). Mention, identity and fate limits remain explicit. |
+| Oruth | shared-name-original-brother-and-renamed-boy | tcg | tcg p.513 | Bounded summary: [B118](whole_bible_expansion_batch_118.md#oruth). Mention, identity and fate limits remain explicit. |
+| Othun Dela Farat | named-person-cartographer | bh | bh p.273 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#othun-dela-farat). Mention, identity and fate limits remain explicit. |
+| Pahryd | named-rhivi-spirit | moi | moi p.344 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#pahryd). Mention, identity and fate limits remain explicit. |
+| Pahvral | named-person-letherii-warrior | tcg | tcg p.150 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#pahvral). Mention, identity and fate limits remain explicit. |
+| Pallick | named-supernatural-hound | gotm | gotm p.389 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#pallick). Mention, identity and fate limits remain explicit. |
+| Pallid | named-supernatural-hound-of-light | tth | tth p.1366 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#pallid). Mention, identity and fate limits remain explicit. |
+| Pamby Doughty | named-in-world-literary-character | rg, tth | rg p.815 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#pamby-doughty). Mention, identity and fate limits remain explicit. |
+| Parsemo | named-person-merchant-and-former-master | moi | moi p.121 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#parsemo). Mention, identity and fate limits remain explicit. |
+| Penith Vinandas | named-person-onyx-wizard-and-reve | rg | rg p.396 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#penith-vinandas). Mention, identity and fate limits remain explicit. |
+| Perryl of M'necrae | named-person-darujhistan-civilian | moi | moi p.580 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#perryl-of-mnecrae). Mention, identity and fate limits remain explicit. |
+| Placid | named-forkrul-assail | tcg | tcg p.1303 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#placid). Mention, identity and fate limits remain explicit. |
 | Poll | named-person-crimson-guard-avowed | mt | mt p.952 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Pomolo Paltry the Sly | named-person-legendary-story-rogue | rg | rg p.815 | local character-context signals present |
 | Porthal K'nastra | named-person-associate-of-kalam | dhg | dhg p.690 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |

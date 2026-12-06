@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "a7558b371bee4c3f980a206178b712aae6753215",
+  "completedPackage": "B111-B120",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 49,
+    "identityMerges": 1,
+    "claims": 83,
+    "distinctFullTextPages": 155
+  },
+  "inventory": {
+    "books": 10,
+    "scope": "Explicit existing-source inventory, not a complete census of every novel subject.",
+    "booksCovered": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "newContentFollowups": 10
+  },
+  "current": {
+    "acceptedCensusRecords": 1268,
+    "linkedAliases": 94,
+    "retainedProvenanceRows": 1600,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 417,
+    "readableCharacterViews": 1074,
+    "incidentalSummaryGaps": 194,
+    "places": 36,
+    "worldDossiers": 36,
+    "worldRelationships": 30,
+    "sceneRecords": 611,
+    "catalogEntries": 1951,
+    "centralClaims": 880
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      13,
+      20
+    ],
+    "existingSourceInventoryBatches": 0,
+    "knownWorldContinuationTopics": 10,
+    "meaning": "Summary estimate assumes 10-15 records per batch. World continuation, chronology, unresolved identity work and discovery remain separate; no claim that this completes the whole bible."
+  },
+  "limits": [
+    "Otataral Dragon is reconciled to Korabas; the new explicit personal-name claim uses TCG evidence and does not establish the earliest disclosure anywhere in the series.",
+    "Oruth is a shared-name record for the original deceased brother and the later renamed boy; these are not one continuous life.",
+    "Pamby Doughty is an in-world literary character, not a historically verified adventurer.",
+    "Placid remains a dramatis-personae-only identification; ordinary adjectival matches are excluded.",
+    "The Cockroach Kings destination is explicitly withdrawn by the narrator and must not enter geography.",
+    "Map annotations, testimony, military rumours, literary adventures and direct observations retain separate voices.",
+    "Ten-book inventories cover explicit existing sources, not exhaustive novel-wide discovery."
+  ],
+  "nextPackage": "B121-B130",
+  "queue": "expansion-backlog.json"
+}

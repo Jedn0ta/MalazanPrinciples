@@ -24,9 +24,10 @@ const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier
 const inputs=new Map([...world.inputs,...scenes.inputs]);
 const coverage=buildBookCoverage(read);
 for(const [p,h] of Object.entries(coverage.sourceFingerprints))inputs.set(p,h);
+const b111EvidencePath=dir+'production/b111-b120-evidence-review.json';inputs.set(b111EvidencePath,hash(read(b111EvidencePath)));
 const b101EvidencePath=dir+'production/b101-b110-evidence-review.json';inputs.set(b101EvidencePath,hash(read(b101EvidencePath)));
-write(dir+'production/book-coverage-after-b110.json',JSON.stringify(coverage,null,2)+'\n');
-for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b110.md',renderBookCoverage(book));
+write(dir+'production/book-coverage-after-b120.json',JSON.stringify(coverage,null,2)+'\n');
+for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b120.md',renderBookCoverage(book));
 const b91EvidencePath=dir+'production/b91-b94-evidence-review.json';inputs.set(b91EvidencePath,hash(read(b91EvidencePath)));
 const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
 const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
@@ -95,5 +96,5 @@ write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document dec
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\nPokrytí prvních pěti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b110.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
+write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b120.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
 console.log(JSON.stringify({characters:characters.length,places:places.length,substantiveViews:manifest.substantiveCharacterViews,briefs:briefs.length,requiresReview:results.filter(x=>x.status==='requires-review').length}));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "scope": "First five books; explicit existing-source reconciliation plus five new world dossiers.",
+  "scope": "All ten books; explicit existing-source reconciliation, with five new dossiers in B111-B120 and five retained B101-B110 dossiers.",
   "books": [
     {
       "book": "gotm",
@@ -76,6 +76,82 @@
           "description": "Trace proposed purchases to later reported or observed outcomes, retaining producer, financier and debt-holder roles and the staged 49-percent target."
         }
       ]
+    },
+    {
+      "book": "bh",
+      "title": "The Bonehunters",
+      "batch": "B111",
+      "dossierId": "world-northern-maps-sepik",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_111.md",
+      "followups": [
+        {
+          "id": "bh-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Trace later travel and map use before marking the Sepik proposal as completed; preserve map age and informant limits."
+        }
+      ]
+    },
+    {
+      "book": "rg",
+      "title": "Reaper’s Gale",
+      "batch": "B113",
+      "dossierId": "world-adventure-alley-barter",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_113.md",
+      "followups": [
+        {
+          "id": "rg-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Extend the refugee chamber route to its later use and evacuation; keep barter prices local to the shown exchanges."
+        }
+      ]
+    },
+    {
+      "book": "tth",
+      "title": "Toll the Hounds",
+      "batch": "B115",
+      "dossierId": "world-household-pest-geas",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_115.md",
+      "followups": [
+        {
+          "id": "tth-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Compare other explicitly shown bindings and releases before proposing shared rules; the withdrawn Cockroach Kings destination remains excluded."
+        }
+      ]
+    },
+    {
+      "book": "dod",
+      "title": "Dust of Dreams",
+      "batch": "B117",
+      "dossierId": "world-wastelands-interviews",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_117.md",
+      "followups": [
+        {
+          "id": "dod-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Connect named informant reports to later decisions and outcomes without turning collected rumours into verified geography."
+        }
+      ]
+    },
+    {
+      "book": "tcg",
+      "title": "The Crippled God",
+      "batch": "B119",
+      "dossierId": "world-first-shore-childrens-guard",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_119.md",
+      "followups": [
+        {
+          "id": "tcg-world-dossier-continuation",
+          "status": "open",
+          "scope": "new-content",
+          "description": "Trace refuge and relief after the Andii arrival; settle individual defenders’ fates only from later explicit evidence."
+        }
+      ]
     }
-  ]
+  ],
+  "package": "B111-B120"
 }

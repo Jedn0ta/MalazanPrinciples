@@ -1,5 +1,11 @@
 # Canon Quality Audit Log
 
+## Dokončeno B111–B120 — 2026-12-06
+
+**49 nových souhrnů, pět kapitol světa, jeden sloučený alias a 83 tvrzení ze 155 přečtených textových stran.** Vlastní text má 1 074 přijatých záznamů; zbývá 194 chybějících souhrnů. Otataralový drak odkazuje na Korabas, Oruth zachovává dva nositele jména a Pamby Doughty literární původ. Všech deset knih má inventuru výslovně vybraných podkladů; úplnost světa zůstává otevřená.
+
+[Stav po B120](production/STAV_BIBLE_PO_B120.md). [Nové doklady](production/b111-b120-evidence-review.json). [Fronta B121–B130](production/expansion-backlog.json). [Ověření](production/b111-b120-validation.json). Starší datované plány níže jsou historie.
+
 ## Dokončeno B101–B110 — 2026-12-06
 
 Pět nových kapitol světa a padesát nových souhrnů: **116 tvrzení ze 152 přečtených textových stran**. Vlastní text má 1 025 přijatých záznamů; zbývá 244 chybějících souhrnů. Prvních pět knih má propojenou inventuru výslovně vybraných podkladů, nikoli prohlášení o úplnosti celého světa.
