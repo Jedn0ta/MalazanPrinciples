@@ -1,5 +1,7 @@
 # Malazan Principles
 
+Aktuálně: [dokončeno B121–B130](work/malazan_design/production/STAV_BIBLE_PO_B130.md), 49 nových souhrnů a pět navazujících kapitol světa. Další fronta: B131–B140.
+
 Aktuálně: [dokončeno B111–B120](work/malazan_design/production/STAV_BIBLE_PO_B120.md), 49 nových souhrnů, pět kapitol světa a přehledy všech deseti knih.
 
 **Podklady pro herní příběh:** [výběr podle cílové knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.

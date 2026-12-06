@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "scope": "Editorial historical events separate from game adaptation and reader admission.",
+  "events": [
+    {
+      "eventId": "historical-ibilar-engagement",
+      "name": "Royal Untan victory at Ibilar Gorge",
+      "bookId": "hoc",
+      "dossierId": "world-ibilar-historical-event",
+      "source": "work/malazan_design/whole_bible_expansion_batch_127.md",
+      "claimIds": [
+        "expansion-b127-ibilar-engagement-as-a-separate-historical-event-historical-event",
+        "expansion-b127-ibilar-engagement-as-a-separate-historical-event-relative-sequence"
+      ],
+      "summary": "The historical event pits the Royal Untan army against the rebellious House of K'azz D'Avore, with Duke Kenussen D'Avore in the trapped rebel command. The account records annihilation of the rebel forces and subjugation of the household. It does not individually narrate Kenussen's death or establish a family relationship to the later Prince K'azz. These facts were already summarized in B107; the new work gives them a separate structured event.",
+      "evidenceState": "attributed-historical-account",
+      "participants": [
+        "Royal Untan army",
+        "rebelling House of K'azz D'Avore",
+        "Duke Kenussen D'Avore"
+      ],
+      "outcome": "Rebel forces destroyed; household subjugated; individual commander fate not stated.",
+      "chronology": {
+        "calendarYear": null,
+        "relativeDescription": "Described as century-old in the account introducing nine-year-old Tavore's reconstruction; precise reference epoch not supplied.",
+        "orderedContexts": [
+          "historical-ibilar-engagement",
+          "tavore-childhood-reconstruction",
+          "shaik-raraku-planning"
+        ],
+        "contextsAreSeparateEvents": true
+      },
+      "unresolved": [
+        "Exact calendar date",
+        "Whether Tavore found a winning alternative",
+        "Kenussen's individual fate"
+      ],
+      "priorEvidenceSource": "work/malazan_design/whole_bible_expansion_batch_107.md"
+    }
+  ]
+}

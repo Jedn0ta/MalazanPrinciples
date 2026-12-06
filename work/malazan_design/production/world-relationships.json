@@ -301,6 +301,56 @@
       ],
       "voice": "Zevgan’s position and appraisal",
       "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-fete-duel-outcome",
+      "to": "character-rallick-nom",
+      "label": "Rallick kills Orr in the fete duel",
+      "claimIds": [
+        "expansion-b121-fete-access-duel-and-the-scheme-against-simtal-scheme-outcome"
+      ],
+      "voice": "direct killing and subsequent announcement",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "world-ragstopper-pirate-command",
+      "to": "character-kalam",
+      "label": "Kalam and Elan end the treasurer's takeover",
+      "claimIds": [
+        "expansion-b123-ragstopper-writ-pirate-collusion-and-command-failure-outcome"
+      ],
+      "voice": "combat aftermath and direct execution",
+      "visibleFromBook": "dhg"
+    },
+    {
+      "from": "world-catlin-crossings-supply",
+      "to": "character-estraysian-d-arle",
+      "label": "D'Arle identifies a supply constraint at the destroyed bridge",
+      "claimIds": [
+        "expansion-b125-catlin-crossings-route-choice-and-supply-constraints-route-constraints"
+      ],
+      "voice": "supply debate and editorial identity limit",
+      "visibleFromBook": "moi"
+    },
+    {
+      "from": "world-ibilar-historical-event",
+      "to": "character-kenussen-d-avore",
+      "label": "The recalled historical commander is Kenussen",
+      "claimIds": [
+        "expansion-b127-ibilar-engagement-as-a-separate-historical-event-historical-event"
+      ],
+      "voice": "history recalled through Felisin; existing facts restructured",
+      "visibleFromBook": "hoc"
+    },
+    {
+      "from": "world-letherii-share-outcomes",
+      "to": "character-tehol-beddict",
+      "label": "Tehol postpones the economic collapse",
+      "claimIds": [
+        "expansion-b129-tehol-share-holdings-postponement-and-evacuation-postponement"
+      ],
+      "voice": "explicit decision and reiterated delay",
+      "visibleFromBook": "mt"
     }
   ]
 }

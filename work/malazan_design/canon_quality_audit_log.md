@@ -1,5 +1,11 @@
 # Canon Quality Audit Log
 
+## Dokončeno B121–B130 — 2026-12-06
+
+**49 nových souhrnů, pět kapitol světa, jeden sloučený alias a 83 tvrzení ze 192 přečtených textových stran.** Ibilar nově získal samostatnou historickou událost nad dříve doloženými údaji. Vlastní text má 1 123 přijatých záznamů; zbývá 144 chybějících souhrnů.
+
+[Stav po B130](production/STAV_BIBLE_PO_B130.md). [Doklady](production/b121-b130-evidence-review.json). [Fronta B131–B140](production/expansion-backlog.json). [Ověření](production/b121-b130-validation.json). Starší datované plány níže jsou historie.
+
 ## Dokončeno B111–B120 — 2026-12-06
 
 **49 nových souhrnů, pět kapitol světa, jeden sloučený alias a 83 tvrzení ze 155 přečtených textových stran.** Vlastní text má 1 074 přijatých záznamů; zbývá 194 chybějících souhrnů. Otataralový drak odkazuje na Korabas, Oruth zachovává dva nositele jména a Pamby Doughty literární původ. Všech deset knih má inventuru výslovně vybraných podkladů; úplnost světa zůstává otevřená.

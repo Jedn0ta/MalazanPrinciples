@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "8f92b0b978220f6eb2a693e0529fb29eacbc053f",
+  "completedPackage": "B121-B130",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "worldContinuationsWithNewEvidence": 4,
+    "historicalEventIntegrationsOfPriorEvidence": 1,
+    "characterSummaries": 49,
+    "identityMerges": 1,
+    "claims": 83,
+    "distinctFullTextPages": 192
+  },
+  "inventory": {
+    "books": 10,
+    "scope": "Explicit existing-source inventory, not a complete census of every novel subject.",
+    "booksCovered": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "newContentFollowups": 10
+  },
+  "current": {
+    "acceptedCensusRecords": 1267,
+    "linkedAliases": 95,
+    "retainedProvenanceRows": 1600,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 466,
+    "readableCharacterViews": 1123,
+    "incidentalSummaryGaps": 144,
+    "places": 36,
+    "worldDossiers": 41,
+    "worldRelationships": 35,
+    "sceneRecords": 611,
+    "catalogEntries": 1955,
+    "centralClaims": 963
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      10,
+      15
+    ],
+    "existingSourceInventoryBatches": 0,
+    "knownWorldContinuationTopics": 10,
+    "meaning": "Summary estimate assumes 10-15 records per batch. World continuation, chronology, unresolved identity work and discovery remain separate; this is not an estimate of whole-bible completion."
+  },
+  "limits": [
+    "Rath'K'rul is reconciled to K'rul through Keruli; the title alone does not identify every priest with their god.",
+    "Puryst Rott remains a named commercial-list persona; Tehol admits the list is partly invented.",
+    "Ravyd Lim's reported death remains uncertain because Gorlas doubts the name.",
+    "Rynthan and Serkanos are equivalent worship names in Beak's account; Sarkanos is a distinct spelling in a Jaghut inscription. No unreviewed global identity merger is made.",
+    "The Catlin passages supply separate route descriptions, not an exact geographical reconciliation of every damaged bridge.",
+    "Ibilar facts already reviewed in B107 are restructured as an event with relative ordering; no new calendar date or battle outcome is invented.",
+    "Forty-percent holdings are combined with Tehol's reported twenty percent; intentions, postponement and completed evacuation remain distinct.",
+    "Inventories cover explicit sources, not exhaustive novel-wide discovery."
+  ],
+  "nextPackage": "B131-B140",
+  "queue": "expansion-backlog.json"
+}

@@ -1,79 +1,159 @@
 {
   "schemaVersion": 1,
-  "scope": "All ten books; explicit existing-source reconciliation, with five new dossiers in B111-B120 and five retained B101-B110 dossiers.",
+  "scope": "All ten books; explicit-source inventories with B121-B130 world continuations and a separate historical-event register.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B101",
-      "dossierId": "world-darujhistan-invitations",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_101.md",
+      "batch": "B121",
+      "dossierId": "world-fete-duel-outcome",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_121.md",
       "followups": [
         {
-          "id": "gotm-world-dossier-continuation",
+          "id": "gotm-world-continuation-after-b130",
           "status": "open",
           "scope": "new-content",
-          "description": "Trace invitations through actual fete entry and the outcome of the scheme; distinguish promised access, delivery and admission."
+          "description": "Trace Coll's actual return and the later reported fate of Simtal; keep Murillio's immediate expectation distinct from witnessed death."
+        }
+      ],
+      "priorDossiers": [
+        {
+          "batch": "B101",
+          "dossierId": "world-darujhistan-invitations",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_101.md"
+        }
+      ],
+      "completedFollowups": [
+        {
+          "id": "gotm-world-dossier-continuation",
+          "status": "completed-in-declared-scope",
+          "scope": "new-content",
+          "description": "Trace invitations through actual fete entry and the outcome of the scheme; distinguish promised access, delivery and admission.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_121.md"
         }
       ]
     },
     {
       "book": "dhg",
       "title": "Deadhouse Gates",
-      "batch": "B103",
-      "dossierId": "world-ragstopper-command",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_103.md",
+      "batch": "B123",
+      "dossierId": "world-ragstopper-pirate-command",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_123.md",
       "followups": [
         {
-          "id": "dhg-world-dossier-continuation",
+          "id": "dhg-world-continuation-after-b130",
           "status": "open",
           "scope": "new-content",
-          "description": "Extend the voyage dossier to later use of the treasurer's writ and the naval blockade; the reviewed confrontation does not settle the outcome."
+          "description": "Extend Ragstopper beyond the pirate encounter to arrival and the later evacuation order; distinguish orders from the final fate of the hull."
+        }
+      ],
+      "priorDossiers": [
+        {
+          "batch": "B103",
+          "dossierId": "world-ragstopper-command",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_103.md"
+        }
+      ],
+      "completedFollowups": [
+        {
+          "id": "dhg-world-dossier-continuation",
+          "status": "completed-in-declared-scope",
+          "scope": "new-content",
+          "description": "Extend the voyage dossier to later use of the treasurer's writ and the naval blockade; the reviewed confrontation does not settle the outcome.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_123.md"
         }
       ]
     },
     {
       "book": "moi",
       "title": "Memories of Ice",
-      "batch": "B105",
-      "dossierId": "world-caravan-crossing-disruption",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_105.md",
+      "batch": "B125",
+      "dossierId": "world-catlin-crossings-supply",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_125.md",
       "followups": [
         {
-          "id": "moi-world-dossier-continuation",
+          "id": "moi-world-continuation-after-b130",
           "status": "open",
           "scope": "new-content",
-          "description": "Reconcile the early broken bridge with named river crossings only after continuous route evidence; do not identify it with a different old ford by phrase alone."
+          "description": "Resolve the precise identity and location of the early caravan crossing only with continuous route evidence; keep the Catlin and Korselan canal distinct."
+        }
+      ],
+      "priorDossiers": [
+        {
+          "batch": "B105",
+          "dossierId": "world-caravan-crossing-disruption",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_105.md"
+        }
+      ],
+      "completedFollowups": [
+        {
+          "id": "moi-world-dossier-continuation",
+          "status": "completed-bounded-route-review; exact-location-open",
+          "scope": "new-content",
+          "description": "Reconcile the early broken bridge with named river crossings only after continuous route evidence; do not identify it with a different old ford by phrase alone.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_125.md"
         }
       ]
     },
     {
       "book": "hoc",
       "title": "House of Chains",
-      "batch": "B107",
-      "dossierId": "world-ibilar-historical-tactics",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_107.md",
+      "batch": "B127",
+      "dossierId": "world-ibilar-historical-event",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_127.md",
       "followups": [
         {
-          "id": "hoc-world-dossier-continuation",
+          "id": "hoc-world-continuation-after-b130",
           "status": "open",
           "scope": "new-content",
-          "description": "Give the Ibilar historical engagement its own event and uncertain relative date, distinct from Raraku planning and Tavore's childhood reconstruction."
+          "description": "Extend the event register with separately evidenced historical engagements; retain relative dating where no explicit calendar year is supplied."
+        }
+      ],
+      "priorDossiers": [
+        {
+          "batch": "B107",
+          "dossierId": "world-ibilar-historical-tactics",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_107.md"
+        }
+      ],
+      "completedFollowups": [
+        {
+          "id": "hoc-world-dossier-continuation",
+          "status": "completed-in-declared-scope",
+          "scope": "new-content",
+          "description": "Give the Ibilar historical engagement its own event and uncertain relative date, distinct from Raraku planning and Tavore's childhood reconstruction.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_127.md"
         }
       ]
     },
     {
       "book": "mt",
       "title": "Midnight Tides",
-      "batch": "B109",
-      "dossierId": "world-letherii-share-acquisition",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_109.md",
+      "batch": "B129",
+      "dossierId": "world-letherii-share-outcomes",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_129.md",
       "followups": [
         {
-          "id": "mt-world-dossier-continuation",
+          "id": "mt-world-continuation-after-b130",
           "status": "open",
           "scope": "new-content",
-          "description": "Trace proposed purchases to later reported or observed outcomes, retaining producer, financier and debt-holder roles and the staged 49-percent target."
+          "description": "Trace the later-book execution of Tehol's resumed financial plan with new evidence and later disclosure gates; do not backdate completion to MT."
+        }
+      ],
+      "priorDossiers": [
+        {
+          "batch": "B109",
+          "dossierId": "world-letherii-share-acquisition",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_109.md"
+        }
+      ],
+      "completedFollowups": [
+        {
+          "id": "mt-world-dossier-continuation",
+          "status": "completed-in-declared-scope",
+          "scope": "new-content",
+          "description": "Trace proposed purchases to later reported or observed outcomes, retaining producer, financier and debt-holder roles and the staged 49-percent target.",
+          "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_129.md"
         }
       ]
     },
@@ -153,5 +233,5 @@
       ]
     }
   ],
-  "package": "B111-B120"
+  "package": "B121-B130"
 }

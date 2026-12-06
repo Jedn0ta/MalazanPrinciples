@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "package": "B121-B130",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "8f92b0b978220f6eb2a693e0529fb29eacbc053f",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 66,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1955,
+    "characters": 1267,
+    "places": 36,
+    "linksChecked": 6876,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 192,
+    "sha256Matched": 192,
+    "completeTextCorpusMatches": 192,
+    "visualPdfInspection": false,
+    "recoveryPagesReread": 75,
+    "recoveryPageHashesAndCorpusMatches": 75,
+    "recoveryCorrections": [
+      "expansion-b126-rath-togg-summary",
+      "expansion-b122-pralit-peff-summary"
+    ]
+  },
+  "preservation": {
+    "priorCentralClaims": 880,
+    "priorReadableCardBodies": 1757,
+    "unchangedSceneCatalogs": 6,
+    "unchangedReaderAndGamePoolFiles": 20,
+    "unchangedOtherCensusRows": 1549,
+    "retainedProvenanceRows": 1600,
+    "historicalB110AndB120Snapshots": "byte-identical"
+  },
+  "newDocumentLinksChecked": 53,
+  "scope": "Editorial expansion only. New claims are excluded from existing approved reader/game pools; public files contain summaries and evidence locators, not source full text."
+}

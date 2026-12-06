@@ -351,5 +351,56 @@
     "source": "work/malazan_design/whole_bible_expansion_batch_118.md",
     "requiredResolution": "Resolve the referent with explicit additional context before any merge.",
     "impact": "List entry does not authorize name-based identity merging."
+  },
+  {
+    "id": "puryst-rott-list-persona",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-puryst-rott"
+    ],
+    "finding": "Tehol acknowledges invented list entries; Bugg singles out the Puryst Rott Ale name approvingly.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_124.md",
+    "requiredResolution": "Keep the commercial-list persona; require independent evidence before treating the claimed brewer as a verified person.",
+    "impact": "List inclusion is not independent business or personal history."
+  },
+  {
+    "id": "ravyd-lim-uncertain-victim",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-ravyd-lim"
+    ],
+    "finding": "Gorlas immediately doubts whether Ravyd or another Lim was killed.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_126.md",
+    "requiredResolution": "Do not assign a confirmed death from this uncertain recollection.",
+    "impact": "Victim identity remains unresolved."
+  },
+  {
+    "id": "rynthan-serkanos-attributed-equivalence",
+    "priority": "medium",
+    "status": "open",
+    "entities": [
+      "character-rynthan",
+      "character-serkanos",
+      "character-sarkanos"
+    ],
+    "finding": "Beak equates Rynthan and Serkanos as worship names; Sarkanos belongs to a separately spelled Jaghut inscription.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_128.md",
+    "requiredResolution": "Review the existing Serkanos record and preserve the attributed theological basis before a census merge; do not merge Sarkanos by spelling similarity.",
+    "impact": "Current accepted records are not a count of unique divine beings."
+  },
+  {
+    "id": "catlin-crossing-location-reconciliation",
+    "priority": "medium",
+    "status": "open",
+    "entities": [
+      "world-catlin-crossings-supply",
+      "world-caravan-crossing-disruption"
+    ],
+    "finding": "The selected passages locate crossing problems relative to Saltoan and Darujhistan; Korselan canal is a separate waterway.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_125.md",
+    "requiredResolution": "Use a continuous route or explicit identification before equating every bridge or assigning coordinates.",
+    "impact": "The itinerary remains bounded rather than falsely exact."
   }
 ]

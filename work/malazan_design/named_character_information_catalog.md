@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B120: 1,268 accepted named records, 94 linked aliases and all 1,600 provenance rows retained. Otataral Dragon routes to Korabas. Shared-name, title and in-world literary records are not a census of unique natural persons.
+> 2026-12-06, B130: 1,267 accepted named records, 95 linked aliases and all 1,600 provenance rows retained. Rath'K'rul routes to K'rul. Shared-name, title and in-world literary records are not a census of unique natural persons.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -683,7 +683,7 @@
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
-## tier_4_incidental_or_mentioned (611)
+## tier_4_incidental_or_mentioned (610)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -1106,56 +1106,55 @@
 | Penith Vinandas | named-person-onyx-wizard-and-reve | rg | rg p.396 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#penith-vinandas). Mention, identity and fate limits remain explicit. |
 | Perryl of M'necrae | named-person-darujhistan-civilian | moi | moi p.580 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#perryl-of-mnecrae). Mention, identity and fate limits remain explicit. |
 | Placid | named-forkrul-assail | tcg | tcg p.1303 | Bounded summary: [B120](whole_bible_expansion_batch_120.md#placid). Mention, identity and fate limits remain explicit. |
-| Poll | named-person-crimson-guard-avowed | mt | mt p.952 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Pomolo Paltry the Sly | named-person-legendary-story-rogue | rg | rg p.815 | local character-context signals present |
-| Porthal K'nastra | named-person-associate-of-kalam | dhg | dhg p.690 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Pra'iran | named-person-tiste-andii-court-member | tth | tth p.83 | local character-context signals present |
-| Pralit Peff | named-person-debt-holder | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Prazek Goul | named-person-tiste-andii-soletaken-swordmaster | tcg | tcg p.796 | name locally attested; scene function not yet deeply audited |
-| Prelick | named-person-darujhistan-killer | tth | tth p.54 | local character-context signals present |
-| Pride (Letherii) | named-person-awl-soldier | dod | dod p.1430 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Prince K'azz D'Avore | named-person-crimson-guard-prince-and-commander | dhg | dhg p.494 | local character-context signals present |
-| Puddy | named-person-letherii-champion | rg | rg p.583 | local character-context signals present |
-| Puryst Rott | named-person-ale-brewer | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Quip Younger | named-person-darujhistan-innkeeper | tth | tth p.111 | local character-context signals present |
-| Rackle | named-person-soldier | tcg | tcg p.842 | local character-context signals present |
-| Rail | named-forkrul-assail | dod | dod p.1170 | local character-context signals present |
-| Ranag Ilm | named-tlan-imass-bonecaster | moi | moi p.775 | local character-context signals present |
-| Rath'Beru | named-titled-capustan-mask-council-priest | moi | moi p.405 | local character-context signals present |
-| Rath'D'rek | titled-priestly-officeholder | moi | moi p.402 | name locally attested; scene function not yet deeply audited |
-| Rath'Dessembrae | titled-priestly-officeholder | moi | moi p.402 | name locally attested; scene function not yet deeply audited |
-| Rath'Fanderay | titled-priestly-officeholder | moi | moi p.997 | name locally attested; scene function not yet deeply audited |
-| Rath'K'rul | named-titled-capustan-mask-council-priest | moi | moi p.536 | local character-context signals present |
-| Rath'Oponn | named-titled-capustan-mask-council-priest | moi | moi p.405 | local character-context signals present |
-| Rath'Togg | named-titled-capustan-mask-council-priest | moi | moi p.1046 | local character-context signals present |
-| Ravyd Lim | named-person-historical-murder-victim | tth | tth p.1037 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Rayez | named-person-letherii-warrior | tcg | tcg p.150 | name locally attested; scene function not yet deeply audited |
-| Reborid | named-person-dosii-militia-member | dhg | dhg p.188 | local character-context signals present |
-| Renig Obar | named-person-clan-founder-or-leader | hoc | hoc p.647 | local character-context signals present |
-| Renisha | named-person-sorcerer-high-meanas | moi | moi p.337 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Repose | named-forkrul-assail | dod | dod p.621 | name locally attested; scene function not yet deeply audited |
-| Resto | named-person-server | tth | tth p.81 | name locally attested; scene function not yet deeply audited |
-| Rethal | named-person-tiste-edur-squad-leader | mt | mt p.772 | local character-context signals present |
-| Rikkter | named-first-hero-soletaken | bh | bh p.617 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Robello | named-person-soldier | bh | bh p.450 | name locally attested; scene function not yet deeply audited |
-| Rove | named-person-soldier | bh | bh p.449 | name locally attested; scene function not yet deeply audited |
-| Ruby | named-person-rat-catchers-guild | mt | mt p.624 | name locally attested; scene function not yet deeply audited |
-| Rusty | named-person-malazan-sergeant | gotm | gotm p.61 | local character-context signals present |
-| Rynthan | deity-or-divine-aspect-of-justice | rg | rg p.752 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| S'ren Tahl | named-rhivi-spirit | moi | moi p.344 | local character-context signals present |
-| Sa'yless Lorthal | named-person-inscription-mentioned | dhg | dhg p.877 | name locally attested; scene function not yet deeply audited |
-| Sad | named-person-squad-mage | tcg | tcg p.159 | name locally attested; scene function not yet deeply audited |
-| Sagant | named-person-akrynnai-commander | dod | dod p.718 | local character-context signals present |
-| Sample | named-person-malazan-soldier | tcg | tcg p.1223 | local character-context signals present |
-| Sandenay | named-person-tyrant-queen | gotm | gotm p.363 | local character-context signals present |
-| Santbala | named-person-duelist | tth | tth p.521 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sarkanos | named-jaghut | bh | bh p.567 | local character-context signals present |
-| Sathand Gril | named-person-barghast-warrior | dod | dod p.910 | name locally attested; scene function not yet deeply audited |
-| Saur Bathrada | named-person-tiste-edur-commander | bh | bh p.1255 | name locally attested; scene function not yet deeply audited |
-| Saygen Maral | named-person-claw-assassin | bh | bh p.1336 | local character-context signals present |
-| Saylan'mathas | named-person-nemil-general | bh | bh p.886 | local character-context signals present |
-| Scalissara | deity-or-ascendant | bh | bh p.329 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Scamper | named-animal-pet | tth | tth p.1267 | local character-context signals present |
+| Poll | named-person-crimson-guard-avowed | mt | mt p.952 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#poll). Mention, identity and fate limits remain explicit. |
+| Pomolo Paltry the Sly | named-in-world-literary-character | rg | rg p.815 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#pomolo-paltry-the-sly). Mention, identity and fate limits remain explicit. |
+| Porthal K'nastra | named-person-associate-of-kalam | dhg | dhg p.690 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#porthal-knastra). Mention, identity and fate limits remain explicit. |
+| Pra'iran | named-person-tiste-andii-court-member | tth | tth p.83 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#prairan). Mention, identity and fate limits remain explicit. |
+| Pralit Peff | named-person-debt-holder | mt | mt p.507 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#pralit-peff). Mention, identity and fate limits remain explicit. |
+| Prazek Goul | named-person-tiste-andii-soletaken-swordmaster | tcg | tcg p.796 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#prazek-goul). Mention, identity and fate limits remain explicit. |
+| Prelick | named-person-darujhistan-killer | tth | tth p.54 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#prelick). Mention, identity and fate limits remain explicit. |
+| Pride (Letherii) | named-person-awl-soldier | dod | dod p.1430 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#pride-letherii). Mention, identity and fate limits remain explicit. |
+| Prince K'azz D'Avore | named-person-crimson-guard-prince-and-commander | gotm, dhg, moi, rg, tth | dhg p.494 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#prince-kazz-davore). Mention, identity and fate limits remain explicit. |
+| Puddy | named-person-letherii-champion | rg | rg p.583 | Bounded summary: [B122](whole_bible_expansion_batch_122.md#puddy). Mention, identity and fate limits remain explicit. |
+| Puryst Rott | named-commercial-list-persona | mt | mt p.507 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#puryst-rott). Mention, identity and fate limits remain explicit. |
+| Quip Younger | named-person-darujhistan-innkeeper | tth | tth p.111 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#quip-younger). Mention, identity and fate limits remain explicit. |
+| Rackle | named-person-soldier | tcg | tcg p.842 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rackle). Mention, identity and fate limits remain explicit. |
+| Rail | named-forkrul-assail | dod | dod p.1170 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rail). Mention, identity and fate limits remain explicit. |
+| Ranag Ilm | named-tlan-imass-bonecaster | moi | moi p.775 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#ranag-ilm). Mention, identity and fate limits remain explicit. |
+| Rath'Beru | named-titled-capustan-mask-council-priest | moi | moi p.405 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rathberu). Mention, identity and fate limits remain explicit. |
+| Rath'D'rek | titled-priestly-officeholder | moi | moi p.402 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rathdrek). Mention, identity and fate limits remain explicit. |
+| Rath'Dessembrae | titled-priestly-officeholder | moi | moi p.402 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rathdessembrae). Mention, identity and fate limits remain explicit. |
+| Rath'Fanderay | titled-priestly-officeholder | moi | moi p.997 | Bounded summary: [B124](whole_bible_expansion_batch_124.md#rathfanderay). Mention, identity and fate limits remain explicit. |
+| Rath'Oponn | named-titled-capustan-mask-council-priest | moi | moi p.405 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#rathoponn). Mention, identity and fate limits remain explicit. |
+| Rath'Togg | named-titled-capustan-mask-council-priest | moi | moi p.1046 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#rathtogg). Mention, identity and fate limits remain explicit. |
+| Ravyd Lim | named-person-historical-murder-victim | tth | tth p.1037 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#ravyd-lim). Mention, identity and fate limits remain explicit. |
+| Rayez | named-person-letherii-warrior | tcg | tcg p.150 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#rayez). Mention, identity and fate limits remain explicit. |
+| Reborid | named-person-dosii-militia-member | dhg | dhg p.188 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#reborid). Mention, identity and fate limits remain explicit. |
+| Renig Obar | named-person-clan-founder-or-leader | hoc | hoc p.647 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#renig-obar). Mention, identity and fate limits remain explicit. |
+| Renisha | named-person-sorcerer-high-meanas | moi | moi p.337 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#renisha). Mention, identity and fate limits remain explicit. |
+| Repose | named-forkrul-assail | dod | dod p.621 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#repose). Mention, identity and fate limits remain explicit. |
+| Resto | named-person-server | tth | tth p.81 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#resto). Mention, identity and fate limits remain explicit. |
+| Rethal | named-person-tiste-edur-squad-leader | mt | mt p.772 | Bounded summary: [B126](whole_bible_expansion_batch_126.md#rethal). Mention, identity and fate limits remain explicit. |
+| Rikkter | named-first-hero-soletaken | bh | bh p.617 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#rikkter). Mention, identity and fate limits remain explicit. |
+| Robello | named-person-soldier | bh | bh p.450 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#robello). Mention, identity and fate limits remain explicit. |
+| Rove | named-person-soldier | bh | bh p.449 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#rove). Mention, identity and fate limits remain explicit. |
+| Ruby | named-person-rat-catchers-guild | mt | mt p.624 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#ruby). Mention, identity and fate limits remain explicit. |
+| Rusty | named-person-malazan-sergeant | gotm | gotm p.61 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#rusty). Mention, identity and fate limits remain explicit. |
+| Rynthan | deity-or-divine-aspect-of-justice | rg | rg p.752 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#rynthan). Mention, identity and fate limits remain explicit. |
+| S'ren Tahl | named-rhivi-spirit | moi | moi p.344 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#sren-tahl). Mention, identity and fate limits remain explicit. |
+| Sa'yless Lorthal | named-person-inscription-mentioned | dhg | dhg p.877 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#sayless-lorthal). Mention, identity and fate limits remain explicit. |
+| Sad | named-person-squad-mage | tcg | tcg p.159 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#sad). Mention, identity and fate limits remain explicit. |
+| Sagant | named-person-akrynnai-commander | dod | dod p.718 | Bounded summary: [B128](whole_bible_expansion_batch_128.md#sagant). Mention, identity and fate limits remain explicit. |
+| Sample | named-person-malazan-soldier | tcg | tcg p.1223 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#sample). Mention, identity and fate limits remain explicit. |
+| Sandenay | named-person-tyrant-queen | gotm | gotm p.363 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#sandenay). Mention, identity and fate limits remain explicit. |
+| Santbala | named-person-duelist | tth | tth p.521 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#santbala). Mention, identity and fate limits remain explicit. |
+| Sarkanos | named-jaghut | bh | bh p.567 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#sarkanos). Mention, identity and fate limits remain explicit. |
+| Sathand Gril | named-person-barghast-warrior | dod | dod p.910 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#sathand-gril). Mention, identity and fate limits remain explicit. |
+| Saur Bathrada | named-person-tiste-edur-commander | bh | bh p.1255 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#saur-bathrada). Mention, identity and fate limits remain explicit. |
+| Saygen Maral | named-person-claw-assassin | bh | bh p.1336 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#saygen-maral). Mention, identity and fate limits remain explicit. |
+| Saylan'mathas | named-person-nemil-general | bh | bh p.886 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#saylanmathas). Mention, identity and fate limits remain explicit. |
+| Scalissara | deity-or-ascendant | bh | bh p.329 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#scalissara). Mention, identity and fate limits remain explicit. |
+| Scamper | named-animal-pet | tth | tth p.1267 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#scamper). Mention, identity and fate limits remain explicit. |
 | Scez | named-person-dresser-of-the-dead | dod | dod p.531 | local character-context signals present |
 | Scint | named-person-rat-catchers-guild-member | mt | mt p.624 | local character-context signals present |
 | Scrawl | named-person-tattooist | hoc | hoc p.227 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
