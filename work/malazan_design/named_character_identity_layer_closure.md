@@ -1,5 +1,17 @@
 # Named Character Identity Layer Closure — ULT-01 to ULT-03
 
+## B80: opravy profilů a sjednocení Uruala / Urugala — 6. prosince 2026
+
+[B80](character_tier3_profile_batch_80.md) nyní obsahuje čtyři samostatné biografie a jeden zachovaný alias. Opraven rod Unnutal Hebaz a Uru Hely, doplněny doložené popisy, služba, vztahy a události dalších knih. Urstův profil rozlišuje postupné odhalení identity a nejistý osud; související chybný závěr u Pinosel je opraven. [Urual a Urugal](character_canon_urugal_reconciliation.md) jsou podle výslovného textu jedna postava; jde o promítnutí již známé identity do dosud rozporných záznamů.
+
+Přečteno **187 celých stran**, ověřena shoda s korpusem po normalizaci konců řádků a koncových mezer; [manifest](production/b80-evidence-review.json) registruje **28 tvrzení** v hlavním indexu důkazů. Neproběhla nová vizuální kontrola PDF. Výslovné úmrtí, silně naznačený osud, výpověď postavy a otevřená nejistota zůstávají odlišené a knižně omezené.
+
+Aktuálně **1 270 přijatých identit, 92 aliasů, 1 600 řádků provenience**, tiery 248 / 0 / 410 / 612. Tyto počty nejsou důkazem úplnosti všech biografií. B80 je opravená v uvedeném rozsahu; ULT-05 pokračuje B81 a dřívějšími kandidáty revize. Starší datované počty a prohlášení o uzavření jsou historické.
+
+
+Kontrola B80: prošlo **38 testů a 3 068 katalogových cest a odkazů**. Katalog má 1 270 postav a 23 míst; původní odkaz Urual vede na sjednocený profil. Screening eviduje 290 kandidátních oddílů ze 409 (289 ve starších dávkách deklarovaných jako uzavřené); nejde o 290 prokázaných chyb.
+
+
 ## Rozšíření B79 a oprava jmen Kalam / Ulfas – 6. prosince 2026
 
 [B79](character_tier3_profile_batch_79.md) doplňuje Ulagův původ, podobu a vztah s Rystalle Ev; Ulshunovu rodinu, živý stav, malby a úlohu v Refugiu; Ultenthovu přímluvu za Toca a konkrétní vojenské hlášení; Unnovu rodinu, útok na Geruna a pozdější službu u Rucket. Ulfasův údajný dezertérský životopis byl chybným převzetím Kalamova krycího příběhu. Historický barghastský náčelník stejného jména zůstává odděleným, omezeně doloženým záznamem.

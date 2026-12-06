@@ -12,6 +12,99 @@ import {hash,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from '
 import {attachReviewCandidates} from './profile-review.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const briefs=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/production/briefs.json')));
+test('B81 source review reaches all five cards while retaining prior records and admission boundaries',()=>{
+ const dir='work/malazan_design/',file=dir+'character_tier3_profile_batch_81.md';
+ const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+ const census=JSON.parse(read(dir+'named_character_census.json'));
+ const ledger=JSON.parse(read(dir+'production/b81-evidence-review.json'));
+ const claims=JSON.parse(read(dir+'canon_evidence_index_seed.json')).claims;
+ const admitted=new Set(JSON.parse(read(dir+'production/reader-claim-review.json')).entries.map(e=>e.claimId));
+ const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);
+ const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
+ for(const id of ['vaneb','varandas','varat_taun','vastly_blank','vedith']){
+  const record=census.records.find(r=>r.characterId===id);
+  assert.equal(record.preB81Evidence.characterId,id);
+  assert.equal(record.disposition,record.preB81Evidence.disposition);
+  assert.equal(record.reviewedProfile.source,file);
+  assert.equal(cards.find(c=>c.id==='character-'+id.replaceAll('_','-')).bodySource,file);
+ }
+ assert.equal(new Set(ledger.pages.map(p=>p.path)).size,ledger.reviewedPageCount);
+ for(const c of ledger.claimSourceMap){
+  const central=claims.find(x=>x.claimId===c.claimId);
+  assert.equal(central.claimSummary,c.summary);
+  assert.deepEqual(central.evidenceRefs.map(e=>e.pageTextPath),c.sourcePages);
+  assert.equal(central.safeVisibleFromBook,c.bookGates.at(-1));
+  assert.ok(!admitted.has(c.claimId),'No automatic scene-context admission');
+  for(const p of c.sourcePages)assert.ok(ledger.pages.some(e=>e.path===p),'Unreviewed source '+p);
+ }
+ assert.ok(manifest.sourceFingerprints[dir+'production/b81-evidence-review.json']);
+ const body=id=>cards.find(c=>c.id==='character-'+id).body;
+ assert.match(body('varandas'),/female undead Jaghut/);
+ assert.match(body('varat-taun'),/book title here, not evidence/);
+ assert.match(body('vedith'),/unit name, not a living reappearance/);
+ assert.match(body('vastly-blank'),/tendon belongs to the Dal Honese speaker Reliko/);
+});
+
+test('B81 fixes the recovered B80 commander comparison in profile and both evidence layers',()=>{
+ const dir='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,dir+p),'utf8');
+ const ledger=JSON.parse(read('production/b80-evidence-review.json'));
+ const local=ledger.claimSourceMap.find(c=>c.claimId==='b80-unnutal-hebaz-later-reputation');
+ const central=JSON.parse(read('canon_evidence_index_seed.json')).claims.find(c=>c.claimId===local.claimId);
+ assert.match(local.summary,/his commander Yan Tovis/);
+ assert.equal(central.claimSummary,local.summary);
+ assert.ok(read('character_tier3_profile_batch_80.md').includes(local.summary));
+ assert.deepEqual(central.evidenceRefs.map(r=>r.page),[1496,1497]);
+ assert.equal(central.safeVisibleFromBook,'bh');
+});
+
+test('B80 reconciles Urual without losing provenance or selecting the alias stub as the profile',()=>{
+ const dir='work/malazan_design/';
+ const census=JSON.parse(fs.readFileSync(path.join(root,dir+'named_character_census.json')));
+ const record=id=>census.records.find(r=>r.characterId===id);
+ assert.equal(record('urual').disposition,'alias');
+ assert.equal(record('urual').canonicalCharacterId,'urugal_the_woven');
+ assert.equal(record('urual').preB80Evidence.disposition,'named-character');
+ assert.equal(record('urugal_the_woven').disposition,'named-character');
+ for(const name of ['Urual','Urugal','Mossy Bone'])assert.ok(record('urugal_the_woven').searchAliases.includes(name));
+ assert.deepEqual(record('uru_hela').locallyAttestedBooks,['hoc','bh','rg']);
+ assert.deepEqual(record('ursto_hoobutt').locallyAttestedBooks,['mt','rg','dod']);
+ const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
+ const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
+ const card=id=>data.cards.find(c=>c.id==='character-'+id);
+ assert.equal(card('urual'),undefined);
+ assert.equal(data.redirects.find(r=>r.from==='character-urual').to,'character-urugal-the-woven');
+ for(const id of ['unnutal-hebaz','ursto-hoobutt','uru-hela','urugal-the-woven'])assert.equal(card(id).bodySource,dir+'character_tier3_profile_batch_80.md');
+ assert.match(card('urugal-the-woven').body,/Sister Freedom/);
+ assert.match(card('unnutal-hebaz').body,/A woman/);
+ assert.match(card('uru-hela').body,/A woman/);
+ assert.match(card('uru-hela').body,/explicitly ends her heartbeat/);
+ assert.match(card('pinosel').body,/does not confirm recovery/);
+ assert.doesNotMatch(card('pinosel').body,/leaves her alive among/);
+});
+
+test('B80 evidence keeps revelations and terminal uncertainty attached to their books',()=>{
+ const dir='work/malazan_design/';
+ const ledger=JSON.parse(fs.readFileSync(path.join(root,dir+'production/b80-evidence-review.json')));
+ const index=JSON.parse(fs.readFileSync(path.join(root,dir+'canon_evidence_index_seed.json')));
+ assert.equal(ledger.reviewedPageCount,187);assert.equal(new Set(ledger.pages.map(p=>p.path)).size,187);
+ assert.equal(ledger.claimSourceMap.length,28);
+ const claim=id=>index.claims.find(c=>c.claimId==='b80-'+id);
+ assert.equal(claim('urual-identity-redirect').entityId,'urugal_the_woven');
+ for(const [id,book] of [['ursto-hoobutt-first-read','mt'],['ursto-hoobutt-rg-relationship-and-guardianship','rg'],['ursto-hoobutt-dod-identity','dod'],['uru-hela-bh-malaz-injury','bh'],['uru-hela-rg-death','rg'],['urugal-the-woven-tcg-battle-outcome','tcg'],['pinosel-reading-outcome','dod']])assert.equal(claim(id).safeVisibleFromBook,book,id);
+ assert.match(claim('unnutal-hebaz-battle-outcome').claimSummary,/strongly implied/);
+ assert.match(claim('ursto-hoobutt-dod-reading-and-outcome').claimSummary,/not a certain permanent death/);
+ const order=['gotm','dhg','moi','hoc','mt','bh','rg','tth','dod','tcg'];
+ for(const c of ledger.claimSourceMap){
+  const registered=index.claims.find(x=>x.claimId===c.claimId);assert.ok(registered,c.claimId);
+  assert.equal(registered.claimSummary,c.summary);
+  for(const p of c.sourcePages)assert.ok(ledger.pages.some(r=>r.path===p));
+  for(const ref of registered.evidenceRefs)assert.ok(order.indexOf(ref.bookId)<=order.indexOf(registered.safeVisibleFromBook));
+ }
+ assert.ok(ledger.pages.every(p=>/^[a-f0-9]{64}$/.test(p.sha256)));
+ assert.ok(ledger.excludedSearchHits.some(h=>h.actualText==='Sourstone'));
+ assert.ok(!ledger.claimSourceMap.some(c=>c.character==='Ursto Hoobutt'&&c.sourcePages.some(p=>p.endsWith('/p1027.txt'))));
+});
+
 test('B79 keeps the Ulfas historical namesake separate while merging the two Kalam names',()=>{
  const dir='work/malazan_design/';
  const census=JSON.parse(fs.readFileSync(path.join(root,dir+'named_character_census.json')));
@@ -96,12 +189,12 @@ test('game adaptation cannot enter bible through source paths or dependencies',(
 });
 test('all imported identities have unique IDs and places remain separate cards',()=>{
  const c=parseCharacters(fs.readFileSync(path.join(root,'work/malazan_design/named_character_information_catalog.md'),'utf8'));
- assert.equal(c.length,1271);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
+ assert.equal(c.length,1270);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
  const p=parsePlaces(fs.readFileSync(path.join(root,'work/malazan_design/places_geography_canon_bible.md'),'utf8'));assert.ok(p.some(x=>x.id==='place-darujhistan'));assert.ok(p.length>10);
 });
 test('generated browser data executes without HTML injection and preserves counts',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
- const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1271);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
+ const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1270);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
 });
 test('source files are unchanged since briefing and existing cards validate',()=>{
  for(const b of briefs)assert.deepEqual(validateBrief(b),[]);assert.ok(impact(root,briefs).every(x=>x.status!=='requires-review'));
@@ -121,7 +214,7 @@ test('browser loader decompresses offline data and loads the application',async(
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
- assert.equal(context.window.BIBLE_DATA.cards.length,1294);assert.equal(nodes[0].src,'app.js');
+ assert.equal(context.window.BIBLE_DATA.cards.length,1293);assert.equal(nodes[0].src,'app.js');
 });
 test('B74 correction survives identity reconciliation and preserves physical ageing distinction',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
@@ -264,8 +357,8 @@ test('B74 and B75 carry the expanded scene evidence into the generated cards',()
 test('census merge preserves ledger, resolves alias and excludes lexical noise from accepted anchors',()=>{
  const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'),'utf8'));
  const records=census.records, p=records.find(r=>r.characterId==='pannion_seer'), a=records.find(r=>r.characterId==='the_seer');
- assert.equal(records.length,1600);assert.equal(records.filter(r=>r.disposition==='named-character').length,1271);
- assert.equal(records.filter(r=>r.disposition==='alias').length,91);assert.equal(a.canonicalCharacterId,p.characterId);assert.equal(a.disposition,'alias');
+ assert.equal(records.length,1600);assert.equal(records.filter(r=>r.disposition==='named-character').length,1270);
+ assert.equal(records.filter(r=>r.disposition==='alias').length,92);assert.equal(a.canonicalCharacterId,p.characterId);assert.equal(a.disposition,'alias');
  assert.equal(a.previousAdjudication.disposition,'named-character');assert.ok(a.lexicalDiscoveryAnchors.some(x=>x.bookId==='gotm'&&x.page===13));
  assert.ok(!a.sourceAnchors.some(x=>x.bookId==='gotm'));assert.ok(!p.sourceAnchors.some(x=>x.bookId==='gotm'&&[13,14,366].includes(x.page)));
  assert.deepEqual(p.locallyAttestedBooks,['gotm','moi']);assert.equal(p.aliasScope.identityRevealBook,'moi');

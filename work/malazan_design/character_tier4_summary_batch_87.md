@@ -3,9 +3,10 @@
 Internal spoiler-bearing file. Status: closed; nine evidence summaries source-audited.
 
 ## Vedith
-- **summary:** Khundryl warrior, bounded to Dust of Dreams p.338.
-- **book_gate:** Dust of Dreams p.338.
-- **unknowns:** Clan ties and fate remain unverified.
+- **summary:** Khundryl raid leader promoted to command a thousand; Rafala reports his accidental death and later leads the memorial Vedith Swift wing.
+- **book_gate:** DoD; early raid, later command, death report and unit naming remain distinct scene states.
+- **review:** [B81 corrected profile](character_tier3_profile_batch_81.md#vedith); scene evidence and explicit limits supersede the earlier single-page stub.
+
 
 ## Vedor
 - **summary:** Falahd of Y'Ghatan, bounded to The Bonehunters p.261.

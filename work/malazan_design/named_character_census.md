@@ -12,17 +12,21 @@ A discovery-list occurrence is never treated as canon proof. `verified-local-sou
 
 [Five revised profiles](character_tier3_profile_batch_79.md) and [Kalam identity decision](character_canon_kalam_reconciliation.md) are based on 160 complete page reads and 27 registered claims. Ulfas is a qualified historical namesake, not a proven Dogslayer deserter. Earlier counts below are historical where dated.
 
+## B80 identity reconciliation
+
+[Four corrected profiles and retained alias](character_tier3_profile_batch_80.md), [identity decision](character_canon_urugal_reconciliation.md): 187 complete pages reviewed and 28 claims registered. Earlier dated counts are history.
+
 ## Current counts — reconciled 2026-12-06
 
 - External unique discovery targets classified: **1590**
 - Direct local residual supplements: **10**
-- Locally verified named-character identities: **1271**
+- Locally verified named-character identities: **1270**
 - Named collectives tracked separately: **24**
 - Non-characters or unnamed roles rejected: **214**
 - Alias/orthography cases still unresolved: **0**
 - Historical curated queue: **121** (not exhaustive)
 
-- Linked aliases: **91**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
+- Linked aliases: **92**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
 - [Reconciliation evidence and boundaries](character_canon_pannion_reconciliation.md).
 
 - [Thom/Thorn Tissy reconciliation](character_canon_tissy_reconciliation.md) additionally retires one duplicate spelling; old counts are historical.

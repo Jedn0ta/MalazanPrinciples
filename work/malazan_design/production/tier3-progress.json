@@ -2,8 +2,8 @@
   "meaning": "Document declarations, not new independent semantic verification. Names may require explicit alias reconciliation; do not treat heading count as unique completed characters.",
   "batchCount": 82,
   "declaredClosed": 72,
-  "declaredOpen": 3,
-  "directlyCorrected": 7,
+  "declaredOpen": 1,
+  "directlyCorrected": 9,
   "profileHeadings": 409,
   "batches": [
     {
@@ -877,7 +877,7 @@
     },
     {
       "file": "work/malazan_design/character_tier3_profile_batch_80.md",
-      "status": "open; first direct contexts read with evidence guardrails",
+      "status": "corrected in bounded source review; four distinct people and one preserved alias heading",
       "profiles": [
         "Unnutal Hebaz",
         "Ursto Hoobutt",
@@ -888,7 +888,7 @@
     },
     {
       "file": "work/malazan_design/character_tier3_profile_batch_81.md",
-      "status": "open; direct-context guardrails recorded",
+      "status": "corrected; five source-bounded profiles reviewed on 2026-12-06",
       "profiles": [
         "Vaneb",
         "Varandas",

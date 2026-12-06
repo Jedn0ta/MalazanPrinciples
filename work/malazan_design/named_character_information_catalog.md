@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B79: 1,271 accepted identities and 91 linked aliases after Kalam / Kalam Mekhar reconciliation. Ulfas remains a qualified historical namesake, with the cover-name scenes routed to Kalam. All 1,600 provenance records retained; this is not a whole-corpus audit.
+> 2026-12-06, B81: 1,270 accepted identities, 92 linked aliases and all 1,600 provenance rows retained. Five B81 profiles corrected from bounded source scenes; earlier counts below are historical.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -269,7 +269,7 @@
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
 
-## tier_3_supporting_recurring (411)
+## tier_3_supporting_recurring (410)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -666,16 +666,15 @@
 | Ulshun Pral | named-person-living-bentract-imass-leader | mt, rg, dod, tcg (scene-gated) | mt p.789 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
 | Ultentha | named-person-pannion-septarch-of-coral | moi (scene-gated) | moi p.473 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
 | Unn | named-person-tarthenal-nerek-harbour-worker-and-servant | mt, rg (scene-gated) | mt p.325 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
-| Unnutal Hebaz | named-person-letherii-preda-and-commander | mt | mt p.110 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
-| Ursto Hoobutt | named-person-letherii-civilian | mt | mt p.1175 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
-| Uru Hela | named-person-malazan-soldier | bh | bh p.355 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
-| Urual | named-tlan-imass-unbound | hoc | hoc p.15 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
-| Urugal the Woven | named-tlan-imass-unbound | hoc | hoc p.9 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
-| Vaneb | named-person-child | dhg | dhg p.533 | [ULT-05-B81 compact profile](character_tier3_profile_batch_81.md) |
-| Varandas | named-jaghut-warrior | dod | dod p.1037 | [ULT-05-B81 compact profile](character_tier3_profile_batch_81.md) |
-| Varat Taun | named-person-letherii-captain | bh | bh p.1495 | [ULT-05-B81 compact profile](character_tier3_profile_batch_81.md) |
-| Vastly Blank | named-person-malazan-heavy-infantry | rg | rg p.19 | [ULT-05-B81 compact profile](character_tier3_profile_batch_81.md) |
-| Vedith | named-person-khundryl-warrior | dod | dod p.338 | [ULT-05-B81 compact profile](character_tier3_profile_batch_81.md) |
+| Unnutal Hebaz | named-person-letherii-preda-and-commander | mt, bh (scene-gated) | mt p.109 | [B80 reviewed profile](character_tier3_profile_batch_80.md) |
+| Ursto Hoobutt | named-deity-ancient-letherii-lord-of-wine-and-beer | mt, rg, dod (scene-gated) | mt p.1175 | [B80 reviewed profile](character_tier3_profile_batch_80.md) |
+| Uru Hela | named-person-korelri-malazan-heavy-infantrywoman | hoc, bh, rg (scene-gated) | hoc p.820 | [B80 reviewed profile](character_tier3_profile_batch_80.md) |
+| Urugal the Woven | named-tlan-imass-unbound-teblor-cult-figure | hoc, dod, tcg (scene-gated) | hoc p.10 | [B80 reviewed profile](character_tier3_profile_batch_80.md) |
+| Vaneb | named-person-child-of-keneb-and-selv | dhg, bh (scene-gated) | dhg p.331 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
+| Varandas | named-female-undead-jaghut-captain | dod, tcg (scene-gated) | dod p.1036 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
+| Varat Taun | named-person-letherii-officer-later-preda | bh, rg (scene-gated) | bh p.1495 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
+| Vastly Blank | named-person-seti-malazan-heavy-infantry | rg, dod, tcg (scene-gated) | rg p.19 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
+| Vedith | named-person-khundryl-raid-and-wing-commander | dod (scene-gated) | dod p.337 | [B81 reviewed profile](character_tier3_profile_batch_81.md) |
 | Vedor | named-person-falahd-of-yghatan | bh | bh p.261 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
 | Veed | named-person-gral-warrior-and-agent | rg | rg p.451 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |
 | Venaz | named-person-child-and-bully | tth | tth p.544 | [ULT-05-B82 compact profile](character_tier3_profile_batch_82.md) |

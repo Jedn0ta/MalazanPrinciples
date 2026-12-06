@@ -98,5 +98,55 @@
     "finding": "The historical chief is attested only in Cord's question recalling a death at Blackdog in this review.",
     "source": "work/malazan_design/character_canon_kalam_reconciliation.md",
     "impact": "Do not treat the reported death as witnessed or assign Kalam's actions to the chief."
+  },
+  {
+    "id": "b80-identity-sex-and-later-state",
+    "priority": "critical",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-unnutal-hebaz",
+      "character-ursto-hoobutt",
+      "character-uru-hela",
+      "character-urugal-the-woven",
+      "character-urual",
+      "character-pinosel"
+    ],
+    "finding": "B80 duplicated Urual/Urugal, misgendered two women and omitted later identity and outcome evidence. Pinosel had an incompatible outcome summary.",
+    "source": "work/malazan_design/character_tier3_profile_batch_80.md",
+    "resolutionSource": "work/malazan_design/character_canon_urugal_reconciliation.md",
+    "resolution": "Four source-bounded profiles, one preserved alias, related Pinosel outcome correction, linked claims and book gates.",
+    "impact": "1,270 accepted identities, 92 aliases; 1,600 provenance records retained."
+  },
+  {
+    "id": "b80-ursto-pinosel-reconstitution",
+    "priority": "normal",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-ursto-hoobutt",
+      "character-pinosel"
+    ],
+    "finding": "The DoD aftermath leaves reconstitution explicitly uncertain; no later named resolution found in the bounded ten-book search.",
+    "source": "work/malazan_design/character_tier3_profile_batch_80.md",
+    "impact": "Do not assert either permanent death or confirmed recovery."
+  },
+  {
+    "id": "b81-family-sex-affiliation-and-outcomes",
+    "priority": "critical",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-vaneb",
+      "character-varandas",
+      "character-varat-taun",
+      "character-vastly-blank",
+      "character-vedith",
+      "character-unnutal-hebaz"
+    ],
+    "finding": "B81 omitted family, sex, individual choices and later outcomes; Varat's book title was treated as army affiliation. The B80 draft misattributed the Hebaz comparison.",
+    "source": "work/malazan_design/character_tier3_profile_batch_81.md",
+    "resolutionSource": "work/malazan_design/production/b81-evidence-review.json",
+    "resolution": "Five source-bounded biographies, linked B80 correction, propagated census and catalog, and central claims with book gates.",
+    "impact": "Identity counts unchanged; previous evidence retained."
   }
 ]

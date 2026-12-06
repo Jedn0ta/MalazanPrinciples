@@ -1,0 +1,43 @@
+{
+  "reviewedOn": "2026-12-06",
+  "baseCommit": "233016e95cd2a98a6f3352d7bcd1bf673990f835",
+  "scope": "Four B80 biographies, Urual/Urugal identity merge and linked Pinosel outcome correction.",
+  "sourceReview": {
+    "completePages": 187,
+    "registeredClaims": 28,
+    "visualPdfReview": false,
+    "ledger": "work/malazan_design/production/b80-evidence-review.json"
+  },
+  "validation": {
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 38,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "cards": 1293,
+      "characters": 1270,
+      "places": 23,
+      "linksChecked": 3068,
+      "errors": []
+    },
+    "identityLedger": {
+      "retainedRows": 1600,
+      "accepted": 1270,
+      "aliases": 92
+    },
+    "reviewScreen": {
+      "sectionsScreened": 409,
+      "candidates": 290,
+      "candidatesInDeclaredClosedBatches": 289,
+      "meaning": "Candidate wording, not confirmed semantic errors."
+    }
+  },
+  "limits": [
+    "Bounded original-source review, not exhaustive biographies or a completed bible.",
+    "Later facts retain their own reveal books; book eligibility does not alone establish scene or viewpoint knowledge.",
+    "New central B80 evidence is not automatically admitted to the separately reviewed game projection.",
+    "No complete book text or page cache is included in publication."
+  ]
+}

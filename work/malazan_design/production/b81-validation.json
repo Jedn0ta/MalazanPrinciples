@@ -1,0 +1,50 @@
+{
+  "reviewedOn": "2026-12-06",
+  "baseCommit": "233016e95cd2a98a6f3352d7bcd1bf673990f835",
+  "scope": "Recovered unpublished B80 integration plus five newly reviewed B81 profiles and one linked B80 comparison correction.",
+  "newSourceReview": {
+    "completePages": 124,
+    "registeredClaims": 27,
+    "visualPdfReview": false,
+    "ledger": "work/malazan_design/production/b81-evidence-review.json"
+  },
+  "recoveredB80": {
+    "recordedPages": 187,
+    "recordedClaims": 28,
+    "currentPageHashesVerified": 187,
+    "newWholeBatchReadingClaimed": false,
+    "linkedCorrection": "Yan Tovis replaces erroneous Trull comparison in BH 1496–1497."
+  },
+  "validation": {
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 40,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "characters": 1270,
+      "places": 23,
+      "cards": 1293,
+      "linksChecked": 3073,
+      "errors": []
+    },
+    "identityLedger": {
+      "retainedRows": 1600,
+      "accepted": 1270,
+      "aliases": 92
+    },
+    "reviewScreen": {
+      "sectionsScreened": 409,
+      "candidates": 290,
+      "candidatesInDeclaredClosedBatches": 289,
+      "meaning": "Wording candidates, not 290 confirmed errors."
+    }
+  },
+  "nextWork": "B82 and earlier content-review candidates. ULT-05 remains open.",
+  "limits": [
+    "New B81 evidence is not automatically admitted to the separately reviewed game projection.",
+    "Narration, character testimony, approximate age, banter, death reports and unresolved information remain separate.",
+    "No complete book text, PDFs or page caches included in publication."
+  ]
+}
