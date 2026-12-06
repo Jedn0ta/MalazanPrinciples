@@ -1,0 +1,8 @@
+{
+  "name": "malaz-map-editor",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "build": "node build-standalone.mjs", "test": "node build-standalone.mjs && node --test tests/*.test.mjs" },
+  "description": "Offline-capable Darujhistan scene editor; vendored Three.js r180"
+}

@@ -1,0 +1,49 @@
+# Malaz · Editor Darúdžhistánu 0.1
+
+HRA / ADAPTACE. Editor pracuje se současným modelem města s přístavem. Geometrie, mapové souřadnice a metadata zdrojových modelů se nemění při importu; objekty dostávají samostatný editační pivot. Jednotky jsou návrhové, bez potvrzené metrické kalibrace mapy.
+
+## Nejrychlejší spuštění
+
+Stáhněte `Malaz_Editor_Darujhistan.html` a otevřete jej v aktuálním Chrome nebo Edge. V souboru je celé město, knihovna i 3D engine. Není potřeba server, instalace ani internet. Soubor vytvoří `node build-standalone.mjs` do `release/`.
+
+Pro vývoj spusťte v tomto adresáři `node server.mjs` a otevřete `http://127.0.0.1:4180`. Node.js 24; instalace balíčků není potřeba. Server poskytuje pouze `dist/` a naslouchá lokálně.
+
+## Ovládání
+
+| Akce | Ovládání |
+| --- | --- |
+| Výběr | Kliknutí na objekt nebo na řádek na kartě Scéna |
+| Přiblížení výběru | F, dvojklik, nebo Přiblížit |
+| Kamera | Levé tažení otáčí, pravé tažení posouvá, kolečko přibližuje |
+| Posun / rotace / velikost | W / E / R; tažení barevných os nebo hodnoty vpravo |
+| Volná orientace | Rotace X/Y/Z; světové nebo lokální osy; přichytávání je vypnuté ve výchozím stavu |
+| Vložení assetu | Výběr v knihovně a kliknutí na povrch; Shift umožní více kopií |
+| Duplikace / smazání | Ctrl+D / Delete |
+| Zpět / znovu | Ctrl+Z / Ctrl+Shift+Z nebo Ctrl+Y; posledních 100 kroků |
+| Uložení | Ctrl+S nebo Uložit projekt |
+| Zrušení vkládání | Esc |
+| Celé město | Home |
+
+Další funkce: skrytí a zamknutí objektů, vrstvy, hledání objektů i assetů, pohled shora a perspektiva, posazení objektu na povrch, import dalších statických GLB, tvorba assetu z vybraného domu a nahrazení města jiným GLB s možností vrátit krok.
+
+## Ukládání a další vývoj
+
+Projekt `.malaz` obsahuje úplnou scénu, skryté objekty, zdrojová metadata, vlastní knihovnu a pohled kamery. Je to gzip JSON se značkou `malaz-map-project`, verze 1. Historie kroků je pouze pro aktuální relaci. Geometrie a materiály jsou sdílené, nikoli kopírované pro každý dům. Import také přijme nekomprimovaný JSON stejného formátu.
+
+Automatická záloha používá IndexedDB aktuálního prohlížeče, obvykle pět sekund po poslední změně. Chyba zálohy se zobrazí. Dostupnost místního úložiště pro `file://` závisí na prohlížeči; přenosným a spolehlivým předáním je stažený projekt `.malaz`. Před otevřením jiné scény se neuložené změny potvrzují.
+
+Export GLB obsahuje viditelné objekty a jejich transformace; pomocné osy, knihovna a mřížka se neexportují. Pro pokračování práce v editoru ukládejte projekt `.malaz`, pro Blender nebo engine exportujte GLB. Upravený `.malaz` lze předat zpět pro navazující práci.
+
+Přidání assetů nevyžaduje změnu kódu: importovat GLB, případně převést objekt města tlačítkem Do knihovny, a uložit projekt. Programový základ je rozdělen na `core.mjs` (historie a formát), `scene.mjs` (import a pivoty) a `app.js` (UI a rendering). Three.js r180 je přibalený s MIT licencí v `dist/vendor/LICENSE`.
+
+## Obsah a omezení
+
+Výchozí model: `game/cities/darujhistan/city-harbour/darujhistan-city-harbour.glb`, 6 355 kořenových objektů. Knihovna obsahuje 23 modelů nábřeží, 18 variant vegetace a vybrané domy a dominanty odvozené z města. Kopie modelů v `dist/models/` slouží přenosnému vydání; originály města se neupravují.
+
+Verze 0.1 upravuje jednotlivé objekty, ne vrcholy jejich sítí. Zatím nemá hromadný výběr, sculptování terénu, kreslení ulic, interiéry, generování navmeshe ani práci s animovanými postavami. GLB s animacemi nebo kostrou se odmítne s vysvětlením. Draco/KTX komprimované modely vyžadují nejprve export do běžného GLB. Importovaný složený asset zůstává jedním objektem. Počet současně vykreslovaných uzlů může být náročný na slabší grafické karty; lze skrýt vrstvy. Přesná měřítka a nové umístění assetů jsou herní rozhodnutí.
+
+## Ověření
+
+`node build-standalone.mjs` a `node --test tests/*.test.mjs`: kontrola světových matic, hranic a metadat všech 6 355 objektů; uložení a načtení celého města se změněnou transformací, skrytým objektem a vlastní knihovnou; GLB export a zpětný import; 41 statických assetů; historie a chybové vstupy. Dále se testují vložené moduly, shodné kopie GLB a přítomnost všech ovládacích prvků v samostatném HTML. Všech devět testů prošlo.
+
+Ruční ověření WebGL a interakcí v prohlížeči nebylo dokončeno: vložený prohlížeč nebyl dostupný a následné ovládání Chrome bylo uživatelem zastaveno. Online nasazení z tohoto prostředí selhalo kvůli nedostupnému síťovému připojení Git; samostatný HTML soubor tuto závislost nemá.
