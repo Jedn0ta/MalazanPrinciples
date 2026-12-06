@@ -6,6 +6,7 @@ import './b101-b110.test.mjs';
 import './b111-b120.test.mjs';
 import './b121-b130.test.mjs';
 import './b131-b140.test.mjs';
+import './b141-b150.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -195,12 +196,12 @@ test('game adaptation cannot enter bible through source paths or dependencies',(
 });
 test('all imported identities have unique IDs and places remain separate cards',()=>{
  const c=parseCharacters(fs.readFileSync(path.join(root,'work/malazan_design/named_character_information_catalog.md'),'utf8'));
- assert.equal(c.length,1264);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
+ assert.equal(c.length,1263);assert.equal(new Set(c.map(x=>x.id)).size,c.length);
  const p=parsePlaces(fs.readFileSync(path.join(root,'work/malazan_design/places_geography_canon_bible.md'),'utf8'));assert.ok(p.some(x=>x.id==='place-darujhistan'));assert.ok(p.length>10);
 });
 test('generated browser data executes without HTML injection and preserves counts',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
- const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1264);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
+ const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));assert.equal(data.manifest.characterCount,1263);assert.ok(data.cards.some(x=>x.id==='character-whiskeyjack'));
 });
 test('source files are unchanged since briefing and existing cards validate',()=>{
  for(const b of briefs)assert.deepEqual(validateBrief(b),[]);assert.ok(impact(root,briefs).every(x=>x.status!=='requires-review'));
@@ -365,8 +366,8 @@ test('B74 and B75 carry the expanded scene evidence into the generated cards',()
 test('census merge preserves ledger, resolves alias and excludes lexical noise from accepted anchors',()=>{
  const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'),'utf8'));
  const records=census.records, p=records.find(r=>r.characterId==='pannion_seer'), a=records.find(r=>r.characterId==='the_seer');
- assert.equal(records.length,1600);assert.equal(records.filter(r=>r.disposition==='named-character').length,1264);
- assert.equal(records.filter(r=>r.disposition==='alias').length,98);assert.equal(a.canonicalCharacterId,p.characterId);assert.equal(a.disposition,'alias');
+ assert.equal(records.length,1600);assert.equal(records.filter(r=>r.disposition==='named-character').length,1263);
+ assert.equal(records.filter(r=>r.disposition==='alias').length,99);assert.equal(a.canonicalCharacterId,p.characterId);assert.equal(a.disposition,'alias');
  assert.equal(a.previousAdjudication.disposition,'named-character');assert.ok(a.lexicalDiscoveryAnchors.some(x=>x.bookId==='gotm'&&x.page===13));
  assert.ok(!a.sourceAnchors.some(x=>x.bookId==='gotm'));assert.ok(!p.sourceAnchors.some(x=>x.bookId==='gotm'&&[13,14,366].includes(x.page)));
  assert.deepEqual(p.locallyAttestedBooks,['gotm','moi']);assert.equal(p.aliasScope.identityRevealBook,'moi');
@@ -446,7 +447,7 @@ test('new expansion covers every accepted tier-3 identity and preserves independ
 test('world registry resolves source sections and keeps evidence outside game admission',()=>{
  const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
  const base=[...parseCharacters(read(d+'named_character_information_catalog.md')),...parsePlaces(read(d+'places_geography_canon_bible.md'))];
- const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,46);assert.equal(world.relations.length,40);
+ const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,51);assert.equal(world.relations.length,45);
  const all=[...base,...world.cards];attachWorldRelationships(all,world.relations);
  assert.ok(all.find(c=>c.id==='place-icarias').relationships.some(r=>r.target==='world-icarias-memory-engine'));
  const ledger=JSON.parse(read(d+'production/b85-b88-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
@@ -474,7 +475,7 @@ test('world filter finds dossiers and renders evidence-backed peer links as text
  const window={addEventListener:()=>{}},context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#world-icarias-memory-engine'}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Icarias memory engine');
- ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,46);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
+ ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,51);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
  const flatten=n=>[n,...n.children.flatMap(flatten)];assert.ok(flatten(ids.detail).some(n=>n.href==='#place-icarias'));
 });
 

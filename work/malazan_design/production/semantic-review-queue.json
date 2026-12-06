@@ -428,5 +428,30 @@
     "source": "work/malazan_design/whole_bible_expansion_batch_136.md",
     "requiredResolution": "Do not assign a confirmed child or identify it by conjecture.",
     "impact": "Family history remains bounded."
+  },
+  {
+    "id": "tharav-hidden-list-persona",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-tharav-the-hidden"
+    ],
+    "finding": "The Trate entry occurs in Tehol's partly invented commercial list and is not individually authenticated.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+    "requiredResolution": "Require independent evidence for the person, address and enterprise.",
+    "impact": "Retained as a named list persona."
+  },
+  {
+    "id": "halad-titles-unresolved-after-tenag",
+    "priority": "medium",
+    "status": "open",
+    "entities": [
+      "character-haran-alle",
+      "character-halad-the-giant"
+    ],
+    "finding": "Tenag Ilbaie and Haran'alle are explicitly linked; the several Halad forms require a separate continuous identity chain.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+    "requiredResolution": "Read all relevant Halad and Haran scenes before further merging.",
+    "impact": "No further title-based merge."
   }
 ]

@@ -15,8 +15,8 @@ const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
 const errors=[];let links=0;
 const coverage=buildBookCoverage(read);
-if(JSON.stringify(coverage)!==JSON.stringify(JSON.parse(read('work/malazan_design/production/book-coverage-after-b140.json'))))errors.push('Stale book coverage inventory');
-for(const b of coverage.books){const p='work/malazan_design/production/coverage-'+b.book+'-after-b140.md';if(read(p)!==renderBookCoverage(b))errors.push('Stale book coverage page: '+b.book);for(const m of read(p).matchAll(/\[[^\]]*\]\(([^)]+)\)/g)){if(/^https?:/.test(m[1]))continue;links++;const target=path.resolve(root,path.dirname(p),m[1].split('#')[0]);if(!fs.existsSync(target))errors.push('Broken inventory link: '+p+' -> '+m[1]);}}
+if(JSON.stringify(coverage)!==JSON.stringify(JSON.parse(read('work/malazan_design/production/book-coverage-after-b150.json'))))errors.push('Stale book coverage inventory');
+for(const b of coverage.books){const p='work/malazan_design/production/coverage-'+b.book+'-after-b150.md';if(read(p)!==renderBookCoverage(b))errors.push('Stale book coverage page: '+b.book);for(const m of read(p).matchAll(/\[[^\]]*\]\(([^)]+)\)/g)){if(/^https?:/.test(m[1]))continue;links++;const target=path.resolve(root,path.dirname(p),m[1].split('#')[0]);if(!fs.existsSync(target))errors.push('Broken inventory link: '+p+' -> '+m[1]);}}
 const readerManifest=JSON.parse(read('work/malazan_design/production/reader-manifest.json'));
 for(const [p,h] of Object.entries(readerManifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale reader input: '+p);
 const readerIndex=JSON.parse(read('work/malazan_design/canon_evidence_index_seed.json'));

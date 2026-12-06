@@ -8,22 +8,22 @@
     "externalUniqueTargets": 1590,
     "localResidualSupplements": 10,
     "totalLedgerRecords": 1600,
-    "verifiedNamedCharacters": 1264,
+    "verifiedNamedCharacters": 1263,
     "namedCollectivesSeparate": 24,
     "rejectedNonCharactersOrUnnamedRoles": 214,
-    "identityAliasesLinked": 98,
+    "identityAliasesLinked": 99,
     "unresolvedAliasOrOrthography": 0,
     "historicalQueueSize": 121,
     "historicalQueueMeaning": "Earlier declared-priority audit, not an exhaustive census.",
     "importanceTierCounts": {
-      "tier_4_incidental_or_mentioned": 607,
+      "tier_4_incidental_or_mentioned": 606,
       "tier_3_supporting_recurring": 409,
       "tier_1_deep_audited": 248
     },
     "statusCounts": {
-      "verified-local-source": 1248,
+      "verified-local-source": 1247,
       "classified-rejected-unnamed-role": 120,
-      "classified-alias-linked": 98,
+      "classified-alias-linked": 99,
       "classified-rejected-non-character": 71,
       "classified-rejected-no-local-evidence": 23,
       "classified-separate-collective": 24,
@@ -69459,7 +69459,19 @@
         "speechProfileStatus": "not yet audited; do not infer from name alone",
         "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
-      }
+      },
+      "aliasReconciliations": [
+        {
+          "aliasId": "tenag_ilbaie",
+          "batch": "B144",
+          "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+          "claimIds": [
+            "expansion-b144-tenag-ilbaie-historical-context",
+            "expansion-b144-tenag-ilbaie-identity"
+          ],
+          "scope": "Existing canonical body retained; identity boundary remains explicit."
+        }
+      ]
     },
     {
       "characterId": "harbyn",
@@ -163043,7 +163055,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -163055,7 +163067,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "1 discovery-list occurrence(s), used only for prioritization"
       ],
       "minimumInformation": {
@@ -163074,8 +163086,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-sex-worker",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Stooply",
+          "entityType": "named-person-sex-worker",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 1366,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1366.txt",
+            "matchedAlias": "Stooply"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Stooply",
+        "claimIds": [
+          "expansion-b142-stooply-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -163121,7 +163173,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -163153,8 +163205,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-merchant-and-wagoner",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Storby",
+          "entityType": "named-person-merchant-and-wagoner",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 25,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0025.txt",
+            "matchedAlias": "Storby"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Storby",
+        "claimIds": [
+          "expansion-b142-storby-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -163535,7 +163628,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -163566,8 +163659,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-civilian",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Storuk",
+          "entityType": "named-person-civilian",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 758,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0758.txt",
+            "matchedAlias": "Storuk"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Storuk",
+        "claimIds": [
+          "expansion-b142-storuk-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -164447,7 +164580,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -164459,7 +164592,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "1 local character-context signals",
         "2 discovery-list occurrence(s), used only for prioritization"
       ],
@@ -164479,8 +164612,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-mott-irregular-high-marshal",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Straw",
+          "entityType": "named-person-mott-irregular-high-marshal",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 967,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0967.txt",
+            "matchedAlias": "Straw"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Straw",
+        "claimIds": [
+          "expansion-b142-straw-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -164718,7 +164892,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -164750,8 +164924,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-settlement-resident",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Stuk",
+          "entityType": "named-person-settlement-resident",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 758,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0758.txt",
+            "matchedAlias": "Stuk"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Stuk",
+        "claimIds": [
+          "expansion-b142-stuk-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -164801,7 +165016,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -164832,8 +165047,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-soldier-or-accomplice",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Stull",
+          "entityType": "named-person-soldier-or-accomplice",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 842,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0842.txt",
+            "matchedAlias": "Stull"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Stull",
+        "claimIds": [
+          "expansion-b142-stull-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165021,7 +165276,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165033,7 +165288,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "2 discovery-list occurrence(s), used only for prioritization"
       ],
       "minimumInformation": {
@@ -165052,8 +165307,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-soldier",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Stump",
+          "entityType": "named-person-soldier",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 1096,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1096.txt",
+            "matchedAlias": "Stump"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Stump",
+        "claimIds": [
+          "expansion-b142-stump-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165194,7 +165489,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165206,7 +165501,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "1 discovery-list occurrence(s), used only for prioritization"
       ],
       "minimumInformation": {
@@ -165225,8 +165520,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-high-mage",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Stumpy",
+          "entityType": "named-person-high-mage",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 333,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0333.txt",
+            "matchedAlias": "Stumpy"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Stumpy",
+        "claimIds": [
+          "expansion-b142-stumpy-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165272,7 +165607,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165304,8 +165639,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-claw-assassin",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Sturtho",
+          "entityType": "named-person-claw-assassin",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 1429,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1429.txt",
+            "matchedAlias": "Sturtho"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Sturtho",
+        "claimIds": [
+          "expansion-b142-sturtho-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165361,7 +165737,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165373,7 +165749,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "2 discovery-list occurrence(s), used only for prioritization"
       ],
       "minimumInformation": {
@@ -165392,8 +165768,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B142 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-mott-irregular-high-marshal",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Sty",
+          "entityType": "named-person-mott-irregular-high-marshal",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 983,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0983.txt",
+            "matchedAlias": "Sty"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B142",
+        "source": "work/malazan_design/whole_bible_expansion_batch_142.md",
+        "heading": "Sty",
+        "claimIds": [
+          "expansion-b142-sty-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165611,7 +166027,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165643,8 +166059,50 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-kchain-chemalle-drone",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Sulkit",
+          "entityType": "named-kchain-chemalle-drone",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 810,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0810.txt",
+            "matchedAlias": "Sulkit"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Sulkit",
+        "claimIds": [
+          "expansion-b144-sulkit-summary",
+          "expansion-b144-sulkit-transformations"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -165782,7 +166240,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -165813,8 +166271,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-parent",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Sultha A'rad",
+          "entityType": "named-person-parent",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 1050,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1050.txt",
+            "matchedAlias": "Sultha A'rad"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Sultha A'rad",
+        "claimIds": [
+          "expansion-b144-sultha-a-rad-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -166319,7 +166817,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -166350,8 +166848,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-spouse-and-parent",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Surna",
+          "entityType": "named-person-spouse-and-parent",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 1293,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1293.txt",
+            "matchedAlias": "Surna"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Surna",
+        "claimIds": [
+          "expansion-b144-surna-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -166907,7 +167445,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -166939,8 +167477,50 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-grey-helm-elected-commander",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Syndecan",
+          "entityType": "named-person-grey-helm-elected-commander",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 1041,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1041.txt",
+            "matchedAlias": "Syndecan"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Syndecan",
+        "claimIds": [
+          "expansion-b144-syndecan-summary",
+          "expansion-b144-syndecan-road-defence"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -167325,7 +167905,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -167356,8 +167936,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-tlan-imass",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "T'ber Tendara",
+          "entityType": "named-tlan-imass",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 290,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0290.txt",
+            "matchedAlias": "T'ber Tendara"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "T'ber Tendara",
+        "claimIds": [
+          "expansion-b144-t-ber-tendara-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -167782,7 +168402,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -167814,8 +168434,50 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-ascendant-queen-of-dreams",
+        "locallyAttestedBooks": [
+          "hoc"
+        ],
+        "minimumInformation": {
+          "identity": "T'riss",
+          "entityType": "named-ascendant-queen-of-dreams",
+          "attestedBooks": [
+            "hoc"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "hoc",
+            "page": 559,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0559.txt",
+            "matchedAlias": "T'riss"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "T'riss",
+        "claimIds": [
+          "expansion-b144-t-riss-summary",
+          "expansion-b144-t-riss-protection-request"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -167871,7 +168533,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -167902,8 +168564,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-soldier",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Taffo",
+          "entityType": "named-person-soldier",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 355,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0355.txt",
+            "matchedAlias": "Taffo"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Taffo",
+        "claimIds": [
+          "expansion-b144-taffo-summary",
+          "expansion-b144-taffo-blast"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -168281,7 +168984,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -168313,8 +169016,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-barghast-warrior",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Talt",
+          "entityType": "named-person-barghast-warrior",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 715,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0715.txt",
+            "matchedAlias": "Talt"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Talt",
+        "claimIds": [
+          "expansion-b144-talt-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -171813,9 +172557,9 @@
     {
       "characterId": "tenag_ilbaie",
       "displayName": "Tenag Ilbaie",
-      "disposition": "named-character",
-      "entityType": "named-tlan-imass-bonecaster",
-      "status": "verified-local-source",
+      "disposition": "alias",
+      "entityType": "identity-alias",
+      "status": "classified-alias-linked",
       "confidence": "medium",
       "searchAliases": [
         "Tenag Ilbaie"
@@ -171865,15 +172609,15 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "historical-audit-record",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
       },
       "manualAdjudication": {
-        "batchId": "ULT-01-B16",
-        "status": "confirmed-named-identity",
-        "rule": "Curated context overrides lexical occurrence noise."
+        "batchId": "B144-2026-12-06",
+        "status": "alias-linked-after-context-review",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md"
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
@@ -171898,6 +172642,108 @@
         "speechProfileStatus": "not yet audited; do not infer from name alone",
         "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Evidence": {
+        "characterId": "tenag_ilbaie",
+        "displayName": "Tenag Ilbaie",
+        "disposition": "named-character",
+        "entityType": "named-tlan-imass-bonecaster",
+        "status": "verified-local-source",
+        "confidence": "medium",
+        "searchAliases": [
+          "Tenag Ilbaie"
+        ],
+        "locallyMatchedAliases": [
+          "Tenag Ilbaie"
+        ],
+        "discoveredInBooks": [
+          "hoc"
+        ],
+        "mentionedOnlyMarkerInAtLeastOneBook": false,
+        "sourceAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 752,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt",
+            "matchedAlias": "Tenag Ilbaie"
+          },
+          {
+            "bookId": "hoc",
+            "page": 758,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0758.txt",
+            "matchedAlias": "Tenag Ilbaie"
+          },
+          {
+            "bookId": "hoc",
+            "page": 759,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0759.txt",
+            "matchedAlias": "Tenag Ilbaie"
+          }
+        ],
+        "directContextAnchors": [
+          {
+            "bookId": "hoc",
+            "page": 752,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt",
+            "matchedAlias": "Tenag Ilbaie"
+          }
+        ],
+        "locallyAttestedBooks": [
+          "hoc"
+        ],
+        "characterContextEvidence": {
+          "strongReasonCount": 0,
+          "reasonCounts": {
+            "capitalized_multi": 5
+          }
+        },
+        "spoilerGate": "internal-book-locked; expose facts only up to selected book",
+        "profileDepth": "census-only-needs-full-dossier",
+        "gameAdaptation": {
+          "status": "not-derived-in-census",
+          "rule": "Keep adaptation proposals separate from book facts."
+        },
+        "manualAdjudication": {
+          "batchId": "ULT-01-B16",
+          "status": "confirmed-named-identity",
+          "rule": "Curated context overrides lexical occurrence noise."
+        },
+        "importanceTier": "tier_4_incidental_or_mentioned",
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ],
+        "minimumInformation": {
+          "identity": "Tenag Ilbaie",
+          "entityType": "named-tlan-imass-bonecaster",
+          "attestedBooks": [
+            "hoc"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "hoc",
+            "page": 752,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt",
+            "matchedAlias": "Tenag Ilbaie"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        }
+      },
+      "canonicalCharacterId": "haran_alle",
+      "canonicalDisplayName": "Haran'alle",
+      "aliasScope": {
+        "rule": "Onrack explicitly says Tenag Ilbaie was known as Haran'Alle before being chosen as bonecaster. Link this accepted record to the existing Haran'alle record with a House of Chains disclosure gate, preserving both provenance rows and the earlier readable body. This statement does not by itself resolve every Halad title.",
+        "identityRevealBook": "hoc",
+        "identityRevealLocator": "HOC extraction 758",
+        "reviewSource": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "claimIds": [
+          "expansion-b144-tenag-ilbaie-historical-context",
+          "expansion-b144-tenag-ilbaie-identity"
+        ]
       }
     },
     {
@@ -172084,7 +172930,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172115,8 +172961,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B144 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-high-mage",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Tesormalandis",
+          "entityType": "named-person-high-mage",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 333,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0333.txt",
+            "matchedAlias": "Tesormalandis"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B144",
+        "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
+        "heading": "Tesormalandis",
+        "claimIds": [
+          "expansion-b144-tesormalandis-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -172160,7 +173046,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172191,8 +173077,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-sergeant",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Teven",
+          "entityType": "named-person-sergeant",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 420,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0420.txt",
+            "matchedAlias": "Teven"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Teven",
+        "claimIds": [
+          "expansion-b146-teven-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -172236,7 +173162,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172267,8 +173193,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-historical-shake-rise",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Teyan Atovis",
+          "entityType": "named-person-historical-shake-rise",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 801,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0801.txt",
+            "matchedAlias": "Teyan Atovis"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Teyan Atovis",
+        "claimIds": [
+          "expansion-b146-teyan-atovis-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -172365,7 +173331,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172396,15 +173362,55 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-parent",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Tharat",
+          "entityType": "named-person-parent",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 862,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0862.txt",
+            "matchedAlias": "Tharat"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Tharat",
+        "claimIds": [
+          "expansion-b146-tharat-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
       "characterId": "tharav_the_hidden",
       "displayName": "Tharav the Hidden",
       "disposition": "named-character",
-      "entityType": "named-person-commercial-target",
+      "entityType": "named-commercial-list-persona",
       "status": "verified-local-source",
       "confidence": "medium",
       "searchAliases": [
@@ -172441,7 +173447,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172458,7 +173464,7 @@
       ],
       "minimumInformation": {
         "identity": "Tharav the Hidden",
-        "entityType": "named-person-commercial-target",
+        "entityType": "named-commercial-list-persona",
         "attestedBooks": [
           "mt"
         ],
@@ -172472,8 +173478,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-commercial-target",
+        "locallyAttestedBooks": [
+          "mt"
+        ],
+        "minimumInformation": {
+          "identity": "Tharav the Hidden",
+          "entityType": "named-person-commercial-target",
+          "attestedBooks": [
+            "mt"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "mt",
+            "page": 507,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0507.txt",
+            "matchedAlias": "Tharav the Hidden"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Tharav the Hidden",
+        "claimIds": [
+          "expansion-b146-tharav-the-hidden-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -172626,7 +173672,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -172638,7 +173684,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "3 local character-context signals",
         "1 discovery-list occurrence(s), used only for prioritization"
       ],
@@ -172658,8 +173704,50 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-titled-lamatath-mobile-kingdom-ruler",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "The Captain",
+          "entityType": "named-titled-lamatath-mobile-kingdom-ruler",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 416,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0416.txt",
+            "matchedAlias": "The Captain"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "3 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "The Captain",
+        "claimIds": [
+          "expansion-b146-the-captain-summary",
+          "expansion-b146-the-captain-end-of-kingdom"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -174799,7 +175887,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -174811,7 +175899,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "2 discovery-list occurrence(s), used only for prioritization"
       ],
       "minimumInformation": {
@@ -174830,8 +175918,48 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-undead-soletaken-dragon-title",
+        "locallyAttestedBooks": [
+          "dhg"
+        ],
+        "minimumInformation": {
+          "identity": "The Unwelcome",
+          "entityType": "named-undead-soletaken-dragon-title",
+          "attestedBooks": [
+            "dhg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 403,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0403.txt",
+            "matchedAlias": "The Unwelcome"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "The Unwelcome",
+        "claimIds": [
+          "expansion-b146-the-unwelcome-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175199,7 +176327,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175231,8 +176359,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-deity-witch-eater",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Thesorma Raadil",
+          "entityType": "named-deity-witch-eater",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 533,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0533.txt",
+            "matchedAlias": "Thesorma Raadil"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Thesorma Raadil",
+        "claimIds": [
+          "expansion-b146-thesorma-raadil-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175290,7 +176459,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175322,8 +176491,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-awl-warrior",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Theven",
+          "entityType": "named-person-awl-warrior",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 210,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0210.txt",
+            "matchedAlias": "Theven"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "3 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Theven",
+        "claimIds": [
+          "expansion-b146-theven-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175375,7 +176585,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175387,7 +176597,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 1 books; B141-B150 distinguishes references from direct appearances",
         "1 local character-context signals",
         "1 discovery-list occurrence(s), used only for prioritization"
       ],
@@ -175407,8 +176617,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-malazan-corporal",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Thews",
+          "entityType": "named-person-malazan-corporal",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 1445,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1445.txt",
+            "matchedAlias": "Thews"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Thews",
+        "claimIds": [
+          "expansion-b146-thews-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175454,7 +176705,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175486,8 +176737,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B146 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-malazan-soldier",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Thikburd",
+          "entityType": "named-person-malazan-soldier",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 985,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0985.txt",
+            "matchedAlias": "Thikburd"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B146",
+        "source": "work/malazan_design/whole_bible_expansion_batch_146.md",
+        "heading": "Thikburd",
+        "claimIds": [
+          "expansion-b146-thikburd-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175533,7 +176825,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175565,8 +176857,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-deity",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Thilanda",
+          "entityType": "named-deity",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 326,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0326.txt",
+            "matchedAlias": "Thilanda"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Thilanda",
+        "claimIds": [
+          "expansion-b148-thilanda-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175630,7 +176963,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175661,8 +176994,48 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "titled-tiste-andii-temple-member",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Third Sister",
+          "entityType": "titled-tiste-andii-temple-member",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 954,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0954.txt",
+            "matchedAlias": "Third Sister"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Third Sister",
+        "claimIds": [
+          "expansion-b148-third-sister-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -175706,7 +177079,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -175737,8 +177110,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-first-hero-soletaken",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Tholen",
+          "entityType": "named-first-hero-soletaken",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 617,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0617.txt",
+            "matchedAlias": "Tholen"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Tholen",
+        "claimIds": [
+          "expansion-b148-tholen-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -176122,7 +177535,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -176154,8 +177567,50 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-gazs-wife",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Thordy",
+          "entityType": "named-person-gazs-wife",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 498,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0498.txt",
+            "matchedAlias": "Thordy"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "3 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Thordy",
+        "claimIds": [
+          "expansion-b148-thordy-summary",
+          "expansion-b148-thordy-hood-manifestation"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -176199,7 +177654,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -176230,8 +177685,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-child",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Thorl",
+          "entityType": "named-person-child",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 306,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0306.txt",
+            "matchedAlias": "Thorl"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Thorl",
+        "claimIds": [
+          "expansion-b148-thorl-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -176275,7 +177770,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -176306,8 +177801,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-conspirator",
+        "locallyAttestedBooks": [
+          "tth"
+        ],
+        "minimumInformation": {
+          "identity": "Thove",
+          "entityType": "named-person-conspirator",
+          "attestedBooks": [
+            "tth"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "tth",
+            "page": 683,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0683.txt",
+            "matchedAlias": "Thove"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Thove",
+        "claimIds": [
+          "expansion-b148-thove-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -176864,7 +178399,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -176895,8 +178430,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-civilian-casualty",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Thyrss",
+          "entityType": "named-person-civilian-casualty",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 678,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0678.txt",
+            "matchedAlias": "Thyrss"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Thyrss",
+        "claimIds": [
+          "expansion-b148-thyrss-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -176954,7 +178529,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -176985,8 +178560,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-tlan-imass-bonecaster",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Til'Aras Benok",
+          "entityType": "named-tlan-imass-bonecaster",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 1244,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1244.txt",
+            "matchedAlias": "Til'Aras Benok"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Til'Aras Benok",
+        "claimIds": [
+          "expansion-b148-til-aras-benok-summary",
+          "expansion-b148-til-aras-benok-last-defence"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -177276,7 +178892,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -177308,8 +178924,49 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-letherii-palace-attendant",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Tissin",
+          "entityType": "named-person-letherii-palace-attendant",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 477,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0477.txt",
+            "matchedAlias": "Tissin"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Tissin",
+        "claimIds": [
+          "expansion-b148-tissin-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -179343,7 +181000,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -179374,8 +181031,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B148 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-soldier",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Toles",
+          "entityType": "named-person-soldier",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 357,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0357.txt",
+            "matchedAlias": "Toles"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B148",
+        "source": "work/malazan_design/whole_bible_expansion_batch_148.md",
+        "heading": "Toles",
+        "claimIds": [
+          "expansion-b148-toles-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -180469,7 +182166,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -180500,8 +182197,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-rashan-cult-delegate",
+        "locallyAttestedBooks": [
+          "bh"
+        ],
+        "minimumInformation": {
+          "identity": "Torahaval Delat",
+          "entityType": "named-person-rashan-cult-delegate",
+          "attestedBooks": [
+            "bh"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "bh",
+            "page": 164,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0164.txt",
+            "matchedAlias": "Torahaval Delat"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Torahaval Delat",
+        "claimIds": [
+          "expansion-b150-torahaval-delat-summary",
+          "expansion-b150-torahaval-delat-rescue"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -180545,7 +182283,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -180576,8 +182314,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-fist",
+        "locallyAttestedBooks": [
+          "dhg"
+        ],
+        "minimumInformation": {
+          "identity": "Torlom",
+          "entityType": "named-person-fist",
+          "attestedBooks": [
+            "dhg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 60,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0060.txt",
+            "matchedAlias": "Torlom"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Torlom",
+        "claimIds": [
+          "expansion-b150-torlom-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -180621,7 +182399,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -180652,8 +182430,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-bridgeburner-sergeant",
+        "locallyAttestedBooks": [
+          "dhg"
+        ],
+        "minimumInformation": {
+          "identity": "Tormin",
+          "entityType": "named-person-bridgeburner-sergeant",
+          "attestedBooks": [
+            "dhg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 671,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0671.txt",
+            "matchedAlias": "Tormin"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Tormin",
+        "claimIds": [
+          "expansion-b150-tormin-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -180958,7 +182776,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -180990,8 +182808,50 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-grey-sword-soldier",
+        "locallyAttestedBooks": [
+          "moi"
+        ],
+        "minimumInformation": {
+          "identity": "Torun",
+          "entityType": "named-person-grey-sword-soldier",
+          "attestedBooks": [
+            "moi"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "moi",
+            "page": 810,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0810.txt",
+            "matchedAlias": "Torun"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Torun",
+        "claimIds": [
+          "expansion-b150-torun-summary",
+          "expansion-b150-torun-later-memory"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -181917,7 +183777,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -181948,8 +183808,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-tiste-edur-warrior",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Trantalo Kendar",
+          "entityType": "named-person-tiste-edur-warrior",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "name locally attested; scene function not yet deeply audited",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 818,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0818.txt",
+            "matchedAlias": "Trantalo Kendar"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Trantalo Kendar",
+        "claimIds": [
+          "expansion-b150-trantalo-kendar-summary",
+          "expansion-b150-trantalo-kendar-ambush"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -181993,7 +183894,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -182024,8 +183925,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-soldier",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Trapple",
+          "entityType": "named-person-soldier",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 635,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0635.txt",
+            "matchedAlias": "Trapple"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Trapple",
+        "claimIds": [
+          "expansion-b150-trapple-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -182075,7 +184016,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -182106,8 +184047,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-colonel",
+        "locallyAttestedBooks": [
+          "dhg"
+        ],
+        "minimumInformation": {
+          "identity": "Tras",
+          "entityType": "named-person-colonel",
+          "attestedBooks": [
+            "dhg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "dhg",
+            "page": 489,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0489.txt",
+            "matchedAlias": "Tras"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Tras",
+        "claimIds": [
+          "expansion-b150-tras-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -182670,7 +184651,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -182701,8 +184682,48 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-finadd",
+        "locallyAttestedBooks": [
+          "rg"
+        ],
+        "minimumInformation": {
+          "identity": "Treval",
+          "entityType": "named-person-finadd",
+          "attestedBooks": [
+            "rg"
+          ],
+          "appearanceStatus": "mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene",
+          "firstDirectSourceAnchor": {
+            "bookId": "rg",
+            "page": 1446,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1446.txt",
+            "matchedAlias": "Treval"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Treval",
+        "claimIds": [
+          "expansion-b150-treval-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -182889,7 +184910,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -182921,8 +184942,49 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-forkrul-assail-lesser-watered",
+        "locallyAttestedBooks": [
+          "tcg"
+        ],
+        "minimumInformation": {
+          "identity": "Trissin",
+          "entityType": "named-forkrul-assail-lesser-watered",
+          "attestedBooks": [
+            "tcg"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "tcg",
+            "page": 1224,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1224.txt",
+            "matchedAlias": "Trissin"
+          },
+          "selectedDirectAnchorCount": 2,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "3 local character-context signals",
+          "2 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Trissin",
+        "claimIds": [
+          "expansion-b150-trissin-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -182975,7 +185037,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -183007,8 +185069,49 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B150 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "preB141Classification": {
+        "profileDepth": "census-only-needs-full-dossier",
+        "entityType": "named-person-shake-sergeant",
+        "locallyAttestedBooks": [
+          "dod"
+        ],
+        "minimumInformation": {
+          "identity": "Trope",
+          "entityType": "named-person-shake-sergeant",
+          "attestedBooks": [
+            "dod"
+          ],
+          "appearanceStatus": "local character-context signals present",
+          "firstDirectSourceAnchor": {
+            "bookId": "dod",
+            "page": 627,
+            "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0627.txt",
+            "matchedAlias": "Trope"
+          },
+          "selectedDirectAnchorCount": 1,
+          "visualInformationStatus": "not yet audited; do not invent",
+          "speechProfileStatus": "not yet audited; do not infer from name alone",
+          "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+          "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+        },
+        "importanceBasis": [
+          "attested in 1 book(s)",
+          "2 local character-context signals",
+          "1 discovery-list occurrence(s), used only for prioritization"
+        ]
+      },
+      "reviewedSummary": {
+        "batch": "B150",
+        "source": "work/malazan_design/whole_bible_expansion_batch_150.md",
+        "heading": "Trope",
+        "claimIds": [
+          "expansion-b150-trope-summary"
+        ],
+        "scope": "Listed scenes, mentions, literary references or paratext only; identity and state boundaries remain explicit.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -204539,8 +206642,8 @@
   ],
   "lastReconciledOn": "2026-12-06",
   "lastReconciliation": {
-    "scope": "B131-B140: 47 bounded summaries and three explicit alias reconciliations, preserving all provenance rows.",
-    "source": "work/malazan_design/production/b131-b140-evidence-review.json"
+    "scope": "B141-B150: 49 bounded summaries and one explicit alias reconciliation, preserving all provenance rows.",
+    "source": "work/malazan_design/production/b141-b150-evidence-review.json"
   },
   "reconciliationHistory": [
     {
@@ -204577,6 +206680,11 @@
       "date": "2026-12-06",
       "scope": "B124 Rath'K'rul / K'rul alias; B121-B130 bounded summaries and qualified literary/commercial identities.",
       "source": "work/malazan_design/whole_bible_expansion_batch_124.md"
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "B131-B140: 47 bounded summaries and three explicit alias reconciliations, preserving all provenance rows.",
+      "source": "work/malazan_design/production/b131-b140-evidence-review.json"
     }
   ]
 }

@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "package": "B141-B150",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "e8ad59ce1d523a55e27b97acc160dbaf8043f914",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 75,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1961,
+    "characters": 1263,
+    "places": 36,
+    "linksChecked": 7165,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 224,
+    "sha256Matched": 224,
+    "completeTextCorpusMatches": 224,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 1049,
+    "priorReadableCardBodies": 1863,
+    "unchangedSceneCatalogs": 6,
+    "unchangedReaderAndGamePoolFiles": 20,
+    "unchangedOtherCensusRows": 1549,
+    "retainedProvenanceRows": 1600,
+    "historicalB110B120B130AndB140Snapshots": "byte-identical"
+  },
+  "newDocumentLinksChecked": 52,
+  "scope": "Editorial expansion only. New claims are excluded from existing approved reader/game pools; public files contain summaries and evidence locators, not source full text.",
+  "recoveryReview": {
+    "asOf": "2026-12-06",
+    "scope": "Recovered the prepared B141-B150 package while main still ended at B140. Read all ten expansion documents, reran the build, 75 tests, catalog checks and preservation/source verification; independently reread the following 57 complete extraction pages.",
+    "selectedCompletePagesReread": 57,
+    "pages": [
+      {
+        "book": "hoc",
+        "page": 758,
+        "sha256": "f8de51f3522e14d21731c467a9a45b1676be894445bf479872c83d42c264fea9"
+      },
+      {
+        "book": "hoc",
+        "page": 759,
+        "sha256": "de6b96f5f334b920e25cf1399b808c463fafb1e61bc109e4f83821f026237aa8"
+      },
+      {
+        "book": "hoc",
+        "page": 716,
+        "sha256": "cc2240c1c596d3a94e3fcf8218cc9311a07fccbb66e063f54a3262409cda30f7"
+      },
+      {
+        "book": "hoc",
+        "page": 717,
+        "sha256": "cd2a87cc71c941cb91b74092fc2cc0877647729b6d5cc269d05202f6a9d0ef8f"
+      },
+      {
+        "book": "hoc",
+        "page": 738,
+        "sha256": "6bd0f8662b10c990bab9868b351d5690d04e81e6e6d1cf1359f344e94f01ac8c"
+      },
+      {
+        "book": "hoc",
+        "page": 739,
+        "sha256": "77b07f996871020a73d48123486a36682b313f009edfbbc2a8eda8c8e291ce79"
+      },
+      {
+        "book": "hoc",
+        "page": 740,
+        "sha256": "ebf13c15b718a7c355edf025a73fb242cff36e0549e771f2166fae9d7d9fd3f9"
+      },
+      {
+        "book": "hoc",
+        "page": 741,
+        "sha256": "3a8ad721ac8982f1f808edb2bea371e3bddeadd257dfd964208015cf5873770f"
+      },
+      {
+        "book": "hoc",
+        "page": 742,
+        "sha256": "a4bee44bb8b1c9fb9f0e34b132f8047346d4e5179a35622530323d3f4fcbb4f9"
+      },
+      {
+        "book": "hoc",
+        "page": 743,
+        "sha256": "d743d7d583cb71bda35a6de9e04a15b7cec9f39eed5cb33b0f8b0e9396a9acfb"
+      },
+      {
+        "book": "moi",
+        "page": 290,
+        "sha256": "5ada003741b582299c83060af582edb9d76924ee26451225770598c83d232699"
+      },
+      {
+        "book": "moi",
+        "page": 1050,
+        "sha256": "0ce2426e4b3f78d1f81db078a3cb77ff8cd5c4e4ba4a8f5dd54890ad95babce0"
+      },
+      {
+        "book": "moi",
+        "page": 24,
+        "sha256": "e409869686845a64fc7715b391651504017328abc8cb5db3e5d3a02b6ec79eed"
+      },
+      {
+        "book": "moi",
+        "page": 25,
+        "sha256": "bfee9a6423d6b6892371226cc9785522707043af39b8237c39abe5e952fc182a"
+      },
+      {
+        "book": "moi",
+        "page": 33,
+        "sha256": "6c12205a6c584d5fbbfcf78b95ae3cf244226a54d2b5e9e9a323616711776576"
+      },
+      {
+        "book": "moi",
+        "page": 34,
+        "sha256": "ff653bf37cf3004e732c8d7a6286c93ade8e53cba6d9e27a42af24ae8848cdad"
+      },
+      {
+        "book": "rg",
+        "page": 1516,
+        "sha256": "3a46ac3f18aa9ea91f76f419cb571b53ba6b9079189b7c43691259fee4dec3d6"
+      },
+      {
+        "book": "rg",
+        "page": 1520,
+        "sha256": "96d1e8b59c1d9f9e0a653d14e97248321b279b1b8f0f83855eda05d708438847"
+      },
+      {
+        "book": "rg",
+        "page": 1521,
+        "sha256": "ee24be5672000b4990425ecc854da0f27d3fa366c489b98b18353c6229568b9e"
+      },
+      {
+        "book": "rg",
+        "page": 1722,
+        "sha256": "bf701ce9e6fae458c7e3aa79edb5ea6558ec07baa44b39c0259dcb92abbc06bf"
+      },
+      {
+        "book": "rg",
+        "page": 1723,
+        "sha256": "682205ccd673da9e01c2dbe4d72d9b0ebbcb83addacf84d17261072d98ef7748"
+      },
+      {
+        "book": "tcg",
+        "page": 1224,
+        "sha256": "3e9807e1aebd1e45908d5fc3c446af39ef13f4694bb82b537e2e5f7d606dda16"
+      },
+      {
+        "book": "tcg",
+        "page": 1225,
+        "sha256": "68dd6f66da2a74f05499258aee55a86c9a3eac4e90f7bf7a32c007c7e67a2d07"
+      },
+      {
+        "book": "tcg",
+        "page": 1226,
+        "sha256": "99131c6187dc34393dd0f300535c6f54965cc70fdf52fa749a6db4778940f380"
+      },
+      {
+        "book": "tcg",
+        "page": 1227,
+        "sha256": "926e5ea254286038b7a143cb15ee9464578e980db26d954a0b305ce7ad4fb83c"
+      },
+      {
+        "book": "tcg",
+        "page": 1228,
+        "sha256": "1b6ad1c8fbb0d0fb7c16286afefeba37b5697dc394c87b2a4520e7d650ba9e65"
+      },
+      {
+        "book": "tth",
+        "page": 358,
+        "sha256": "fb777d46f4290d3c8898b1546e7aa731c2b08cd0564b1b5db3af2bd67976f531"
+      },
+      {
+        "book": "tth",
+        "page": 359,
+        "sha256": "0fb564a560dc422b39f6f39ec52d7d82527cded1895e5a4e6469aa9dbe7a93c3"
+      },
+      {
+        "book": "tth",
+        "page": 360,
+        "sha256": "4705fa9f2f52cc41bdedb32dd7fe74ebceeb262d3b993fc82557eb7a024e28cb"
+      },
+      {
+        "book": "tth",
+        "page": 1281,
+        "sha256": "36d27f5ffb4c68231ece6814a8a4d0615efe2b55a0cc64177eda0042af35b8a4"
+      },
+      {
+        "book": "tth",
+        "page": 1282,
+        "sha256": "3568d76fc7d450919c29ade3d607d8d4d9f88d409c2f5aee58eb94100eb8576a"
+      },
+      {
+        "book": "tth",
+        "page": 954,
+        "sha256": "1428c7e919aee5ea6dd52ece850586ed930f8f2349d1305ee91439272951ce18"
+      },
+      {
+        "book": "tth",
+        "page": 955,
+        "sha256": "fbd810736fd6bf85fba123ff56a2bba4bc541f78d085b94ddf1dc623bee0c01a"
+      },
+      {
+        "book": "tth",
+        "page": 956,
+        "sha256": "7880c1d39d6f0567ede08014e725845bf2be801702fbb0580a4639577da9674c"
+      },
+      {
+        "book": "tth",
+        "page": 957,
+        "sha256": "52969b97cca9842fe876436316beaf45c4421ec90cce304d6fc892339169c6bc"
+      },
+      {
+        "book": "tth",
+        "page": 1286,
+        "sha256": "70733175cfe04b7e9d0d7c202bc9caf78dfff8b6cbd1fd83aebc9b0ddc1d7b6e"
+      },
+      {
+        "book": "tth",
+        "page": 1287,
+        "sha256": "4be2b664228cf2808d4451611275dbd25ec85b56d41eb8ec12c58f1a295dcf4f"
+      },
+      {
+        "book": "tth",
+        "page": 1291,
+        "sha256": "db59245e5c446ab94c6a55f36650dbbb50bc096ce700acf213f83fc57b18e2d5"
+      },
+      {
+        "book": "dhg",
+        "page": 795,
+        "sha256": "04f8949bd87e75672fc74751a0d8afbbd49e1da7a8fb0ffd3d2cd3eb527f46bd"
+      },
+      {
+        "book": "dhg",
+        "page": 796,
+        "sha256": "0c49f96d295593d815c7d0cd04122436d8e50cbebef94ccb0a1f59578b57c5f5"
+      },
+      {
+        "book": "dhg",
+        "page": 489,
+        "sha256": "be4fcc22c57eb8bf83c7fee1fc09428c1e02b7786a7d74eb7dca9b9a431aad6d"
+      },
+      {
+        "book": "dhg",
+        "page": 490,
+        "sha256": "04e881dd7fa47b2dcfe68aa973acb0001589f634981f14a0e16aeb98f72a9ea5"
+      },
+      {
+        "book": "dhg",
+        "page": 491,
+        "sha256": "4eb915b90032fbe0c1f2637e3611f739b5cbe68ea1111a43e873be1802ca8f53"
+      },
+      {
+        "book": "dod",
+        "page": 604,
+        "sha256": "8fefff871b63938fd1cd2785c1ace16178e2c3ade1f3be37ec30dac137dd86b1"
+      },
+      {
+        "book": "dod",
+        "page": 1096,
+        "sha256": "5a516997bd7264dfad61c4d080542ad8f4502d6fdd0346668c52523cf7ef14b5"
+      },
+      {
+        "book": "dod",
+        "page": 1097,
+        "sha256": "df7e20aa9adafefc0bc1f1640dfa29e29cdd1d47b326374b67157a4f9abfae6b"
+      },
+      {
+        "book": "dod",
+        "page": 1128,
+        "sha256": "c58d05ba82335f84bddf8cdf99e0a30cb27ece0a3b9b0993da67864f3804f790"
+      },
+      {
+        "book": "dod",
+        "page": 1132,
+        "sha256": "36a38be49602ccb8e80b2e0f1cc41ee5b76dd1655fc54e20062d585dba3befb3"
+      },
+      {
+        "book": "dod",
+        "page": 1590,
+        "sha256": "a6eddcbf065e92785380bad1768f5c535eb3384eead16ef00655b69826fbe773"
+      },
+      {
+        "book": "bh",
+        "page": 758,
+        "sha256": "c260c736619da19195ebcef623f6d5ef9434e679defb60944167c540fc6daec5"
+      },
+      {
+        "book": "bh",
+        "page": 1429,
+        "sha256": "54d9b0b0ae98995357bbca0b2fbc39dcb3406133ed05afe34931a65ff1f3c13e"
+      },
+      {
+        "book": "bh",
+        "page": 1430,
+        "sha256": "9fe2a3dc3548fd6c8e73ec0fd5ef857420db8daa2b63387be32621a9b2dd6c04"
+      },
+      {
+        "book": "bh",
+        "page": 960,
+        "sha256": "78cf89599edcdd4592817a81ffbb9813dd8328cb5d2cca890f650c0830ca705f"
+      },
+      {
+        "book": "bh",
+        "page": 963,
+        "sha256": "81600e06edbfd9b7f2ba3b5589677150cbe3bf602d79e6a5bf1788784cee0eb6"
+      },
+      {
+        "book": "mt",
+        "page": 507,
+        "sha256": "b11b98d0d84aae5325a5df0295b71d0d380d5624129ab41fed5b58f92f8de14e"
+      },
+      {
+        "book": "mt",
+        "page": 586,
+        "sha256": "862e1912046521ea7f6acfb0bc9878f021ddc74c03f2bf977a0fd20d66075391"
+      },
+      {
+        "book": "mt",
+        "page": 712,
+        "sha256": "499ec88121870be58b5050d06fca099e03e6306f3aa271da5841e2b864cd0281"
+      }
+    ],
+    "result": "Selected source passages support the prepared bounded summaries. No substantive correction was required in this recovery pass.",
+    "limitations": "The other cited pages were fingerprint-verified and corpus-matched, not reread in this recovery pass. Existing earlier reading records are retained. No visual PDF inspection is claimed."
+  }
+}

@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B140: 1,264 accepted named records, 98 linked aliases and all 1,600 provenance rows retained. Serkanos / Rynthan, Sin'b'alle / 'Siballe and Stayandi / Setoc are explicitly reconciled with disclosure boundaries. Records are not a count of unique natural persons.
+> 2026-12-06, B150: 1,263 accepted named records, 99 linked aliases and all 1,600 provenance rows retained. Tenag Ilbaie / Haran'alle is explicitly reconciled with a House of Chains disclosure boundary. Records are not a count of unique natural persons.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -683,7 +683,7 @@
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
-## tier_4_incidental_or_mentioned (607)
+## tier_4_incidental_or_mentioned (606)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -1202,56 +1202,55 @@
 | Steth | named-person-child | bh | bh p.1499 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#steth). Mention, identity and fate limits remain explicit. |
 | Stonefinder | named-person-anibar | bh | bh p.1012 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#stonefinder). Mention, identity and fate limits remain explicit. |
 | Stoople Rott | named-commercial-list-persona-with-uncertain-reality | mt | mt p.507 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#stoople-rott). Mention, identity and fate limits remain explicit. |
-| Stooply | named-person-sex-worker | dod | dod p.1366 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Storby | named-person-merchant-and-wagoner | moi | moi p.25 | local character-context signals present |
-| Storuk | named-person-civilian | bh | bh p.758 | name locally attested; scene function not yet deeply audited |
-| Straw | named-person-mott-irregular-high-marshal | moi | moi p.967 | local character-context signals present |
-| Stuk | named-person-settlement-resident | bh | bh p.758 | local character-context signals present |
-| Stull | named-person-soldier-or-accomplice | tcg | tcg p.842 | name locally attested; scene function not yet deeply audited |
-| Stump | named-person-soldier | moi | moi p.1096 | name locally attested; scene function not yet deeply audited |
-| Stumpy | named-person-high-mage | moi | moi p.333 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sturtho | named-person-claw-assassin | bh | bh p.1429 | local character-context signals present |
-| Sty | named-person-mott-irregular-high-marshal | moi | moi p.983 | name locally attested; scene function not yet deeply audited |
-| Sulkit | named-kchain-chemalle-drone | dod | dod p.810 | local character-context signals present |
-| Sultha A'rad | named-person-parent | moi | moi p.1050 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Surna | named-person-spouse-and-parent | tth | tth p.1293 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Syndecan | named-person-grey-helm-elected-commander | tcg | tcg p.1041 | local character-context signals present |
-| T'ber Tendara | named-tlan-imass | moi | moi p.290 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| T'riss | named-ascendant-queen-of-dreams | hoc | hoc p.559 | local character-context signals present |
-| Taffo | named-person-soldier | bh | bh p.355 | name locally attested; scene function not yet deeply audited |
-| Talt | named-person-barghast-warrior | dod | dod p.715 | local character-context signals present |
-| Tenag Ilbaie | named-tlan-imass-bonecaster | hoc | hoc p.752 | name locally attested; scene function not yet deeply audited |
-| Tesormalandis | named-person-high-mage | moi | moi p.333 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Teven | named-person-sergeant | tth | tth p.420 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Teyan Atovis | named-person-historical-shake-rise | rg | rg p.801 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Tharat | named-person-parent | dod | dod p.862 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Tharav the Hidden | named-person-commercial-target | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| The Captain | named-titled-lamatath-mobile-kingdom-ruler | tth | tth p.416 | local character-context signals present |
-| The Unwelcome | named-undead-soletaken-dragon-title | dhg | dhg p.403 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Thesorma Raadil | named-deity-witch-eater | bh | bh p.533 | local character-context signals present |
-| Theven | named-person-awl-warrior | rg | rg p.210 | local character-context signals present |
-| Thews | named-person-malazan-corporal | dod | dod p.1445 | local character-context signals present |
-| Thikburd | named-person-malazan-soldier | bh | bh p.985 | local character-context signals present |
-| Thilanda | named-deity | tcg | tcg p.326 | local character-context signals present |
-| Third Sister | titled-tiste-andii-temple-member | tth | tth p.954 | name locally attested; scene function not yet deeply audited |
-| Tholen | named-first-hero-soletaken | bh | bh p.617 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Thordy | named-person-gazs-wife | tth | tth p.498 | local character-context signals present |
-| Thorl | named-person-child | tcg | tcg p.306 | name locally attested; scene function not yet deeply audited |
-| Thove | named-person-conspirator | tth | tth p.683 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Thyrss | named-person-civilian-casualty | bh | bh p.678 | name locally attested; scene function not yet deeply audited |
-| Til'Aras Benok | named-tlan-imass-bonecaster | rg | rg p.1244 | name locally attested; scene function not yet deeply audited |
-| Tissin | named-person-letherii-palace-attendant | rg | rg p.477 | local character-context signals present |
-| Toles | named-person-soldier | bh | bh p.357 | name locally attested; scene function not yet deeply audited |
-| Torahaval Delat | named-person-rashan-cult-delegate | bh | bh p.164 | name locally attested; scene function not yet deeply audited |
-| Torlom | named-person-fist | dhg | dhg p.60 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Tormin | named-person-bridgeburner-sergeant | dhg | dhg p.671 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Torun | named-person-grey-sword-soldier | moi | moi p.810 | local character-context signals present |
-| Trantalo Kendar | named-person-tiste-edur-warrior | rg | rg p.818 | name locally attested; scene function not yet deeply audited |
-| Trapple | named-person-soldier | tcg | tcg p.635 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Tras | named-person-colonel | dhg | dhg p.489 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Treval | named-person-finadd | rg | rg p.1446 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Trissin | named-forkrul-assail-lesser-watered | tcg | tcg p.1224 | local character-context signals present |
-| Trope | named-person-shake-sergeant | dod | dod p.627 | local character-context signals present |
+| Stooply | named-person-sex-worker | dod | dod p.1366 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#stooply). Mention, identity and fate limits remain explicit. |
+| Storby | named-person-merchant-and-wagoner | moi | moi p.25 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#storby). Mention, identity and fate limits remain explicit. |
+| Storuk | named-person-civilian | bh | bh p.758 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#storuk). Mention, identity and fate limits remain explicit. |
+| Straw | named-person-mott-irregular-high-marshal | moi | moi p.967 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#straw). Mention, identity and fate limits remain explicit. |
+| Stuk | named-person-settlement-resident | bh | bh p.758 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#stuk). Mention, identity and fate limits remain explicit. |
+| Stull | named-person-soldier-or-accomplice | tcg | tcg p.842 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#stull). Mention, identity and fate limits remain explicit. |
+| Stump | named-person-soldier | moi | moi p.1096 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#stump). Mention, identity and fate limits remain explicit. |
+| Stumpy | named-person-high-mage | moi | moi p.333 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#stumpy). Mention, identity and fate limits remain explicit. |
+| Sturtho | named-person-claw-assassin | bh | bh p.1429 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#sturtho). Mention, identity and fate limits remain explicit. |
+| Sty | named-person-mott-irregular-high-marshal | moi | moi p.983 | Bounded summary: [B142](whole_bible_expansion_batch_142.md#sty). Mention, identity and fate limits remain explicit. |
+| Sulkit | named-kchain-chemalle-drone | dod | dod p.810 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#sulkit). Mention, identity and fate limits remain explicit. |
+| Sultha A'rad | named-person-parent | moi | moi p.1050 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#sultha-arad). Mention, identity and fate limits remain explicit. |
+| Surna | named-person-spouse-and-parent | tth | tth p.1293 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#surna). Mention, identity and fate limits remain explicit. |
+| Syndecan | named-person-grey-helm-elected-commander | tcg | tcg p.1041 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#syndecan). Mention, identity and fate limits remain explicit. |
+| T'ber Tendara | named-tlan-imass | moi | moi p.290 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#tber-tendara). Mention, identity and fate limits remain explicit. |
+| T'riss | named-ascendant-queen-of-dreams | hoc | hoc p.559 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#triss). Mention, identity and fate limits remain explicit. |
+| Taffo | named-person-soldier | bh | bh p.355 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#taffo). Mention, identity and fate limits remain explicit. |
+| Talt | named-person-barghast-warrior | dod | dod p.715 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#talt). Mention, identity and fate limits remain explicit. |
+| Tesormalandis | named-person-high-mage | moi | moi p.333 | Bounded summary: [B144](whole_bible_expansion_batch_144.md#tesormalandis). Mention, identity and fate limits remain explicit. |
+| Teven | named-person-sergeant | tth | tth p.420 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#teven). Mention, identity and fate limits remain explicit. |
+| Teyan Atovis | named-person-historical-shake-rise | rg | rg p.801 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#teyan-atovis). Mention, identity and fate limits remain explicit. |
+| Tharat | named-person-parent | dod | dod p.862 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#tharat). Mention, identity and fate limits remain explicit. |
+| Tharav the Hidden | named-commercial-list-persona | mt | mt p.507 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#tharav-the-hidden). Mention, identity and fate limits remain explicit. |
+| The Captain | named-titled-lamatath-mobile-kingdom-ruler | tth | tth p.416 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#the-captain). Mention, identity and fate limits remain explicit. |
+| The Unwelcome | named-undead-soletaken-dragon-title | dhg | dhg p.403 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#the-unwelcome). Mention, identity and fate limits remain explicit. |
+| Thesorma Raadil | named-deity-witch-eater | bh | bh p.533 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#thesorma-raadil). Mention, identity and fate limits remain explicit. |
+| Theven | named-person-awl-warrior | rg | rg p.210 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#theven). Mention, identity and fate limits remain explicit. |
+| Thews | named-person-malazan-corporal | dod | dod p.1445 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#thews). Mention, identity and fate limits remain explicit. |
+| Thikburd | named-person-malazan-soldier | bh | bh p.985 | Bounded summary: [B146](whole_bible_expansion_batch_146.md#thikburd). Mention, identity and fate limits remain explicit. |
+| Thilanda | named-deity | tcg | tcg p.326 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#thilanda). Mention, identity and fate limits remain explicit. |
+| Third Sister | titled-tiste-andii-temple-member | tth | tth p.954 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#third-sister). Mention, identity and fate limits remain explicit. |
+| Tholen | named-first-hero-soletaken | bh | bh p.617 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#tholen). Mention, identity and fate limits remain explicit. |
+| Thordy | named-person-gazs-wife | tth | tth p.498 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#thordy). Mention, identity and fate limits remain explicit. |
+| Thorl | named-person-child | tcg | tcg p.306 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#thorl). Mention, identity and fate limits remain explicit. |
+| Thove | named-person-conspirator | tth | tth p.683 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#thove). Mention, identity and fate limits remain explicit. |
+| Thyrss | named-person-civilian-casualty | bh | bh p.678 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#thyrss). Mention, identity and fate limits remain explicit. |
+| Til'Aras Benok | named-tlan-imass-bonecaster | rg | rg p.1244 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#tilaras-benok). Mention, identity and fate limits remain explicit. |
+| Tissin | named-person-letherii-palace-attendant | rg | rg p.477 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#tissin). Mention, identity and fate limits remain explicit. |
+| Toles | named-person-soldier | bh | bh p.357 | Bounded summary: [B148](whole_bible_expansion_batch_148.md#toles). Mention, identity and fate limits remain explicit. |
+| Torahaval Delat | named-person-rashan-cult-delegate | bh | bh p.164 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#torahaval-delat). Mention, identity and fate limits remain explicit. |
+| Torlom | named-person-fist | dhg | dhg p.60 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#torlom). Mention, identity and fate limits remain explicit. |
+| Tormin | named-person-bridgeburner-sergeant | dhg | dhg p.671 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#tormin). Mention, identity and fate limits remain explicit. |
+| Torun | named-person-grey-sword-soldier | moi | moi p.810 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#torun). Mention, identity and fate limits remain explicit. |
+| Trantalo Kendar | named-person-tiste-edur-warrior | rg | rg p.818 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trantalo-kendar). Mention, identity and fate limits remain explicit. |
+| Trapple | named-person-soldier | tcg | tcg p.635 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trapple). Mention, identity and fate limits remain explicit. |
+| Tras | named-person-colonel | dhg | dhg p.489 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#tras). Mention, identity and fate limits remain explicit. |
+| Treval | named-person-finadd | rg | rg p.1446 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#treval). Mention, identity and fate limits remain explicit. |
+| Trissin | named-forkrul-assail-lesser-watered | tcg | tcg p.1224 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trissin). Mention, identity and fate limits remain explicit. |
+| Trope | named-person-shake-sergeant | dod | dod p.627 | Bounded summary: [B150](whole_bible_expansion_batch_150.md#trope). Mention, identity and fate limits remain explicit. |
 | Trynigarr | named-person-trell-warleader | bh | bh p.891 | local character-context signals present |
 | Turble | named-person-bookmaker | mt | mt p.202 | local character-context signals present |
 | Twit | named-person-soldier-nickname | dod | dod p.565 | name locally attested; scene function not yet deeply audited |

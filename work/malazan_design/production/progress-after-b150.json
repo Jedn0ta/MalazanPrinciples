@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "e8ad59ce1d523a55e27b97acc160dbaf8043f914",
+  "completedPackage": "B141-B150",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 49,
+    "identityMerges": 1,
+    "historicalEventRegisterAdditions": 2,
+    "claims": 79,
+    "distinctFullTextPages": 224
+  },
+  "inventory": {
+    "books": 10,
+    "scope": "Explicit existing-source inventory, not a complete census of every novel subject.",
+    "booksCovered": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "newContentFollowups": 10
+  },
+  "current": {
+    "acceptedCensusRecords": 1263,
+    "linkedAliases": 99,
+    "retainedProvenanceRows": 1600,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 562,
+    "readableCharacterViews": 1219,
+    "incidentalSummaryGaps": 44,
+    "places": 36,
+    "worldDossiers": 51,
+    "worldRelationships": 45,
+    "sceneRecords": 611,
+    "catalogEntries": 1961,
+    "centralClaims": 1128
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      3,
+      5
+    ],
+    "existingSourceInventoryBatches": 0,
+    "knownWorldContinuationTopics": 10,
+    "meaning": "Summary estimate assumes 10-15 records per batch. Further world content, chronology, unresolved identities and discovery are separate; this is not an estimate of whole-bible completion."
+  },
+  "limits": [
+    "Tenag Ilbaie is explicitly linked to Haran'alle through Onrack's former-name statement; the canonical body and both provenance rows survive. Other Halad titles are not automatically merged.",
+    "T'riss remains the existing canonical record for the Queen of Dreams alias; the new scene summary does not reverse that established direction.",
+    "Sulkit's drone, Sentinel and Matron states are temporally distinct. Projected offspring do not establish an existing colony.",
+    "Common nouns and titles do not create extra appearances for Straw, Stump, Stumpy, Sty, the Captain, the Unwelcome or Thews.",
+    "Sturtho's descent, Taffo's last observed position and Trapple/Toles reports preserve limits on individually observed deaths.",
+    "Trissin is distinct from Melest; the magical spectacle is exposed as illusion and does not prove literal dismemberment.",
+    "Torahaval's rescue is not completed healing; Thyrss's survival prediction is not a later recovery scene.",
+    "Tharav appears in a partly invented list; the particular address and business are not independently authenticated.",
+    "Dassem's dated historical precedent and Tavore's later ambush are separately registered. Neither inherits the other event's date or full outcome.",
+    "Ragstopper's evacuation orders are not completed salvage. The early caravan ford remains geographically unresolved beyond the narrated local walk.",
+    "Tehol's accession and intended reforms do not establish a fully recovered economy; later-book outcomes are not backdated to Midnight Tides.",
+    "Coverage inventories explicit sources and preserves evidence voices; it is not proof of novel-wide completeness."
+  ],
+  "nextPackage": "B151-B160",
+  "queue": "expansion-backlog.json"
+}

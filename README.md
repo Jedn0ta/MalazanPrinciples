@@ -1,5 +1,7 @@
 # Malazan Principles
 
+Aktuálně: [dokončeno B141–B150](work/malazan_design/production/STAV_BIBLE_PO_B150.md), 49 nových souhrnů a pět kapitol světa. Další fronta: B151–B160. Starší datované přehledy níže jsou historie.
+
 Aktuálně: [dokončeno B131–B140](work/malazan_design/production/STAV_BIBLE_PO_B140.md), 47 nových souhrnů a pět kapitol světa. Další fronta: B141–B150. Starší datované přehledy níže jsou historie.
 
 Aktuálně: [dokončeno B121–B130](work/malazan_design/production/STAV_BIBLE_PO_B130.md), 49 nových souhrnů a pět navazujících kapitol světa. Další fronta: B131–B140.

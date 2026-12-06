@@ -36,6 +36,70 @@
         "Kenussen's individual fate"
       ],
       "priorEvidenceSource": "work/malazan_design/whole_bible_expansion_batch_107.md"
+    },
+    {
+      "eventId": "historical-dassem-night-raids-1147",
+      "name": "Dassem responds to tribal night attacks in 1147",
+      "bookId": "hoc",
+      "dossierId": "world-dassem-precedent-tavore-night-ambush",
+      "source": "work/malazan_design/whole_bible_expansion_batch_147.md",
+      "claimIds": [
+        "expansion-b147-dassem-s-1147-precedent-and-tavore-s-later-night-ambush-historical-entry"
+      ],
+      "summary": "Tavore recalls Dassem in 1147 facing night attacks from three tribal nations with a smaller army; Gamet recognizes the response she intends to reuse. The year belongs to that historical precedent, not to the subsequent Fourteenth Army action. These pages do not give the older engagement a proper battle-name or independently narrate its full result.",
+      "evidenceState": "attributed-historical-account",
+      "participants": [
+        "Dassem Ultor",
+        "three tribal nations"
+      ],
+      "outcome": "Tactical precedent recalled; full older battle outcome not independently narrated here.",
+      "chronology": {
+        "calendarYear": 1147,
+        "calendarLabel": "Year explicitly spoken by Tavore; no conversion to another calendar.",
+        "relativeDescription": "Earlier precedent recalled during Fourteenth Army preparations.",
+        "orderedContexts": [
+          "historical-dassem-night-raids-1147",
+          "tavore-night-ambush-marines"
+        ],
+        "contextsAreSeparateEvents": true
+      },
+      "unresolved": [
+        "Proper battle-name",
+        "Full casualty account and final outcome"
+      ]
+    },
+    {
+      "eventId": "tavore-night-ambush-marines",
+      "name": "Fourteenth Army night ambush of Leoman's raiders",
+      "bookId": "hoc",
+      "dossierId": "world-dassem-precedent-tavore-night-ambush",
+      "source": "work/malazan_design/whole_bible_expansion_batch_147.md",
+      "claimIds": [
+        "expansion-b147-dassem-s-1147-precedent-and-tavore-s-later-night-ambush-preparation",
+        "expansion-b147-dassem-s-1147-precedent-and-tavore-s-later-night-ambush-ambush-execution",
+        "expansion-b147-dassem-s-1147-precedent-and-tavore-s-later-night-ambush-cost-and-aftermath"
+      ],
+      "summary": "Leoman's raiders mistake noisy barrow positions for isolated, poorly supported pickets. In fact one squad in three is visible, while the other two have hidden between the barrows earlier. Crossbows and munitions spring the trap; lightly armoured Khundryl strike and pursue. Corabb's initial belief in Tavore's incompetence is explicitly overturned by the observed action.",
+      "evidenceState": "narrated-action-with-attributed-reports",
+      "participants": [
+        "Fourteenth Army marines",
+        "Khundryl Burned Tears",
+        "Leoman's raiders"
+      ],
+      "outcome": "One barrow position is nevertheless overrun. Gesler reports only four survivors from its three squads; Gamet is wounded and believes rescuing him diverted aid. Tavore agrees to his recommendation of Keneb for temporary field promotion during recovery. Leoman subsequently orders a warning sent to Sha'ik while planning further raids. These consequences are not evidence that every part of the ambush succeeded or that all raids ceased.",
+      "chronology": {
+        "calendarYear": null,
+        "relativeDescription": "After Tavore's discussion of the 1147 precedent; before the army reaches Sha'ik.",
+        "orderedContexts": [
+          "historical-dassem-night-raids-1147",
+          "tavore-night-ambush-marines"
+        ],
+        "contextsAreSeparateEvents": true
+      },
+      "unresolved": [
+        "Exact calendar date of the contemporary engagement",
+        "Complete individual casualty list"
+      ]
     }
   ]
 }
