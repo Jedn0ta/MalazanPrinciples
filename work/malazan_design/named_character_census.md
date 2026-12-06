@@ -8,17 +8,21 @@ This census covers individually named persons and beings across all ten supplied
 
 A discovery-list occurrence is never treated as canon proof. `verified-local-source` requires a direct page hit in the local corpus. The full machine-readable anchors are in `named_character_census.json`; the tiered per-identity minimum cards are in [Named Character Information Catalog](named_character_information_catalog.md).
 
+## B79 review and identity reconciliation
+
+[Five revised profiles](character_tier3_profile_batch_79.md) and [Kalam identity decision](character_canon_kalam_reconciliation.md) are based on 160 complete page reads and 27 registered claims. Ulfas is a qualified historical namesake, not a proven Dogslayer deserter. Earlier counts below are historical where dated.
+
 ## Current counts — reconciled 2026-12-06
 
 - External unique discovery targets classified: **1590**
 - Direct local residual supplements: **10**
-- Locally verified named-character identities: **1273**
+- Locally verified named-character identities: **1271**
 - Named collectives tracked separately: **24**
 - Non-characters or unnamed roles rejected: **214**
 - Alias/orthography cases still unresolved: **0**
 - Historical curated queue: **121** (not exhaustive)
 
-- Linked aliases: **89**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
+- Linked aliases: **91**; `the_seer` → `pannion_seer` only in reviewed Pannion contexts.
 - [Reconciliation evidence and boundaries](character_canon_pannion_reconciliation.md).
 
 - [Thom/Thorn Tissy reconciliation](character_canon_tissy_reconciliation.md) additionally retires one duplicate spelling; old counts are historical.
@@ -30,6 +34,10 @@ A discovery-list occurrence is never treated as canon proof. `verified-local-sou
 ## Scene-evidence expansion: B77
 
 [Five profiles](character_tier3_profile_batch_77.md) have revised scene anchors, book scopes and state boundaries. Touchy is a later corporal, Tugg a heavy-infantry sergeant. Travale has an explicit death and a later historical name reference; Tufty has an identified keeper; Tulas has a narrated final destruction distinct from his inferred earlier death. Ordinary adjectival uses of touchy are retained only as lexical discovery. Previous record metadata, identity counts and tier assignments are preserved.
+
+## Scene-evidence expansion: B78
+
+[Four expanded profiles and the persona route](character_tier3_profile_batch_78.md), plus a [consolidated Errant review](character_canon_errant_reconciliation.md), use 190 complete page reads. Turudal Brizad is now a preserved alias of Errant; the duplicate tier-3 identity is retired. Twist and Errant lexical discovery remains distinct from accepted person/deity evidence. Previous record metadata is preserved.
 
 ## Completion meaning
 

@@ -5199,11 +5199,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "speechRegister",
-        "fallback": "Kruppe is verbose and stranger than he appears."
+        "fallback": "Kruppe is verbose and stranger than he appears.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -5316,11 +5317,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Dangerous munition."
+        "fallback": "Dangerous munition.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -5591,9 +5593,10 @@
       "firstAppearsBook": "gotm",
       "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "gameAdaptationBoundary",
-        "fallback": "Secretive Bridgeburner mage."
+        "fallback": "Secretive Bridgeburner mage.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -5631,11 +5634,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "place",
-        "fallback": "Hidden city power."
+        "fallback": "Hidden city power.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -5798,11 +5802,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "faction",
-        "fallback": "Hidden city power."
+        "fallback": "Hidden city power.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -5950,11 +5955,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "futureConsequence",
-        "fallback": "Old wound consequences hidden."
+        "fallback": "Old wound consequences hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -6019,11 +6025,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "magic",
-        "fallback": "Healing is limited."
+        "fallback": "Healing is limited.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -6069,11 +6076,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "magic",
-        "fallback": "A dangerous divinatory card system."
+        "fallback": "A dangerous divinatory card system.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -6119,11 +6127,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "powerReveal",
-        "fallback": "A later Deck office remains hidden."
+        "fallback": "A later Deck office remains hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -6161,11 +6170,12 @@
       "canonStatus": "explicit",
       "confidence": "scene-audited",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "dod",
         "gateType": "magic",
-        "fallback": "An older divinatory system remains hidden."
+        "fallback": "An older divinatory system remains hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -6909,11 +6919,12 @@
       "canonStatus": "explicit",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "An anti-magic material remains unidentified."
+        "fallback": "An anti-magic material remains unidentified.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -7397,11 +7408,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dhg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dhg",
         "gateType": "identity",
-        "fallback": "Bridgeburner assassin."
+        "fallback": "Bridgeburner assassin.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -7447,11 +7459,12 @@
       "canonStatus": "explicit",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dhg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dhg",
         "gateType": "identity",
-        "fallback": "Sorry."
+        "fallback": "Sorry.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -7506,11 +7519,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "hoc",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "hoc",
         "gateType": "identity",
-        "fallback": "Young Daru thief."
+        "fallback": "Young Daru thief.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -7710,11 +7724,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "magic",
-        "fallback": "A soul-threatening sword."
+        "fallback": "A soul-threatening sword.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -7965,11 +7980,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "dod",
         "gateType": "metaphysics",
-        "fallback": "T'lan Imass ritual existence."
+        "fallback": "T'lan Imass ritual existence.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -8081,11 +8097,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "magic",
-        "fallback": "A power-containing House."
+        "fallback": "A power-containing House.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -8132,11 +8149,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "place",
-        "fallback": "A named Azath House."
+        "fallback": "A named Azath House.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -8191,11 +8209,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "identity",
-        "fallback": "Imperial High Mage."
+        "fallback": "Imperial High Mage.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -8559,11 +8578,12 @@
       "canonStatus": "explicit",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Mind-clouding drug."
+        "fallback": "Mind-clouding drug.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -8761,11 +8781,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "dod",
         "gateType": "item",
-        "fallback": "Bone tube or whistle."
+        "fallback": "Bone tube or whistle.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -9436,11 +9457,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "bh",
-      "safeVisibleFromBook": "bh",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "bh",
+        "visibleFromBook": "dod",
         "gateType": "magic",
-        "fallback": "Army healers are strained."
+        "fallback": "Army healers are strained.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -9494,11 +9516,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "magic",
-        "fallback": "Rare high healing."
+        "fallback": "Rare high healing.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -9722,11 +9745,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "moi",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "moi",
         "gateType": "religion",
-        "fallback": "A mercy or health-related divine name."
+        "fallback": "A mercy or health-related divine name.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -9771,11 +9795,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dhg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dhg",
         "gateType": "magic",
-        "fallback": "Death's gate."
+        "fallback": "Death's gate.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10015,11 +10040,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "character",
-        "fallback": "Army field healers."
+        "fallback": "Army field healers.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10120,11 +10146,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Field treatment."
+        "fallback": "Field treatment.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10170,11 +10197,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "tth",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "tth",
         "gateType": "item",
-        "fallback": "Healing preparation."
+        "fallback": "Healing preparation.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10296,11 +10324,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Military mark."
+        "fallback": "Military mark.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10354,11 +10383,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Authority seal."
+        "fallback": "Authority seal.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10446,11 +10476,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "moi",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "moi",
         "gateType": "item",
-        "fallback": "Weapon maintenance kit."
+        "fallback": "Weapon maintenance kit.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10504,11 +10535,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Satchel."
+        "fallback": "Satchel.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10554,11 +10586,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Rope and hooks."
+        "fallback": "Rope and hooks.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -10754,11 +10787,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "item",
-        "fallback": "Assassin blades."
+        "fallback": "Assassin blades.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11268,11 +11302,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "futureConsequence",
-        "fallback": "Hedge's later route hidden."
+        "fallback": "Hedge's later route hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11386,11 +11421,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "itemFamily",
-        "fallback": "Non-Deck divination objects."
+        "fallback": "Non-Deck divination objects.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11487,11 +11523,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "tcg",
         "gateType": "substance",
-        "fallback": "Rustleaf substance context hidden."
+        "fallback": "Rustleaf substance context hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11708,11 +11745,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "bh",
-      "safeVisibleFromBook": "bh",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "bh",
+        "visibleFromBook": "dod",
         "gateType": "foodDrink",
-        "fallback": "Regional bottle of wine."
+        "fallback": "Regional bottle of wine.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11783,11 +11821,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "tth",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "tth",
         "gateType": "foodRation",
-        "fallback": "Stored travel food."
+        "fallback": "Stored travel food.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -11965,11 +12004,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "itemFamily",
-        "fallback": "Personal trinket or charm."
+        "fallback": "Personal trinket or charm.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12032,11 +12072,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dod",
-      "safeVisibleFromBook": "dod",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "dod",
+        "visibleFromBook": "tcg",
         "gateType": "artifact",
-        "fallback": "Late ancient weapon hidden."
+        "fallback": "Late ancient weapon hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12133,11 +12174,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "rg",
         "gateType": "artifact",
-        "fallback": "Late cursed coin imagery hidden."
+        "fallback": "Late cursed coin imagery hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12283,11 +12325,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "knowledgeObject",
-        "fallback": "Book or ritual text."
+        "fallback": "Book or ritual text.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12333,11 +12376,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "ecology",
-        "fallback": "Sea monster threat."
+        "fallback": "Sea monster threat.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12509,11 +12553,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "dod",
         "gateType": "ecology",
-        "fallback": "Ancient herd and predator memory."
+        "fallback": "Ancient herd and predator memory.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12614,11 +12659,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "dod",
         "gateType": "materialEcology",
-        "fallback": "Dark sacred forest wood."
+        "fallback": "Dark sacred forest wood.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12663,11 +12709,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "dod",
         "gateType": "speciesRace",
-        "fallback": "Ancient non-human Founding Race."
+        "fallback": "Ancient non-human Founding Race.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12897,11 +12944,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "speciesRace",
-        "fallback": "Ancient Jaghut people and tyrant history."
+        "fallback": "Ancient Jaghut people and tyrant history.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12945,11 +12993,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "dod",
         "gateType": "speciesRace",
-        "fallback": "Ancient Founding Race."
+        "fallback": "Ancient Founding Race.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -12994,11 +13043,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "hoc",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "hoc",
+        "visibleFromBook": "bh",
         "gateType": "peopleCulture",
-        "fallback": "Teblor/Toblakai culture hidden until relevant."
+        "fallback": "Teblor/Toblakai culture hidden until relevant.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13043,11 +13093,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "speciesRace",
-        "fallback": "Trell people context."
+        "fallback": "Trell people context.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13092,11 +13143,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "peopleCulture",
-        "fallback": "Masked warrior culture hidden until relevant."
+        "fallback": "Masked warrior culture hidden until relevant.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13148,11 +13200,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "peopleCulture",
-        "fallback": "Moranth allied force and munitions context."
+        "fallback": "Moranth allied force and munitions context.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13206,11 +13259,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "peopleCulture",
-        "fallback": "Genabackan plains people."
+        "fallback": "Genabackan plains people.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13320,11 +13374,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "rg",
-      "safeVisibleFromBook": "rg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "rg",
+        "visibleFromBook": "dod",
         "gateType": "peopleCulture",
-        "fallback": "Late Letherii plains people hidden."
+        "fallback": "Late Letherii plains people hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13376,11 +13431,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dod",
-      "safeVisibleFromBook": "dod",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "dod",
+        "visibleFromBook": "tcg",
         "gateType": "peopleCulture",
-        "fallback": "Late Shake people hidden."
+        "fallback": "Late Shake people hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13433,11 +13489,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "bh",
-      "safeVisibleFromBook": "bh",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "bh",
+        "visibleFromBook": "dod",
         "gateType": "peopleCulture",
-        "fallback": "Religious military order."
+        "fallback": "Religious military order.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13490,11 +13547,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "bh",
-      "safeVisibleFromBook": "bh",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "bh",
+        "visibleFromBook": "dod",
         "gateType": "peopleCulture",
-        "fallback": "Khundryl horse-warrior allies."
+        "fallback": "Khundryl horse-warrior allies.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13547,11 +13605,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "supernaturalFauna",
-        "fallback": "Feared servants of High House Shadow."
+        "fallback": "Feared servants of High House Shadow.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13604,11 +13663,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "hoc",
-      "safeVisibleFromBook": "hoc",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "hoc",
+        "visibleFromBook": "dod",
         "gateType": "ancientSupernaturalFauna",
-        "fallback": "Ancient Hounds of Darkness."
+        "fallback": "Ancient Hounds of Darkness.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13661,11 +13721,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "rg",
-      "safeVisibleFromBook": "rg",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "rg",
+        "visibleFromBook": "tcg",
         "gateType": "elderDraconicSpecies",
-        "fallback": "Elder dragon/Eleint context hidden."
+        "fallback": "Elder dragon/Eleint context hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -13930,11 +13991,12 @@
       "canonStatus": "explicit_with_limit",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "bh",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "bh",
+        "visibleFromBook": "rg",
         "gateType": "magic",
-        "fallback": "The varied and exceptional manifestations of the dragon warren remain hidden."
+        "fallback": "The varied and exceptional manifestations of the dragon warren remain hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14363,11 +14425,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "dod",
         "gateType": "ancientFauna",
-        "fallback": "Ancient predator ecology hidden."
+        "fallback": "Ancient predator ecology hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14419,11 +14482,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dhg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dhg",
         "gateType": "floraMaterial",
-        "fallback": "Recognizable tree/material."
+        "fallback": "Recognizable tree/material.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14477,11 +14541,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "hoc",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "hoc",
         "gateType": "floraMaterial",
-        "fallback": "Large conifer forest ecology."
+        "fallback": "Large conifer forest ecology.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14535,11 +14600,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "rg",
         "gateType": "coastalEcology",
-        "fallback": "Coastal marine vegetation and wrack."
+        "fallback": "Coastal marine vegetation and wrack.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14576,11 +14642,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "foodTradePlant",
-        "fallback": "Olives as food and trade plant; later Y'Ghatan oil context hidden until BH."
+        "fallback": "Olives as food and trade plant; later Y'Ghatan oil context hidden until BH.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14634,11 +14701,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "cropFoodEcology",
-        "fallback": "Vineyards, grapes and wine as ordinary crop/trade/social goods."
+        "fallback": "Vineyards, grapes and wine as ordinary crop/trade/social goods.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -14784,11 +14852,12 @@
       "canonStatus": "supported",
       "confidence": "corpus-sampled",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "cropFoodEcology",
-        "fallback": "Cultivated crop and supply ecology."
+        "fallback": "Cultivated crop and supply ecology.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -15266,12 +15335,13 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dod",
-      "safeVisibleFromBook": "dod",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "dod",
+        "visibleFromBook": "tcg",
         "fallback": "The nature of the late border remains hidden.",
         "fallbackLabel": "Hidden luminous border",
-        "hideUntilVisible": []
+        "hideUntilVisible": [],
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -18250,11 +18320,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "magic",
-        "fallback": "The nature and later conduct of Shadow's Hounds remain hidden."
+        "fallback": "The nature and later conduct of Shadow's Hounds remain hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -18607,11 +18678,12 @@
       "canonStatus": "supported_with_limit",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "hoc",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "hoc",
         "gateType": "magic",
-        "fallback": "The child's alteration and unusual perception of Shadow remain hidden."
+        "fallback": "The child's alteration and unusual perception of Shadow remain hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -18781,11 +18853,12 @@
       "canonStatus": "supported_with_attribution",
       "confidence": "scene-audited",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "rg",
         "gateType": "magic",
-        "fallback": "The origin and coercion of the Edur-bound wraiths remain hidden."
+        "fallback": "The origin and coercion of the Edur-bound wraiths remain hidden.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -19394,11 +19467,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "rg",
         "gateType": "magic",
-        "fallback": "A dangerous demonic realm exists beyond the ordinary mortal paths."
+        "fallback": "A dangerous demonic realm exists beyond the ordinary mortal paths.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20223,11 +20297,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "equipment-materiality",
-        "fallback": "Military equipment shows fit, wear and maintenance."
+        "fallback": "Military equipment shows fit, wear and maintenance.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20293,11 +20368,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "personal-ritual-context",
-        "fallback": "Objects can mark unit, memory, office or ritual obligation."
+        "fallback": "Objects can mark unit, memory, office or ritual obligation.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20363,11 +20439,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tth",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tth",
         "gateType": "tools-transport-logistics",
-        "fallback": "Travel and supply depend on physical loads, labour and dangerous routes."
+        "fallback": "Travel and supply depend on physical loads, labour and dangerous routes.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20442,11 +20519,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "medical-object-procedure",
-        "fallback": "Field care uses carried preparations, tools and improvised supports."
+        "fallback": "Field care uses carried preparations, tools and improvised supports.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20504,11 +20582,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tcg",
         "gateType": "writing-material-practice",
-        "fallback": "Records vary by substrate, instrument and institutional use."
+        "fallback": "Records vary by substrate, instrument and institutional use.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20565,11 +20644,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "rg",
         "gateType": "food-container-supply",
-        "fallback": "Food and drink are stored, served, rationed and depleted in social context."
+        "fallback": "Food and drink are stored, served, rationed and depleted in social context.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20687,11 +20767,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "ecology-environment",
-        "fallback": "Processed plants have specific preparation, dose and risk without complete botanical certainty."
+        "fallback": "Processed plants have specific preparation, dose and risk without complete botanical certainty.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20748,11 +20829,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "tth",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "tth",
         "gateType": "ecology-environment",
-        "fallback": "Working animals differ by task, handler, fatigue, training and social status."
+        "fallback": "Working animals differ by task, handler, fatigue, training and social status.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20809,11 +20891,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "ecology-environment",
-        "fallback": "Food production and markets connect crops, animals, labour, transport and political pressure."
+        "fallback": "Food production and markets connect crops, animals, labour, transport and political pressure.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20861,11 +20944,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "hoc",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "hoc",
         "gateType": "ecology-environment",
-        "fallback": "Weather, water and extraction shape routes, labour, visibility and survival."
+        "fallback": "Weather, water and extraction shape routes, labour, visibility and survival.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20931,11 +21015,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "tcg",
         "gateType": "ecology-environment",
-        "fallback": "Bodies, food, water, animals, waste and trauma interact in travel and battlefield environments."
+        "fallback": "Bodies, food, water, animals, waste and trauma interact in travel and battlefield environments.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -20983,11 +21068,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tcg",
         "gateType": "ecology-environment",
-        "fallback": "Cities, camps, markets and roads contain reactive animals, plants, food, waste and labour."
+        "fallback": "Cities, camps, markets and roads contain reactive animals, plants, food, waste and labour.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21098,11 +21184,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "dod",
         "gateType": "institution-economy-law",
-        "fallback": "Authority depends on office, procedure, material proof and practical enforcement."
+        "fallback": "Authority depends on office, procedure, material proof and practical enforcement.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21151,11 +21238,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "moi",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "moi",
         "gateType": "institution-economy-law",
-        "fallback": "Trygalle combines ownership, magic, logistics and extreme risk; it is not safe generic fast travel."
+        "fallback": "Trygalle combines ownership, magic, logistics and extreme risk; it is not safe generic fast travel.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21213,11 +21301,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tth",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tth",
         "gateType": "institution-economy-law",
-        "fallback": "The Assassins' Guild organizes territory, labour, information and contracted violence."
+        "fallback": "The Assassins' Guild organizes territory, labour, information and contracted violence.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21266,11 +21355,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "rg",
         "gateType": "institution-economy-law",
-        "fallback": "Letherii debt and law operate through class, family, accounting and public coercion."
+        "fallback": "Letherii debt and law operate through class, family, accounting and public coercion.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21328,11 +21418,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "moi",
-      "safeVisibleFromBook": "moi",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "moi",
+        "visibleFromBook": "bh",
         "gateType": "institution-economy-law",
-        "fallback": "Travel is sustained by skilled, paid, ranked, coerced and informal labour with distinct roles."
+        "fallback": "Travel is sustained by skilled, paid, ranked, coerced and informal labour with distinct roles.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21381,11 +21472,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tcg",
         "gateType": "institution-economy-law",
-        "fallback": "Records and messages require a medium, handler, route, authentication and failure state."
+        "fallback": "Records and messages require a medium, handler, route, authentication and failure state.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21434,11 +21526,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tcg",
         "gateType": "institution-economy-law",
-        "fallback": "Supply remains material, labour-dependent and vulnerable even when magic changes the route."
+        "fallback": "Supply remains material, labour-dependent and vulnerable even when magic changes the route.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21496,11 +21589,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "tcg",
         "gateType": "institution-economy-law",
-        "fallback": "Institutions are material relationships that change by book, jurisdiction and crisis state."
+        "fallback": "Institutions are material relationships that change by book, jurisdiction and crisis state.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21612,11 +21706,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "dod",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "dod",
         "gateType": "peopleCulture-closure",
-        "fallback": "People and culture records separate body, society, institution, viewpoint and historical state."
+        "fallback": "People and culture records separate body, society, institution, viewpoint and historical state.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21683,11 +21778,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "tcg",
         "gateType": "peopleCulture-closure",
-        "fallback": "Historical accounts retain their material evidence, speaker and uncertainty."
+        "fallback": "Historical accounts retain their material evidence, speaker and uncertainty.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21754,11 +21850,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "bh",
         "gateType": "language-closure",
-        "fallback": "Language identity, speaker identity and comprehension source remain separate."
+        "fallback": "Language identity, speaker identity and comprehension source remain separate.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21824,11 +21921,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "mt",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "mt",
         "gateType": "language-closure",
-        "fallback": "Names, titles and scripts require a user, reader, medium, meaning and book gate."
+        "fallback": "Names, titles and scripts require a user, reader, medium, meaning and book gate.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21885,11 +21983,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "mt",
-      "safeVisibleFromBook": "mt",
+      "safeVisibleFromBook": "tcg",
       "spoilerGate": {
-        "visibleFromBook": "mt",
+        "visibleFromBook": "tcg",
         "gateType": "language-closure",
-        "fallback": "A scene-specific voice sample is not a people-wide dialogue template."
+        "fallback": "A scene-specific voice sample is not a people-wide dialogue template.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -21955,11 +22054,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "gotm",
-      "safeVisibleFromBook": "gotm",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "gotm",
+        "visibleFromBook": "rg",
         "gateType": "place-closure",
-        "fallback": "Places retain book-era control, damage, access and historical layers."
+        "fallback": "Places retain book-era control, damage, access and historical layers.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -22017,11 +22117,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "rg",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "rg",
         "gateType": "place-closure",
-        "fallback": "Distance requires traveller, mode, load, terrain, weather and route state."
+        "fallback": "Distance requires traveller, mode, load, terrain, weather and route state.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -22079,11 +22180,12 @@
       "canonStatus": "supported",
       "confidence": "scene-audited",
       "firstAppearsBook": "dhg",
-      "safeVisibleFromBook": "dhg",
+      "safeVisibleFromBook": "bh",
       "spoilerGate": {
-        "visibleFromBook": "dhg",
+        "visibleFromBook": "bh",
         "gateType": "place-closure",
-        "fallback": "Ancient sites separate visible form, current access, remembered history and supernatural claim."
+        "fallback": "Ancient sites separate visible form, current access, remembered history and supernatural claim.",
+        "gateBasis": "Conservative latest contributing evidence book; first appearance is not the reveal boundary of a composite claim."
       },
       "evidenceRefs": [
         {
@@ -22140,6 +22242,1707 @@
       ],
       "auditNotes": [
         "Do not infer exact builders, dates or complete layouts from one remnant or speaker account."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-identity-and-belonging",
+      "entityId": "ulag_togtil",
+      "claimType": "identity",
+      "claimSummary": "An Orshayn T'lan Imass bonecaster of mixed ancestry, born among the early Trell tribes and accepted into Kebralle Korish's camp. Rystalle's recollection identifies him as the most formidable Orshayn bonecaster in the wars against the Order of the Red Sash. TCG describes his Trellan Telakai blood. These are specific ancestry and service details, not an unspecified Imass ritualist.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1022,
+          "sceneContext": "Ulag Togtil — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1177,
+          "sceneContext": "Ulag Togtil — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1177.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 223,
+          "sceneContext": "Ulag Togtil — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0223.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-recognition",
+      "entityId": "ulag_togtil",
+      "claimType": "visual",
+      "claimSummary": "Exceptionally broad and tall: as wide as Brolos Haran and taller than Ilm Absinos, with a huge hand; Nom Kala regards him as the largest Imass warrior she has seen. Her imagined broad mouth, tusks and small eyes concern how he might have looked in life and are not an observed portrait. His withered hand is visible in the later conversation with Tool.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "visual",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1022,
+          "sceneContext": "Ulag Togtil — recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-description-and-explicit-speculation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1359,
+          "sceneContext": "Ulag Togtil — recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-description-and-explicit-speculation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1359.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 658,
+          "sceneContext": "Ulag Togtil — recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-description-and-explicit-speculation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0658.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: observed-description-and-explicit-speculation. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-voice-and-temperament",
+      "entityId": "ulag_togtil",
+      "claimType": "speechRegister",
+      "claimSummary": "Uses elaborate images, teasing courtesy and dry humour, calling his dour companions joyful cloud-dancers and likening elusive truth to a hare. Brolos complains that he insists on speaking for them without saying what they want. TCG gives him an imagined future audience and a fear of isolation; this is interior reflection, not proof of actual unseen listeners.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "speechRegister",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1022,
+          "sceneContext": "Ulag Togtil — voice_and_temperament",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1177,
+          "sceneContext": "Ulag Togtil — voice_and_temperament",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1177.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1178,
+          "sceneContext": "Ulag Togtil — voice_and_temperament",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1178.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 224,
+          "sceneContext": "Ulag Togtil — voice_and_temperament",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0224.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-role-and-actions",
+      "entityId": "ulag_togtil",
+      "claimType": "peopleCulture",
+      "claimSummary": "Questions Nom Kala about the Brold's second Ritual, then offers the Orshayn's service to Onos T'oolan without claiming a right to compel him. He reports 612 Orshayn and 2,712 Brold in that gathering context; these are not fixed totals for every later army. He questions certainty about Olar Ethil and suggests that apparently serving her wishes may make her careless.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1025,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1025.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1026,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1026.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1027,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1027.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1178,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1178.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1180,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1180.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1181,
+          "sceneContext": "Ulag Togtil — role_and_actions",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its dialogue-and-reported-history attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1181.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: dialogue-and-reported-history. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-belief-and-limits",
+      "entityId": "ulag_togtil",
+      "claimType": "peopleCulture",
+      "claimSummary": "Discussing Tool with Nom Kala, he interprets the refusal to compel obedience as a possible restoration of faith and mortal freedom. He admits that he does not yet know the answer. Later he is himself buffeted by Tool's emotional power. Bonecaster status does not make him free of the Ritual or an omniscient interpreter of Tool's intentions.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1022,
+          "sceneContext": "Ulag Togtil — belief_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-interpretation-and-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1360,
+          "sceneContext": "Ulag Togtil — belief_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-interpretation-and-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1360.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1361,
+          "sceneContext": "Ulag Togtil — belief_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-interpretation-and-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1361.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 352,
+          "sceneContext": "Ulag Togtil — belief_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-interpretation-and-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0352.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: attributed-interpretation-and-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulag-togtil-relationship-and-later-route",
+      "entityId": "ulag_togtil",
+      "claimType": "relationship",
+      "claimSummary": "He steadies Rystalle Ev and urges her to find a memory of peace amid Tool's overwhelming grief. Subsequently they explain that the strength they find in each other is love, discovered within the current of Tool's thoughts. Tool sends both north to investigate Rystalle's troubling memories; they depart together. The scene does not resolve the nature of the threat or show their return.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "relationship",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 353,
+          "sceneContext": "Ulag Togtil — relationship_and_later_route",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0353.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 657,
+          "sceneContext": "Ulag Togtil — relationship_and_later_route",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0657.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 658,
+          "sceneContext": "Ulag Togtil — relationship_and_later_route",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0658.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 659,
+          "sceneContext": "Ulag Togtil — relationship_and_later_route",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulag Togtil",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0659.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulfas-identity-and-belonging",
+      "entityId": "ulfas",
+      "claimType": "identity",
+      "claimSummary": "The HoC siege sequence uses this name in two distinct senses. Kalam gives Irriz the name Ulfas while entering the rebel camp, and later explicitly identifies himself as Corporal Kalam Mekhar. Cord also recalls, in the form of a question, a Genabackan Barghast war chief named Ulfas, killed at Blackdog. The retained Ulfas record now represents that reported historical namesake; the on-page infiltrator is Kalam.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 394,
+          "sceneContext": "Ulfas — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its explicit-alias-and-qualified-recollection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0394.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 396,
+          "sceneContext": "Ulfas — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its explicit-alias-and-qualified-recollection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0396.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Ulfas — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its explicit-alias-and-qualified-recollection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: explicit-alias-and-qualified-recollection. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulfas-false-cover-story",
+      "entityId": "ulfas",
+      "claimType": "peopleCulture",
+      "claimSummary": "The claim that he took an otataral knife from a Wickan on the Chain of Dogs belongs to Kalam's cover conversation. Sinn proposes that he deserted Korbolo's Dogslayers and Kalam replies evasively. Neither exchange establishes a separate Dogslayer deserter, a genuine Wickan killing by Kalam, or the Barghast chief's service history.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 396,
+          "sceneContext": "Ulfas — false_cover_story",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its deceptive-dialogue-in-narrated-context attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0396.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 397,
+          "sceneContext": "Ulfas — false_cover_story",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its deceptive-dialogue-in-narrated-context attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0397.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Ulfas — false_cover_story",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its deceptive-dialogue-in-narrated-context attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: deceptive-dialogue-in-narrated-context. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulfas-actions-and-recognition",
+      "entityId": "ulfas",
+      "claimType": "visual",
+      "claimSummary": "The night infiltration, alliance with Sinn, fingerless gloves, wrapped head and otataral blade in this route belong to Kalam. They must not be copied onto the historical war chief. [Kalam identity reconciliation](character_canon_kalam_reconciliation.md) preserves the distinction and links both former Kalam cards.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "visual",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 398,
+          "sceneContext": "Ulfas — actions_and_recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0398.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 399,
+          "sceneContext": "Ulfas — actions_and_recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0399.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Ulfas — actions_and_recognition",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulfas-state-change-or-outcome",
+      "entityId": "ulfas",
+      "claimType": "peopleCulture",
+      "claimSummary": "Cord remembers a chief killed at Blackdog, but this bounded review has no independently witnessed death or further identification of that chief. Kalam is alive when he drops the false name and joins Cord's surviving company. The historical death report cannot become Kalam's death.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Ulfas — state_change_or_outcome",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its qualified-death-report-and-living-scene attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 409,
+          "sceneContext": "Ulfas — state_change_or_outcome",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its qualified-death-report-and-living-scene attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulfas",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0409.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: qualified-death-report-and-living-scene. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-identity-and-belonging",
+      "entityId": "ulshun_pral",
+      "claimType": "identity",
+      "claimSummary": "Leader of the Bentract Imass in the Refugium, adoptive father to Rud Elalle, and son of Onrack and Kilava. These identifications unfold at different points: MT introduces the host and guardian; RG explicitly names Rud his adopted son, and its concluding scenes establish Ulshun's parents. DoD adds Onrack's reflection that extended kin largely raised the boy. Parentage must not be presented as knowledge of the early visitors.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 789,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0789.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 790,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0790.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1369,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1369.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1531,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1531.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1534,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1534.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1536,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1536.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 122,
+          "sceneContext": "Ulshun Pral — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0122.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-existence-and-ritual",
+      "entityId": "ulshun_pral",
+      "claimType": "peopleCulture",
+      "claimSummary": "Ulshun is alive, his long life sustained by the realm rather than the Ritual of Tellann. The RG viewpoint passage explicitly distinguishes his continuous life from his people's ghost-memory existence. Earlier MT narration through Udinaas treats the inhabitants as dead, and Onrack initially assumes similar things in RG; those limited interpretations must not overwrite the later individual revelation. His exact numerical age is not established by this review: Onrack's hundred-thousand-years estimate occurs within the disputed explanation.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 790,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0790.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 796,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0796.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1244,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1244.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1481,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1481.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1482,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1482.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1507,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1507.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1508,
+          "sceneContext": "Ulshun Pral — existence_and_ritual",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its later-viewpoint-revelation-versus-earlier-inference attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1508.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: later-viewpoint-revelation-versus-earlier-inference. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-recognition-and-craft",
+      "entityId": "ulshun_pral",
+      "claimType": "visual",
+      "claimSummary": "A honey-skinned warrior with thick shoulders. His cave paintings show beasts with a skill Onrack recognizes, while Ulshun himself speaks of the failure of the hand to render what the eyes see. His stance, walk and artistic talent contribute to Onrack's recognition of kinship. The tall, wild-haired greeter with amber eyes in RG 1231 is Rud, not Ulshun.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "visual",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1231,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1231.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1240,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1240.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1241,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1241.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1481,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1481.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1515,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1515.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1526,
+          "sceneContext": "Ulshun Pral — recognition_and_craft",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1526.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-hospitality-and-language",
+      "entityId": "ulshun_pral",
+      "claimType": "language",
+      "claimSummary": "Uses Rud to interpret for the MT visitors, conveys the women's concern about their dragon-blooded ward, explains the gates and invites the visitors back for a meal. His history of the stone-bound bonecaster and the gates reaches the reader through translation. In RG he requests the First Language during the guesting formalities and has the cooks remove baektar from the stew after Hedge's complaint; Quick Ben later says that Ulshun understands Malazan. A use of interpreters does not prove lifelong inability to understand other tongues.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "language",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 790,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0790.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 791,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0791.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 792,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0792.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 793,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0793.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 794,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0794.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 795,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0795.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1241,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1241.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1242,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1242.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1507,
+          "sceneContext": "Ulshun Pral — hospitality_and_language",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its translated-dialogue-and-scene-action attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1507.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: translated-dialogue-and-scene-action. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-leadership-and-challenge",
+      "entityId": "ulshun_pral",
+      "claimType": "peopleCulture",
+      "claimSummary": "Rud reports that Ulshun has ordered the clans not to obstruct the approaching guests. Onrack and Trull suspect that Hostille Rator and the two visiting bonecasters may usurp him; the later gathering resolves that immediate tension when Hostille kneels and vows to fight in Ulshun's name. This is a sequence of suspicion and reconciliation, not a completed coup.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1231,
+          "sceneContext": "Ulshun Pral — leadership_and_challenge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-order-inferred-threat-and-observed-reconciliation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1231.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1244,
+          "sceneContext": "Ulshun Pral — leadership_and_challenge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-order-inferred-threat-and-observed-reconciliation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1244.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1367,
+          "sceneContext": "Ulshun Pral — leadership_and_challenge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-order-inferred-threat-and-observed-reconciliation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1367.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1371,
+          "sceneContext": "Ulshun Pral — leadership_and_challenge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-order-inferred-threat-and-observed-reconciliation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1371.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1372,
+          "sceneContext": "Ulshun Pral — leadership_and_challenge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-order-inferred-threat-and-observed-reconciliation attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1372.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: reported-order-inferred-threat-and-observed-reconciliation. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-finnest-and-protective-choice",
+      "entityId": "ulshun_pral",
+      "claimType": "peopleCulture",
+      "claimSummary": "He carries the Finnest of Scabandari, given to him by Gothos. When Menandore insists he remain, he asks Rud to lead the people away, explaining that the secret he possesses would draw their pursuers after them. Later Silchas seizes his throat and takes the flint dagger containing the Finnest; Kilava's intervention restrains further harm. Silchas uses that dagger on Kettle, and the Azath takes root. Ulshun is a custodian and endangered intermediary here, not the wielder who creates the House.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1490,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1490.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1491,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1491.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1515,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1515.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1531,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1531.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1532,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1532.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1533,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1533.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1536,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1536.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1537,
+          "sceneContext": "Ulshun Pral — finnest_and_protective_choice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1537.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ulshun-pral-later-state-and-limits",
+      "entityId": "ulshun_pral",
+      "claimType": "peopleCulture",
+      "claimSummary": "Ulshun survives the RG confrontation and is present with Kilava and Onrack when the failing Kettle House prompts discussion of departure in TCG. Later Kilava reflects that she lied to Ulshun, his clan and the others to avoid their remaining in danger. Silchas separately expects Udinaas to lead the Imass away and seek Seren Pedac's help. His proposed hidden refuge is a prediction, not a witnessed completed resettlement or a confirmed final location for Ulshun.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 1534,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1534.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 1537,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1537.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 40,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0040.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 41,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0041.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 42,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0042.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 558,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0558.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 571,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0571.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 572,
+          "sceneContext": "Ulshun Pral — later_state_and_limits",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-survival-attributed-reflection-and-projection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ulshun Pral",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0572.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: observed-survival-attributed-reflection-and-projection. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ultentha-identity-and-belonging",
+      "entityId": "ultentha",
+      "claimType": "identity",
+      "claimSummary": "Septarch of Coral within the Pannion Domin. Anaster first reports that Ultentha has been summoned to the Seer. The later audience directly places the Septarch before the Seer alongside a trusted Seerdomin servant. The earlier profile's female pronouns are not supported by these inspected passages and are removed; the office does not itself establish sex or gender.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 473,
+          "sceneContext": "Ultentha — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-summons-and-audience attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0473.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 901,
+          "sceneContext": "Ultentha — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-summons-and-audience attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0901.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 902,
+          "sceneContext": "Ultentha — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its reported-summons-and-audience attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0902.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: reported-summons-and-audience. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ultentha-recognition-and-conduct",
+      "entityId": "ultentha",
+      "claimType": "visual",
+      "claimSummary": "The entering voice is softer than the preceding exchanges. Ultentha backs the Seerdomin's warning about Toc's mangled body and asks the Seer to relieve his suffering, despite the Seer's threats. This is an appeal on behalf of a prisoner within the same scene that also shows active service to the Domin; neither a full portrait nor a wholesale rejection of the regime follows.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "visual",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 902,
+          "sceneContext": "Ultentha — recognition_and_conduct",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0902.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 903,
+          "sceneContext": "Ultentha — recognition_and_conduct",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0903.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ultentha-military-role",
+      "entityId": "ultentha",
+      "claimType": "peopleCulture",
+      "claimSummary": "Reports completed trenches, the clearing of Great Ravens from the sky, and a plan to let the enemy encamp on the flats before a concealed force attacks its flank in coordination with mage cadres, Winged Ones and Septarch Inal's sortie. The Seer demands Itkovian alive as a replacement for Toc, and Ultentha assents. These are operational planning and orders, not merely generic religious administration or a guarantee that the ambush succeeds.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 902,
+          "sceneContext": "Ultentha — military_role",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its operational-report-and-orders attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0902.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 903,
+          "sceneContext": "Ultentha — military_role",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its operational-report-and-orders attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0903.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: operational-report-and-orders. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-ultentha-campaign-knowledge",
+      "entityId": "ultentha",
+      "claimType": "peopleCulture",
+      "claimSummary": "Reports the enemy's divided advance and expresses uncertainty about its intent. In the same audience the Seer answers Ultentha with his dream of the soldiers being spared disease; that assertion belongs to the Seer, not to an independently verified immunity or a spell cast by Ultentha.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 903,
+          "sceneContext": "Ultentha — campaign_knowledge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-report-and-prophecy attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0903.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 904,
+          "sceneContext": "Ultentha — campaign_knowledge",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its attributed-report-and-prophecy attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Ultentha",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0904.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: attributed-report-and-prophecy. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-unn-identity-and-belonging",
+      "entityId": "unn",
+      "claimType": "identity",
+      "claimSummary": "A young harbour-front worker of mixed Tarthenal and Nerek ancestry. The bereaved children introduce him to Bugg as their cousin when he enters the room containing Urusan's body. This establishes family connection and occupation, not a generic Letherii ethnic identity or a proven personal slave status.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 324,
+          "sceneContext": "Unn — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0324.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 325,
+          "sceneContext": "Unn — identity_and_belonging",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0325.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-unn-recognition-and-voice",
+      "entityId": "unn",
+      "claimType": "visual",
+      "claimSummary": "Huge enough to seem to fill the small room, with small eyes and a face that darkens at the sight of the corpse. His voice is so low-pitched that Bugg can barely hear it. The later attack describes massive hands and a hulking mixed-blood assailant; RG again shows Unn as a huge man.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "visual",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 325,
+          "sceneContext": "Unn — recognition_and_voice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0325.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1194,
+          "sceneContext": "Unn — recognition_and_voice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Half Tarthenal",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1194.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 568,
+          "sceneContext": "Unn — recognition_and_voice",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its scene-narration attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0568.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: scene-narration. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-unn-violence-and-identification",
+      "entityId": "unn",
+      "claimType": "peopleCulture",
+      "claimSummary": "The children report that Gerun Eberict ordered Urusan's killing; Unn asks who did it. Later a huge half-Tarthenal, half-Nerek man ambushes Gerun, breaks bones and restrains him, invoking what he did to a woman. The assailant is not named in that MT passage. The identification becomes explicit in RG when Rucket names Unn as the man who killed Gerun with his own hands. Preserve the difference between the witnessed assault, contextual identification and later named death report; the MT passage ends without narrating the final killing blow.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 324,
+          "sceneContext": "Unn — violence_and_identification",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its witnessed-assault-and-retrospective-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0324.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 325,
+          "sceneContext": "Unn — violence_and_identification",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its witnessed-assault-and-retrospective-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0325.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1193,
+          "sceneContext": "Unn — violence_and_identification",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its witnessed-assault-and-retrospective-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1193.txt"
+        },
+        {
+          "bookId": "mt",
+          "page": 1194,
+          "sceneContext": "Unn — violence_and_identification",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its witnessed-assault-and-retrospective-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Half Tarthenal",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1194.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 568,
+          "sceneContext": "Unn — violence_and_identification",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its witnessed-assault-and-retrospective-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0568.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: witnessed-assault-and-retrospective-identification. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-unn-later-role-and-state",
+      "entityId": "unn",
+      "claimType": "peopleCulture",
+      "claimSummary": "Alive in RG, working as one of Rucket's servants and fetching another bottle during her conversation with Ormly. Rucket's remarks also imply intimacy; they do not establish a marriage or exclusive partnership. The old statement that no later individual outcome is recorded is superseded by this specific later appearance.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 568,
+          "sceneContext": "Unn — later_role_and_state",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-service-and-suggestive-dialogue attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0568.txt"
+        },
+        {
+          "bookId": "rg",
+          "page": 569,
+          "sceneContext": "Unn — later_role_and_state",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its observed-service-and-suggestive-dialogue attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Unn",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0569.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_tier3_profile_batch_79.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: observed-service-and-suggestive-dialogue. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-kalam-explicit-name",
+      "entityId": "kalam",
+      "claimType": "identity",
+      "claimSummary": "The narrator follows Kalam using Ulfas as a false name and explicitly identifying himself to Cord as Corporal Kalam Mekhar; Kalam and Kalam Mekhar are the same person.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "identity",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 394,
+          "sceneContext": "Kalam — identity_reconciliation",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its narrated-continuity-and-self-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Kalam",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0394.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 398,
+          "sceneContext": "Kalam — identity_reconciliation",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its narrated-continuity-and-self-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Kalam",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0398.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Kalam — identity_reconciliation",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its narrated-continuity-and-self-identification attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Kalam",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_kalam_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: narrated-continuity-and-self-identification. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
+      ]
+    },
+    {
+      "claimId": "b79-kalam-ulfas-scope",
+      "entityId": "kalam",
+      "claimType": "alias",
+      "claimSummary": "The rebel-camp Ulfas is Kalam under cover; Cord separately recalls a Barghast chief killed at Blackdog. Do not equate the chief with Kalam or treat the cover story as real Dogslayer service.",
+      "canonStatus": "supported",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "alias",
+        "fallback": "Later scene or identity detail withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 396,
+          "sceneContext": "Kalam — contextual_name_use",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its false-cover-story-and-qualified-recollection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Kalam",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0396.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 408,
+          "sceneContext": "Kalam — contextual_name_use",
+          "evidenceSummary": "Supporting scene for the bounded paragraph; preserve its false-cover-story-and-qualified-recollection attribution. Full paraphrase is in claimSummary.",
+          "searchQuery": "Kalam",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0408.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_kalam_reconciliation.md",
+        "named_character_census.json",
+        "named_character_information_catalog.md"
+      ],
+      "auditNotes": [
+        "B79 2026-12-06; complete listed cache pages read and matched to corpus.",
+        "Evidence kind: false-cover-story-and-qualified-recollection. Composite claim is safely gated to the latest contributing book; paragraph links retain finer scene distinctions."
       ]
     }
   ],

@@ -1,8 +1,24 @@
 <!doctype html>
-<html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Malaz — karty bible</title>
-<style>body{margin:0;background:#111b20;color:#e8e4d7;font:17px/1.6 system-ui}main{max-width:1180px;margin:auto;padding:28px}h1{font-family:Georgia,serif;color:#80d2cd}a{color:#86d9d3}button,input,select{font:inherit;padding:10px;border:1px solid #598487;border-radius:6px;background:#1a3037;color:inherit}input{width:min(90%,420px)}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.layout{display:grid;grid-template-columns:290px 1fr;gap:28px}#list{max-height:70vh;overflow:auto}#list a{display:block;padding:8px}article{background:#1b2b31;padding:24px;border-radius:8px;min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}small,.muted{color:#acb9b7}.notice{border-left:3px solid #ddbd77;padding:12px;background:#263137}section{border-top:1px solid #486068;margin-top:24px}button{cursor:pointer} @media(max-width:720px){.layout{grid-template-columns:1fr}#list{max-height:28vh}main{padding:16px}}</style>
-<main><h1>Malaz · karty bible</h1><p>Postavy a místa: souvislé podklady, zdroje, mezery a zadání pro tvorbu.</p>
-<div id="gate" class="notice"><strong>Interní editor: obsahuje spoilery všech deseti knih.</strong><p>Knižní výskyty v registru nejsou bezpečným filtrem odhalení. Tento katalog není spoilerově filtrovaná čtenářská edice.</p><button id="open">Otevřít interní katalog</button></div>
-<div id="workspace" hidden><nav><input id="search" aria-label="Hledat" placeholder="Jméno, místo nebo výraz…"><select id="kind" aria-label="Typ"><option value="">Vše</option><option value="character">Postavy</option><option value="place">Místa</option></select><select id="review" aria-label="Prověrka podkladů"><option value="">Všechny podklady</option><option value="candidates">Podklady k prověrce</option></select><a href="../work/malazan_design/production/README.md">Jak aktualizovat a kontrolovat</a></nav><p id="count" aria-live="polite"></p><div class="layout"><aside id="list" aria-label="Výsledky"></aside><article id="detail"><p>Vyberte kartu.</p></article></div></div></main>
-<script src="data.js"></script><script src="loader.js"></script></html>
+<html lang="cs">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malaz – bible podle dočtené knihy</title>
+<style>
+body{margin:0;background:#111b20;color:#e8e4d7;font:17px/1.6 system-ui}main{max-width:1180px;margin:auto;padding:28px}h1,h2{font-family:Georgia,serif;color:#80d2cd}a{color:#86d9d3}button,input,select{font:inherit;padding:10px;border:1px solid #598487;border-radius:6px;background:#1a3037;color:inherit}button,summary{cursor:pointer}input{width:min(90%,420px)}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.layout{display:grid;grid-template-columns:320px 1fr;gap:28px}#list{max-height:70vh;overflow:auto}#list a{display:block;padding:12px;border-bottom:1px solid #486068}article{background:#1b2b31;padding:24px;border-radius:8px;min-width:0;overflow-wrap:anywhere}small,.muted{color:#acb9b7}.notice{border-left:3px solid #ddbd77;padding:12px;background:#263137}details{margin-top:32px} @media(max-width:720px){.layout{grid-template-columns:1fr}#list{max-height:28vh}main{padding:16px}}
+</style></head>
+<body><main>
+<h1>Malaz – bible podle dočtené knihy</h1>
+<p>Vyberte poslední knihu, kterou jste <strong>celou dočetli</strong>. Pokud právě čtete další díl, ponechte předchozí. Hranice platí pro celou knihu, nikoli jednotlivé kapitoly.</p>
+<nav aria-label="Hranice četby"><label for="book">Dočteno po knihu</label><select id="book">
+<option value="">Zvolte dočtenou knihu</option>
+<option value="gotm">1 · Měsíční zahrady (GotM)</option><option value="dhg">2 · Dům mrtvých (DHG)</option>
+<option value="moi">3 · Vzpomínky ledu (MoI)</option><option value="hoc">4 · Dům řetězů (HoC)</option>
+<option value="mt">5 · Půlnoční vlny (MT)</option><option value="bh">6 · Lovci kostí (BH)</option>
+<option value="rg">7 · Vichr smrti (RG)</option><option value="tth">8 · Daň pro ohaře (TTH)</option>
+<option value="dod">9 · Prach snů (DoD)</option><option value="tcg">10 · Chromý bůh (TCG)</option>
+</select><button id="load">Zobrazit po dočtení</button></nav>
+<p id="status" role="status">Bez vybrané hranice se dějové informace nenačítají.</p>
+<p class="notice">Čtenářská část obsahuje zatím jen tvrzení s prověřeným textem a knižní hranicí. Nepřítomnost výsledku neříká nic o příběhu. Další podklady zůstávají v úplné redakční bibli. Zdrojové parafráze jsou v angličtině.</p>
+<div id="workspace" hidden><label for="search">Hledat v dostupných záznamech</label> <input id="search" type="search" placeholder="Jméno nebo výraz" autocomplete="off">
+<p id="count" aria-live="polite"></p><div class="layout"><aside id="list" aria-label="Výsledky"></aside><article id="detail" aria-live="polite"></article></div></div>
+<details><summary>Úplná redakční bible – spoilery všech deseti knih</summary><p>Obsahuje souvislé profily, všechny zdroje, sloučené identity i dosud neroztříděné podklady. Čtenářská hranice se na ni nevztahuje.</p><a href="editor.html">Otevřít úplnou redakční bibli se všemi spoilery</a></details>
+</main><script src="reader.js"></script></body></html>

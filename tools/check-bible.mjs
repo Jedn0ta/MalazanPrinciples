@@ -4,10 +4,20 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 import {gunzipSync} from 'node:zlib';
 import {hash,impact,validateBrief,sourcePath} from './bible-core.mjs';
+import {buildReaderPack} from './reader-core.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
 const errors=[];let links=0;
+const readerManifest=JSON.parse(read('work/malazan_design/production/reader-manifest.json'));
+for(const [p,h] of Object.entries(readerManifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale reader input: '+p);
+const readerIndex=JSON.parse(read('work/malazan_design/canon_evidence_index_seed.json'));
+const readerReview=JSON.parse(read('work/malazan_design/production/reader-claim-review.json'));
+for(const [book,count] of Object.entries(readerManifest.counts)){
+ const context={window:{}};vm.runInNewContext(read('catalog/reader/'+book+'.js'),context);
+ const actual=context.window.MALAZ_READER_PACK,expected=buildReaderPack(readerIndex,readerReview,book);
+ if(JSON.stringify(actual)!==JSON.stringify(expected)||count!==actual.cards.length)errors.push('Stale reader pack: '+book);
+}
 for(const [p,h] of Object.entries(manifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale catalog: '+p);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)errors.push('Duplicate ID');
 for(const c of cards)for(const r of [{path:c.source},...c.routes]){links++;if(!fs.existsSync(sourcePath(root,r.path.split('#')[0])))errors.push('Missing route: '+r.path);}

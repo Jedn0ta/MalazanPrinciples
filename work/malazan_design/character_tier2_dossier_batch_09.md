@@ -11,6 +11,8 @@ Internal spoiler-bearing file. Status: five connected fifteen-field dossiers clo
 
 ## Errant
 
+- **review_update_2026_12_06:** The [consolidated Errant / Turudal profile](character_canon_errant_reconciliation.md) supersedes the older identity and visual/state summary. The court persona precedes the eye injury; old closure wording is historical.
+
 - **first_read:** [MT 1151](../source_cache/malazan_text_pages/malazan_5_midnight_tides/p1151.txt) directly identifies Turudal Brizad as the god known as the Errant in conversation with Bugg, and defines his action constraint as indirect nudge/pull/push.
 - **evidence_status:** Direct alias, divine identity, voice, relationship and self-described constraint with adjacent crisis context; physical baseline and later route remain unread.
 - **guardrail:** The prohibition is the Errant's own explanation, though Bugg recognizes it; do not expand it into a complete metaphysical ruleset yet.

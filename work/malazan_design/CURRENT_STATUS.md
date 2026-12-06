@@ -1,4 +1,26 @@
+> **Čtenářské hranice — 6. prosince 2026:** výchozí prohlížeč nyní načítá pouze samostatně prověřená tvrzení do poslední dočtené knihy. Úplný editor a tento stavový dokument obsahují spoilery celé série. [Rozsah, pravidla a validace](production/SPOILER_POLICY.md).
+
 # Aktuální přehled bible
+
+## Rozšíření B79 a oprava jmen Kalam / Ulfas – 6. prosince 2026
+
+[B79](character_tier3_profile_batch_79.md) doplňuje Ulagův původ, podobu a vztah s Rystalle Ev; Ulshunovu rodinu, živý stav, malby a úlohu v Refugiu; Ultenthovu přímluvu za Toca a konkrétní vojenské hlášení; Unnovu rodinu, útok na Geruna a pozdější službu u Rucket. Ulfasův údajný dezertérský životopis byl chybným převzetím Kalamova krycího příběhu. Historický barghastský náčelník stejného jména zůstává odděleným, omezeně doloženým záznamem.
+
+[Sjednocení Kalama](character_canon_kalam_reconciliation.md) zachovává původní doklady i starý odkaz Kalam Mekhar. Census má **1 271 přijatých identit, 91 aliasů a 1 600 řádků provenience**, tiery 248 / 0 / 411 / 612. Tato čísla nejsou novým ověřením všech postav.
+
+V tomto pokračování přečteno **160 celých stran**, všech 160 porovnáno s korpusem; [manifest](production/b79-evidence-review.json) mapuje **27 tvrzení** zapsaných i do hlavního indexu důkazů. Neproběhla nová vizuální kontrola PDF. B79 je opravená v uvedeném rozsahu; ULT-05 pokračuje dávkou B80 a staršími podklady ve frontě. Předchozí datované počty níže jsou historie.
+
+
+Kontrola B79: prošlo **23 testů a 3 068 katalogových cest a odkazů**. Screening zbývajících profilů eviduje 295 kandidátních oddílů ze 409, z toho 289 ve starších dávkách označených jako uzavřené; jde o podněty k další četbě, nikoli o 295 prokázaných chyb.
+
+## Rozšíření B78 a sjednocení Erranta — 6. prosince 2026
+
+[B78](character_tier3_profile_batch_78.md) rozšiřuje Tulipovu hodnost a útěk z Y'Ghatan, Tumlitovo jednání a zprávu o smrti, Turqovu službu u Kimloca a Twistovo velení, zranění a pohřeb. [Turudal Brizad je Errant](character_canon_errant_reconciliation.md): samostatný duplicitní záznam je nyní alias, stará karta i hledání vedou na Erranta. Rozšířený profil rozlišuje dvorskou podobu, pozdější ztrátu oka, Feather Witch, střet s Vykladačem a útěk po osvobození Korabas.
+
+Podklad: **190 kompletně přečtených stran**, [manifest](production/b78-evidence-review.json). Původní metadata jsou zachována; ověřené scény jsou odděleny od shod běžných slov a názvu lodi Twist. Aktuální census má **1 272 přijatých identit, 90 aliasů a 1 600 řádků**, tiery 249 / 0 / 411 / 612. Jde o dokončenou revizi v uvedeném rozsahu, nikoli o dokončení celé bible. Navazuje B79 a zbývající obsahová fronta. Starší datované počty níže jsou historie.
+
+
+Kontrola B78: prošlo 21 testů a 3 058 katalogových cest/odkazů. Screening obsahuje 300 kandidátních oddílů ze 409, z nich 289 ve starších dávkách označených jako uzavřené. Stále jde jen o formulace k prověrce: například Turqův již vymezený negativní výsledek pozdějšího hledání spouští stejný vzor jako staré stručné profily. Nejde o potvrzenou chybu ani požadavek domyslet další osud.
 
 ## Rozšíření B77 — 6. prosince 2026
 

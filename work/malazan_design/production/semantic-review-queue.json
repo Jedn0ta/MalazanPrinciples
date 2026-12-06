@@ -56,5 +56,47 @@
     "source": "work/malazan_design/character_tier3_profile_batch_76.md",
     "reviewedOn": "2026-12-06",
     "evidenceSource": "work/malazan_design/production/b76-evidence-review.json"
+  },
+  {
+    "id": "turudal-errant-persona-identity",
+    "priority": "critical",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-errant",
+      "character-turudal-brizad"
+    ],
+    "finding": "The registry counted the court persona separately although the source and older dossier explicitly identify Turudal Brizad as the Errant.",
+    "source": "work/malazan_design/character_tier3_profile_batch_78.md",
+    "resolutionSource": "work/malazan_design/character_canon_errant_reconciliation.md",
+    "resolution": "Retained errant, linked turudal_brizad as preserved alias, retained Errastas route, corrected chronological portrait and later outcome boundaries.",
+    "impact": "1,272 accepted identities and 90 aliases; all 1,600 records retained. This is a bounded identity reconciliation, not a complete census re-audit."
+  },
+  {
+    "id": "b79-kalam-duplicate-and-ulfas-cover",
+    "priority": "critical",
+    "status": "resolved",
+    "resolvedOn": "2026-12-06",
+    "entities": [
+      "character-kalam",
+      "character-kalam-mekhar",
+      "character-ulfas"
+    ],
+    "finding": "The census counted Kalam and Kalam Mekhar separately, while Ulfas was misclassified from Kalam's cover conversation.",
+    "source": "work/malazan_design/character_tier3_profile_batch_79.md",
+    "resolutionSource": "work/malazan_design/character_canon_kalam_reconciliation.md",
+    "resolution": "Merged Kalam names, preserved historical Ulfas with qualified evidence, and separated contextual cover-name occurrences.",
+    "impact": "1,271 accepted identities, 91 aliases; 1,600 provenance rows retained."
+  },
+  {
+    "id": "b79-ulfas-historical-report-limit",
+    "priority": "normal",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-ulfas"
+    ],
+    "finding": "The historical chief is attested only in Cord's question recalling a death at Blackdog in this review.",
+    "source": "work/malazan_design/character_canon_kalam_reconciliation.md",
+    "impact": "Do not treat the reported death as witnessed or assign Kalam's actions to the chief."
   }
 ]

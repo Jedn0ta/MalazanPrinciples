@@ -38,9 +38,10 @@ Internal spoiler-bearing file. Status: closed; ten evidence summaries source-aud
 - **unknowns:** Affiliations and fate remain unresolved.
 
 ## Ulfas
-- **summary:** Dogslayer deserter, bounded to House of Chains p.396.
-- **book_gate:** House of Chains p.396.
-- **unknowns:** Service history and later status remain unverified.
+- **summary:** Cord recalls a Barghast war chief killed at Blackdog (qualified recollection, HoC 408). The supposed Dogslayer deserter in HoC 396 is Kalam using a false name.
+- **book_gate:** HoC 394–408; preserve speaker and name context.
+- **review:** [Corrected profile](character_tier3_profile_batch_79.md#ulfas) and [identity decision](character_canon_kalam_reconciliation.md).
+
 
 ## Ulshun Pral
 - **summary:** Imass leader, bounded to Midnight Tides p.789.

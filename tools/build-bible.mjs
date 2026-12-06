@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {gzipSync} from 'node:zlib';
 import {hash,slug,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {attachReviewCandidates} from './profile-review.mjs';
+import './build-reader.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const write=(p,t)=>{fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true});fs.writeFileSync(path.join(root,p),t);};
@@ -23,6 +24,9 @@ const evidencePath=dir+'production/pannion-evidence-review.json';inputs.set(evid
 const expansionEvidencePath=dir+'production/b74-b75-evidence-review.json';inputs.set(expansionEvidencePath,hash(read(expansionEvidencePath)));
 const b76EvidencePath=dir+'production/b76-evidence-review.json';inputs.set(b76EvidencePath,hash(read(b76EvidencePath)));
 const b77EvidencePath=dir+'production/b77-evidence-review.json';inputs.set(b77EvidencePath,hash(read(b77EvidencePath)));
+const b79EvidencePath=dir+'production/b79-evidence-review.json';inputs.set(b79EvidencePath,hash(read(b79EvidencePath)));
+const evidenceIndexPath=dir+'canon_evidence_index_seed.json';inputs.set(evidenceIndexPath,hash(read(evidenceIndexPath)));
+const b78EvidencePath=dir+'production/b78-evidence-review.json';inputs.set(b78EvidencePath,hash(read(b78EvidencePath)));
 const screenPath=dir+'production/profile-review-candidates.json';const screen=JSON.parse(read(screenPath));inputs.set(screenPath,hash(read(screenPath)));
 const accepted=census.records.filter(r=>r.disposition==='named-character');
 if(accepted.length!==characters.length||accepted.some(r=>!characters.some(c=>c.id==='character-'+slug(r.displayName))))throw Error('Census and catalog identity mismatch');
@@ -43,7 +47,8 @@ for(const n of docs){
  const p=dir+n, text=read(p);inputs.set(p,hash(text));
  const sections=[...text.matchAll(/^## (.+)\r?\n([\s\S]*?)(?=^## |$(?![\s\S]))/gm)];
  for(const m of sections){
-  const c=characters.find(c=>c.name.toLowerCase()===m[1].trim().toLowerCase());
+  const heading=m[1].trim().toLowerCase();
+  const c=characters.find(c=>c.name.toLowerCase()===heading||(c.aliases||[]).some(a=>a.toLowerCase()===heading));
   if(!c)continue;
   c.routes.push({label:n.replace('.md',''),path:p,heading:m[1]});
   // Only substantial dossier sections become the readable consolidated view.
@@ -69,5 +74,5 @@ write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document dec
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/index.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `index.html#ID`.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
+write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
 console.log(JSON.stringify({characters:characters.length,places:places.length,substantiveViews:manifest.substantiveCharacterViews,briefs:briefs.length,requiresReview:results.filter(x=>x.status==='requires-review').length}));

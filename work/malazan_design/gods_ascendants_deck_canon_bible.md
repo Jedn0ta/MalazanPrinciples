@@ -616,6 +616,8 @@ Mechanics:
 
 ## The Errant / Errastas
 
+> Review 2026-12-06: [Turudal Brizad is this same deity](character_canon_errant_reconciliation.md), revealed in late MT. The consolidated scene review also distinguishes the later eye injury, the Korabas plot and flight; the short thematic entry below is not a full biography.
+
 KNIHY / KANON
 
 Confidence: `explicit`

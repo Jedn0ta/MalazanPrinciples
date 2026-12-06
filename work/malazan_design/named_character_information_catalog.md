@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B74/B75 revision: 1,273 accepted identity rows and 89 aliases after the Thom/Thorn Tissy reconciliation. [Decision](character_canon_tissy_reconciliation.md). The earlier Pannion reconciliation is preserved; these are registry counts, not a full new corpus audit.
+> 2026-12-06, B79: 1,271 accepted identities and 91 linked aliases after Kalam / Kalam Mekhar reconciliation. Ulfas remains a qualified historical namesake, with the cover-name scenes routed to Kalam. All 1,600 provenance records retained; this is not a whole-corpus audit.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -11,7 +11,7 @@
 - `tier_3_supporting_recurring`: compact profile, expanded when used by a scene or system.
 - `tier_4_incidental_or_mentioned`: minimum identity and evidence card only unless stronger evidence is needed.
 
-## tier_1_deep_audited (249)
+## tier_1_deep_audited (248)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@
 | Ebron | named-person-malazan-squad-mage | hoc | hoc p.139 | [ULT-04-B07 deep dossier](character_tier2_dossier_batch_07.md) |
 | Emroth | named-tlan-imass-unbound | hoc | hoc p.16 | [ULT-04-B08 deep dossier](character_tier2_dossier_batch_08.md) |
 | Endest Silann | named-person-tiste-andii-high-mage-and-priest | tth | tth p.72 | deep dossier |
-| Errant | deity-or-elder-god | mt | mt p.1151 | [ULT-04-B09 deep dossier](character_tier2_dossier_batch_09.md) |
+| Errant | deity-or-elder-god | mt, bh, rg, dod, tcg (scene-gated) | mt p.110 | [Expanded scene-reviewed profile](character_canon_errant_reconciliation.md) |
 | Faint | named-person-trygalle-member | tth | tth p.349 | [ULT-04-B08 deep dossier](character_tier2_dossier_batch_08.md) |
 | Faradan Sort | named-person-malazan-captain | bh | bh p.285 | [ULT-04-B08 deep dossier](character_tier2_dossier_batch_08.md) |
 | Fear Sengar | named-person-tiste-edur-warrior | mt | mt p.26 | deep dossier |
@@ -116,8 +116,7 @@
 | Janath | named-person-scholar-and-prisoner | rg | rg p.104 | [ULT-04-B12 deep dossier](character_tier2_dossier_batch_12.md) |
 | Jelarkan | named-person-prince-of-capustan | moi | moi p.96 | [ULT-04-B12 deep dossier](character_tier2_dossier_batch_12.md) |
 | K'rul | named-elder-god | moi | moi p.15 | [ULT-04-B13 deep dossier](character_tier2_dossier_batch_13.md) |
-| Kalam | named-person-assassin-and-soldier | gotm | gotm p.78 | [ULT-04-B13 deep dossier](character_tier2_dossier_batch_13.md) |
-| Kalam Mekhar | named-person-assassin-and-soldier | dhg | dhg p.75 | deep dossier |
+| Kalam | named-person-assassin-and-soldier | gotm, dhg, hoc (selected anchors; later biography inherited) | hoc p.408 | [Kalam / Kalam Mekhar; contextual Ulfas](character_canon_kalam_reconciliation.md), [existing major dossier](character_audit_major_cross_series_batch_05.md) |
 | Kallor | named-person-high-king | gotm | gotm p.319 | deep dossier |
 | Kalyth | named-person-kchain-chemalle-destriant | dod | dod p.29 | [ULT-04-B13 deep dossier](character_tier2_dossier_batch_13.md) |
 | Kamist Reloe | named-person-seven-cities-rebel-high-mage | dhg | dhg p.219 | [ULT-04-B13 deep dossier](character_tier2_dossier_batch_13.md) |
@@ -270,7 +269,7 @@
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
 
-## tier_3_supporting_recurring (412)
+## tier_3_supporting_recurring (411)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -658,16 +657,15 @@
 | Tufty | named-undead-cat | tth, tcg (scene-gated) | tth p.1384 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
 | Tugg | named-person-malazan-heavy-infantry-sergeant | hoc, bh (scene-gated) | hoc p.822 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
 | Tulas Shorn | named-tiste-edur-soletaken-eleint-revenant | tth, tcg (scene-gated) | tth p.844 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
-| Tulip | named-person-malazan-heavy-infantry | hoc | hoc p.820 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
-| Tumlit | named-person-seven-cities-nobleman | dhg | dhg p.364 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
-| Turqa | named-person-captain | dhg | dhg p.66 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
-| Turudal Brizad | named-person-letherii-consort-and-ascendant | mt | mt p.110 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
-| Twist | named-person-black-moranth-achievant | moi | moi p.221 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
-| Ulag Togtil | named-tlan-imass-bonecaster | dod | dod p.1022 | [ULT-05-B79 compact profile](character_tier3_profile_batch_79.md) |
-| Ulfas | named-person-dogslayer-deserter | hoc | hoc p.396 | [ULT-05-B79 compact profile](character_tier3_profile_batch_79.md) |
-| Ulshun Pral | named-imass-leader | mt | mt p.789 | [ULT-05-B79 compact profile](character_tier3_profile_batch_79.md) |
-| Ultentha | named-person-pannion-septarch | moi | moi p.902 | [ULT-05-B79 compact profile](character_tier3_profile_batch_79.md) |
-| Unn | named-person-harbour-worker | mt | mt p.325 | [ULT-05-B79 compact profile](character_tier3_profile_batch_79.md) |
+| Tulip | named-person-malazan-corporal | hoc, bh, rg, dod (scene-gated) | hoc p.820 | [Expanded scene-reviewed profile](character_tier3_profile_batch_78.md) |
+| Tumlit | named-person-seven-cities-nobleman | dhg (scene-gated) | dhg p.363 | [Expanded scene-reviewed profile](character_tier3_profile_batch_78.md) |
+| Turqa | named-person-kimloc-private-guard-captain | dhg (scene-gated) | dhg p.65 | [Expanded scene-reviewed profile](character_tier3_profile_batch_78.md) |
+| Twist | named-person-black-moranth-achievant | moi (scene-gated) | moi p.88 | [Expanded scene-reviewed profile](character_tier3_profile_batch_78.md) |
+| Ulag Togtil | named-person-orshayn-tlan-imass-bonecaster-trell-ancestry | dod, tcg (scene-gated) | dod p.1022 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
+| Ulfas | named-person-barghast-war-chief-reported | hoc (scene-gated) | hoc p.408 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
+| Ulshun Pral | named-person-living-bentract-imass-leader | mt, rg, dod, tcg (scene-gated) | mt p.789 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
+| Ultentha | named-person-pannion-septarch-of-coral | moi (scene-gated) | moi p.473 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
+| Unn | named-person-tarthenal-nerek-harbour-worker-and-servant | mt, rg (scene-gated) | mt p.325 | [B79 reviewed profile](character_tier3_profile_batch_79.md) |
 | Unnutal Hebaz | named-person-letherii-preda-and-commander | mt | mt p.110 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
 | Ursto Hoobutt | named-person-letherii-civilian | mt | mt p.1175 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
 | Uru Hela | named-person-malazan-soldier | bh | bh p.355 | [ULT-05-B80 compact profile](character_tier3_profile_batch_80.md) |
