@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "35196b1436eaaf8dfc5edc41d5f0974251153230",
+  "completedPackage": "B91–B100",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 10,
+    "claims": 33,
+    "distinctFullTextPages": 63
+  },
+  "existingContentMadeReadable": {
+    "substantialProfiles": 15,
+    "boundedNotes": 2,
+    "incidentalSummaries": 308,
+    "sceneRecords": 611
+  },
+  "current": {
+    "acceptedCharacters": 1269,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 318,
+    "readableCharacterViews": 975,
+    "incidentalSummaryGaps": 294,
+    "places": 36,
+    "worldDossiers": 26,
+    "worldRelationships": 20,
+    "sceneRecords": 611,
+    "catalogEntries": 1942,
+    "centralClaims": 681
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      20,
+      30
+    ],
+    "worldInventoryBatches": 10,
+    "existingTimelineGraphAnchorIntegrationBatches": 4,
+    "closureBatches": 2,
+    "totalBatches": [
+      36,
+      46
+    ],
+    "meaning": "Measured remaining work and inventory at 10–15 incidental summaries per batch. Additional world dossiers discovered by inventory are excluded; this is not a guaranteed number to exhaustive series completion."
+  },
+  "limits": [
+    "Scene records may describe the same entity and overlap across domains.",
+    "611 records were exposed with original evidence; they were not semantically reread in B95–B100.",
+    "Mammot and Circle Breaker have bounded notes, not complete substantial profiles.",
+    "Sin'b'alle remains a separate unresolved shared-alias gap.",
+    "Existing B90 assessment stays as a historical snapshot.",
+    "Reader and game claim admission remains 268 candidates; new editorial content is not automatically admitted."
+  ],
+  "nextPackage": "B101–B110",
+  "queue": "expansion-backlog.json"
+}

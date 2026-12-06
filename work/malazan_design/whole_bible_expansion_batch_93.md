@@ -1,0 +1,318 @@
+# Whole-bible expansion — B93
+
+Status: completed routing of existing content, 2026-12-06. 308 existing exact-name tier-4 summaries are now visible. Higher-depth dossiers stay selected; a shared alias never assigns another character's summary. This batch adds access, not newly verified canon claims.
+
+[Explicit routes and body fingerprints](production/character-body-routes.json). Source headings and accepted card identities are paired explicitly. If a body changes or would overwrite an existing selected profile, the build fails for review.
+
+- `character-siballe-the-unfound`: ['Siballe the Unfound](character_tier4_summary_batch_01.md) — summary.
+- `character-abasard`: [Abasard](character_tier4_summary_batch_01.md) — summary.
+- `character-abide`: [Abide](character_tier4_summary_batch_02.md) — summary.
+- `character-absin-tholai`: [Absin Tholai](character_tier4_summary_batch_02.md) — summary.
+- `character-adroit`: [Adroit](character_tier4_summary_batch_02.md) — summary.
+- `character-agayla`: [Agayla](character_tier4_summary_batch_02.md) — summary.
+- `character-agkor-choom`: [Agkor Choom](character_tier4_summary_batch_02.md) — summary.
+- `character-alkend`: [Alkend](character_tier4_summary_batch_03.md) — summary.
+- `character-aloft`: [Aloft](character_tier4_summary_batch_03.md) — summary.
+- `character-alrute`: [Alrute](character_tier4_summary_batch_03.md) — summary.
+- `character-amiss-watered`: [Amiss (Watered)](character_tier4_summary_batch_03.md) — summary.
+- `character-anthras`: [Anthras](character_tier4_summary_batch_03.md) — summary.
+- `character-aparal-forge`: [Aparal Forge](character_tier4_summary_batch_04.md) — summary.
+- `character-arahathan`: [Arahathan](character_tier4_summary_batch_04.md) — summary.
+- `character-aralt-arpat`: [Aralt Arpat](character_tier4_summary_batch_04.md) — summary.
+- `character-aramala`: [Aramala](character_tier4_summary_batch_04.md) — summary.
+- `character-araq-elalle`: [Araq Elalle](character_tier4_summary_batch_04.md) — summary.
+- `character-arbanat`: [Arbanat](character_tier4_summary_batch_05.md) — summary.
+- `character-arbin`: [Arbin](character_tier4_summary_batch_05.md) — summary.
+- `character-arlidas-tullid`: [Arlidas Tullid](character_tier4_summary_batch_05.md) — summary.
+- `character-artara`: [Artara](character_tier4_summary_batch_05.md) — summary.
+- `character-asp-slither`: [Asp Slither](character_tier4_summary_batch_05.md) — summary.
+- `character-atrahal`: [Atrahal](character_tier4_summary_batch_06.md) — summary.
+- `character-aunt-tulla`: [Aunt Tulla](character_tier4_summary_batch_06.md) — summary.
+- `character-avab-tenitt`: [Avab Tenitt](character_tier4_summary_batch_06.md) — summary.
+- `character-ay-edenan-of-the-spring`: [Ay'edenan of the Spring](character_tier4_summary_batch_06.md) — summary.
+- `character-aysgan`: [Aysgan](character_tier4_summary_batch_06.md) — summary.
+- `character-azra-jael`: [Azra Jael](character_tier4_summary_batch_07.md) — summary.
+- `character-badar`: [Badar](character_tier4_summary_batch_07.md) — summary.
+- `character-balamit`: [Balamit](character_tier4_summary_batch_07.md) — summary.
+- `character-balantis`: [Balantis](character_tier4_summary_batch_07.md) — summary.
+- `character-ballant`: [Ballant](character_tier4_summary_batch_08.md) — summary.
+- `character-ban-raile`: [Ban Raile](character_tier4_summary_batch_08.md) — summary.
+- `character-barack`: [Barack](character_tier4_summary_batch_08.md) — summary.
+- `character-barrakta-ilk`: [Barrakta Ilk](character_tier4_summary_batch_08.md) — summary.
+- `character-barutalan`: [Barutalan](character_tier4_summary_batch_08.md) — summary.
+- `character-baudin-elder`: [Baudin Elder](character_tier4_summary_batch_09.md) — summary.
+- `character-bavalt`: [Bavalt](character_tier4_summary_batch_09.md) — summary.
+- `character-beastmonger-shill`: [Beastmonger Shill](character_tier4_summary_batch_09.md) — summary.
+- `character-beckra`: [Beckra](character_tier4_summary_batch_09.md) — summary.
+- `character-bedac`: [Bedac](character_tier4_summary_batch_09.md) — summary.
+- `character-bedit`: [Bedit](character_tier4_summary_batch_10.md) — summary.
+- `character-bedusk-pall-kovuss-agape`: [Bedusk Pall Kovuss Agape](character_tier4_summary_batch_10.md) — summary.
+- `character-befka`: [Befka](character_tier4_summary_batch_10.md) — summary.
+- `character-bek-okhan`: [Bek Okhan](character_tier4_summary_batch_10.md) — summary.
+- `character-bek-athana-ilk`: [Bek'athana Ilk](character_tier4_summary_batch_10.md) — summary.
+- `character-bellam-nom`: [Bellam Nom](character_tier4_summary_batch_11.md) — summary.
+- `character-bellict`: [Bellict](character_tier4_summary_batch_11.md) — summary.
+- `character-bendal-home`: [Bendal Home](character_tier4_summary_batch_11.md) — summary.
+- `character-benden-ledag`: [Benden Ledag](character_tier4_summary_batch_11.md) — summary.
+- `character-benuck-fill`: [Benuck Fill](character_tier4_summary_batch_11.md) — summary.
+- `character-ber-ok`: [Ber'ok](character_tier4_summary_batch_12.md) — summary.
+- `character-berkru`: [Berkru](character_tier4_summary_batch_12.md) — summary.
+- `character-berrach`: [Berrach](character_tier4_summary_batch_12.md) — summary.
+- `character-berrute`: [Berrute](character_tier4_summary_batch_12.md) — summary.
+- `character-besk`: [Besk](character_tier4_summary_batch_12.md) — summary.
+- `character-bethra`: [Bethra](character_tier4_summary_batch_13.md) — summary.
+- `character-biltar`: [Biltar](character_tier4_summary_batch_13.md) — summary.
+- `character-birith-erah`: [Birith'erah](character_tier4_summary_batch_13.md) — summary.
+- `character-blind-gallan`: [Blind Gallan](character_tier4_summary_batch_13.md) — summary.
+- `character-blues`: [Blues](character_tier4_summary_batch_13.md) — summary.
+- `character-boothal`: [Boothal](character_tier4_summary_batch_14.md) — summary.
+- `character-bormen`: [Bormen](character_tier4_summary_batch_14.md) — summary.
+- `character-boruld`: [Boruld](character_tier4_summary_batch_14.md) — summary.
+- `character-brackle`: [Brackle](character_tier4_summary_batch_14.md) — summary.
+- `character-brayderal`: [Brayderal](character_tier4_summary_batch_14.md) — summary.
+- `character-bre-nigan`: [Bre'nigan](character_tier4_summary_batch_15.md) — summary.
+- `character-brevith-dreda`: [Brevith Dreda](character_tier4_summary_batch_15.md) — summary.
+- `character-brithan-troop`: [Brithan Troop](character_tier4_summary_batch_15.md) — summary.
+- `character-brokul`: [Brokul](character_tier4_summary_batch_15.md) — summary.
+- `character-brold-chood`: [Brold Chood](character_tier4_summary_batch_15.md) — summary.
+- `character-bruck-stiffen`: [Bruck Stiffen](character_tier4_summary_batch_16.md) — summary.
+- `character-brutan-harb`: [Brutan Harb](character_tier4_summary_batch_16.md) — summary.
+- `character-bubyrd`: [Bubyrd](character_tier4_summary_batch_16.md) — summary.
+- `character-bucch`: [Bucch](character_tier4_summary_batch_16.md) — summary.
+- `character-bulge`: [Bulge](character_tier4_summary_batch_16.md) — summary.
+- `character-buna-bole`: [Buna Bole](character_tier4_summary_batch_17.md) — summary.
+- `character-bungle`: [Bungle](character_tier4_summary_batch_17.md) — summary.
+- `character-burdenar`: [Burdenar](character_tier4_summary_batch_17.md) — summary.
+- `character-burnt-rope`: [Burnt Rope](character_tier4_summary_batch_17.md) — summary.
+- `character-burrugast`: [Burrugast](character_tier4_summary_batch_17.md) — summary.
+- `character-cage`: [Cage](character_tier4_summary_batch_18.md) — summary.
+- `character-cal-brinn`: [Cal-Brinn](character_tier4_summary_batch_18.md) — summary.
+- `character-calat-hustain`: [Calat Hustain](character_tier4_summary_batch_18.md) — summary.
+- `character-canarab`: [Canarab](character_tier4_summary_batch_18.md) — summary.
+- `character-capalah`: [Capalah](character_tier4_summary_batch_18.md) — summary.
+- `character-casel`: [Casel](character_tier4_summary_batch_19.md) — summary.
+- `character-cassa`: [Cassa](character_tier4_summary_batch_19.md) — summary.
+- `character-chalas`: [Chalas](character_tier4_summary_batch_19.md) — summary.
+- `character-charl`: [Charl](character_tier4_summary_batch_19.md) — summary.
+- `character-chert`: [Chert](character_tier4_summary_batch_19.md) — summary.
+- `character-chillbais`: [Chillbais](character_tier4_summary_batch_20.md) — summary.
+- `character-choram-irard`: [Choram Irard](character_tier4_summary_batch_20.md) — summary.
+- `character-chud`: [Chud](character_tier4_summary_batch_20.md) — summary.
+- `character-cobra-god`: [Cobra God](character_tier4_summary_batch_20.md) — summary.
+- `character-commander-alardis`: [Commander Alardis](character_tier4_summary_batch_20.md) — summary.
+- `character-corit`: [Corit](character_tier4_summary_batch_21.md) — summary.
+- `character-could-howl`: [Could Howl](character_tier4_summary_batch_21.md) — summary.
+- `character-coutre`: [Coutre](character_tier4_summary_batch_21.md) — summary.
+- `character-cracktooth-filcher`: [Cracktooth Filcher](character_tier4_summary_batch_21.md) — summary.
+- `character-cribal`: [Cribal](character_tier4_summary_batch_21.md) — summary.
+- `character-crillo`: [Crillo](character_tier4_summary_batch_22.md) — summary.
+- `character-cusp`: [Cusp](character_tier4_summary_batch_22.md) — summary.
+- `character-cuven`: [Cuven](character_tier4_summary_batch_22.md) — summary.
+- `character-dalk-tennes`: [Dalk Tennes](character_tier4_summary_batch_22.md) — summary.
+- `character-daryft`: [Daryft](character_tier4_summary_batch_23.md) — summary.
+- `character-dasalle`: [Dasalle](character_tier4_summary_batch_23.md) — summary.
+- `character-dashtal`: [Dashtal](character_tier4_summary_batch_23.md) — summary.
+- `character-dathenar-fandoris`: [Dathenar Fandoris](character_tier4_summary_batch_23.md) — summary.
+- `character-dayliss`: [Dayliss](character_tier4_summary_batch_23.md) — summary.
+- `character-delish`: [Delish](character_tier4_summary_batch_24.md) — summary.
+- `character-delisp`: [Delisp](character_tier4_summary_batch_24.md) — summary.
+- `character-den-ratha-k-risnan`: [Den-Ratha K'risnan](character_tier4_summary_batch_24.md) — summary.
+- `character-denesmet`: [Denesmet](character_tier4_summary_batch_24.md) — summary.
+- `character-desorban`: [Desorban](character_tier4_summary_batch_24.md) — summary.
+- `character-dev-ad-anan-tol`: [Dev'ad Anan Tol](character_tier4_summary_batch_25.md) — summary.
+- `character-dillat`: [Dillat](character_tier4_summary_batch_25.md) — summary.
+- `character-doruth`: [Doruth](character_tier4_summary_batch_25.md) — summary.
+- `character-dralk`: [Dralk](character_tier4_summary_batch_25.md) — summary.
+- `character-draxos-hulch`: [Draxos Hulch](character_tier4_summary_batch_25.md) — summary.
+- `character-drethdenan`: [Drethdenan](character_tier4_summary_batch_26.md) — summary.
+- `character-drisbin`: [Drisbin](character_tier4_summary_batch_26.md) — summary.
+- `character-druz-thennict`: [Druz Thennict](character_tier4_summary_batch_26.md) — summary.
+- `character-dule`: [Dule](character_tier4_summary_batch_26.md) — summary.
+- `character-duryl`: [Duryl](character_tier4_summary_batch_26.md) — summary.
+- `character-ektalm`: [Ektalm](character_tier4_summary_batch_27.md) — summary.
+- `character-elade`: [Elade](character_tier4_summary_batch_27.md) — summary.
+- `character-eldat-pressan`: [Eldat Pressan](character_tier4_summary_batch_27.md) — summary.
+- `character-eleventh-daughter`: [Eleventh Daughter](character_tier4_summary_batch_27.md) — summary.
+- `character-elor`: [Elor](character_tier4_summary_batch_27.md) — summary.
+- `character-enesdia`: [Enesdia](character_tier4_summary_batch_28.md) — summary.
+- `character-enezgura`: [Enezgura](character_tier4_summary_batch_28.md) — summary.
+- `character-enqura`: [Enqura](character_tier4_summary_batch_28.md) — summary.
+- `character-ephras`: [Ephras](character_tier4_summary_batch_28.md) — summary.
+- `character-ereko`: [Ereko](character_tier4_summary_batch_28.md) — summary.
+- `character-erudinaas`: [Erudinaas](character_tier4_summary_batch_29.md) — summary.
+- `character-eskil-hivanar`: [Eskil Hivanar](character_tier4_summary_batch_29.md) — summary.
+- `character-estav-kendar`: [Estav Kendar](character_tier4_summary_batch_29.md) — summary.
+- `character-esthala`: [Esthala](character_tier4_summary_batch_29.md) — summary.
+- `character-ethume`: [Ethume](character_tier4_summary_batch_29.md) — summary.
+- `character-exas`: [Exas](character_tier4_summary_batch_30.md) — summary.
+- `character-exent-hadar`: [Exent Hadar](character_tier4_summary_batch_30.md) — summary.
+- `character-exigent`: [Exigent](character_tier4_summary_batch_30.md) — summary.
+- `character-falah-d-of-ugarat`: [Falah'd of Ugarat](character_tier4_summary_batch_30.md) — summary.
+- `character-fanald`: [Fanald](character_tier4_summary_batch_30.md) — summary.
+- `character-faranda`: [Faranda](character_tier4_summary_batch_31.md) — summary.
+- `character-fat-saborgan`: [Fat Saborgan](character_tier4_summary_batch_31.md) — summary.
+- `character-favo`: [Favo](character_tier4_summary_batch_31.md) — summary.
+- `character-fedel`: [Fedel](character_tier4_summary_batch_31.md) — summary.
+- `character-feder`: [Feder](character_tier4_summary_batch_31.md) — summary.
+- `character-feluda`: [Feluda](character_tier4_summary_batch_32.md) — summary.
+- `character-fenar`: [Fenar](character_tier4_summary_batch_32.md) — summary.
+- `character-festian`: [Festian](character_tier4_summary_batch_32.md) — summary.
+- `character-feveren`: [Feveren](character_tier4_summary_batch_32.md) — summary.
+- `character-fifid`: [Fifid](character_tier4_summary_batch_32.md) — summary.
+- `character-fingers`: [Fingers](character_tier4_summary_batch_33.md) — summary.
+- `character-fire-elan-god`: [Fire (Elan god)](character_tier4_summary_batch_33.md) — summary.
+- `character-flower`: [Flower](character_tier4_summary_batch_33.md) — summary.
+- `character-freedom`: [Freedom](character_tier4_summary_batch_33.md) — summary.
+- `character-fuldit`: [Fuldit](character_tier4_summary_batch_33.md) — summary.
+- `character-gacharge-hadlorn-who-waits`: [Gacharge Hadlorn Who Waits](character_tier4_summary_batch_34.md) — summary.
+- `character-gaelar-throe`: [Gaelar Throe](character_tier4_summary_batch_34.md) — summary.
+- `character-gafalk`: [Gafalk](character_tier4_summary_batch_34.md) — summary.
+- `character-galad-ketan`: [Galad Ketan](character_tier4_summary_batch_34.md) — summary.
+- `character-gand`: [Gand](character_tier4_summary_batch_35.md) — summary.
+- `character-garno`: [Garno](character_tier4_summary_batch_35.md) — summary.
+- `character-garsten`: [Garsten](character_tier4_summary_batch_35.md) — summary.
+- `character-gart`: [Gart](character_tier4_summary_batch_35.md) — summary.
+- `character-gaskaral-traum`: [Gaskaral Traum](character_tier4_summary_batch_35.md) — summary.
+- `character-gebbla`: [Gebbla](character_tier4_summary_batch_36.md) — summary.
+- `character-geburah`: [Geburah](character_tier4_summary_batch_36.md) — summary.
+- `character-gedderone`: [Gedderone](character_tier4_summary_batch_36.md) — summary.
+- `character-gellid`: [Gellid](character_tier4_summary_batch_36.md) — summary.
+- `character-gent`: [Gent](character_tier4_summary_batch_36.md) — summary.
+- `character-ghennan`: [Ghennan](character_tier4_summary_batch_37.md) — summary.
+- `character-giddyn`: [Giddyn](character_tier4_summary_batch_37.md) — summary.
+- `character-gill-slime`: [Gill Slime](character_tier4_summary_batch_37.md) — summary.
+- `character-gillimada`: [Gillimada](character_tier4_summary_batch_37.md) — summary.
+- `character-ginanse`: [Ginanse](character_tier4_summary_batch_37.md) — summary.
+- `character-gisp`: [Gisp](character_tier4_summary_batch_38.md) — summary.
+- `character-goruss`: [Goruss](character_tier4_summary_batch_38.md) — summary.
+- `character-gr-istanas-ish-ilm`: [Gr'istanas Ish'ilm](character_tier4_summary_batch_38.md) — summary.
+- `character-grallin`: [Grallin](character_tier4_summary_batch_38.md) — summary.
+- `character-granthos`: [Granthos](character_tier4_summary_batch_38.md) — summary.
+- `character-grave`: [Grave](character_tier4_summary_batch_39.md) — summary.
+- `character-green-pig`: [Green Pig](character_tier4_summary_batch_39.md) — summary.
+- `character-gribna`: [Gribna](character_tier4_summary_batch_39.md) — summary.
+- `character-grid-ffan`: [Grid Ffan](character_tier4_summary_batch_39.md) — summary.
+- `character-gripe`: [Gripe](character_tier4_summary_batch_39.md) — summary.
+- `character-grizzin-farl`: [Grizzin Farl](character_tier4_summary_batch_40.md) — summary.
+- `character-grum`: [Grum](character_tier4_summary_batch_40.md) — summary.
+- `character-grunter-gafan`: [Grunter Gafan](character_tier4_summary_batch_40.md) — summary.
+- `character-gu-rull`: [Gu'Rull](character_tier4_summary_batch_40.md) — summary.
+- `character-guano`: [Guano](character_tier4_summary_batch_40.md) — summary.
+- `character-haggraf`: [Haggraf](character_tier4_summary_batch_41.md) — summary.
+- `character-haid`: [Haid](character_tier4_summary_batch_41.md) — summary.
+- `character-halfdan`: [Halfdan](character_tier4_summary_batch_41.md) — summary.
+- `character-halfpeck`: [Halfpeck](character_tier4_summary_batch_41.md) — summary.
+- `character-halyd-bahann`: [Halyd Bahann](character_tier4_summary_batch_41.md) — summary.
+- `character-hanab`: [Hanab](character_tier4_summary_batch_42.md) — summary.
+- `character-hanas`: [Hanas](character_tier4_summary_batch_42.md) — summary.
+- `character-hanfeno`: [Hanfeno](character_tier4_summary_batch_42.md) — summary.
+- `character-hanor`: [Hanor](character_tier4_summary_batch_42.md) — summary.
+- `character-haradegar`: [Haradegar](character_tier4_summary_batch_42.md) — summary.
+- `character-haran-epal`: [Haran Epal](character_tier4_summary_batch_43.md) — summary.
+- `character-haran-alle`: [Haran'alle](character_tier4_summary_batch_43.md) — summary.
+- `character-harbyn`: [Harbyn](character_tier4_summary_batch_43.md) — summary.
+- `character-hare-ravage`: [Hare Ravage](character_tier4_summary_batch_43.md) — summary.
+- `character-hareb`: [Hareb](character_tier4_summary_batch_43.md) — summary.
+- `character-havet`: [Havet](character_tier4_summary_batch_44.md) — summary.
+- `character-hawl`: [Hawl](character_tier4_summary_batch_44.md) — summary.
+- `character-hayenar`: [Hayenar](character_tier4_summary_batch_44.md) — summary.
+- `character-hedry`: [Hedry](character_tier4_summary_batch_44.md) — summary.
+- `character-hepar-the-pleaser`: [Hepar the Pleaser](character_tier4_summary_batch_44.md) — summary.
+- `character-hethry`: [Hethry](character_tier4_summary_batch_45.md) — summary.
+- `character-heveth`: [Heveth](character_tier4_summary_batch_45.md) — summary.
+- `character-hinty`: [Hinty](character_tier4_summary_batch_45.md) — summary.
+- `character-hish-tulla`: [Hish Tulla](character_tier4_summary_batch_45.md) — summary.
+- `character-hobble-sub-fist`: [Hobble (Sub-Fist)](character_tier4_summary_batch_45.md) — summary.
+- `character-hormul`: [Hormul](character_tier4_summary_batch_46.md) — summary.
+- `character-horul-esterrict`: [Horul Esterrict](character_tier4_summary_batch_46.md) — summary.
+- `character-horul-rinnesict`: [Horul Rinnesict](character_tier4_summary_batch_46.md) — summary.
+- `character-horult`: [Horult](character_tier4_summary_batch_46.md) — summary.
+- `character-hulbat`: [Hulbat](character_tier4_summary_batch_46.md) — summary.
+- `character-ibinahl-chode`: [Ibinahl Chode](character_tier4_summary_batch_47.md) — summary.
+- `character-ibindur`: [Ibindur](character_tier4_summary_batch_47.md) — summary.
+- `character-idist-tennedict`: [Idist Tennedict](character_tier4_summary_batch_47.md) — summary.
+- `character-ikarl`: [Ikarl](character_tier4_summary_batch_47.md) — summary.
+- `character-ildas`: [Ildas](character_tier4_summary_batch_47.md) — summary.
+- `character-ilm-absinos`: [Ilm Absinos](character_tier4_summary_batch_48.md) — summary.
+- `character-imparala-ar`: [Imparala Ar](character_tier4_summary_batch_48.md) — summary.
+- `character-imroth`: [Imroth](character_tier4_summary_batch_48.md) — summary.
+- `character-imrygyn-tallobant`: [Imrygyn Tallobant](character_tier4_summary_batch_48.md) — summary.
+- `character-inal-thoom`: [Inal Thoom](character_tier4_summary_batch_48.md) — summary.
+- `character-inchers`: [Inchers](character_tier4_summary_batch_49.md) — summary.
+- `character-inish-garn`: [Inish Garn](character_tier4_summary_batch_49.md) — summary.
+- `character-inistral-ovan`: [Inistral Ovan](character_tier4_summary_batch_49.md) — summary.
+- `character-insharak-ulan`: [Insharak Ulan](character_tier4_summary_batch_49.md) — summary.
+- `character-intaros`: [Intaros](character_tier4_summary_batch_49.md) — summary.
+- `character-inthalas`: [Inthalas](character_tier4_summary_batch_50.md) — summary.
+- `character-intransigent`: [Intransigent](character_tier4_summary_batch_50.md) — summary.
+- `character-iparth-erule`: [Iparth Erule](character_tier4_summary_batch_50.md) — summary.
+- `character-ipshank`: [Ipshank](character_tier4_summary_batch_50.md) — summary.
+- `character-irind`: [Irind](character_tier4_summary_batch_50.md) — summary.
+- `character-iruth`: [Iruth](character_tier4_summary_batch_51.md) — summary.
+- `character-ivindonos`: [Ivindonos](character_tier4_summary_batch_51.md) — summary.
+- `character-jaghan`: [Jaghan](character_tier4_summary_batch_51.md) — summary.
+- `character-jala`: [Jala](character_tier4_summary_batch_51.md) — summary.
+- `character-jalan`: [Jalan](character_tier4_summary_batch_51.md) — summary.
+- `character-jekaral`: [Jekaral](character_tier4_summary_batch_52.md) — summary.
+- `character-jelem`: [Jelem](character_tier4_summary_batch_52.md) — summary.
+- `character-jessa-last-house-on-the-east-road`: [Jessa last house on the east road](character_tier4_summary_batch_52.md) — summary.
+- `character-jessa-second-floor-of-the-old-factor-house`: [Jessa second floor of the old factor house](character_tier4_summary_batch_52.md) — summary.
+- `character-jhelim`: [Jhelim](character_tier4_summary_batch_52.md) — summary.
+- `character-jhorum`: [Jhorum](character_tier4_summary_batch_53.md) — summary.
+- `character-jib-bole`: [Jib Bole](character_tier4_summary_batch_53.md) — summary.
+- `character-jirrid-attaract`: [Jirrid Attaract](character_tier4_summary_batch_53.md) — summary.
+- `character-jump`: [Jump](character_tier4_summary_batch_53.md) — summary.
+- `character-jup-alat`: [Jup Alat](character_tier4_summary_batch_53.md) — summary.
+- `character-kaminsod`: [Kaminsod](character_tier4_summary_batch_54.md) — summary.
+- `character-kamz-tryld`: [Kamz'tryld](character_tier4_summary_batch_54.md) — summary.
+- `character-kanorsos`: [Kanorsos](character_tier4_summary_batch_54.md) — summary.
+- `character-kanz`: [Kanz](character_tier4_summary_batch_54.md) — summary.
+- `character-karas-person`: [Karas (person)](character_tier4_summary_batch_54.md) — summary.
+- `character-karatallid`: [Karatallid](character_tier4_summary_batch_55.md) — summary.
+- `character-karavt`: [Karavt](character_tier4_summary_batch_55.md) — summary.
+- `character-karosis`: [Karosis](character_tier4_summary_batch_55.md) — summary.
+- `character-kasanal`: [Kasanal](character_tier4_summary_batch_55.md) — summary.
+- `character-kastra`: [Kastra](character_tier4_summary_batch_55.md) — summary.
+- `character-kebralle-korish`: [Kebralle Korish](character_tier4_summary_batch_56.md) — summary.
+- `character-keden-qan`: [Keden Qan](character_tier4_summary_batch_56.md) — summary.
+- `character-kellant`: [Kellant](character_tier4_summary_batch_56.md) — summary.
+- `character-kellaras`: [Kellaras](character_tier4_summary_batch_56.md) — summary.
+- `character-keluger`: [Keluger](character_tier4_summary_batch_56.md) — summary.
+- `character-kessgan`: [Kessgan](character_tier4_summary_batch_57.md) — summary.
+- `character-kessobahn`: [Kessobahn](character_tier4_summary_batch_57.md) — summary.
+- `character-kest`: [Kest](character_tier4_summary_batch_57.md) — summary.
+- `character-kig-aven`: [Kig Aven](character_tier4_summary_batch_57.md) — summary.
+- `character-kin-clip`: [Kin Clip](character_tier4_summary_batch_57.md) — summary.
+- `character-kor-thuran`: [Kor Thuran](character_tier4_summary_batch_58.md) — summary.
+- `character-korbas`: [Korbas](character_tier4_summary_batch_58.md) — summary.
+- `character-kornobol`: [Kornobol](character_tier4_summary_batch_58.md) — summary.
+- `character-kraysos`: [Kraysos](character_tier4_summary_batch_58.md) — summary.
+- `character-krin`: [Krin](character_tier4_summary_batch_58.md) — summary.
+- `character-krithasanan`: [Krithasanan](character_tier4_summary_batch_59.md) — summary.
+- `character-kullsan`: [Kullsan](character_tier4_summary_batch_59.md) — summary.
+- `character-kust`: [Kust](character_tier4_summary_batch_59.md) — summary.
+- `character-kyth-anar`: [Kyth Anar](character_tier4_summary_batch_59.md) — summary.
+- `character-lady-gaesen`: [Lady Gaesen](character_tier4_summary_batch_59.md) — summary.
+- `character-laerdas`: [Laerdas](character_tier4_summary_batch_60.md) — summary.
+- `character-lambat`: [Lambat](character_tier4_summary_batch_60.md) — summary.
+- `character-lap-twirl`: [Lap Twirl](character_tier4_summary_batch_60.md) — summary.
+- `character-larmas`: [Larmas](character_tier4_summary_batch_60.md) — summary.
+- `character-last`: [Last](character_tier4_summary_batch_60.md) — summary.
+- `character-laudable-grool`: [Laudable Grool](character_tier4_summary_batch_61.md) — summary.
+- `character-lazan-door`: [Lazan Door](character_tier4_summary_batch_61.md) — summary.
+- `character-leandris`: [Leandris](character_tier4_summary_batch_61.md) — summary.
+- `character-leff`: [Leff](character_tier4_summary_batch_61.md) — summary.
+- `character-letastte`: [Letastte](character_tier4_summary_batch_61.md) — summary.
+- `character-lethro`: [Lethro](character_tier4_summary_batch_62.md) — summary.
+- `character-lid-ger`: [Lid Ger](character_tier4_summary_batch_62.md) — summary.
+- `character-lily`: [Lily](character_tier4_summary_batch_62.md) — summary.
+- `character-liss-bridgeburner`: [Liss (Bridgeburner)](character_tier4_summary_batch_62.md) — summary.
+- `character-lock`: [Lock](character_tier4_summary_batch_62.md) — summary.
+- `character-melest`: [Melest](character_tier4_summary_batch_65.md) — summary.
+- `character-baldy`: [Baldy](character_tier4_summary_batch_07.md) — summary.
+- `character-cu-ll`: [Cu'll](character_tier4_summary_batch_22.md) — summary.
+- `character-gait-hound-of-light`: [Gait (Hound of Light)](character_tier4_summary_batch_34.md) — summary.
+
+## Limits
+
+The original text retains its source scope. Mammot and Circle Breaker are not counted as complete substantial profiles. Sin'b'alle remains an unresolved shared-alias gap, separate from the accepted 'Siballe the Unfound record. No new all-series rereading or identity merger is claimed. [Current queue](production/expansion-backlog.json).

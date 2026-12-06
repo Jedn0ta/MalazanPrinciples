@@ -38148,6 +38148,1536 @@
         "New B90 content; complete cited text pages read and corpus-matched.",
         "No automatic scene or perspective admission."
       ]
+    },
+    {
+      "claimId": "expansion-b91-great-spire-approach",
+      "entityId": "place-great-spire",
+      "claimType": "location",
+      "claimSummary": "The Great Spire overlooks Kolanse Bay. Steep stairs cut into weathered pumice climb the crater flank, with a sheer seaward drop and a narrow, hazardous isthmus linking the inland side. Poisonous down-flowing air has killed some Shriven pilgrims on the ascent.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 198,
+          "sceneContext": "Great Spire — approach",
+          "evidenceSummary": "Preserve attribution: direct ascent narration.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0198.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 199,
+          "sceneContext": "Great Spire — approach",
+          "evidenceSummary": "Preserve attribution: direct ascent narration.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0199.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-great-spire-altar",
+      "entityId": "place-great-spire",
+      "claimType": "location",
+      "claimSummary": "The Altar of Judgement is a white quartzite platform with blood channels radiating from its centre. Heat and sulphurous air rise around it. The dark central object holds, or encases, the living Heart; Reverence’s intended sacrifice remains a plan at this point.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 200,
+          "sceneContext": "Great Spire — altar",
+          "evidenceSummary": "Preserve attribution: observed structure and Reverence intention.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0200.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 201,
+          "sceneContext": "Great Spire — altar",
+          "evidenceSummary": "Preserve attribution: observed structure and Reverence intention.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0201.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-great-spire-aftermath",
+      "entityId": "place-great-spire",
+      "claimType": "location",
+      "claimSummary": "The final battle leaves scorched bedrock around the base and a fissured ruin. Afterwards citizens transform military earthworks into memorial barrows, including three large mounds and a smaller one for two Malazans at the Spire. These later states must not replace the earlier intact defences.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1106,
+          "sceneContext": "Great Spire — aftermath",
+          "evidenceSummary": "Preserve attribution: battle and postwar narration.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1106.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1275,
+          "sceneContext": "Great Spire — aftermath",
+          "evidenceSummary": "Preserve attribution: battle and postwar narration.",
+          "searchQuery": "Great Spire",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolanse-bay-and-harbour-ships-and-approach",
+      "entityId": "place-kolanse-bay-and-harbour",
+      "claimType": "location",
+      "claimSummary": "Ships can approach the Spire from the bay; a report reaches the Pures from the eastern side of the ascent. The later sea view includes sheltered Kolansii galleys and triremes, a mole and breakwaters. This supports a defended harbour, not a complete port plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 198,
+          "sceneContext": "Kolanse Bay and harbour — ships_and_approach",
+          "evidenceSummary": "Preserve attribution: ascent, arrival report and harbour observation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0198.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 204,
+          "sceneContext": "Kolanse Bay and harbour — ships_and_approach",
+          "evidenceSummary": "Preserve attribution: ascent, arrival report and harbour observation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0204.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1077,
+          "sceneContext": "Kolanse Bay and harbour — ships_and_approach",
+          "evidenceSummary": "Preserve attribution: ascent, arrival report and harbour observation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1077.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1078,
+          "sceneContext": "Kolanse Bay and harbour — ships_and_approach",
+          "evidenceSummary": "Preserve attribution: ascent, arrival report and harbour observation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1078.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolanse-bay-and-harbour-magical-transformation",
+      "entityId": "place-kolanse-bay-and-harbour",
+      "claimType": "location",
+      "claimSummary": "During the final battle the bay freezes, lifting old wreckage, crushing sheltered ships and destroying harbour works. The rising ice reaches the Spire. Reverence recognizes Omtose Phellack while wrongly presuming no surviving Jaghut could wield it; her certainty is not proof of extinction.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1077,
+          "sceneContext": "Kolanse Bay and harbour — magical_transformation",
+          "evidenceSummary": "Preserve attribution: observed transformation and Reverence interpretation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1077.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1078,
+          "sceneContext": "Kolanse Bay and harbour — magical_transformation",
+          "evidenceSummary": "Preserve attribution: observed transformation and Reverence interpretation.",
+          "searchQuery": "Kolanse Bay and harbour",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1078.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-wretched-coast-reported-origin",
+      "entityId": "place-wretched-coast",
+      "claimType": "location",
+      "claimSummary": "Kalyth gives the Wretched Coast as the reported origin of the priests who arrived at Kolanse in bone ships. She explicitly calls her history secondhand. This is a named place attested through testimony, not a directly visited location in the reviewed passage.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 113,
+          "sceneContext": "Wretched Coast — reported_origin",
+          "evidenceSummary": "Preserve attribution: Kalyth secondhand account.",
+          "searchQuery": "Wretched Coast",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-wretched-coast-mapping-limit",
+      "entityId": "place-wretched-coast",
+      "claimType": "location",
+      "claimSummary": "The account does not locate this coast by continent, bearing or distance, or establish that every Forkrul Assail came from it. Its connection to Kolanse is a reported voyage; no navigable route or coast outline is inferred.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "location",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 113,
+          "sceneContext": "Wretched Coast — mapping_limit",
+          "evidenceSummary": "Preserve attribution: bounded geographical inference.",
+          "searchQuery": "Wretched Coast",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 114,
+          "sceneContext": "Wretched Coast — mapping_limit",
+          "evidenceSummary": "Preserve attribution: bounded geographical inference.",
+          "searchQuery": "Wretched Coast",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0114.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolansii-military-administration-delegated-command",
+      "entityId": "world-kolansii-military-administration",
+      "claimType": "peopleCulture",
+      "claimSummary": "The Pures dispute deployments and leave Watered commanders conducting the siege of the North Keep while Diligence protects the Spire and Heart. Their discussion shows competing priorities and restricted information; it is not one timeless chain of command for every army.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 201,
+          "sceneContext": "Kolansii military administration — delegated_command",
+          "evidenceSummary": "Preserve attribution: council dialogue.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0201.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 202,
+          "sceneContext": "Kolansii military administration — delegated_command",
+          "evidenceSummary": "Preserve attribution: council dialogue.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0202.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 203,
+          "sceneContext": "Kolansii military administration — delegated_command",
+          "evidenceSummary": "Preserve attribution: council dialogue.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0203.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 204,
+          "sceneContext": "Kolansii military administration — delegated_command",
+          "evidenceSummary": "Preserve attribution: council dialogue.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0204.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolansii-military-administration-mobilization-and-reports",
+      "entityId": "world-kolansii-military-administration",
+      "claimType": "peopleCulture",
+      "claimSummary": "Diligence receives relayed scouting news, assigns Watered Hestand a mounted battalion and supplies for the approaching Perish, and requires messengers and remounts for rapid intelligence. The report’s estimate of the approaching army is not an independently verified census.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 899,
+          "sceneContext": "Kolansii military administration — mobilization_and_reports",
+          "evidenceSummary": "Preserve attribution: command scene and scout report.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0899.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 900,
+          "sceneContext": "Kolansii military administration — mobilization_and_reports",
+          "evidenceSummary": "Preserve attribution: command scene and scout report.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0900.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolansii-military-administration-planned-strength",
+      "entityId": "world-kolansii-military-administration",
+      "claimType": "peopleCulture",
+      "claimSummary": "Reverence anticipates about fifty thousand in Diligence’s principal force and twenty thousand entrenched around the Spire. Diligence separately reports twenty thousand western infantry under Freedom and Grave, supported by fifteen thousand auxiliaries under Aloft. These are attributed deployment figures at one stage; do not sum them into a permanent national population or later casualty count.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 898,
+          "sceneContext": "Kolansii military administration — planned_strength",
+          "evidenceSummary": "Preserve attribution: Reverence assessment and Diligence report.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0898.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 899,
+          "sceneContext": "Kolansii military administration — planned_strength",
+          "evidenceSummary": "Preserve attribution: Reverence assessment and Diligence report.",
+          "searchQuery": "Kolansii military administration",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0899.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolanse-siege-logistics-and-earthworks-supply-limit",
+      "entityId": "world-kolanse-siege-logistics",
+      "claimType": "peopleCulture",
+      "claimSummary": "Forward troops and engineers occupy prepared positions while much of the army stays nearer the city’s supplies. Later Diligence judges that feeding almost fifty thousand will exhaust the city granaries within another week. That forecast belongs to this deployment, not an annual economic capacity.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 898,
+          "sceneContext": "Kolanse siege logistics and earthworks — supply_limit",
+          "evidenceSummary": "Preserve attribution: deployment narration and Diligence forecast.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0898.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 995,
+          "sceneContext": "Kolanse siege logistics and earthworks — supply_limit",
+          "evidenceSummary": "Preserve attribution: deployment narration and Diligence forecast.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0995.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolanse-siege-logistics-and-earthworks-defensive-landscape",
+      "entityId": "world-kolanse-siege-logistics",
+      "claimType": "peopleCulture",
+      "claimSummary": "The prepared field includes revetments, trenches, berms, arbalest positions and redoubts designed to funnel attackers. Multiple tiers and flanking engines constrain the K’Chain assault. The descriptions support tactical relationships without supplying a measured battle map.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 898,
+          "sceneContext": "Kolanse siege logistics and earthworks — defensive_landscape",
+          "evidenceSummary": "Preserve attribution: defence and assault scenes.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0898.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 995,
+          "sceneContext": "Kolanse siege logistics and earthworks — defensive_landscape",
+          "evidenceSummary": "Preserve attribution: defence and assault scenes.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0995.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 1079,
+          "sceneContext": "Kolanse siege logistics and earthworks — defensive_landscape",
+          "evidenceSummary": "Preserve attribution: defence and assault scenes.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1079.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b91-kolanse-siege-logistics-and-earthworks-postwar-reuse",
+      "entityId": "world-kolanse-siege-logistics",
+      "claimType": "peopleCulture",
+      "claimSummary": "After liberation, citizens spend five days converting the defensive works into long barrows. The same ground changes from an instrument of coercive defence to a memorial landscape; its postwar form should be stored separately from battle-state terrain.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "peopleCulture",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 1275,
+          "sceneContext": "Kolanse siege logistics and earthworks — postwar_reuse",
+          "evidenceSummary": "Preserve attribution: postwar narration.",
+          "searchQuery": "Kolanse siege logistics and earthworks",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1275.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_91.md"
+      ],
+      "auditNotes": [
+        "New B91 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-astabb-summary",
+      "entityId": "astabb",
+      "claimType": "character",
+      "claimSummary": "One of Silgar’s hunters searching for Karsa. Borrug orders him to inspect an attic after slaughter in a merchant’s house; Astabb’s reluctance helps the search party leave while Karsa remains concealed.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 134,
+          "sceneContext": "Astabb — summary",
+          "evidenceSummary": "Preserve attribution: overheard search-party dialogue and Karsa action.",
+          "searchQuery": "Astabb",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0134.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-astabb-limits",
+      "entityId": "astabb",
+      "claimType": "character",
+      "claimSummary": "The scene establishes the named pursuer and his response to the search, not an eventual death, age, appearance or independent biography.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 134,
+          "sceneContext": "Astabb — limits",
+          "evidenceSummary": "Preserve attribution: scope limit.",
+          "searchQuery": "Astabb",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0134.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-aystar-summary",
+      "entityId": "aystar",
+      "claimType": "character",
+      "claimSummary": "Steth’s nine-year-old sister and one of Minala’s adopted children of the Company of Shadow. She plays at sneaking up on Onrack; after Steth is struck by an arrow, Onrack shields her and sends her running back to Minala.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1497,
+          "sceneContext": "Aystar — summary",
+          "evidenceSummary": "Preserve attribution: children’s scene and escape.",
+          "searchQuery": "Aystar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1497.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1498,
+          "sceneContext": "Aystar — summary",
+          "evidenceSummary": "Preserve attribution: children’s scene and escape.",
+          "searchQuery": "Aystar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1498.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1499,
+          "sceneContext": "Aystar — summary",
+          "evidenceSummary": "Preserve attribution: children’s scene and escape.",
+          "searchQuery": "Aystar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1499.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1500,
+          "sceneContext": "Aystar — summary",
+          "evidenceSummary": "Preserve attribution: children’s scene and escape.",
+          "searchQuery": "Aystar",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1500.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-aystar-later-state",
+      "entityId": "aystar",
+      "claimType": "character",
+      "claimSummary": "In Reaper’s Gale Cotillion hears Aystar and Panek among the surviving children near the longhouse. Her profile therefore cannot end with the fatal shot that strikes her brother or treat her as another casualty of that encounter.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "rg",
+      "safeVisibleFromBook": "rg",
+      "spoilerGate": {
+        "visibleFromBook": "rg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "rg",
+          "page": 370,
+          "sceneContext": "Aystar — later_state",
+          "evidenceSummary": "Preserve attribution: Cotillion perspective.",
+          "searchQuery": "Aystar",
+          "sourcePath": "work/malazan_corpus/rg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0370.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-beleague-summary",
+      "entityId": "beleague",
+      "claimType": "character",
+      "claimSummary": "Brother Beleague is found dead among the pursuers of the Snake. Sever remembers him as a young man she had known and loved; Sister Scorn has taken his staff. The observed corpse is emaciated, while the party is visibly exhausted.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1168,
+          "sceneContext": "Beleague — summary",
+          "evidenceSummary": "Preserve attribution: Sever perspective and observed aftermath.",
+          "searchQuery": "Beleague",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1168.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-beleague-limits",
+      "entityId": "beleague",
+      "claimType": "character",
+      "claimSummary": "This passage does not establish a precise cause of death, a complete service history or that Sever’s love had a particular formal relationship. His death precedes the confrontation being prepared in this scene.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1168,
+          "sceneContext": "Beleague — limits",
+          "evidenceSummary": "Preserve attribution: scope and chronology limit.",
+          "searchQuery": "Beleague",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1168.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-belie-summary",
+      "entityId": "belie",
+      "claimType": "character",
+      "claimSummary": "A pure-born Forkrul Assail commanding the siege against Ganoes Paran. In parley she describes killing the Kolanse king’s children, then tries to compel Paran’s suicide. He redirects her voice into another realm and refuses her control. Her account of the royal killings remains her testimony.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 728,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0728.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 729,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0729.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 730,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0730.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 731,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0731.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 732,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0732.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 733,
+          "sceneContext": "Belie — summary",
+          "evidenceSummary": "Preserve attribution: Belie testimony and parley action.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0733.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-belie-later-state",
+      "entityId": "belie",
+      "claimType": "character",
+      "claimSummary": "During Paran’s breakout her Watered commanders are killed and her formations lose cohesion. Quick Ben draws her attention, allowing Kalam to stab her from behind; the narration presents her dying moments and last thoughts. This is an observed terminal scene, not merely a report of disappearance.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 881,
+          "sceneContext": "Belie — later_state",
+          "evidenceSummary": "Preserve attribution: breakout narration.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0881.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 882,
+          "sceneContext": "Belie — later_state",
+          "evidenceSummary": "Preserve attribution: breakout narration.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0882.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 883,
+          "sceneContext": "Belie — later_state",
+          "evidenceSummary": "Preserve attribution: breakout narration.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0883.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 884,
+          "sceneContext": "Belie — later_state",
+          "evidenceSummary": "Preserve attribution: breakout narration.",
+          "searchQuery": "Belie",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0884.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-bester-summary",
+      "entityId": "bester",
+      "claimType": "character",
+      "claimSummary": "Bester assists Rackle and Stull in gaining access to reserved water on the Bonehunters’ wagon train. After Rackle strikes Shorthand, Bester and Stull drag the body aside; Bester cautions Rackle to climb slowly so the haulers will not notice the added load, then withdraws with Stull.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 842,
+          "sceneContext": "Bester — summary",
+          "evidenceSummary": "Preserve attribution: wagon-train scene.",
+          "searchQuery": "Bester",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0842.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 843,
+          "sceneContext": "Bester — summary",
+          "evidenceSummary": "Preserve attribution: wagon-train scene.",
+          "searchQuery": "Bester",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0843.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-bester-limits",
+      "entityId": "bester",
+      "claimType": "character",
+      "claimSummary": "Rackle’s shortened address Best is contextual speech to Bester. Shorthand’s being dragged away is not, by itself, proof that the blow kills him; the scene does not settle Bester’s later fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 842,
+          "sceneContext": "Bester — limits",
+          "evidenceSummary": "Preserve attribution: name context and outcome limit.",
+          "searchQuery": "Bester",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0842.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 843,
+          "sceneContext": "Bester — limits",
+          "evidenceSummary": "Preserve attribution: name context and outcome limit.",
+          "searchQuery": "Bester",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0843.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-boatfinder-summary",
+      "entityId": "boatfinder",
+      "claimType": "character",
+      "claimSummary": "An Anibar leader who asks Karsa to protect his people from raiders and guides Karsa and Samar Dev through forest and rocky routes. He explains gift relations, kin names, trail markers and the sharing of black-grain harvests. These cultural explanations belong to his testimony and Samar’s interpretation.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 740,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0740.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 741,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0741.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 742,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0742.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 743,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0743.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 744,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0744.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 745,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0745.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 746,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0746.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 747,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0747.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 748,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0748.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 749,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0749.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 750,
+          "sceneContext": "Boatfinder — summary",
+          "evidenceSummary": "Preserve attribution: Boatfinder dialogue, guidance and Samar perspective.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0750.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-boatfinder-later-state",
+      "entityId": "boatfinder",
+      "claimType": "character",
+      "claimSummary": "He grieves over Stonefinder’s body. Later Samar recalls leaving Boatfinder on the shore and calls him an Anibari shaman when recounting Karsa’s gift of demon heads. This supports his role and the point of separation, without establishing an off-page fate after the travellers depart.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1012,
+          "sceneContext": "Boatfinder — later_state",
+          "evidenceSummary": "Preserve attribution: observed grief and Samar retrospective testimony.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1012.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1075,
+          "sceneContext": "Boatfinder — later_state",
+          "evidenceSummary": "Preserve attribution: observed grief and Samar retrospective testimony.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1075.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1081,
+          "sceneContext": "Boatfinder — later_state",
+          "evidenceSummary": "Preserve attribution: observed grief and Samar retrospective testimony.",
+          "searchQuery": "Boatfinder",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1081.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-brolos-haran-summary",
+      "entityId": "brolos_haran",
+      "claimType": "character",
+      "claimSummary": "An Orshayn T’lan Imass bonecaster, broad-framed even in his desiccated state, with red hair and emlava fur. He suspects Olar Ethil’s involvement in the broken Ritual and summons, but Ilm Absinos challenges his lack of proof.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1021,
+          "sceneContext": "Brolos Haran — summary",
+          "evidenceSummary": "Preserve attribution: Rystalle observation and disputed testimony.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1021.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1022,
+          "sceneContext": "Brolos Haran — summary",
+          "evidenceSummary": "Preserve attribution: Rystalle observation and disputed testimony.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1022.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1023,
+          "sceneContext": "Brolos Haran — summary",
+          "evidenceSummary": "Preserve attribution: Rystalle observation and disputed testimony.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1023.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-brolos-haran-later-context",
+      "entityId": "brolos_haran",
+      "claimType": "character",
+      "claimSummary": "He questions Nom Kala’s unfamiliar name and account of the Brold, and later appears among the bonecasters before Onos T’oolan. His impatience with Ulag’s manner is individual dialogue, not a general trait of all Orshayn or all bonecasters. The reviewed scenes do not establish his final fate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dod",
+      "safeVisibleFromBook": "dod",
+      "spoilerGate": {
+        "visibleFromBook": "dod",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dod",
+          "page": 1024,
+          "sceneContext": "Brolos Haran — later_context",
+          "evidenceSummary": "Preserve attribution: meetings and dialogue.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1024.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1177,
+          "sceneContext": "Brolos Haran — later_context",
+          "evidenceSummary": "Preserve attribution: meetings and dialogue.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1177.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1178,
+          "sceneContext": "Brolos Haran — later_context",
+          "evidenceSummary": "Preserve attribution: meetings and dialogue.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1178.txt"
+        },
+        {
+          "bookId": "dod",
+          "page": 1179,
+          "sceneContext": "Brolos Haran — later_context",
+          "evidenceSummary": "Preserve attribution: meetings and dialogue.",
+          "searchQuery": "Brolos Haran",
+          "sourcePath": "work/malazan_corpus/dod_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1179.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-bullit-summary",
+      "entityId": "bullit",
+      "claimType": "character",
+      "claimSummary": "A healer or cutter remembered by Mulch from service in the Sixth Army. Mulch credits him with teaching the non-magical breathing-tube technique used for Trotts’s crushed throat and recalls his resort to practical methods when he could not find his warren under pressure.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 446,
+          "sceneContext": "Bullit — summary",
+          "evidenceSummary": "Preserve attribution: Mulch testimony.",
+          "searchQuery": "Bullit",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0446.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-bullit-limits",
+      "entityId": "bullit",
+      "claimType": "character",
+      "claimSummary": "Bullit is mentioned rather than physically present in this scene. The account does not establish his current whereabouts, death, age or a universal medical capability; Mulch still urgently needs Mallet’s help.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 446,
+          "sceneContext": "Bullit — limits",
+          "evidenceSummary": "Preserve attribution: appearance and capability boundary.",
+          "searchQuery": "Bullit",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0446.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-byrys-summary",
+      "entityId": "byrys",
+      "claimType": "character",
+      "claimSummary": "A huge, black-skinned demon chained within Dragnipur. Draconus identifies Byrys as an old opponent he himself killed, then carries him toward the wagon. Byrys repeatedly asks who summoned him to fight Draconus; Draconus says he does not know.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 953,
+          "sceneContext": "Byrys — summary",
+          "evidenceSummary": "Preserve attribution: Paran encounter and Draconus testimony.",
+          "searchQuery": "Byrys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0953.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 954,
+          "sceneContext": "Byrys — summary",
+          "evidenceSummary": "Preserve attribution: Paran encounter and Draconus testimony.",
+          "searchQuery": "Byrys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0954.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-byrys-limits",
+      "entityId": "byrys",
+      "claimType": "character",
+      "claimSummary": "His presence inside the sword is a post-death prisoner state. This encounter does not identify his summoner or settle his individual fate after the sword’s later history.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 954,
+          "sceneContext": "Byrys — limits",
+          "evidenceSummary": "Preserve attribution: state and knowledge boundary.",
+          "searchQuery": "Byrys",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0954.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-carpala-summary",
+      "entityId": "carpala",
+      "claimType": "character",
+      "claimSummary": "Murillio’s deceased rapier teacher in Darujhistan. The duelling mistress recalls that Carpala took one student every three years. Murillio describes a teacher who disliked schools and duelling and took no pleasure in training students who often died or declined into drink.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 520,
+          "sceneContext": "Carpala — summary",
+          "evidenceSummary": "Preserve attribution: duelling mistress and Murillio recollection.",
+          "searchQuery": "Carpala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 521,
+          "sceneContext": "Carpala — summary",
+          "evidenceSummary": "Preserve attribution: duelling mistress and Murillio recollection.",
+          "searchQuery": "Carpala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0521.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
+    },
+    {
+      "claimId": "expansion-b94-carpala-limits",
+      "entityId": "carpala",
+      "claimType": "character",
+      "claimSummary": "The speakers discuss him retrospectively; this is not a present-day appearance. Their conversation does not specify when or how he died, nor a complete roster of his pupils.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "character",
+        "fallback": "Later detail and attributed explanations withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 520,
+          "sceneContext": "Carpala — limits",
+          "evidenceSummary": "Preserve attribution: appearance and biography limit.",
+          "searchQuery": "Carpala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 521,
+          "sceneContext": "Carpala — limits",
+          "evidenceSummary": "Preserve attribution: appearance and biography limit.",
+          "searchQuery": "Carpala",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0521.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_94.md"
+      ],
+      "auditNotes": [
+        "New B94 content; complete cited text pages read and corpus-matched.",
+        "Composite claim conservatively gated to latest evidence book; scene and perspective admission remain separate."
+      ]
     }
   ],
   "validatorRules": [

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "scope": "Explicit domain inventory of existing source-linked scene records. Records can overlap in subject and source; counts are not unique entities. Source-linked is an inherited evidence state, not renewed semantic approval or game admission.",
+  "catalogs": [
+    {
+      "domain": "geography",
+      "label": "Místa a trasy",
+      "source": "work/malazan_design/geography_settlements_routes_scene_catalog.md",
+      "expectedRecords": 90,
+      "batch": "B95"
+    },
+    {
+      "domain": "ecology",
+      "label": "Ekologie a prostředí",
+      "source": "work/malazan_design/ecology_environment_scene_catalog.md",
+      "expectedRecords": 131,
+      "batch": "B96"
+    },
+    {
+      "domain": "institutions",
+      "label": "Instituce, hospodářství a právo",
+      "source": "work/malazan_design/institutions_economy_law_scene_catalog.md",
+      "expectedRecords": 112,
+      "batch": "B97"
+    },
+    {
+      "domain": "items",
+      "label": "Předměty, materiály a látky",
+      "source": "work/malazan_design/item_material_substance_scene_catalog.md",
+      "expectedRecords": 109,
+      "batch": "B98"
+    },
+    {
+      "domain": "languages",
+      "label": "Jazyky, písmo a řeč",
+      "source": "work/malazan_design/languages_scripts_names_speech_scene_catalog.md",
+      "expectedRecords": 105,
+      "batch": "B99"
+    },
+    {
+      "domain": "organizations",
+      "label": "Organizace a vojenské jednotky",
+      "source": "work/malazan_design/organizations_military_units_scene_catalog.md",
+      "expectedRecords": 64,
+      "batch": "B100"
+    }
+  ]
+}

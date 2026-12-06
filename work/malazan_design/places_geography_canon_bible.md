@@ -1062,6 +1062,43 @@ KNIHY / KANON — bounded scene dossier, B84.
 
 [Full B89 dossier](whole_bible_expansion_batch_89.md#ampelas-rooted).
 
+## B91: Kolanse And Reported Eastern Routes
+
+### Great Spire
+
+- **Domain:** geography
+- **Stable identity:** `place-great-spire`
+
+- **approach:** The Great Spire overlooks Kolanse Bay. Steep stairs cut into weathered pumice climb the crater flank, with a sheer seaward drop and a narrow, hazardous isthmus linking the inland side. Poisonous down-flowing air has killed some Shriven pilgrims on the ascent. **Evidence:** TCG extraction p. 198; TCG extraction p. 199. **Voice:** direct ascent narration. **Claim:** `expansion-b91-great-spire-approach`.
+
+- **altar:** The Altar of Judgement is a white quartzite platform with blood channels radiating from its centre. Heat and sulphurous air rise around it. The dark central object holds, or encases, the living Heart; Reverence’s intended sacrifice remains a plan at this point. **Evidence:** TCG extraction p. 200; TCG extraction p. 201. **Voice:** observed structure and Reverence intention. **Claim:** `expansion-b91-great-spire-altar`.
+
+- **aftermath:** The final battle leaves scorched bedrock around the base and a fissured ruin. Afterwards citizens transform military earthworks into memorial barrows, including three large mounds and a smaller one for two Malazans at the Spire. These later states must not replace the earlier intact defences. **Evidence:** TCG extraction p. 1106; TCG extraction p. 1275. **Voice:** battle and postwar narration. **Claim:** `expansion-b91-great-spire-aftermath`.
+
+[Full B91 dossier](whole_bible_expansion_batch_91.md#great-spire).
+
+### Kolanse Bay and harbour
+
+- **Domain:** geography
+- **Stable identity:** `place-kolanse-bay-and-harbour`
+
+- **ships_and_approach:** Ships can approach the Spire from the bay; a report reaches the Pures from the eastern side of the ascent. The later sea view includes sheltered Kolansii galleys and triremes, a mole and breakwaters. This supports a defended harbour, not a complete port plan. **Evidence:** TCG extraction p. 198; TCG extraction p. 204; TCG extraction p. 1077; TCG extraction p. 1078. **Voice:** ascent, arrival report and harbour observation. **Claim:** `expansion-b91-kolanse-bay-and-harbour-ships-and-approach`.
+
+- **magical_transformation:** During the final battle the bay freezes, lifting old wreckage, crushing sheltered ships and destroying harbour works. The rising ice reaches the Spire. Reverence recognizes Omtose Phellack while wrongly presuming no surviving Jaghut could wield it; her certainty is not proof of extinction. **Evidence:** TCG extraction p. 1077; TCG extraction p. 1078. **Voice:** observed transformation and Reverence interpretation. **Claim:** `expansion-b91-kolanse-bay-and-harbour-magical-transformation`.
+
+[Full B91 dossier](whole_bible_expansion_batch_91.md#kolanse-bay-and-harbour).
+
+### Wretched Coast
+
+- **Domain:** geography
+- **Stable identity:** `place-wretched-coast`
+
+- **reported_origin:** Kalyth gives the Wretched Coast as the reported origin of the priests who arrived at Kolanse in bone ships. She explicitly calls her history secondhand. This is a named place attested through testimony, not a directly visited location in the reviewed passage. **Evidence:** TCG extraction p. 113. **Voice:** Kalyth secondhand account. **Claim:** `expansion-b91-wretched-coast-reported-origin`.
+
+- **mapping_limit:** The account does not locate this coast by continent, bearing or distance, or establish that every Forkrul Assail came from it. Its connection to Kolanse is a reported voyage; no navigable route or coast outline is inferred. **Evidence:** TCG extraction p. 113; TCG extraction p. 114. **Voice:** bounded geographical inference. **Claim:** `expansion-b91-wretched-coast-mapping-limit`.
+
+[Full B91 dossier](whole_bible_expansion_batch_91.md#wretched-coast).
+
 ## First Level-Design Priorities
 
 KNIHY / KANON

@@ -1,5 +1,12 @@
 # Ultimate Malazan Bible Roadmap
 
+## Dokončeno B91–B100 — 2026-12-06
+
+Deset navazujících dávek přidává **pět témat světa, deset souhrnů postav a 33 doložených tvrzení**. Zpřístupňuje 15 existujících profilů, dvě omezené poznámky, 308 existujících souhrnů a 611 oborových scénových záznamů. Tyto jednotky nejsou zaměnitelné ani měřítkem úplnosti. Přímo čitelný text má 975 karet postav; zbývá 294 mezer u drobných postav.
+
+[Stav po B100 a další rozsah](production/STAV_BIBLE_PO_B100.md). [Doklady nového obsahu](production/b91-b94-evidence-review.json). [Fronta B101–B110](production/expansion-backlog.json). Starší datované plány níže jsou historie; B01–B82 se znovu plošně nerevidují.
+
+
 ## Continuation B89–B90 — 2026-12-06
 
 [B89](whole_bible_expansion_batch_89.md) adds Ampelas Rooted and K’Chain food production; [B90](whole_bible_expansion_batch_90.md) adds communication, differentiated roles and the human-champion commission. **5 further dossiers, 14 claims**, from 14 distinct full text pages, with [attributed evidence](production/b89-b90-evidence-review.json). The combined B85–B90 continuation has **26 new dossiers and 70 new claims**. Kalyth’s interpretation, Matron orders, private sendings and later officeholders remain separate. Next: **B91**, new eastern geography and institutions. No return to the old character review cycle.

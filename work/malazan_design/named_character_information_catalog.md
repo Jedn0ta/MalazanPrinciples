@@ -709,13 +709,13 @@
 | Arlidas Tullid | named-person-finadd | mt | mt p.1038 | name locally attested; scene function not yet deeply audited |
 | Artara | named-person-pardu-guard | bh | bh p.666 | local character-context signals present |
 | Asp Slither | named-person-soldier | tcg | tcg p.1225 | name locally attested; scene function not yet deeply audited |
-| Astabb | named-person-raider | hoc | hoc p.134 | local character-context signals present |
+| Astabb | named-person-raider | hoc | hoc p.134 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#astabb). Book, appearance and fate limits remain explicit. |
 | Atrahal | named-eleint | mt | mt p.794 | local character-context signals present |
 | Aunt Tulla | named-person-remembered-relative | dhg | dhg p.426 | local character-context signals present |
 | Avab Tenitt | named-person-civilian | tth | tth p.1296 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Ay'edenan of the Spring | named-demon-god | rg | rg p.1642 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Aysgan | named-person-shake-soldier | tcg | tcg p.635 | local character-context signals present |
-| Aystar | named-person-child | bh | bh p.1498 | local character-context signals present |
+| Aystar | named-person-child | bh, rg | bh p.1498 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#aystar). Book, appearance and fate limits remain explicit. |
 | Azra Jael | named-person-marine | moi | moi p.823 | name locally attested; scene function not yet deeply audited |
 | Badar | named-person-tiste-edur-warrior | mt | mt p.773 | local character-context signals present |
 | Balamit | named-person-barghast | dod | dod p.912 | local character-context signals present |
@@ -736,8 +736,8 @@
 | Befka | named-person | dod | dod p.931 | name locally attested; scene function not yet deeply audited |
 | Bek Okhan | named-tlan-imass-bonecaster | moi | moi p.315 | local character-context signals present |
 | Bek'athana Ilk | named-person-imass-clan-founder | tth | tth p.467 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Beleague | named-forkrul-assail | dod | dod p.1168 | local character-context signals present |
-| Belie | named-forkrul-assail | tcg | tcg p.16 | name locally attested; scene function not yet deeply audited |
+| Beleague | named-forkrul-assail | dod | dod p.1168 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#beleague). Book, appearance and fate limits remain explicit. |
+| Belie | named-forkrul-assail | tcg | tcg p.16 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#belie). Book, appearance and fate limits remain explicit. |
 | Bellam Nom | named-person-darujhistan-student-duellist | tth | tth p.920 | local character-context signals present |
 | Bellict | named-person-hound-master | rg | rg p.663 | local character-context signals present |
 | Bendal Home | named-tlan-imass-bonecaster | moi | moi p.315 | local character-context signals present |
@@ -748,13 +748,13 @@
 | Berrach | named-person-letherii-warrior-and-parent | tcg | tcg p.150 | name locally attested; scene function not yet deeply audited |
 | Berrute | named-person-darujhistan-guard | gotm | gotm p.568 | local character-context signals present |
 | Besk | named-person-neighbour | tth | tth p.1293 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Bester | named-person-soldier-and-infiltrator | tcg | tcg p.842 | local character-context signals present |
+| Bester | named-person-soldier-and-infiltrator | tcg | tcg p.842 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#bester). Book, appearance and fate limits remain explicit. |
 | Bethra | named-person-enslaved-household-worker | mt | mt p.1111 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Biltar | named-person-prisoner | hoc | hoc p.119 | name locally attested; scene function not yet deeply audited |
 | Birith'erah | named-person-mage-sere | moi | moi p.337 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Blind Gallan | named-person-tiste-andii-poet-and-guide | dod | dod p.750 | local character-context signals present |
 | Blues | named-person-crimson-guard-avowed | gotm | gotm p.662 | local character-context signals present |
-| Boatfinder | named-person-anibar-leader | bh | bh p.740 | name locally attested; scene function not yet deeply audited |
+| Boatfinder | named-person-anibar-leader | bh | bh p.740 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#boatfinder). Book, appearance and fate limits remain explicit. |
 | Boothal | named-person-civilian-casualty | tth | tth p.670 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Bormen | named-person-tavernkeeper | tth | tth p.129 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Boruld | named-person-tiste-andii | gotm | gotm p.423 | local character-context signals present |
@@ -765,25 +765,25 @@
 | Brithan Troop | deity-or-ascendant | bh | bh p.535 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Brokul | named-person | tth | tth p.117 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Brold Chood | named-tlan-imass-bonecaster | moi | moi p.775 | name locally attested; scene function not yet deeply audited |
-| Brolos Haran | named-tlan-imass-bonecaster | dod | dod p.1021 | local character-context signals present |
+| Brolos Haran | named-tlan-imass-bonecaster | dod | dod p.1021 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#brolos-haran). Book, appearance and fate limits remain explicit. |
 | Bruck Stiffen | named-person-financier | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Brutan Harb | named-person-soldier | tcg | tcg p.1225 | name locally attested; scene function not yet deeply audited |
 | Bubyrd | named-person-mage | mt | mt p.628 | local character-context signals present |
 | Bucch | named-person-civilian-conspirator | tth | tth p.104 | local character-context signals present |
 | Bulge | named-person-malazan-soldier | dod | dod p.1412 | local character-context signals present |
-| Bullit | named-person-military-cutter | moi | moi p.446 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
+| Bullit | named-person-military-cutter | moi | moi p.446 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#bullit). Book, appearance and fate limits remain explicit. |
 | Buna Bole | named-person-mott-irregular-leader | tth | tth p.745 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Bungle | named-person-engineer-captain | dhg | dhg p.719 | local character-context signals present |
 | Burdenar | named-person-sailor | rg | rg p.268 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Burnt Rope | named-person-malazan-sergeant-and-sapper | tcg | tcg p.159 | local character-context signals present |
 | Burrugast | named-jaghut-lieutenant | dod | dod p.1040 | name locally attested; scene function not yet deeply audited |
-| Byrys | named-demon | moi | moi p.954 | local character-context signals present |
+| Byrys | named-demon | moi | moi p.954 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#byrys). Book, appearance and fate limits remain explicit. |
 | Cage | named-person-bridgeburner-ghost-state | dod | dod p.780 | local character-context signals present |
 | Cal-Brinn | named-person-crimson-guard-commander | mt | mt p.810 | local character-context signals present |
 | Calat Hustain | named-person-tiste-andii-warden | tcg | tcg p.780 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Canarab | named-person-soldier-and-parent | tcg | tcg p.839 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Capalah | named-person-awl | rg | rg p.181 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Carpala | named-person-weapons-instructor | tth | tth p.520 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
+| Carpala | named-person-weapons-instructor | tth | tth p.520 | Scene-bounded summary: [B94](whole_bible_expansion_batch_94.md#carpala). Book, appearance and fate limits remain explicit. |
 | Casel | named-person-shake-warrior | tcg | tcg p.515 | local character-context signals present |
 | Cassa | named-person-ghost-or-soul-state | hoc | hoc p.568 | local character-context signals present |
 | Chalas | named-person-watchman | mt | mt p.93 | local character-context signals present |

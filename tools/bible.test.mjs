@@ -1,6 +1,7 @@
 import test from 'node:test';
 import './reader.test.mjs';
 import './game-context.test.mjs';
+import './b91-b100.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -215,7 +216,7 @@ test('browser loader decompresses offline data and loads the application',async(
  const nodes=[];const context={window:{},atob,Uint8Array,Blob,DecompressionStream,Response,document:{createElement:()=>({}),body:{appendChild:n=>nodes.push(n)},getElementById:()=>({})}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
  await vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/loader.js'),'utf8'),context);
- assert.equal(context.window.BIBLE_DATA.cards.length,context.window.BIBLE_DATA.manifest.characterCount+context.window.BIBLE_DATA.manifest.placeCount+context.window.BIBLE_DATA.manifest.worldCount);assert.equal(nodes[0].src,'app.js');
+ assert.equal(context.window.BIBLE_DATA.cards.length,context.window.BIBLE_DATA.manifest.characterCount+context.window.BIBLE_DATA.manifest.placeCount+context.window.BIBLE_DATA.manifest.worldCount+context.window.BIBLE_DATA.manifest.sceneRecordCount);assert.equal(nodes[0].src,'app.js');
 });
 test('B74 correction survives identity reconciliation and preserves physical ageing distinction',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
@@ -228,14 +229,14 @@ test('B74 correction survives identity reconciliation and preserves physical age
 });
 test('browser interaction opens gated view, searches and routes a card',()=>{
  class Element {constructor(){this.children=[];this.hidden=false;this.value='';this.textContent='';}append(...n){this.children.push(...n);}replaceChildren(...n){this.children=n;}}
- const ids=Object.fromEntries(['gate','workspace','open','search','kind','review','count','list','detail'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
+ const ids=Object.fromEntries(['gate','workspace','open','search','kind','domain','review','count','list','detail'].map(k=>[k,new Element()]));ids.workspace.hidden=true;
  const window={addEventListener:()=>{}};const context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#character-whiskeyjack'}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);assert.equal(ids.workspace.hidden,true);
  ids.open.onclick();assert.equal(ids.workspace.hidden,false);assert.equal(ids.detail.children[0].textContent,'Whiskeyjack');
- ids.search.value='Whiskeyjack';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-whiskeyjack');
+ ids.kind.value='character';ids.search.value='Whiskeyjack';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-whiskeyjack');
  ids.kind.value='place';ids.kind.onchange();assert.equal(ids.list.children.length,0);
- ids.kind.value='';ids.search.value='The Seer';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-pannion-seer');
+ ids.kind.value='character';ids.search.value='The Seer';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-pannion-seer');
  context.location.hash='#character-the-seer';ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Pannion Seer');
  ids.search.value='Thorn Tissy';ids.search.oninput();assert.equal(ids.list.children.length,1);assert.equal(ids.list.children[0].href,'#character-thom-tissy');
  context.location.hash='#character-thorn-tissy';ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Thom Tissy');
@@ -441,7 +442,7 @@ test('new expansion covers every accepted tier-3 identity and preserves independ
 test('world registry resolves source sections and keeps evidence outside game admission',()=>{
  const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
  const base=[...parseCharacters(read(d+'named_character_information_catalog.md')),...parsePlaces(read(d+'places_geography_canon_bible.md'))];
- const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,24);assert.equal(world.relations.length,16);
+ const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,26);assert.equal(world.relations.length,20);
  const all=[...base,...world.cards];attachWorldRelationships(all,world.relations);
  assert.ok(all.find(c=>c.id==='place-icarias').relationships.some(r=>r.target==='world-icarias-memory-engine'));
  const ledger=JSON.parse(read(d+'production/b85-b88-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
@@ -465,11 +466,11 @@ test('world registry rejects source escape, stale evidence, unknown endpoints an
 });
 test('world filter finds dossiers and renders evidence-backed peer links as text',()=>{
  class Element{constructor(){this.children=[];this.value='';this.hidden=true;}append(...xs){this.children.push(...xs);}replaceChildren(...xs){this.children=xs;}set textContent(v){this.text=String(v);}get textContent(){return this.text||'';}}
- const ids=Object.fromEntries(['open','gate','workspace','search','kind','review','count','list','detail'].map(id=>[id,new Element()]));
+ const ids=Object.fromEntries(['open','gate','workspace','search','kind','domain','review','count','list','detail'].map(id=>[id,new Element()]));
  const window={addEventListener:()=>{}},context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#world-icarias-memory-engine'}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Icarias memory engine');
- ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,24);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
+ ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,26);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
  const flatten=n=>[n,...n.children.flatMap(flatten)];assert.ok(flatten(ids.detail).some(n=>n.href==='#place-icarias'));
 });
 

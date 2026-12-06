@@ -7,6 +7,8 @@ import {hash,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {buildReaderPack} from './reader-core.mjs';
 import {buildBookSources} from './game-context.mjs';
 import {loadWorldCatalog,attachWorldRelationships} from './world-catalog.mjs';
+import {loadSceneCatalogs} from './scene-catalog.mjs';
+import {attachCharacterBodies} from './character-body-routes.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
@@ -23,6 +25,15 @@ for(const [book,count] of Object.entries(readerManifest.counts)){
 }
 for(const [p,h] of Object.entries(manifest.sourceFingerprints))if(hash(read(p))!==h)errors.push('Stale catalog: '+p);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)errors.push('Duplicate ID');
+const scenes=loadSceneCatalogs(read,cards.filter(c=>c.kind!=='scene'));
+if(scenes.cards.length!==manifest.sceneRecordCount||JSON.stringify(scenes.counts)!==JSON.stringify(manifest.sceneRecordsByDomain))errors.push('Stale scene inventory');
+for(const expected of scenes.cards){const actual=cards.find(c=>c.id===expected.id);if(!actual||Object.keys(expected).some(k=>JSON.stringify(actual[k])!==JSON.stringify(expected[k])))errors.push('Stale scene record: '+expected.id);}
+const routes=JSON.parse(read('work/malazan_design/production/character-body-routes.json'));
+const routedIds=new Set(routes.entries.map(r=>r.id));
+const reconstructed=cards.filter(c=>c.kind==='character').map(c=>({...c,body:routedIds.has(c.id)?undefined:c.body,routes:[]}));
+attachCharacterBodies(read,reconstructed);
+for(const c of reconstructed){const actual=cards.find(x=>x.id===c.id);if(['body','bodySource','bodyKind','bodyScope'].some(k=>actual[k]!==c[k]))errors.push('Stale routed body: '+c.id);}
+for(const [key,count] of Object.entries({characterCount:reconstructed.length,readableCharacterViews:reconstructed.filter(c=>c.body).length,substantiveCharacterViews:reconstructed.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:reconstructed.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:reconstructed.filter(c=>c.bodyKind==='bounded-note').length}))if(manifest[key]!==count)errors.push('Stale character count: '+key);
 const world=loadWorldCatalog(read,cards.filter(c=>c.kind!=='world'));
 if(world.cards.length!==manifest.worldCount||world.relations.length!==manifest.worldRelationshipCount)errors.push('Stale world counts');
 const expectedCards=cards.filter(c=>c.kind!=='world').map(c=>({...c,relationships:[]})).concat(world.cards);

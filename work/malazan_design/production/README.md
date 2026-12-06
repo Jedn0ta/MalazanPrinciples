@@ -2,6 +2,13 @@
 
 # Použitelná bible: katalog, produkce a opravy
 
+## Dokončeno B91–B100 — 2026-12-06
+
+Deset navazujících dávek přidává **pět témat světa, deset souhrnů postav a 33 doložených tvrzení**. Zpřístupňuje 15 existujících profilů, dvě omezené poznámky, 308 existujících souhrnů a 611 oborových scénových záznamů. Tyto jednotky nejsou zaměnitelné ani měřítkem úplnosti. Přímo čitelný text má 975 karet postav; zbývá 294 mezer u drobných postav.
+
+[Stav po B100 a další rozsah](STAV_BIBLE_PO_B100.md). [Doklady nového obsahu](b91-b94-evidence-review.json). [Fronta B101–B110](expansion-backlog.json). Starší datované plány níže jsou historie; B01–B82 se znovu plošně nerevidují.
+
+
 Validation B85–B90: **47 tests passed; 1,326 cards; 3,163 catalog routes/links checked with no errors.** [Detailed result](b85-b90-validation.json). New world cards and relationships are editorial references, not automatically admitted game knowledge.
 
 ## Continuation B89–B90 — 2026-12-06

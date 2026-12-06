@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "validatedOn": "2026-12-06",
+  "baseCommit": "35196b1436eaaf8dfc5edc41d5f0974251153230",
+  "batches": [
+    "B91",
+    "B92",
+    "B93",
+    "B94",
+    "B95",
+    "B96",
+    "B97",
+    "B98",
+    "B99",
+    "B100"
+  ],
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 53,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1942,
+    "linksChecked": 4740,
+    "errors": []
+  },
+  "preservation": {
+    "previouslySelectedCharacterBodies": 640,
+    "unchangedPriorClaims": 648,
+    "unchangedOtherCensusRows": 1590,
+    "unchangedSceneCatalogFiles": 6,
+    "readerPacksAndBookSourcePools": "byte-identical to B90",
+    "newEvidencePageFingerprintsChecked": 63
+  },
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 10,
+    "claims": 33
+  },
+  "sourceScope": "New listed text scenes read and corpus-matched; reused B92/B93/B95–B100 prose is not newly semantically audited. No raw book text is included."
+}

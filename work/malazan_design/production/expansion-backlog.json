@@ -114,11 +114,243 @@
     },
     {
       "batch": "B91",
+      "status": "completed-in-listed-scene-scope",
+      "source": "work/malazan_design/whole_bible_expansion_batch_91.md",
+      "scope": "Pět nových témat: Great Spire, Kolanse Bay, Wretched Coast, vojenská správa Kolansii a obléhací zásobování.",
+      "newClaimCount": 13,
+      "newSubjectDossiers": 5,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 0,
+      "sourceReview": "Cited full text pages read and corpus-matched; claim and voice boundaries recorded."
+    },
+    {
+      "batch": "B92",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_92.md",
+      "scope": "Zpřístupnění 15 existujících profilů a dvou omezených scénových poznámek.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 17,
+      "existingSceneRecords": 0,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B93",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_93.md",
+      "scope": "Zpřístupnění 308 existujících souhrnů podle vlastní identity.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 308,
+      "existingSceneRecords": 0,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B94",
+      "status": "completed-in-listed-scene-scope",
+      "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+      "scope": "Deset nových souhrnů drobných postav z doložených scén.",
+      "newClaimCount": 20,
+      "newSubjectDossiers": 10,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 0,
+      "sourceReview": "Cited full text pages read and corpus-matched; claim and voice boundaries recorded."
+    },
+    {
+      "batch": "B95",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_95.md",
+      "scope": "Místa a trasy: zpřístupnění 90 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 90,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B96",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_96.md",
+      "scope": "Ekologie a prostředí: zpřístupnění 131 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 131,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B97",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_97.md",
+      "scope": "Instituce, hospodářství a právo: zpřístupnění 112 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 112,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B98",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_98.md",
+      "scope": "Předměty, materiály a látky: zpřístupnění 109 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 109,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B99",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_99.md",
+      "scope": "Jazyky, písmo a řeč: zpřístupnění 105 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 105,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B100",
+      "status": "completed-existing-content-integration",
+      "source": "work/malazan_design/whole_bible_expansion_batch_100.md",
+      "scope": "Organizace a vojenské jednotky: zpřístupnění 64 existujících scénových záznamů.",
+      "newClaimCount": 0,
+      "newSubjectDossiers": 0,
+      "existingBodiesRouted": 0,
+      "existingSceneRecords": 64,
+      "sourceReview": "Existing prose reused without new semantic audit; source section, identity, body integrity and routes checked."
+    },
+    {
+      "batch": "B101",
       "status": "next",
-      "scope": "Eastern routes and institutions beyond the Snake: Spire, Wretched Coast and Kolansii administration. Start with a new source-context review; Kalyth’s hearsay alone is not enough.",
+      "scope": "World-coverage inventory for Gardens of the Moon: reconcile existing scenes with places, cultures, organizations, ecology, objects, magic and events. Register concrete new gaps; do not restart old character reviews.",
+      "book": "gotm",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B102",
+      "status": "queued",
+      "scope": "Next ten missing incidental-character summaries, with complete source-scene reading and individual book and voice limits.",
+      "characterIds": [
+        "darpareth_vayd",
+        "dester_thrin",
+        "dresh_boaral",
+        "eitholos_ilm",
+        "emancipor_reese",
+        "erethal",
+        "etra",
+        "farakalian",
+        "fellurkanath",
+        "gallimada"
+      ],
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B103",
+      "status": "queued",
+      "scope": "World-coverage inventory for Deadhouse Gates: reconcile existing scenes with places, cultures, organizations, ecology, objects, magic and events. Register concrete new gaps; do not restart old character reviews.",
+      "book": "dhg",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B104",
+      "status": "queued",
+      "scope": "Next ten missing incidental-character summaries, with complete source-scene reading and individual book and voice limits.",
+      "characterIds": [
+        "ganal",
+        "ganap",
+        "gavat",
+        "gestallin_aros",
+        "ginast",
+        "grate_chizev",
+        "grisp_falaunt",
+        "gupp",
+        "han_ith_iath",
+        "harak"
+      ],
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B105",
+      "status": "queued",
+      "scope": "World-coverage inventory for Memories of Ice: reconcile existing scenes with places, cultures, organizations, ecology, objects, magic and events. Register concrete new gaps; do not restart old character reviews.",
+      "book": "moi",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B106",
+      "status": "queued",
+      "scope": "Next ten missing incidental-character summaries, with complete source-scene reading and individual book and voice limits.",
+      "characterIds": [
+        "hattar",
+        "herboo_nast",
+        "hestand",
+        "hester_vill",
+        "irkullas",
+        "jaybar",
+        "jayviss",
+        "jhess",
+        "kalas_agkor",
+        "karas_av"
+      ],
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B107",
+      "status": "queued",
+      "scope": "World-coverage inventory for House of Chains: reconcile existing scenes with places, cultures, organizations, ecology, objects, magic and events. Register concrete new gaps; do not restart old character reviews.",
+      "book": "hoc",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B108",
+      "status": "queued",
+      "scope": "Next ten missing incidental-character summaries, with complete source-scene reading and individual book and voice limits.",
+      "characterIds": [
+        "kebharla",
+        "kenussen_d_avore",
+        "knight_of_death",
+        "krin_ne_fant",
+        "lady_orr",
+        "lord_hilrac",
+        "luft",
+        "lystry_maullict",
+        "maenas_lot",
+        "malak"
+      ],
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B109",
+      "status": "queued",
+      "scope": "World-coverage inventory for Midnight Tides: reconcile existing scenes with places, cultures, organizations, ecology, objects, magic and events. Register concrete new gaps; do not restart old character reviews.",
+      "book": "mt",
+      "sourceReview": "not-yet-performed"
+    },
+    {
+      "batch": "B110",
+      "status": "queued",
+      "scope": "Next ten missing incidental-character summaries, with complete source-scene reading and individual book and voice limits.",
+      "characterIds": [
+        "malesen_the_vindictive",
+        "manalle",
+        "manek",
+        "manqui",
+        "manx",
+        "marak_of_paxto",
+        "marble",
+        "masker",
+        "matra_brith",
+        "megara"
+      ],
       "sourceReview": "not-yet-performed"
     }
   ],
   "postponed": "Unpublished second review B05 is outside this continuation.",
-  "wholeBibleComplete": false
+  "wholeBibleComplete": false,
+  "currentPackage": "B91–B100",
+  "deliverySize": 10,
+  "nextPackage": "B101–B110"
 }

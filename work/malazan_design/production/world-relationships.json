@@ -161,6 +161,46 @@
       ],
       "voice": "Matron instruction and Kalyth response",
       "visibleFromBook": "dod"
+    },
+    {
+      "from": "place-great-spire",
+      "to": "place-kolanse-bay-and-harbour",
+      "label": "The ascent overlooks the bay",
+      "claimIds": [
+        "expansion-b91-great-spire-approach"
+      ],
+      "voice": "direct ascent narration",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-kolansii-military-administration",
+      "to": "place-great-spire",
+      "label": "Diligence protects the Spire and Heart",
+      "claimIds": [
+        "expansion-b91-kolansii-military-administration-delegated-command"
+      ],
+      "voice": "council dialogue",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-kolanse-siege-logistics",
+      "to": "place-great-spire",
+      "label": "Battle works become a memorial landscape",
+      "claimIds": [
+        "expansion-b91-kolanse-siege-logistics-and-earthworks-postwar-reuse"
+      ],
+      "voice": "postwar narration",
+      "visibleFromBook": "tcg"
+    },
+    {
+      "from": "world-kolansii-military-administration",
+      "to": "world-kolanse-siege-logistics",
+      "label": "Forward engineers and the army depend on city supplies",
+      "claimIds": [
+        "expansion-b91-kolanse-siege-logistics-and-earthworks-supply-limit"
+      ],
+      "voice": "deployment narration and Diligence forecast",
+      "visibleFromBook": "tcg"
     }
   ]
 }

@@ -5,6 +5,8 @@ import {gzipSync} from 'node:zlib';
 import {hash,slug,parseCharacters,parsePlaces,impact,validateBrief,sourcePath} from './bible-core.mjs';
 import {attachReviewCandidates} from './profile-review.mjs';
 import {loadWorldCatalog,attachWorldRelationships} from './world-catalog.mjs';
+import {attachCharacterBodies} from './character-body-routes.mjs';
+import {loadSceneCatalogs} from './scene-catalog.mjs';
 import './build-reader.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
@@ -13,11 +15,13 @@ const dir='work/malazan_design/';
 const characters=parseCharacters(read(dir+'named_character_information_catalog.md'));
 const places=parsePlaces(read(dir+'places_geography_canon_bible.md'));
 const world=loadWorldCatalog(read,[...characters,...places]);
-const cards=[...characters,...places,...world.cards];
+const scenes=loadSceneCatalogs(read,[...characters,...places,...world.cards]);
+const cards=[...characters,...places,...world.cards,...scenes.cards];
 attachWorldRelationships(cards,world.relations);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)throw Error('Duplicate canonical card IDs');
 const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier|canon).*\.md$/.test(n)).sort();
-const inputs=new Map(world.inputs);
+const inputs=new Map([...world.inputs,...scenes.inputs]);
+const b91EvidencePath=dir+'production/b91-b94-evidence-review.json';inputs.set(b91EvidencePath,hash(read(b91EvidencePath)));
 const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
 const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
 const geographyExpansionPath=dir+'whole_bible_expansion_batch_85.md';inputs.set(geographyExpansionPath,hash(read(geographyExpansionPath)));
@@ -63,9 +67,10 @@ for(const n of docs){
   c.routes.push({label:n.replace('.md',''),path:p,heading:m[1]});
   // Only substantial dossier sections become the readable consolidated view.
   if(/\*\*(identity|identity_and_belonging|first_read):\*\*/.test(m[2])&&
-    (overrides[c.id]===p||(!overrides[c.id]&&(!c.body||m[2].length>c.body.length)))){c.body=m[2].trim();c.bodySource=p;}
+    (overrides[c.id]===p||(!overrides[c.id]&&(!c.body||m[2].length>c.body.length)))){c.body=m[2].trim();c.bodySource=p;c.bodyKind='profile';}
  }
 }
+const routedBodies=attachCharacterBodies(read,characters);for(const [p,h] of routedBodies.inputs)inputs.set(p,h);
 const briefs=JSON.parse(read(dir+'production/briefs.json'));
 for(const [id,p] of Object.entries(overrides)){const c=cards.find(c=>c.id===id);if(!c||c.bodySource!==p)throw Error('Reviewed profile override not resolved: '+id);}
 for(const b of briefs){const errors=validateBrief(b);if(errors.length)throw Error(b.id+': '+errors.join('; '));}
@@ -76,7 +81,7 @@ for(const b of briefs){
 }
 for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>['open','documented-ambiguity'].includes(q.status)&&q.entities.includes(c.id));c.unknowns='The source scope determines what is known. Missing fields are not proof that all books are silent. No new semantic audit was performed by this generator.';}
 const reviewScreen=attachReviewCandidates(cards,screen,read);
-const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,substantiveCharacterViews:characters.filter(c=>c.body).length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
+const manifest={schemaVersion:1,scope:'Internal editorial catalog; contains all-book spoilers. Scene records can overlap and are not unique entities. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,sceneRecordCount:scenes.cards.length,sceneRecordsByDomain:scenes.counts,readableCharacterViews:characters.filter(c=>c.body).length,substantiveCharacterViews:characters.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:characters.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:characters.filter(c=>c.bodyKind==='bounded-note').length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
 const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });

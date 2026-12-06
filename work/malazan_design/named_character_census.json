@@ -10939,7 +10939,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -10971,8 +10971,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Astabb",
+        "claimIds": [
+          "expansion-b94-astabb-summary",
+          "expansion-b94-astabb-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -12024,10 +12035,17 @@
           "page": 1498,
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1498.txt",
           "matchedAlias": "Aystar"
+        },
+        {
+          "bookId": "rg",
+          "page": 370,
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0370.txt",
+          "matchedAlias": "Aystar"
         }
       ],
       "locallyAttestedBooks": [
-        "bh"
+        "bh",
+        "rg"
       ],
       "characterContextEvidence": {
         "strongReasonCount": 2,
@@ -12037,7 +12055,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -12049,7 +12067,7 @@
       },
       "importanceTier": "tier_4_incidental_or_mentioned",
       "importanceBasis": [
-        "attested in 1 book(s)",
+        "attested in 2 book(s); B94 confirms the RG scene",
         "2 local character-context signals",
         "2 discovery-list occurrence(s), used only for prioritization"
       ],
@@ -12057,7 +12075,8 @@
         "identity": "Aystar",
         "entityType": "named-person-child",
         "attestedBooks": [
-          "bh"
+          "bh",
+          "rg"
         ],
         "appearanceStatus": "local character-context signals present",
         "firstDirectSourceAnchor": {
@@ -12066,11 +12085,22 @@
           "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1498.txt",
           "matchedAlias": "Aystar"
         },
-        "selectedDirectAnchorCount": 1,
+        "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Aystar",
+        "claimIds": [
+          "expansion-b94-aystar-summary",
+          "expansion-b94-aystar-later-state"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -17034,7 +17064,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -17066,8 +17096,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Beleague",
+        "claimIds": [
+          "expansion-b94-beleague-summary",
+          "expansion-b94-beleague-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -17135,7 +17176,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -17166,8 +17207,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Belie",
+        "claimIds": [
+          "expansion-b94-belie-summary",
+          "expansion-b94-belie-later-state"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -19732,7 +19784,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -19764,8 +19816,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Bester",
+        "claimIds": [
+          "expansion-b94-bester-summary",
+          "expansion-b94-bester-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -22177,7 +22240,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -22208,8 +22271,19 @@
         "selectedDirectAnchorCount": 2,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Boatfinder",
+        "claimIds": [
+          "expansion-b94-boatfinder-summary",
+          "expansion-b94-boatfinder-later-state"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -25201,7 +25275,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -25233,8 +25307,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Brolos Haran",
+        "claimIds": [
+          "expansion-b94-brolos-haran-summary",
+          "expansion-b94-brolos-haran-later-context"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -26681,7 +26766,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -26712,8 +26797,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Bullit",
+        "claimIds": [
+          "expansion-b94-bullit-summary",
+          "expansion-b94-bullit-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -27944,7 +28040,7 @@
         }
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -27976,8 +28072,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Byrys",
+        "claimIds": [
+          "expansion-b94-byrys-summary",
+          "expansion-b94-byrys-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
@@ -30274,7 +30381,7 @@
         "reasonCounts": {}
       },
       "spoilerGate": "internal-book-locked; expose facts only up to selected book",
-      "profileDepth": "census-only-needs-full-dossier",
+      "profileDepth": "scene-bounded-summary",
       "gameAdaptation": {
         "status": "not-derived-in-census",
         "rule": "Keep adaptation proposals separate from book facts."
@@ -30305,8 +30412,19 @@
         "selectedDirectAnchorCount": 1,
         "visualInformationStatus": "not yet audited; do not invent",
         "speechProfileStatus": "not yet audited; do not infer from name alone",
-        "knowledgeAndStateRouteStatus": "not yet audited; preserve book gate",
+        "knowledgeAndStateRouteStatus": "B94 bounded summary; separate claim-level book gates",
         "requiredDepth": "minimum identity card; expand only when direct book evidence or game use requires it"
+      },
+      "reviewedSummary": {
+        "batch": "B94",
+        "source": "work/malazan_design/whole_bible_expansion_batch_94.md",
+        "heading": "Carpala",
+        "claimIds": [
+          "expansion-b94-carpala-summary",
+          "expansion-b94-carpala-limits"
+        ],
+        "scope": "Listed scenes only; later fate remains limited as explicitly stated.",
+        "reviewedOn": "2026-12-06"
       }
     },
     {
