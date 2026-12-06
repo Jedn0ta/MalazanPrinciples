@@ -4,11 +4,7 @@
   "period": null,
   "modelTransform": {"originPx": [805,850], "modelUnitsPerPixel": 0.21, "north": "+Y", "unit": "arbitrary-model-unit", "metricCalibration": null},
   "sourceTrace": "../maps/trace-tth-page06.json",
-  "extensions": [
-    {"id":"shore-binding-bridge","kind":"shore","points":[[783,757],[805,748],[830,740]]},
-    {"id":"main-binding-bridge","kind":"primary","points":[[783,890],[805,873],[830,850]]},
-    {"id":"wall-binding-bridge","kind":"wall","points":[[792,1010],[813,1013],[832,1015]]}
-  ],
+  "supplementalTrace": "../maps/trace-darujhistan-online.json",
   "landmarkProxies": [
     {"pointId":"map-poi-04","module":"courtyard_house","angle":-20,"scale":1.1},
     {"pointId":"map-poi-06","module":"civic_terraces","angle":28,"scale":1.45},

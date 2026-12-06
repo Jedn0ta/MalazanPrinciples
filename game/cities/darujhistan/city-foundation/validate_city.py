@@ -2,11 +2,15 @@
 import json
 import math
 import struct
+import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True
+from map_geometry import load_map
 
 root=Path(__file__).resolve().parent
 layout=json.loads((root/"layout.json").read_text())
-trace=json.loads((root/layout["sourceTrace"]).read_text())
+trace, online, observations, shore, markers = load_map(root,layout)
 control=json.loads((root.parent/"maps/control-points.json").read_text())
 placement=json.loads((root/"city-placements.json").read_text())
 assert trace["sourceId"] == control["sourceId"] == placement["sourceId"]
@@ -14,18 +18,25 @@ assert trace["sourcePdfSha256"] == control["sourcePdfSha256"]
 assert trace["sourcePdfPageOneBased"] == control["sourcePdfPageOneBased"] == 6
 assert layout["modelTransform"]["metricCalibration"] is None and trace["scaleBarPx"]["verifiedUnit"] is None
 left,right=trace["bindingBandPx"]
-observations={line["id"]:line for line in trace["lines"]}
-assert len(observations)==len(trace["lines"])
-for ident,feature in observations.items():
+old_lines={line["id"]:line for line in trace["lines"]}
+assert len(old_lines)==len(trace["lines"])
+for ident,feature in old_lines.items():
     path=feature["points"]
     assert len(path)>=2 and all(a!=b for a,b in zip(path,path[1:])), ident
     assert all(0<=x<trace["canvasPx"][0] and 0<=y<trace["canvasPx"][1] for x,y in path), ident
     assert all(x < left for x,y in path) or all(x > right for x,y in path), ident
-extensions=layout["extensions"]
-assert {x["kind"] for x in extensions}=={"primary","shore","wall"}
-assert all(x["id"] not in observations and x["points"][0][0]<right<x["points"][-1][0] for x in extensions)
-assert extensions[0]["points"][0] == observations["shore-left"]["points"][-1]
-assert extensions[0]["points"][-1] == observations["shore-right"]["points"][0]
+assert online["sourceId"] == placement["supplementalSourceId"]
+assert all(a[0]<b[0] for a,b in zip(shore,shore[1:]))
+for feature in online["lines"]:
+    registered=observations[feature["id"]]
+    assert registered["sourceId"]==online["sourceId"]
+    for field,i,j in (("joinFrom",0,-1),("joinTo",-1,0)):
+        if field in feature:
+            assert registered["points"][i]==observations[feature[field]]["points"][j]
+for name in ("shore-centre","second-tier-way-centre","south-wall-east-of-gate"):
+    assert any(left<x<right for x,y in observations[name]["points"]), name
+assert markers["inner-gate-label"]["label"]=="Two-Ox Gate"
+assert {p["number"] for p in markers.values() if "number" in p} | {p["mapNumber"] for p in control["points"]} == set(range(1,14))
 arrow=trace["northArrowPx"]
 vx,vy=arrow["tip"][0]-arrow["base"][0],arrow["base"][1]-arrow["tip"][1]
 angle=math.atan2(vx,vy)
@@ -66,13 +77,13 @@ for filename,count_min in (("darujhistan-city.glb",250),("darujhistan-modules.gl
     if filename.endswith("modules.glb"):
         assert nodes_with_modules==modules.keys()
     else:
-        marked={node["name"] for node in gltf["nodes"]
-                if node.get("extras",{}).get("source_status","").startswith("NÁVRH")}
-        assert {"NÁVRH | "+feature["id"] for feature in extensions}==marked
-        assert {"MAPA | "+ident for ident,feature in observations.items() if feature["kind"]!="island"} <= {
-            node["name"] for node in gltf["nodes"]
-        }
+        mapped={node["name"]:node["extras"]["source_id"] for node in gltf["nodes"]
+                if node.get("extras",{}).get("source_status","").startswith("MAPA")}
+        assert mapped=={"MAPA | "+ident:feature["sourceId"]
+                        for ident,feature in observations.items() if feature["kind"]!="island"}
+        assert not any("binding-bridge" in node.get("name","") or "Okraj nejistoty" in node.get("name","")
+                       for node in gltf["nodes"])
 
 housing=sum(p["collection"].startswith("05") for p in placement["cityPlacements"])
-print(f"{len(observations)} source lines, {len(extensions)} proposed links, {housing} editable buildings, "
+print(f"{len(observations)} source lines including {len(online['lines'])} from the clean map, {housing} editable buildings, "
       f"{len(modules)} modules and {len(local)} bazaar placements verified.")

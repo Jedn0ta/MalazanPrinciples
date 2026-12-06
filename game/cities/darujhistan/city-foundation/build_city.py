@@ -1,5 +1,4 @@
 """Blender 4.3: blender -b --python build_city.py -- --render"""
-import bisect
 import json
 import math
 import random
@@ -10,8 +9,12 @@ import bpy
 from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path.insert(0,str(ROOT))
+from map_geometry import load_map
+
 layout = json.loads((ROOT/"layout.json").read_text())
-trace = json.loads((ROOT/layout["sourceTrace"]).read_text())
+trace, online, lines, shore, observations = load_map(ROOT, layout)
 controls = json.loads((ROOT.parent/"maps/control-points.json").read_text())["points"]
 
 
@@ -92,7 +95,7 @@ def collection(name, scene=city, parent=None):
 
 terrain_col = collection("01 · Voda, pobřeží a pracovní reliéf")
 source_col = collection("02 · Hradby a cesty · čitelné úseky z mapy")
-proposal_col = collection("03 · Vazba · návrhové spojky a vyznačená nejistota")
+online_col = collection("03 · Mapa bez vazby · střed města")
 landmark_col = collection("04 · Orientační body · objemové zástupné stavby")
 housing_col = collection("05 · Návrhová zástavba · editovatelné instance")
 bazaar_col = collection("06 · Návrhový bazar · samostatné moduly")
@@ -360,11 +363,6 @@ def instance(module, ident, xyz, angle=0, scale=1, group=housing_col, record=Tru
     return obj
 
 
-lines={line["id"]:line for line in trace["lines"]}
-extensions={line["id"]:line for line in layout["extensions"]}
-shore=(lines["shore-left"]["points"]+extensions["shore-binding-bridge"]["points"][1:-1]+
-       lines["shore-right"]["points"])
-shore_x=[p[0] for p in shore]
 water=Geometry()
 water.box(*position((804,748)),-.26,540,470,.16,"water")
 water.build("Lake Azur / Daru Bay",terrain_col)
@@ -397,28 +395,22 @@ for face in ground_mesh.data.polygons:
 island=Geometry()
 island.solid([position(p) for p in lines["tender-island"]["points"][:-1]],-.11,.28,"land")
 island.build("Tender Island",terrain_col)
-for line in [*lines.values(),*extensions.values()]:
-    uncertain=line["id"] in extensions
+for line in lines.values():
+    from_online = line["sourceId"] == online["sourceId"]
     kind=line["kind"]
     if kind=="island":
         continue
     width,material={"shore":(.61,"bank"),"wall":(.78,"wall"),"primary":(1.63,"road"),
                     "secondary":(.88,"alley"),"mole":(1.12,"stone")}[kind]
-    label=("NÁVRH | " if uncertain else "MAPA | ")+line["id"]
-    obj=page_mesh(label,line["points"],proposal_col if uncertain else source_col,width,
-                  "uncertain" if uncertain else material,wall=(kind=="wall"),flat_height=.22 if kind=="mole" else None)
-    obj["source_status"]="NÁVRH · zakryto vazbou" if uncertain else "MAPA · přibližný přepis linie"
+    obj=page_mesh("MAPA | "+line["id"],line["points"],online_col if from_online else source_col,
+                  width,material,wall=(kind=="wall"),flat_height=.22 if kind=="mole" else None)
+    obj["source_status"]="MAPA · přibližný přepis linie"
+    obj["source_id"]=line["sourceId"]
 
-for px in (788,826):
-    for y in range(756,1017,16):
-        ix=bisect.bisect_right(shore_x,px)-1
-        a,b=shore[ix:ix+2]
-        coast=lerp(a,b,(px-a[0])/(b[0]-a[0]))[1]
-        if y>=coast+6:
-            page_mesh("Okraj nejistoty",[(px,y),(px,y+8)],proposal_col,.25,"uncertain")
-
-points={point["id"]:dict(point=point.get("point",[point.get("x"),point.get("y")]),
-                        label=point.get("label",point["id"])) for point in controls+trace["pointObservations"]}
+points={point["id"]:dict(point=[point["x"],point["y"]],label=point["label"],
+                        sourceId=trace["sourceId"]) for point in controls}
+points.update({ident:dict(point=note["point"],label=note.get("label",ident),sourceId=note["sourceId"])
+               for ident,note in observations.items()})
 for landmark in layout["landmarkProxies"]:
     ident=landmark["pointId"]
     anchor=points[ident]["point"]
@@ -433,16 +425,17 @@ for ident,note in points.items():
     pin.show_name=True
     pin.location=(*position(note["point"]),ground_height(note["point"]))
     pin["map_id"]=ident
+    pin["source_id"]=note["sourceId"]
     guide_col.objects.link(pin)
 guide_col.hide_render=True
 
-# Blocks are proposed fill. Keep the traced streets, shore and covered strip free.
+# Blocks are proposed fill. Keep the map-traced streets and shore free.
 urban = [[437,699],[475,602],[500,608],[552,658],[607,713],[661,776],[686,809],[731,775],
-         [783,757],[830,740],[890,700],[948,660],[1004,610],[1060,567],[1097,548],
+         *lines["shore-centre"]["points"],[890,700],[948,660],[1004,610],[1060,567],[1097,548],
          [1108,675],[1108,838],[1104,865],[1039,922],[964,984],[927,1018],[904,1021],
          [832,1015],[752,1010],[443,1007],[427,1001],[379,904],[345,823],[396,771]]
 street_segments=[]
-for line in [*lines.values(),*extensions.values()]:
+for line in lines.values():
     kind=line["kind"]
     if kind in {"primary","secondary","wall","shore"}:
         clearance={"primary":5.2,"secondary":3.35,"wall":5.4,"shore":5.7}[kind]
@@ -466,7 +459,7 @@ for point in candidates:
     x,y=point
     checks=[(a,b,r) for a,b,r in street_segments
             if min(a[0],b[0])-27<x<max(a[0],b[0])+27 and min(a[1],b[1])-27<y<max(a[1],b[1])+27]
-    if not inside(point,urban) or 776<x<836:
+    if not inside(point,urban):
         continue
     ids_weights=[25,12,16,12,22,4,9] if x<780 else [12,16,15,12,8,19,18]
     ident=rng.choices(housing_ids,ids_weights)[0]
@@ -581,6 +574,7 @@ def studio(scene,location,target,width,resolution):
     scene.render.resolution_percentage=100
     scene.render.image_settings.file_format="JPEG"
     scene.render.image_settings.quality=91
+    scene.render.use_stamp_filename=False
     scene.view_settings.view_transform="AgX"
     return camera
 
@@ -591,7 +585,8 @@ bazaar_camera=studio(bazaar_scene,(13.4,-20.3,17),(0,.2,1.3),16.7,(1250,950))
 studio(module_scene,(38,-28,31),(11,9,0),37,(1200,850))
 
 data={
-    "schemaVersion":1,"status":"NÁVRH","sourceId":trace["sourceId"],"unit":"arbitrary-model-unit",
+    "schemaVersion":2,"status":"NÁVRH","sourceId":trace["sourceId"],
+    "supplementalSourceId":online["sourceId"],"unit":"arbitrary-model-unit",
     "gltfPositionFromAuthoring":["x","z","-y"],
     "modules":{ident:{"modelBoundsHint":list(spec[:3]),"levels":spec[3],"family":spec[4],
                       "catalogTranslation":list(modules[ident].location),
