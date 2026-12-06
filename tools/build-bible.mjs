@@ -22,6 +22,7 @@ const censusPath=dir+'named_character_census.json';const census=JSON.parse(read(
 const evidencePath=dir+'production/pannion-evidence-review.json';inputs.set(evidencePath,hash(read(evidencePath)));
 const expansionEvidencePath=dir+'production/b74-b75-evidence-review.json';inputs.set(expansionEvidencePath,hash(read(expansionEvidencePath)));
 const b76EvidencePath=dir+'production/b76-evidence-review.json';inputs.set(b76EvidencePath,hash(read(b76EvidencePath)));
+const b77EvidencePath=dir+'production/b77-evidence-review.json';inputs.set(b77EvidencePath,hash(read(b77EvidencePath)));
 const screenPath=dir+'production/profile-review-candidates.json';const screen=JSON.parse(read(screenPath));inputs.set(screenPath,hash(read(screenPath)));
 const accepted=census.records.filter(r=>r.disposition==='named-character');
 if(accepted.length!==characters.length||accepted.some(r=>!characters.some(c=>c.id==='character-'+slug(r.displayName))))throw Error('Census and catalog identity mismatch');

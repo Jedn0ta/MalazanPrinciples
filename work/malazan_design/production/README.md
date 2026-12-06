@@ -1,5 +1,12 @@
 # Použitelná bible: katalog, produkce a opravy
 
+## Revize B77
+
+[Pět rozšířených profilů](../character_tier3_profile_batch_77.md) a [manifest 117 přečtených stran](b77-evidence-review.json) rozlišují doložené smrti, pozdější zmínky, domněnky postav a nálezy běžných slov. Aktualizovány jsou jejich záznamy census i přednost zdroje v katalogu; celkové počty identit se nezměnily.
+
+
+Kontrola B77: prošlo 20 testů a 3 056 katalogových cest/odkazů. Screening zbývajících podkladů má 304 kandidátních oddílů ze 409; 289 pochází ze starších dávek označených jako uzavřené. Jde o frontu k četbě, nikoli o počet potvrzených chyb nebo míru úplnosti bible.
+
 ## Revize B76
 
 [Pět rozšířených profilů](../character_tier3_profile_batch_76.md) vychází ze [178 přečtených stran a dvou kontrol PDF](b76-evidence-review.json). Původní záznamy census jsou zachované; jmenné počty se nezměnily. Rozpory ve svědectví a domněnky postav se nevydávají za jisté konce životopisů.

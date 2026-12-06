@@ -1,5 +1,14 @@
 # Canon Quality Audit Log
 
+## Rozšíření B77 — 6. prosince 2026
+
+[B77](character_tier3_profile_batch_77.md) doplňuje Touchyho dvojče, povýšení a pozdější službu; výslovnou smrt Travaleho; Tuftyho předání Raestovi a pozdější nemrtvý stav; Tuggovu hodnost, výzbroj a smrt u Y'Ghatan; Tulasovu minulost, Ohaře, přátelství se Silchasem, obranu Korabas a závěrečný zánik. U Tulasovy první smrti zůstává Rakeova vina označena jako závěr postav, nikoli přímo vyprávěná událost.
+
+Podklad: **117 kompletně přečtených stran**, [manifest původu a rozsahu](production/b77-evidence-review.json). Pět záznamů census a jejich katalogové karty má nové scénové kotvy; původní metadata zůstávají zachována. Běžné přídavné jméno touchy je odděleno od postavy. Počty se nemění: 1 273 přijatých identit, 89 aliasů, 1 600 řádků celkem. Revize je uzavřena pro popsaný rozsah, nikoli pro celou bibli. Navazuje B78 a otevřená fronta obsahových prověrek. Starší datované přehledy níže jsou historie.
+
+
+Kontrola B77: prošlo 20 testů a 3 056 katalogových cest/odkazů. Screening zbývajících podkladů má 304 kandidátních oddílů ze 409; 289 pochází ze starších dávek označených jako uzavřené. Jde o frontu k četbě, nikoli o počet potvrzených chyb nebo míru úplnosti bible.
+
 ## Rozšíření B76 - 6. prosince 2026
 
 [B76](character_tier3_profile_batch_76.md) nově rozlišuje Tiserřinu rodinu, řemeslo a výklad balíčku; Tocovo zmizení od tvrzení o smrti; Toesovu magii a rozpornou zprávu o přežití; Toggovu podobu, kult a nejednoznačný závěr; Tomadovo velení, násilí a uvěznění. Podkladem je **178 kompletně přečtených stran a dvě vizuální kontroly PDF**. [Manifest](production/b76-evidence-review.json) eviduje rozsah a původ každého věcného oddílu.

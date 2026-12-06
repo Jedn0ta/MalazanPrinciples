@@ -131,6 +131,32 @@ test('B76 preserves disappearing versus dying and conflicting survival testimony
  assert.ok(manifest.sourceFingerprints['work/malazan_design/production/b76-evidence-review.json']);
 });
 
+test('B77 routes reviewed outcomes and keeps lexical matches out of character evidence',()=>{
+ const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);
+ const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
+ const card=id=>cards.find(c=>c.id==='character-'+id);
+ for(const id of ['touchy','travale','tufty','tugg','tulas-shorn']){
+  assert.equal(card(id).bodySource,'work/malazan_design/character_tier3_profile_batch_77.md');
+  assert.equal(card(id).reviewCandidates.filter(c=>c.appliesToSelectedBody).length,0);
+ }
+ assert.match(card('travale').body,/explicitly reports Travale's death/);
+ assert.match(card('travale').body,/p0229\.txt/);
+ assert.match(card('tugg').body,/speared below the sternum and dying/);
+ assert.match(card('tulas-shorn').body,/destruction in the draconic War of Awakening/);
+ assert.match(card('tulas-shorn').body,/their inference in conversation/);
+ assert.match(card('tufty').body,/does not show the animation process/);
+ assert.match(card('touchy').body,/promotes both Touchy and Brethless/);
+ const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'))),touchy=census.records.find(r=>r.characterId==='touchy');
+ assert.deepEqual(touchy.locallyAttestedBooks,['bh','rg','dod','tcg']);
+ assert.ok(touchy.lexicalDiscoveryAnchors.some(a=>a.bookId==='dhg'));
+ assert.ok(!touchy.sourceAnchors.some(a=>['dhg','mt'].includes(a.bookId)));
+ assert.ok(touchy.preB77Evidence.sourceAnchors.some(a=>a.bookId==='mt'));
+ const evidence=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/production/b77-evidence-review.json')));
+ assert.equal(evidence.pages.length,evidence.reviewedPageCount);
+ for(const claim of evidence.claimSourceMap)for(const source of claim.sourcePages)assert.ok(evidence.pages.some(p=>p.path===source),'Unread page '+source);
+ assert.ok(manifest.sourceFingerprints['work/malazan_design/production/b77-evidence-review.json']);
+});
+
 test('Tissy merge retains evidence and the reviewed profile resolves from the retired spelling',()=>{
  const census=JSON.parse(fs.readFileSync(path.join(root,'work/malazan_design/named_character_census.json'),'utf8'));
  const c=census.records.find(r=>r.characterId==='thom_tissy'),a=census.records.find(r=>r.characterId==='thorn_tissy');

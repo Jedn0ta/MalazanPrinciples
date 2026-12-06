@@ -653,11 +653,11 @@
 | Toes | named-person-bridgeburner-squad-mage | moi, hoc, bh (scene-gated) | moi p.930 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
 | Togg | deity-wolf-of-winter | dhg, moi, hoc, bh, rg, tth, dod, tcg (scene-gated) | dhg p.118 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
 | Tomad Sengar | named-person-tiste-edur-patriarch-and-warrior | mt, bh, rg (scene-gated) | mt p.26 | [Expanded scene-reviewed profile](character_tier3_profile_batch_76.md) |
-| Touchy | named-person-malazan-soldier | bh | bh p.294 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
-| Travale | named-person-torrud-cabal-mage | gotm | gotm p.671 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
-| Tufty | named-undead-cat | tth, tcg | tth p.1384 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
-| Tugg | named-person-malazan-soldier | hoc | hoc p.823 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
-| Tulas Shorn | named-tiste-edur-soletaken-eleint-revenant | tth | tth p.965 | [ULT-05-B77 compact profile](character_tier3_profile_batch_77.md) |
+| Touchy | named-person-malazan-corporal | bh, rg, dod, tcg (scene-gated) | bh p.293 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
+| Travale | named-person-torrud-cabal-mage | gotm, bh (scene-gated) | gotm p.671 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
+| Tufty | named-undead-cat | tth, tcg (scene-gated) | tth p.1384 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
+| Tugg | named-person-malazan-heavy-infantry-sergeant | hoc, bh (scene-gated) | hoc p.822 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
+| Tulas Shorn | named-tiste-edur-soletaken-eleint-revenant | tth, tcg (scene-gated) | tth p.844 | [Expanded scene-reviewed profile](character_tier3_profile_batch_77.md) |
 | Tulip | named-person-malazan-heavy-infantry | hoc | hoc p.820 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
 | Tumlit | named-person-seven-cities-nobleman | dhg | dhg p.364 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
 | Turqa | named-person-captain | dhg | dhg p.66 | [ULT-05-B78 compact profile](character_tier3_profile_batch_78.md) |
