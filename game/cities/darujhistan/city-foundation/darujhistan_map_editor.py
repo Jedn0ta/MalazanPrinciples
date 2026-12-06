@@ -4,7 +4,7 @@ import bpy
 bl_info = {
     "name": "Darujhistan Map Editor",
     "author": "Malaz",
-    "version": (1, 0, 0),
+    "version": (1, 1, 0),
     "blender": (4, 3, 0),
     "location": "3D View > Sidebar > Darujhistan",
     "category": "Object",
@@ -46,7 +46,7 @@ def source_module(context):
 def set_module_metadata(obj, template):
     obj["module_id"] = template["module_id"]
     obj["status"] = "NÁVRH"
-    for key in ("wall_grips", "roof_crossing"):
+    for key in ("wall_grips", "roof_crossing", "street_detail"):
         if key in template:
             obj[key] = template[key]
         elif key in obj:
@@ -172,7 +172,7 @@ class DARU_OT_register_module(bpy.types.Operator):
         template.asset_mark()
         template["module_id"] = obj.get("module_id", template.name)
         template["status"] = "NÁVRH"
-        for key in ("wall_grips", "roof_crossing"):
+        for key in ("wall_grips", "roof_crossing", "street_detail"):
             if key in obj:
                 template[key] = obj[key]
         set_module_metadata(obj, template)
