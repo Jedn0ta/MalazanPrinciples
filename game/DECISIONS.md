@@ -20,5 +20,6 @@ Založeno 5. prosince 2026. Žádná položka tohoto deníku není důkazem pro 
 | GAME-014 | SCHVÁLENO PRO HRU | Priorita je modulární, rozmanitá geometrie bez potřeby hotových textur. Okna mohou být jen na vybraných fasádách. Model města má zahrnout bazar. | Přímé zadání 6. 12. 2026. |
 | GAME-015 | NÁVRH | Přepis viditelné části mapy TtH, přibližná orientace na sever, tři označené spojky přes zakrytý střed a testovací bazar v Gadrobi. | První objemový průchod. Metrická kalibrace, dějové zasazení, navržené výšky a přesné parcely zůstávají otevřené. |
 | GAME-016 | NÁVRH | Střed městského základu sleduje čitelný protějšek mapy bez vazby. Přidány jsou i navazující uličky a zbývající očíslované značky. | Aktualizace geometrie podle doplňkového vizuálního podkladu. Pracovní měřítko a herní parcely jsou návrhové. |
+| GAME-017 | NÁVRH | Samostatné fasádní úchopy s trajektorií rukou a nárožím, čtyři balkony s průchozím vstupem, vyměnitelná okna a střešní a plynové detaily. | Zadání uživatele a knižní podklady z GotM a TtH. Rozměry, skládání a dosah přehmatu jsou návrhové. |
 
 Historické profily: [VISUAL_PROFILES.md](../work/malazan_design/VISUAL_PROFILES.md). Slouží jako záznam uživatelských preferencí, nikoli jako zdroj knižních faktů. Další rozhodnutí přidávat sem; původní záznam nepřepisovat tak, aby zmizel důvod změny.
