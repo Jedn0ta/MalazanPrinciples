@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 1,
+  "status": "NAVRH",
+  "unit": "arbitrary-model-unit",
+  "north": "+Y",
+  "up": "+Z",
+  "metricCalibration": null,
+  "modelTransform": {
+    "originPx": [
+      805,
+      850
+    ],
+    "modelUnitsPerPixel": 0.21,
+    "north": "+Y",
+    "unit": "arbitrary-model-unit",
+    "metricCalibration": null
+  },
+  "northArrowPx": {
+    "base": [
+      1026,
+      1244
+    ],
+    "tip": [
+      1088,
+      1118
+    ],
+    "status": "approximate-axis"
+  },
+  "sourceBranchCommit": "d86271a1522efb2eadd4f0f1dcfda26d478106d4",
+  "notes": [
+    "Map symbols do not establish footprints.",
+    "Offsets and all headings, dimensions and heights are game proposals.",
+    "Reserved zones may overlap streets; only the three built parcels are cleared against traced roads.",
+    "White Gold’s Round is a ring around Hinter, not a second building on top of it.",
+    "D’Arle placement is provisional; the avenue itself needs a reviewed trace.",
+    "The Gaussian base terrain is still a placeholder; GotM four-tier topology is queued."
+  ],
+  "placements": [
+    {
+      "id": "krul_temple",
+      "label": "K’rulův chrám a zvonice",
+      "status": "NAVRH",
+      "priority": 1,
+      "sourceAnchor": {
+        "sourceId": "MAP-TTH-DARU-01",
+        "pointId": "map-poi-08",
+        "registeredPagePx": [
+          1086,
+          742
+        ],
+        "originalPagePx": [
+          1086,
+          742
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "hill-anchor; parcel proposed",
+      "authoringPosition": [
+        43.43377,
+        44.40317,
+        4.0769
+      ],
+      "anchorModelXY": [
+        42.933770644618505,
+        46.40316625226445
+      ],
+      "proposalOffsetModelXY": [
+        0.5,
+        -2.0
+      ],
+      "rotationZRadians": 0.12566571050318417,
+      "scale": 0.24,
+      "reservationPolygonXY": [
+        [
+          41.54648728552542,
+          42.1085286942849
+        ],
+        [
+          45.83242170995576,
+          42.64997685383756
+        ],
+        [
+          45.32105400371159,
+          46.697803810244
+        ],
+        [
+          41.03511957928125,
+          46.15635565069134
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "prototype-built",
+      "sourceEvidence": [
+        "ENV-GOTM-179",
+        "ENV-GOTM-181"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        43.43377,
+        4.076902720786158,
+        -44.40317
+      ]
+    },
+    {
+      "id": "phoenix_inn",
+      "label": "Phoenix Inn",
+      "status": "NAVRH",
+      "priority": 1,
+      "sourceAnchor": {
+        "sourceId": "MAP-TTH-DARU-01",
+        "pointId": "map-poi-04",
+        "registeredPagePx": [
+          919,
+          838
+        ],
+        "originalPagePx": [
+          919,
+          838
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        20.36774,
+        12.83078,
+        1.10283
+      ],
+      "anchorModelXY": [
+        20.367744903507628,
+        12.830782031725072
+      ],
+      "proposalOffsetModelXY": [
+        0.0,
+        0.0
+      ],
+      "rotationZRadians": 0.0,
+      "scale": 0.27,
+      "reservationPolygonXY": [
+        [
+          18.477744903507627,
+          10.765282031725071
+        ],
+        [
+          22.25774490350763,
+          10.765282031725071
+        ],
+        [
+          22.25774490350763,
+          14.585782031725072
+        ],
+        [
+          18.477744903507627,
+          14.585782031725072
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "prototype-built",
+      "sourceEvidence": [
+        "ENV-GOTM-188",
+        "ENV-GOTM-532"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        20.36774,
+        1.1028286844143684,
+        -12.83078
+      ]
+    },
+    {
+      "id": "hinter_tower",
+      "label": "Hinterova věž",
+      "status": "NAVRH",
+      "priority": 1,
+      "sourceAnchor": {
+        "sourceId": "MAP-TTH-DARU-01",
+        "pointId": "map-poi-13",
+        "registeredPagePx": [
+          990,
+          830
+        ],
+        "originalPagePx": [
+          990,
+          830
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        34.00412,
+        22.92105,
+        1.70154
+      ],
+      "anchorModelXY": [
+        33.00412114687323,
+        20.92105368576151
+      ],
+      "proposalOffsetModelXY": [
+        1.0,
+        2.0
+      ],
+      "rotationZRadians": 0.178025588063029,
+      "scale": 0.26,
+      "reservationPolygonXY": [
+        [
+          32.61345593117495,
+          20.372506205755137
+        ],
+        [
+          36.195926652188724,
+          21.017101841079324
+        ],
+        [
+          35.45924592610394,
+          25.111354093666506
+        ],
+        [
+          31.87677520509016,
+          24.46675845834232
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "prototype-built",
+      "sourceEvidence": [
+        "ENV-GOTM-239",
+        "ENV-GOTM-240",
+        "ENV-GOTM-241"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        34.00412,
+        1.7015357526709483,
+        -22.92105
+      ]
+    },
+    {
+      "id": "baruk_estate",
+      "label": "Barukovo sídlo",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-TTH-DARU-01",
+        "pointId": "map-poi-11",
+        "registeredPagePx": [
+          1019,
+          771
+        ],
+        "originalPagePx": [
+          1019,
+          771
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        32.99814,
+        34.72686,
+        2.35366
+      ],
+      "anchorModelXY": [
+        32.99813943030832,
+        34.726855517566385
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.0034926628635790972,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          30.805836691535657,
+          32.519185093438296
+        ],
+        [
+          35.20580985443641,
+          32.534552778793724
+        ],
+        [
+          35.19044216908098,
+          36.934525941694474
+        ],
+        [
+          30.790469006180235,
+          36.919158256339045
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-667"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        32.99814,
+        2.3536635508864387,
+        -34.72686
+      ]
+    },
+    {
+      "id": "simtal_estate",
+      "label": "Sídlo paní Simtal",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-DARU-ONLINE-02",
+        "pointId": "map-poi-12",
+        "registeredPagePx": [
+          1006.47,
+          794.83
+        ],
+        "originalOnlinePreviewPx": [
+          889,
+          508
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        32.84662,
+        29.07497,
+        1.95619
+      ],
+      "anchorModelXY": [
+        32.84662254971924,
+        29.07497080404855
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.0034926628635790972,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          30.35536943747758,
+          26.566254412993906
+        ],
+        [
+          35.35533894077388,
+          26.58371769180689
+        ],
+        [
+          35.3378756619609,
+          31.583687195103195
+        ],
+        [
+          30.337906158664598,
+          31.566223916290213
+        ]
+      ],
+      "roadConflicts": [
+        "estate-cross"
+      ],
+      "modelState": "reserved-only",
+      "sourceEvidence": [],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        32.84662,
+        1.9561930165883044,
+        -29.07497
+      ]
+    },
+    {
+      "id": "orr_estate",
+      "label": "Sídlo Orrovy rodiny",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-DARU-ONLINE-02",
+        "pointId": "map-poi-09",
+        "registeredPagePx": [
+          1037.72,
+          757.87
+        ],
+        "originalOnlinePreviewPx": [
+          921,
+          475
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        35.30807,
+        38.93652,
+        3.22337
+      ],
+      "anchorModelXY": [
+        35.30806900759556,
+        38.936518458702366
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.0034926628635790972,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          33.01611614433323,
+          36.6284993789321
+        ],
+        [
+          37.61608808736583,
+          36.644565595440035
+        ],
+        [
+          37.600021870857894,
+          41.244537538472635
+        ],
+        [
+          33.000049927825295,
+          41.2284713219647
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        35.30807,
+        3.2233684483625513,
+        -38.93652
+      ]
+    },
+    {
+      "id": "darle_estate",
+      "label": "Sídlo D’Arleů",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": null,
+      "proposedPagePx": [
+        1068,
+        716
+      ],
+      "positionStatus": "text-relation-only; provisional parcel",
+      "authoringPosition": [
+        37.13151,
+        49.63329,
+        2.84768
+      ],
+      "anchorModelXY": [
+        37.13150557665892,
+        49.63329319731412
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.12566571050318417,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          35.360874920403916,
+          47.29291564676165
+        ],
+        [
+          39.42854416581234,
+          47.806790057448204
+        ],
+        [
+          38.90213623291392,
+          51.973670747866585
+        ],
+        [
+          34.83446698750549,
+          51.45979633718003
+        ]
+      ],
+      "roadConflicts": [
+        "east-road",
+        "estate-hill-spur"
+      ],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-176",
+        "ENV-GOTM-177",
+        "ENV-GOTM-179"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        37.13151,
+        2.8476773184396604,
+        -49.63329
+      ]
+    },
+    {
+      "id": "despot_barbican",
+      "label": "Despotův barbakan",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-DARU-ONLINE-02",
+        "pointId": "map-poi-07",
+        "registeredPagePx": [
+          1082.51,
+          689.77
+        ],
+        "originalOnlinePreviewPx": [
+          967,
+          414
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        37.43358,
+        55.92097,
+        2.12127
+      ],
+      "anchorModelXY": [
+        37.433582263186715,
+        55.9209745645159
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": -0.031413922176250504,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          35.80296291016378,
+          54.97172195032564
+        ],
+        [
+          39.00138410479476,
+          54.8712139320618
+        ],
+        [
+          39.06420161620965,
+          56.870227178706166
+        ],
+        [
+          35.86578042157867,
+          56.970735196970004
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-191"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        37.43358,
+        2.121272351490477,
+        -55.92097
+      ]
+    },
+    {
+      "id": "majesty_hall",
+      "label": "Majesty Hall / městská rada",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-TTH-DARU-01",
+        "pointId": "map-poi-06",
+        "registeredPagePx": [
+          1075,
+          613
+        ],
+        "originalPagePx": [
+          1075,
+          613
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "hill-anchor; parcel proposed",
+      "authoringPosition": [
+        28.90066,
+        69.68999,
+        4.28729
+      ],
+      "anchorModelXY": [
+        28.90066358334717,
+        69.6899888394466
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": -0.031413922176250504,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          25.823621824112003,
+          67.2854485482635
+        ],
+        [
+          31.820661564045096,
+          67.0969960140188
+        ],
+        [
+          31.97770534258234,
+          72.0945291306297
+        ],
+        [
+          25.980665602649246,
+          72.2829816648744
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-191"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        28.90066,
+        4.2872937418706485,
+        -69.68999
+      ]
+    },
+    {
+      "id": "quips_bar",
+      "label": "Quipův bar",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": {
+        "sourceId": "MAP-DARU-ONLINE-02",
+        "pointId": "map-poi-03",
+        "registeredPagePx": [
+          859.68,
+          822.77
+        ],
+        "originalOnlinePreviewPx": [
+          740,
+          531
+        ]
+      },
+      "proposedPagePx": null,
+      "positionStatus": "approximate-map-symbol",
+      "authoringPosition": [
+        7.77836,
+        10.20053,
+        0.70959
+      ],
+      "anchorModelXY": [
+        7.778355043759362,
+        10.20053153238708
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.8063441187809667,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          7.67843255297732,
+          8.218104863923422
+        ],
+        [
+          9.754857734583272,
+          10.383389710125577
+        ],
+        [
+          7.878277534541404,
+          12.182958200850738
+        ],
+        [
+          5.801852352935452,
+          10.017673354648583
+        ]
+      ],
+      "roadConflicts": [
+        "second-tier-way-centre"
+      ],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-372",
+        "ENV-GOTM-373"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        7.77836,
+        0.7095925059795698,
+        -10.20053
+      ]
+    },
+    {
+      "id": "harbour_warehouses",
+      "label": "Přístavní sklady a obchodní dvůr",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": null,
+      "proposedPagePx": [
+        600,
+        769
+      ],
+      "positionStatus": "game-proposed-zone",
+      "authoringPosition": [
+        -46.13698,
+        -3.74455,
+        0.57937
+      ],
+      "anchorModelXY": [
+        -46.136979865126094,
+        -3.744554569631653
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": -0.15358696981582637,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          -50.472354256255464,
+          -5.60319086776522
+        ],
+        [
+          -42.56652475158979,
+          -6.827061711914129
+        ],
+        [
+          -41.80160547399672,
+          -1.8859182714980856
+        ],
+        [
+          -49.7074349786624,
+          -0.6620474273491768
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-406"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        -46.13698,
+        0.5793712923373151,
+        3.74455
+      ]
+    },
+    {
+      "id": "goldsmith_round",
+      "label": "Zlatnické krámy / White Gold’s Round",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": null,
+      "proposedPagePx": [
+        990,
+        830
+      ],
+      "positionStatus": "text-linked surrounding zone; not an extra building",
+      "authoringPosition": [
+        33.00412,
+        20.92105,
+        1.70154
+      ],
+      "anchorModelXY": [
+        33.00412114687323,
+        20.92105368576151
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": 0.178025588063029,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          29.372132716762465,
+          15.695284838640395
+        ],
+        [
+          38.22988999399435,
+          17.289065255650748
+        ],
+        [
+          36.636109576984,
+          26.146822532882624
+        ],
+        [
+          27.778352299752115,
+          24.553042115872273
+        ]
+      ],
+      "roadConflicts": [
+        "estate-axis"
+      ],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-239"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        33.00412,
+        1.7015357526709483,
+        -20.92105
+      ]
+    },
+    {
+      "id": "lakefront_market",
+      "label": "Tržiště u Second Tier Wall",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": null,
+      "proposedPagePx": [
+        818,
+        818
+      ],
+      "positionStatus": "text-linked zone; exact parcel unresolved",
+      "authoringPosition": [
+        -0.51742,
+        7.23489,
+        0.70729
+      ],
+      "anchorModelXY": [
+        -0.5174184828644376,
+        7.234886185254767
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": -0.15358696981582637,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          -4.282186602192896,
+          5.7938723034034965
+        ],
+        [
+          2.635414214389566,
+          4.722985314773201
+        ],
+        [
+          3.2473496364640204,
+          8.675900067106037
+        ],
+        [
+          -3.670251180118441,
+          9.746787055736332
+        ]
+      ],
+      "roadConflicts": [
+        "lakefront-east-link",
+        "quips-cross-lane"
+      ],
+      "modelState": "reserved-only",
+      "sourceEvidence": [
+        "ENV-GOTM-366"
+      ],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        -0.51742,
+        0.7072877016465355,
+        -7.23489
+      ]
+    },
+    {
+      "id": "gadrobi_workshops",
+      "label": "Dílny a vozové dvory",
+      "status": "NAVRH",
+      "priority": 2,
+      "sourceAnchor": null,
+      "proposedPagePx": [
+        529,
+        828
+      ],
+      "positionStatus": "game-proposed-zone",
+      "authoringPosition": [
+        -54.04481,
+        -21.44445,
+        0.88749
+      ],
+      "anchorModelXY": [
+        -54.044809163932875,
+        -21.444453885190853
+      ],
+      "proposalOffsetModelXY": [
+        0,
+        0
+      ],
+      "rotationZRadians": -0.15358696981582637,
+      "scale": 1,
+      "reservationPolygonXY": [
+        [
+          -57.88606921102064,
+          -23.379582111083728
+        ],
+        [
+          -50.968468394438176,
+          -24.45046909971402
+        ],
+        [
+          -50.20354911684511,
+          -19.50932565929798
+        ],
+        [
+          -57.121149933427574,
+          -18.438438670667686
+        ]
+      ],
+      "roadConflicts": [],
+      "modelState": "reserved-only",
+      "sourceEvidence": [],
+      "periodCompatibility": "unreviewed; map from TtH, early-book text references",
+      "heightStatus": "proposed terrain function; no measured elevation",
+      "gltfPosition": [
+        -54.04481,
+        0.8874896604993735,
+        21.44445
+      ]
+    }
+  ]
+}

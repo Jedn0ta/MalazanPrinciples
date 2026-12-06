@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "node": "krul_temple",
+      "triangles": 27688,
+      "roundtrip": "PASS"
+    },
+    {
+      "node": "phoenix_inn",
+      "triangles": 14872,
+      "roundtrip": "PASS"
+    },
+    {
+      "node": "hinter_tower",
+      "triangles": 24848,
+      "roundtrip": "PASS"
+    },
+    {
+      "node": "krul_temple_LOD1",
+      "triangles": 3192,
+      "roundtrip": "PASS"
+    },
+    {
+      "node": "phoenix_inn_LOD1",
+      "triangles": 2704,
+      "roundtrip": "PASS"
+    },
+    {
+      "node": "hinter_tower_LOD1",
+      "triangles": 10060,
+      "roundtrip": "PASS"
+    },
+    {
+      "standaloneModels": 6,
+      "originAndImport": "PASS"
+    }
+  ],
+  "placements": 14,
+  "reviewedNotes": 37,
+  "sourceLinks": "PASS",
+  "integratedMeshes": [
+    "krul_temple",
+    "phoenix_inn",
+    "hinter_tower"
+  ],
+  "integratedTransformsAndProxyRemoval": "PASS",
+  "limits": [
+    "No gameplay collision/navmesh check.",
+    "Reserved later parcels have explicitly listed conflicts.",
+    "Source chronology and metric scale are not resolved."
+  ]
+}

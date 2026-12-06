@@ -1,5 +1,7 @@
 # Darujhistan · základy městského modelu
 
+Navazující [sada významných budov](../assets/landmarks/README.md) přidává K’rulův chrám se zvonicí, Phoenix Inn a Hinterovu věž, plán 14 míst a samostatný městský model s jejich osazením. Obsahuje také index knižních popisů prostředí a průběžně zpracované poznámky.
+
 **HRA / ADAPTACE · NÁVRH · revize 2**
 
 ![Objemový celek města kolem zálivu](city-overview.jpg)

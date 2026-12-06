@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "assets": 3,
+  "lod_meshes": 6,
+  "library_files": 2,
+  "checks": [
+    "GLB buffer validity",
+    "named nodes",
+    "finite positions and unit normals",
+    "nondegenerate indexed triangles",
+    "counts and bounds vs manifest",
+    "LOD budget",
+    "byte vertex colours",
+    "no textures",
+    "catalogue transforms"
+  ],
+  "results": [
+    {
+      "asset": "krul_temple",
+      "lod0": 27688,
+      "lod1": 3192,
+      "PASS": true
+    },
+    {
+      "asset": "phoenix_inn",
+      "lod0": 14872,
+      "lod1": 2704,
+      "PASS": true
+    },
+    {
+      "asset": "hinter_tower",
+      "lod0": 24848,
+      "lod1": 10060,
+      "PASS": true
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 2,
+  "status": "NAVRH",
+  "unit": "prototype_unit_not_map_calibrated",
+  "up": "+Z",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "geometry": "no textures; vertex colours; clustered foliage",
+  "limitations": [
+    "Dimensions and all unreferenced shapes are proposed.",
+    "Interiors are shells, not finished game levels.",
+    "No engine colliders or navigation mesh."
+  ],
+  "assets": {
+    "krul_temple": {
+      "name": "K’rulův chrám a zvonice",
+      "status": "NAVRH",
+      "seed": 401,
+      "lods": [
+        {
+          "file": "landmarks_lod0.glb",
+          "node": "krul_temple",
+          "triangles": 27688,
+          "bounds": {
+            "min": [
+              -9.0,
+              -8.5,
+              -0.28
+            ],
+            "max": [
+              9.0,
+              8.5,
+              16.5
+            ]
+          },
+          "cataloguePosition": [
+            -24.0,
+            0,
+            0
+          ],
+          "clusters": 43
+        },
+        {
+          "file": "landmarks_lod1.glb",
+          "node": "krul_temple_LOD1",
+          "triangles": 3192,
+          "bounds": {
+            "min": [
+              -9.0,
+              -8.5,
+              -0.28
+            ],
+            "max": [
+              9.0,
+              8.5,
+              16.5
+            ]
+          },
+          "cataloguePosition": [
+            -24.0,
+            0,
+            0
+          ],
+          "clusters": 34
+        }
+      ],
+      "sourceEvidence": [
+        "ENV-GOTM-179",
+        "ENV-GOTM-181"
+      ],
+      "scope": "courtyard, roof wings, square belfry and spiral stair"
+    },
+    "phoenix_inn": {
+      "name": "Phoenix Inn",
+      "status": "NAVRH",
+      "seed": 402,
+      "lods": [
+        {
+          "file": "landmarks_lod0.glb",
+          "node": "phoenix_inn",
+          "triangles": 14872,
+          "bounds": {
+            "min": [
+              -7.0,
+              -7.65,
+              -0.28
+            ],
+            "max": [
+              7.0,
+              6.5,
+              10.140000343322754
+            ]
+          },
+          "cataloguePosition": [
+            0.0,
+            0,
+            0
+          ],
+          "clusters": 1
+        },
+        {
+          "file": "landmarks_lod1.glb",
+          "node": "phoenix_inn_LOD1",
+          "triangles": 2704,
+          "bounds": {
+            "min": [
+              -7.0,
+              -7.65,
+              -0.28
+            ],
+            "max": [
+              7.0,
+              6.5,
+              10.140000343322754
+            ]
+          },
+          "cataloguePosition": [
+            0.0,
+            0,
+            0
+          ],
+          "clusters": 1
+        }
+      ],
+      "sourceEvidence": [
+        "ENV-GOTM-188",
+        "ENV-GOTM-189",
+        "ENV-GOTM-372",
+        "ENV-GOTM-532"
+      ],
+      "scope": "exterior, tavern shell, gallery, service wing, sloped attic"
+    },
+    "hinter_tower": {
+      "name": "Hinterova věž",
+      "status": "NAVRH",
+      "seed": 403,
+      "lods": [
+        {
+          "file": "landmarks_lod0.glb",
+          "node": "hinter_tower",
+          "triangles": 24848,
+          "bounds": {
+            "min": [
+              -7.0,
+              -8.7,
+              -0.62
+            ],
+            "max": [
+              7.0,
+              7.3,
+              13.549999999999999
+            ]
+          },
+          "cataloguePosition": [
+            24.0,
+            0,
+            0
+          ],
+          "clusters": 131
+        },
+        {
+          "file": "landmarks_lod1.glb",
+          "node": "hinter_tower_LOD1",
+          "triangles": 10060,
+          "bounds": {
+            "min": [
+              -7.0,
+              -8.7,
+              -0.62
+            ],
+            "max": [
+              7.0,
+              7.3,
+              13.549999999999999
+            ]
+          },
+          "cataloguePosition": [
+            24.0,
+            0,
+            0
+          ],
+          "clusters": 121
+        }
+      ],
+      "sourceEvidence": [
+        "ENV-GOTM-240",
+        "ENV-GOTM-241"
+      ],
+      "scope": "doorless entrance, tower shell, garden terrace"
+    }
+  }
+}
