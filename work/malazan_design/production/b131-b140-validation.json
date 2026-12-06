@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "package": "B131-B140",
+  "status": "passed",
+  "asOf": "2026-12-06",
+  "baseCommit": "b06ef59bd44d805bb7ca820e4c6e4c65cd4b6de5",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 70,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "command": "node tools/check-bible.mjs",
+    "cards": 1957,
+    "characters": 1264,
+    "places": 36,
+    "linksChecked": 7018,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 197,
+    "sha256Matched": 197,
+    "completeTextCorpusMatches": 197,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "priorCentralClaims": 963,
+    "priorReadableCardBodies": 1811,
+    "unchangedSceneCatalogs": 6,
+    "unchangedReaderAndGamePoolFiles": 20,
+    "unchangedOtherCensusRows": 1547,
+    "retainedProvenanceRows": 1600,
+    "historicalB110B120AndB130Snapshots": "byte-identical"
+  },
+  "newDocumentLinksChecked": 51,
+  "scope": "Editorial expansion only. New claims are excluded from existing approved reader/game pools; public files contain summaries and evidence locators, not source full text."
+}

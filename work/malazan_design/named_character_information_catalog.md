@@ -1,6 +1,6 @@
 # Named Character Information Catalog
 
-> 2026-12-06, B130: 1,267 accepted named records, 95 linked aliases and all 1,600 provenance rows retained. Rath'K'rul routes to K'rul. Shared-name, title and in-world literary records are not a census of unique natural persons.
+> 2026-12-06, B140: 1,264 accepted named records, 98 linked aliases and all 1,600 provenance rows retained. Serkanos / Rynthan, Sin'b'alle / 'Siballe and Stayandi / Setoc are explicitly reconciled with disclosure boundaries. Records are not a count of unique natural persons.
 
 > Internal, book-locked catalog. Every accepted named identity has a minimum evidence card; depth is proportional to importance. Missing visual, voice or route facts are not invented.
 
@@ -269,7 +269,7 @@
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
 
-## tier_3_supporting_recurring (410)
+## tier_3_supporting_recurring (409)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -683,7 +683,7 @@
 | Y'Ghatan (rat) | named-rat-and-bottle-familiar | bh (scene-gated) | bh p.496 | [B83 new profile](character_tier3_profile_batch_83.md) |
 | Yedan Derryg | named-person-shake-watch-and-commander | rg, dod, tcg (scene-gated) | rg p.696 | [B83 new profile](character_tier3_profile_batch_83.md) |
 
-## tier_4_incidental_or_mentioned (610)
+## tier_4_incidental_or_mentioned (607)
 
 | Identity | Type | Attested books | First direct anchor | Current information depth |
 | --- | --- | --- | --- | --- |
@@ -1155,56 +1155,53 @@
 | Saylan'mathas | named-person-nemil-general | bh | bh p.886 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#saylanmathas). Mention, identity and fate limits remain explicit. |
 | Scalissara | deity-or-ascendant | bh | bh p.329 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#scalissara). Mention, identity and fate limits remain explicit. |
 | Scamper | named-animal-pet | tth | tth p.1267 | Bounded summary: [B130](whole_bible_expansion_batch_130.md#scamper). Mention, identity and fate limits remain explicit. |
-| Scez | named-person-dresser-of-the-dead | dod | dod p.531 | local character-context signals present |
-| Scint | named-person-rat-catchers-guild-member | mt | mt p.624 | local character-context signals present |
-| Scrawl | named-person-tattooist | hoc | hoc p.227 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sebry | named-person-riding-instructor | dhg | dhg p.8 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Second Sister | titled-tiste-andii-temple-member | tth | tth p.955 | name locally attested; scene function not yet deeply audited |
-| Sedara Orr | named-person-trygalle-traveller | bh | bh p.684 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Seerdomin Kahlt | named-person-pannion-temple-master | moi | moi p.371 | name locally attested; scene function not yet deeply audited |
-| Seguleh First | titled-seguleh-officeholder | moi | moi p.303 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Seguleh Second (High House Death) | titled-seguleh-officeholder | moi | moi p.1087 | name locally attested; scene function not yet deeply audited |
-| Selal | named-person-child | dhg | dhg p.66 | name locally attested; scene function not yet deeply audited |
-| Senny | named-person-malazan-soldier | bh | bh p.982 | local character-context signals present |
-| Senorbo | named-person-puzzle-maker | rg | rg p.43 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sepharla | named-person-widow | tth | tth p.50 | name locally attested; scene function not yet deeply audited |
-| Septhune Anabhin | named-person-rashan-cult-delegate | bh | bh p.164 | name locally attested; scene function not yet deeply audited |
-| Serap | named-person-tiste-liosan-ancestor | tcg | tcg p.616 | local character-context signals present |
-| Serkanos | deity-or-divine-aspect-of-justice | rg | rg p.752 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Set'alahd Crool | named-person-jhag-half-blood-warrior | moi | moi p.337 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sever | named-forkrul-assail-inquisitor | dod | dod p.1169 | local character-context signals present |
-| Shades Elar | named-person-soldier | tcg | tcg p.1225 | name locally attested; scene function not yet deeply audited |
-| Sharl | named-person-shake-warrior-and-older-sister | tcg | tcg p.512 | local character-context signals present |
-| Sher'arah of Korel | named-person-historical-commander | rg | rg p.1036 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sherp | named-person-civilian | mt | mt p.322 | local character-context signals present |
-| Shimmer | named-person-crimson-guard-avowed | mt | mt p.826 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Shipwreck | named-person-malazan-soldier | tcg | tcg p.1223 | local character-context signals present |
-| Sidab | named-person-khundryl-warrior | dod | dod p.341 | local character-context signals present |
-| Sidilack | named-person-gral-veteran | rg | rg p.880 | local character-context signals present |
-| Silent God | titled-deity | bh | bh p.868 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Simtal | named-person-darujhistan-noblewoman | gotm | gotm p.603 | local character-context signals present |
-| Sin'b'alle | named-tlan-imass-unbound | hoc | hoc p.15 | local character-context signals present |
-| Sirinth | named-demon | moi | moi p.732 | local character-context signals present |
-| Sixth Sister | titled-tiste-andii-temple-member | tth | tth p.955 | name locally attested; scene function not yet deeply audited |
-| Skamar Ara | named-person-historical-commander | tth | tth p.1358 | name locally attested; scene function not yet deeply audited |
-| Skan Ahl | named-imass-bentract-warrior | tcg | tcg p.61 | local character-context signals present |
-| Skella | named-person-child | tcg | tcg p.836 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Skevos | named-person-kruls-bar-barman | tth | tth p.661 | local character-context signals present |
-| Skilles Naver | named-person-civilian | tth | tth p.1293 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Skoval Hivanar | named-person-historical-imperial-ceda | rg | rg p.52 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Sleg | named-person-letherii-warrior | tcg | tcg p.150 | name locally attested; scene function not yet deeply audited |
-| Sorido | named-person-millers-son | tcg | tcg p.1139 | name locally attested; scene function not yet deeply audited |
-| Sorrel Tawrith | named-person-historical-warlord | bh | bh p.1127 | local character-context signals present |
-| Spanserd | named-person-letherii-guard | dod | dod p.79 | local character-context signals present |
-| Sparkle | named-animal-scorpion | bh | bh p.295 | local character-context signals present |
-| Squirrel | named-animal-cat | moi | moi p.29 | name locally attested; scene function not yet deeply audited |
-| Sradal Purthu | named-person-rashan-cult-delegate | bh | bh p.164 | name locally attested; scene function not yet deeply audited |
-| Sribin | named-person-agent | bh | bh p.164 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
-| Stayandi | named-person-enslaved-girl | rg | rg p.540 | name locally attested; scene function not yet deeply audited |
-| Stebar | named-person-civilian | bh | bh p.678 | local character-context signals present |
-| Steth | named-person-child | bh | bh p.1499 | local character-context signals present |
-| Stonefinder | named-person-anibar | bh | bh p.1012 | name locally attested; scene function not yet deeply audited |
-| Stoople Rott | named-person-grain-magnate | mt | mt p.507 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
+| Scez | named-person-dresser-of-the-dead | dod | dod p.531 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#scez). Mention, identity and fate limits remain explicit. |
+| Scint | named-person-rat-catchers-guild-member | mt | mt p.624 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#scint). Mention, identity and fate limits remain explicit. |
+| Scrawl | named-person-tattooist | hoc | hoc p.227 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#scrawl). Mention, identity and fate limits remain explicit. |
+| Sebry | named-person-riding-instructor | dhg | dhg p.8 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#sebry). Mention, identity and fate limits remain explicit. |
+| Second Sister | titled-tiste-andii-temple-member | tth | tth p.955 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#second-sister). Mention, identity and fate limits remain explicit. |
+| Sedara Orr | named-person-trygalle-traveller | bh | bh p.684 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#sedara-orr). Mention, identity and fate limits remain explicit. |
+| Seerdomin Kahlt | named-person-pannion-temple-master | moi | moi p.371 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#seerdomin-kahlt). Mention, identity and fate limits remain explicit. |
+| Seguleh First | titled-seguleh-officeholder | moi | moi p.303 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#seguleh-first). Mention, identity and fate limits remain explicit. |
+| Seguleh Second (High House Death) | titled-undead-seguleh-with-bounded-early-rank-reference | moi, bh, tth | moi p.1087 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#seguleh-second-high-house-death). Mention, identity and fate limits remain explicit. |
+| Selal | named-person-child | dhg | dhg p.66 | Bounded summary: [B132](whole_bible_expansion_batch_132.md#selal). Mention, identity and fate limits remain explicit. |
+| Senny | named-person-malazan-soldier | bh | bh p.982 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#senny). Mention, identity and fate limits remain explicit. |
+| Senorbo | named-person-puzzle-maker | rg | rg p.43 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#senorbo). Mention, identity and fate limits remain explicit. |
+| Sepharla | named-person-widow | tth | tth p.50 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#sepharla). Mention, identity and fate limits remain explicit. |
+| Septhune Anabhin | named-person-rashan-cult-delegate | bh | bh p.164 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#septhune-anabhin). Mention, identity and fate limits remain explicit. |
+| Serap | named-person-tiste-liosan-ancestor | tcg | tcg p.616 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#serap). Mention, identity and fate limits remain explicit. |
+| Set'alahd Crool | named-person-jhag-half-blood-warrior | moi | moi p.337 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#setalahd-crool). Mention, identity and fate limits remain explicit. |
+| Sever | named-forkrul-assail-inquisitor | dod | dod p.1169 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#sever). Mention, identity and fate limits remain explicit. |
+| Shades Elar | named-person-soldier | tcg | tcg p.1225 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#shades-elar). Mention, identity and fate limits remain explicit. |
+| Sharl | named-person-shake-warrior-and-older-sister | tcg | tcg p.512 | Bounded summary: [B134](whole_bible_expansion_batch_134.md#sharl). Mention, identity and fate limits remain explicit. |
+| Sher'arah of Korel | named-person-historical-commander | rg | rg p.1036 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#sherarah-of-korel). Mention, identity and fate limits remain explicit. |
+| Sherp | named-person-civilian | mt | mt p.322 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#sherp). Mention, identity and fate limits remain explicit. |
+| Shimmer | named-person-crimson-guard-avowed | mt | mt p.826 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#shimmer). Mention, identity and fate limits remain explicit. |
+| Shipwreck | named-person-malazan-soldier | tcg | tcg p.1223 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#shipwreck). Mention, identity and fate limits remain explicit. |
+| Sidab | named-person-khundryl-warrior | dod | dod p.341 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#sidab). Mention, identity and fate limits remain explicit. |
+| Sidilack | named-person-gral-veteran | rg | rg p.880 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#sidilack). Mention, identity and fate limits remain explicit. |
+| Silent God | titled-deity | bh | bh p.868 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#silent-god). Mention, identity and fate limits remain explicit. |
+| Simtal | named-person-darujhistan-noblewoman | gotm | gotm p.603 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#simtal). Mention, identity and fate limits remain explicit. |
+| Sirinth | individual-sirinth-demon-designated-by-kind | moi | moi p.732 | Bounded summary: [B136](whole_bible_expansion_batch_136.md#sirinth). Mention, identity and fate limits remain explicit. |
+| Sixth Sister | titled-tiste-andii-temple-member | tth | tth p.955 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#sixth-sister). Mention, identity and fate limits remain explicit. |
+| Skamar Ara | named-person-historical-commander | tth | tth p.1358 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skamar-ara). Mention, identity and fate limits remain explicit. |
+| Skan Ahl | named-imass-bentract-warrior | tcg | tcg p.61 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skan-ahl). Mention, identity and fate limits remain explicit. |
+| Skella | named-person-child | tcg | tcg p.836 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skella). Mention, identity and fate limits remain explicit. |
+| Skevos | named-person-kruls-bar-barman | tth | tth p.661 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skevos). Mention, identity and fate limits remain explicit. |
+| Skilles Naver | named-person-civilian | tth | tth p.1293 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skilles-naver). Mention, identity and fate limits remain explicit. |
+| Skoval Hivanar | named-person-historical-imperial-ceda | rg | rg p.52 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#skoval-hivanar). Mention, identity and fate limits remain explicit. |
+| Sleg | named-person-letherii-warrior | tcg | tcg p.150 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#sleg). Mention, identity and fate limits remain explicit. |
+| Sorido | named-person-millers-son | tcg | tcg p.1139 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#sorido). Mention, identity and fate limits remain explicit. |
+| Sorrel Tawrith | named-person-historical-warlord | bh | bh p.1127 | Bounded summary: [B138](whole_bible_expansion_batch_138.md#sorrel-tawrith). Mention, identity and fate limits remain explicit. |
+| Spanserd | named-person-letherii-guard | dod | dod p.79 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#spanserd). Mention, identity and fate limits remain explicit. |
+| Sparkle | named-animal-scorpion | bh | bh p.295 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#sparkle). Mention, identity and fate limits remain explicit. |
+| Squirrel | named-animal-cat | moi | moi p.29 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#squirrel). Mention, identity and fate limits remain explicit. |
+| Sradal Purthu | named-person-rashan-cult-delegate | bh | bh p.164 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#sradal-purthu). Mention, identity and fate limits remain explicit. |
+| Sribin | named-person-agent | bh | bh p.164 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#sribin). Mention, identity and fate limits remain explicit. |
+| Stebar | named-person-civilian | bh | bh p.678 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#stebar). Mention, identity and fate limits remain explicit. |
+| Steth | named-person-child | bh | bh p.1499 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#steth). Mention, identity and fate limits remain explicit. |
+| Stonefinder | named-person-anibar | bh | bh p.1012 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#stonefinder). Mention, identity and fate limits remain explicit. |
+| Stoople Rott | named-commercial-list-persona-with-uncertain-reality | mt | mt p.507 | Bounded summary: [B140](whole_bible_expansion_batch_140.md#stoople-rott). Mention, identity and fate limits remain explicit. |
 | Stooply | named-person-sex-worker | dod | dod p.1366 | mentioned-only-or-non-speaking in the single attested book; do not imply an on-page scene |
 | Storby | named-person-merchant-and-wagoner | moi | moi p.25 | local character-context signals present |
 | Storuk | named-person-civilian | bh | bh p.758 | name locally attested; scene function not yet deeply audited |

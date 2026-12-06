@@ -1,5 +1,11 @@
 # Ultimate Malazan Bible Roadmap
 
+## Dokončeno B131–B140 — 2026-12-06
+
+**47 nových souhrnů, pět kapitol světa, tři sloučené duplicity a 86 tvrzení ze 197 přečtených textových stran.** Vlastní text má 1 170 přijatých záznamů; zbývá 94 chybějících souhrnů.
+
+[Stav po B140](production/STAV_BIBLE_PO_B140.md). [Doklady](production/b131-b140-evidence-review.json). [Fronta B141–B150](production/expansion-backlog.json). [Ověření](production/b131-b140-validation.json). Starší datované plány níže jsou historie.
+
 ## Dokončeno B121–B130 — 2026-12-06
 
 **49 nových souhrnů, pět kapitol světa, jeden sloučený alias a 83 tvrzení ze 192 přečtených textových stran.** Ibilar nově získal samostatnou historickou událost nad dříve doloženými údaji. Vlastní text má 1 123 přijatých záznamů; zbývá 144 chybějících souhrnů.

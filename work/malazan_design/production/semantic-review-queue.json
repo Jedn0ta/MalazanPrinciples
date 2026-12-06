@@ -379,7 +379,7 @@
   {
     "id": "rynthan-serkanos-attributed-equivalence",
     "priority": "medium",
-    "status": "open",
+    "status": "resolved-bounded-alias",
     "entities": [
       "character-rynthan",
       "character-serkanos",
@@ -388,7 +388,9 @@
     "finding": "Beak equates Rynthan and Serkanos as worship names; Sarkanos belongs to a separately spelled Jaghut inscription.",
     "source": "work/malazan_design/whole_bible_expansion_batch_128.md",
     "requiredResolution": "Review the existing Serkanos record and preserve the attributed theological basis before a census merge; do not merge Sarkanos by spelling similarity.",
-    "impact": "Current accepted records are not a count of unique divine beings."
+    "impact": "Current accepted records are not a count of unique divine beings.",
+    "resolution": "Serkanos linked to Rynthan with Beak attribution; Sarkanos unchanged.",
+    "resolvedBy": "work/malazan_design/whole_bible_expansion_batch_134.md"
   },
   {
     "id": "catlin-crossing-location-reconciliation",
@@ -402,5 +404,29 @@
     "source": "work/malazan_design/whole_bible_expansion_batch_125.md",
     "requiredResolution": "Use a continuous route or explicit identification before equating every bridge or assigning coordinates.",
     "impact": "The itinerary remains bounded rather than falsely exact."
+  },
+  {
+    "id": "stoople-rott-list-persona",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-stoople-rott"
+    ],
+    "finding": "The commercial list is partly invented and this Fort Shake item is not individually authenticated.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_140.md",
+    "requiredResolution": "Require independent evidence for the claimed business and kinship.",
+    "impact": "Named list persona, not verified business history."
+  },
+  {
+    "id": "simtal-child-uncertain",
+    "priority": "medium",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-simtal"
+    ],
+    "finding": "Coll doubts the pregnancy claim; Murillio explicitly offers a theory.",
+    "source": "work/malazan_design/whole_bible_expansion_batch_136.md",
+    "requiredResolution": "Do not assign a confirmed child or identify it by conjecture.",
+    "impact": "Family history remains bounded."
   }
 ]

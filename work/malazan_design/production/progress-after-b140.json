@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-06",
+  "baseCommit": "b06ef59bd44d805bb7ca820e4c6e4c65cd4b6de5",
+  "completedPackage": "B131-B140",
+  "completedBatches": 10,
+  "newContent": {
+    "worldDossiers": 5,
+    "characterSummaries": 47,
+    "identityMerges": 3,
+    "claims": 86,
+    "distinctFullTextPages": 197
+  },
+  "inventory": {
+    "books": 10,
+    "scope": "Explicit existing-source inventory, not a complete census of every novel subject.",
+    "booksCovered": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "newContentFollowups": 10
+  },
+  "current": {
+    "acceptedCensusRecords": 1264,
+    "linkedAliases": 98,
+    "retainedProvenanceRows": 1600,
+    "substantialCharacterViews": 655,
+    "boundedCharacterNotes": 2,
+    "incidentalCharacterSummaries": 513,
+    "readableCharacterViews": 1170,
+    "incidentalSummaryGaps": 94,
+    "places": 36,
+    "worldDossiers": 46,
+    "worldRelationships": 40,
+    "sceneRecords": 611,
+    "catalogEntries": 1957,
+    "centralClaims": 1049
+  },
+  "remainingPlan": {
+    "incidentalSummaryBatches": [
+      7,
+      10
+    ],
+    "existingSourceInventoryBatches": 0,
+    "knownWorldContinuationTopics": 10,
+    "meaning": "Summary estimate assumes 10-15 records per batch. Further world content, chronology, unresolved identities and discovery are separate; this is not an estimate of whole-bible completion."
+  },
+  "limits": [
+    "Serkanos routes to Rynthan on Beak's attributed name-equivalence; Sarkanos remains a distinct Jaghut record.",
+    "Sin'b'alle routes to 'Siballe through explicit narrator identification; Stayandi routes to Setoc with a Dust of Dreams identity gate.",
+    "Seguleh ranks do not prove the same person holds them across books; Hood's separately named Soldier Baudin remains distinct.",
+    "Sharl's final thoughts reveal that the boys on the shore were named after her brothers who had died years earlier.",
+    "Brevity's reassurance does not establish Sharl's recovery; anonymous descriptions do not settle Sever's individual fate.",
+    "Sirinth's chain break leaves a collar command active; individual binding cases are not a universal magical law.",
+    "Simtal's possible child remains unconfirmed; Sorido is not silently equated to an uncertain adjacent remembered boy.",
+    "Stoople Rott is a named commercial-list persona whose claimed business and kinship are not independently authenticated.",
+    "The Olphara voyage, Sepik resupply order, crypt operations and Wastelands intelligence retain separate evidence voices and actual versus intended outcomes.",
+    "Inventories cover explicit sources; they do not prove novel-wide completeness."
+  ],
+  "nextPackage": "B141-B150",
+  "queue": "expansion-backlog.json"
+}
