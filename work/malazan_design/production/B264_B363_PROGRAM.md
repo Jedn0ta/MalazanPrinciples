@@ -1,6 +1,6 @@
 # B264-B363 - approved expansion program
 
-Darujhistan first. Of the 100 fixed scopes, 30 are complete within their stated evidence boundaries; 70 are planned and not started. New discoveries go to a separate future queue.
+Darujhistan first. Of the 100 fixed scopes, 50 are complete within their stated evidence boundaries; 50 are planned and not started. New discoveries go to a separate future queue.
 
 ## B264-B273 - Darujhistan city atlas
 
@@ -43,29 +43,29 @@ Darujhistan first. Of the 100 fixed scopes, 30 are complete within their stated 
 
 ## B294-B303 - Regional geography and travel
 
-- **B294**: Pale and northern Genabackis - planned-not-started
-- **B295**: Capustan and Coral - planned-not-started
-- **B296**: Seven Cities settlements - planned-not-started
-- **B297**: Seven Cities travel corridors - planned-not-started
-- **B298**: Malaz City and Unta - planned-not-started
-- **B299**: Letheras and waterways - planned-not-started
-- **B300**: Edur and northern Lether - planned-not-started
-- **B301**: The Awl and inland routes - planned-not-started
-- **B302**: Eastern marches and Kolanse - planned-not-started
-- **B303**: Regional route evidence index - planned-not-started
+- **B294**: Pale and northern Genabackis - completed-in-declared-scope; [output](../whole_bible_expansion_batch_294.md)
+- **B295**: Capustan and Coral - completed-in-declared-scope; [output](../whole_bible_expansion_batch_295.md)
+- **B296**: Seven Cities settlements - completed-in-declared-scope; [output](../whole_bible_expansion_batch_296.md)
+- **B297**: Seven Cities travel corridors - completed-in-declared-scope; [output](../whole_bible_expansion_batch_297.md)
+- **B298**: Malaz City and Unta - completed-in-declared-scope; [output](../whole_bible_expansion_batch_298.md)
+- **B299**: Letheras and waterways - completed-in-declared-scope; [output](../whole_bible_expansion_batch_299.md)
+- **B300**: Edur and northern Lether - completed-in-declared-scope; [output](../whole_bible_expansion_batch_300.md)
+- **B301**: The Awl and inland routes - completed-in-declared-scope; [output](../whole_bible_expansion_batch_301.md)
+- **B302**: Eastern marches and Kolanse - completed-in-declared-scope; [output](../whole_bible_expansion_batch_302.md)
+- **B303**: Regional route evidence index - completed-in-declared-scope; [output](../whole_bible_expansion_batch_303.md)
 
 ## B304-B313 - Characters through the story
 
-- **B304**: Bridgeburner appearances and equipment - planned-not-started
-- **B305**: Darujhistan recurring cast - planned-not-started
-- **B306**: Seven Cities recurring cast - planned-not-started
-- **B307**: Bonehunter service states - planned-not-started
-- **B308**: Letherii and Edur service states - planned-not-started
-- **B309**: Tiste appearances and affiliations - planned-not-started
-- **B310**: Non-human viewpoint states - planned-not-started
-- **B311**: Wounds and recovery states - planned-not-started
-- **B312**: Revealed identities and office changes - planned-not-started
-- **B313**: Character state registry integration - planned-not-started
+- **B304**: Bridgeburner appearances and equipment - completed-in-declared-scope; [output](../whole_bible_expansion_batch_304.md)
+- **B305**: Darujhistan recurring cast - completed-in-declared-scope; [output](../whole_bible_expansion_batch_305.md)
+- **B306**: Seven Cities recurring cast - completed-in-declared-scope; [output](../whole_bible_expansion_batch_306.md)
+- **B307**: Bonehunter service states - completed-in-declared-scope; [output](../whole_bible_expansion_batch_307.md)
+- **B308**: Letherii and Edur service states - completed-in-declared-scope; [output](../whole_bible_expansion_batch_308.md)
+- **B309**: Tiste appearances and affiliations - completed-in-declared-scope; [output](../whole_bible_expansion_batch_309.md)
+- **B310**: Non-human viewpoint states - completed-in-declared-scope; [output](../whole_bible_expansion_batch_310.md)
+- **B311**: Wounds and recovery states - completed-in-declared-scope; [output](../whole_bible_expansion_batch_311.md)
+- **B312**: Revealed identities and office changes - completed-in-declared-scope; [output](../whole_bible_expansion_batch_312.md)
+- **B313**: Character state registry integration - completed-in-declared-scope; [output](../whole_bible_expansion_batch_313.md)
 
 ## B314-B323 - Chronology, relationships and knowledge
 

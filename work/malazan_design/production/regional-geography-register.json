@@ -1,0 +1,999 @@
+{
+  "schemaVersion": 1,
+  "package": "B294-B313",
+  "kind": "geography",
+  "scope": "Selected regional settings, travel evidence and character states from all ten novels. Eighteen supplements and two linked registers, not exhaustive maps, complete biographies or a rereading of every novel. Structured refinements may revisit previously documented events.",
+  "gameAdmission": "not-admitted",
+  "entries": [
+    {
+      "entryId": "regional-northern-campaign",
+      "kind": "geography",
+      "claimId": "expansion-b294-northern-campaign",
+      "dossierId": "world-regional-pale-north",
+      "subjectIds": [],
+      "bookId": "gotm",
+      "scene": "Tattersail recalls the northern campaign before the battle of Pale",
+      "status": "reported",
+      "voice": "Campaign background focalized through Tattersail",
+      "summary": "The Fifth Army had advanced east along the northern edge of the Rhivi Plain before becoming trapped in fighting in Blackdog Forest. Brood and the Crimson Guard oppose it there, while the siege at Pale is a separate position. This supplies a campaign corridor and distinct theatres, not a measured road connecting every named location.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0059.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0060.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Rhivi Plain",
+          "Blackdog Forest",
+          "Pale"
+        ],
+        "orderedStops": [
+          "northern Rhivi Plain",
+          "Blackdog Forest"
+        ],
+        "travelMode": "military advance",
+        "measurements": [],
+        "obstacles": [
+          "opposing armies"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-pale-refugees",
+      "kind": "geography",
+      "claimId": "expansion-b294-pale-refugees",
+      "dossierId": "world-regional-pale-north",
+      "subjectIds": [],
+      "bookId": "gotm",
+      "scene": "Crokus encounters refugees outside Darujhistan",
+      "status": "observed-with-background",
+      "voice": "Crokus sees the arrivals; narration describes their preceding journey",
+      "summary": "Refugees who escaped Pale during the battle arrive by wagon after crossing the southern Rhivi Plain and the Gadrobi Hills to Jatem's Worry. Their exhaustion is part of the observed arrival. The named sequence supports this escape corridor without establishing its mileage, every overnight stop or its safety for later travellers.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0235.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Pale",
+          "Rhivi Plain",
+          "Gadrobi Hills",
+          "Jatem's Worry"
+        ],
+        "orderedStops": [
+          "Pale",
+          "southern Rhivi Plain",
+          "Gadrobi Hills",
+          "Jatem's Worry"
+        ],
+        "travelMode": "wagon",
+        "measurements": [],
+        "obstacles": [
+          "siege escape",
+          "exhaustion"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-pale-east-exit",
+      "kind": "geography",
+      "claimId": "expansion-b294-pale-east-exit",
+      "dossierId": "world-regional-pale-north",
+      "subjectIds": [],
+      "bookId": "gotm",
+      "scene": "Lorn leaves Pale's East Gate before dawn",
+      "status": "observed-and-planned",
+      "voice": "Narrated departure and Lorn's forward expectations",
+      "summary": "Lorn leaves through the East Gate with a mount and packhorse. The Tahlyn Mountains lie to her right as the Rhivi Plain extends toward the Catlin Plain; she expects to reach the first wellspring by midday. This is her particular departure and water plan, not a universal half-day travel time or a surveyed location for the spring.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0313.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0314.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Pale East Gate",
+          "Tahlyn Mountains",
+          "Rhivi Plain",
+          "Catlin Plain",
+          "first wellspring"
+        ],
+        "orderedStops": [
+          "Pale East Gate",
+          "first wellspring"
+        ],
+        "travelMode": "mounted travel with packhorse",
+        "measurements": [
+          {
+            "text": "by midday",
+            "status": "expected arrival after this pre-dawn departure"
+          }
+        ],
+        "obstacles": [
+          "water resupply"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-capustan-return",
+      "kind": "geography",
+      "claimId": "expansion-b295-capustan-return",
+      "dossierId": "world-regional-capustan-coral",
+      "subjectIds": [],
+      "bookId": "moi",
+      "scene": "Itkovian prepares the rescued party's return",
+      "status": "planned",
+      "voice": "Itkovian gives the itinerary; the entourage departs",
+      "summary": "After repairs and the construction of travois, Itkovian orders travel through the night with arrival at Capustan's gates at dawn. The visible undead ay pulling the injured are to enter the city and the barracks compound, while other T'lan Imass remain concealed. The departure is observed; the announced dawn arrival remains an itinerary at this point.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0310.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0311.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0312.txt"
+      ],
+      "detail": {
+        "locations": [
+          "plain west of Capustan",
+          "Capustan gates",
+          "Grey Swords barracks compound"
+        ],
+        "orderedStops": [
+          "plain west of Capustan",
+          "Capustan gates",
+          "Grey Swords barracks compound"
+        ],
+        "travelMode": "mounted escort, carriage and travois",
+        "measurements": [
+          {
+            "text": "through the night; dawn arrival",
+            "status": "Itkovian itinerary"
+          }
+        ],
+        "obstacles": [
+          "injured travellers"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-coral-north-road",
+      "kind": "geography",
+      "claimId": "expansion-b295-coral-north-road",
+      "dossierId": "world-regional-capustan-coral",
+      "subjectIds": [],
+      "bookId": "moi",
+      "scene": "Picker surveys Coral's northern approach",
+      "status": "observed",
+      "voice": "Narrated terrain at the reconnaissance position",
+      "summary": "Outside Coral's north wall, a winding trader road passes through neglected coppiced parkland, straightens across a killing field and crosses a steep dry moat on a narrow stone bridge. The gate passage is only about a wagon wide and the doors are bronze-sheeted. These are siege-era access constraints, not evidence that every gate has the same construction.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0998.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Coral north wall",
+          "parkland",
+          "killing field",
+          "dry moat",
+          "north gate"
+        ],
+        "orderedStops": [
+          "parkland road",
+          "killing field",
+          "stone bridge",
+          "north gate"
+        ],
+        "travelMode": "road approach",
+        "measurements": [
+          {
+            "text": "two hundred paces",
+            "status": "described width of killing field"
+          }
+        ],
+        "obstacles": [
+          "exposed ground",
+          "narrow bridge and gate"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-coral-reconnaissance",
+      "kind": "geography",
+      "claimId": "expansion-b295-coral-reconnaissance",
+      "dossierId": "world-regional-capustan-coral",
+      "subjectIds": [],
+      "bookId": "moi",
+      "scene": "Picker and Antsy look down toward the enemy's assembly",
+      "status": "observed-with-attribution",
+      "voice": "Picker observes the position; Antsy assesses its military limits",
+      "summary": "Picker's party lies beside an overgrown woodcutter's path on an east-facing mountainside. Coral's walls are to their southeast, the killing field opposite and the parkland to their left. Antsy warns that the occupied trenches were hiding places, not a well-designed defensive position. Relative directions and his judgement remain tied to this viewpoint.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0998.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0999.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Coral",
+          "east-facing mountainside",
+          "woodcutter path",
+          "entrenchments"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [
+          {
+            "text": "thirty or forty paces up the flank",
+            "status": "approximate reconnaissance position"
+          }
+        ],
+        "obstacles": [
+          "enemy assembly",
+          "poor defensive layout"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-hissar-arrival",
+      "kind": "geography",
+      "claimId": "expansion-b296-hissar-arrival",
+      "dossierId": "world-regional-seven-cities-ports",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Wickan troops disembark in Hissar's Imperial Harbour",
+      "status": "observed",
+      "voice": "Duiker watches from the harbour-entrance tower",
+      "summary": "Hissar's Imperial Harbour receives transport ships carrying Wickan riders and their horses. Duiker watches the crowded quayside from the entrance-tower parapet. The scene establishes a military landing place and an elevated observation point; it does not supply a complete harbour plan or the capacity of every quay.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0026.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0027.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Hissar Imperial Harbour",
+          "harbour-entrance tower",
+          "quayside"
+        ],
+        "orderedStops": [
+          "transport ships",
+          "quayside"
+        ],
+        "travelMode": "ship and gangplank",
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-hissar-aren-fleet",
+      "kind": "geography",
+      "claimId": "expansion-b296-hissar-aren-fleet",
+      "dossierId": "world-regional-seven-cities-ports",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Duiker watches the bay after Admiral Nok's departure",
+      "status": "reported",
+      "voice": "Duiker knows the departure order and expected journey",
+      "summary": "The Sahul Fleet has left Hissar that morning under Pormqual's recall, bound for Aren on a journey described as taking a month. From the sea wall Duiker looks across the bay into the Sahul Sea. The duration belongs to this fleet movement and cannot be applied automatically to a fast vessel or a different season.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0102.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Hissar",
+          "Sahul Sea",
+          "Aren"
+        ],
+        "orderedStops": [
+          "Hissar",
+          "Aren"
+        ],
+        "travelMode": "fleet passage",
+        "measurements": [
+          {
+            "text": "one month",
+            "status": "stated duration of this fleet journey"
+          }
+        ],
+        "obstacles": [
+          "withdrawal of naval protection"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-sialk-harbour-state",
+      "kind": "geography",
+      "claimId": "expansion-b296-sialk-harbour-state",
+      "dossierId": "world-regional-seven-cities-ports",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Duiker sees the burning city while following the retreat",
+      "status": "observed-with-inference",
+      "voice": "Duiker sees smoke and recalls Sialk's small garrison",
+      "summary": "Sialk had a Marine stronghouse and compound at the harbour, with a separate jetty and three patrol craft. Duiker sees that the city is burning but does not know whether the garrison escaped. The harbour facilities are supported; his fear that the Marines died protecting civilians is not a confirmed casualty report.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0238.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Sialk",
+          "harbour compound",
+          "jetty"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [],
+        "obstacles": [
+          "uprising",
+          "fire",
+          "unknown garrison outcome"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-sialk-odhan-retreat",
+      "kind": "geography",
+      "claimId": "expansion-b297-sialk-odhan-retreat",
+      "dossierId": "world-regional-seven-cities-corridors",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Duiker follows Coltaine's trail inland",
+      "status": "observed-with-assessment",
+      "voice": "Duiker follows the track and weighs possible destinations",
+      "summary": "The army and refugees leave a trail southwest into the Sialk Odhan. Duiker considers Caron Tepasi, sixty leagues away, as a possible source of help, but hostile Tithan clans and scarce water at the start of the dry season make the prospect desperate. Caron Tepasi is a considered option here, not a stop already reached.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0238.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Sialk Odhan",
+          "Caron Tepasi"
+        ],
+        "orderedStops": [
+          "retreat trail",
+          "Sialk Odhan"
+        ],
+        "travelMode": "army and refugee movement",
+        "measurements": [
+          {
+            "text": "sixty leagues",
+            "status": "distance to considered refuge Caron Tepasi"
+          }
+        ],
+        "obstacles": [
+          "hostile clans",
+          "scarce water",
+          "pursuit"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-sekala-ford",
+      "kind": "geography",
+      "claimId": "expansion-b297-sekala-ford",
+      "dossierId": "world-regional-seven-cities-corridors",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Dawn at the Sekala crossing",
+      "status": "observed-with-attribution",
+      "voice": "Duiker sees cattle and dust; List attributes the concealment to Sormo",
+      "summary": "Cattle crowd the oxbow island while the crossing proceeds, and a dense dust cloud settles over the ford. Duiker observes that the crossing is obscured; List attributes the effect to Sormo and awakened spirits. The record preserves a temporary river-crossing arrangement and its reported magical cover, not a permanent bridge or an enduring weather condition.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0368.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0369.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Sekala",
+          "oxbow island",
+          "ford"
+        ],
+        "orderedStops": [
+          "oxbow island",
+          "Sekala ford"
+        ],
+        "travelMode": "livestock and army crossing",
+        "measurements": [],
+        "obstacles": [
+          "enemy approach",
+          "limited visibility"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-sekala-bridge-detour",
+      "kind": "geography",
+      "claimId": "expansion-b297-sekala-bridge-detour",
+      "dossierId": "world-regional-seven-cities-corridors",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "Command discussion after the crossing",
+      "status": "reported",
+      "voice": "Bult reports the pursuit route and estimates its delay",
+      "summary": "Bult says Kamist Reloe is heading north to cross at Sekala town, where a stone bridge stands at the river mouth. He estimates a loss of ten or eleven days. This is an attributed military detour and estimate; it does not prove that the entire pursuing force uses that bridge, since other enemy contingents remain with the retreating army.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0392.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Sekala town",
+          "Sekala river mouth"
+        ],
+        "orderedStops": [
+          "pursuer position",
+          "Sekala town bridge"
+        ],
+        "travelMode": "military detour",
+        "measurements": [
+          {
+            "text": "ten or eleven days",
+            "status": "Bult estimate of delay"
+          }
+        ],
+        "obstacles": [
+          "river crossing constraint",
+          "continuing pursuit by other forces"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-mock-hold-access",
+      "kind": "geography",
+      "claimId": "expansion-b298-mock-hold-access",
+      "dossierId": "world-regional-malaz-unta",
+      "subjectIds": [],
+      "bookId": "gotm",
+      "scene": "Young Ganoes watches the Mouse riots from Mock's Hold",
+      "status": "observed",
+      "voice": "Prologue narration and Ganoes viewpoint",
+      "summary": "Mock's Hold stands on a cliff above Malaz City; a switchback stair cut into limestone reaches the higher Pinnacle. The drop is described as eighty armspans or more, with the Hold's wall adding six. These local measures should be retained in their original units rather than converted into a precise modern elevation model.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0003.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0004.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Mock's Hold",
+          "Pinnacle",
+          "Malaz City"
+        ],
+        "orderedStops": [
+          "city below",
+          "limestone switchback stair",
+          "Pinnacle"
+        ],
+        "travelMode": "stairs",
+        "measurements": [
+          {
+            "text": "eighty armspans or more; six additional for the wall",
+            "status": "local vertical description"
+          }
+        ],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-mouse-river",
+      "kind": "geography",
+      "claimId": "expansion-b298-mouse-river",
+      "dossierId": "world-regional-malaz-unta",
+      "subjectIds": [],
+      "bookId": "gotm",
+      "scene": "Ganoes looks inland from the Hold",
+      "status": "observed",
+      "voice": "Prologue geographical description",
+      "summary": "The Mouse lies on Malaz City's inland edge, its hovels and overgrown tiers divided by a silt-laden river flowing toward the harbour. Much of the city separates the Hold viewpoint from the riots. The account gives relative settlement structure and drainage direction, not a street-by-street plan or a straight river course.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0004.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Mouse Quarter",
+          "Malaz City",
+          "river",
+          "harbour"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-unta-round",
+      "kind": "geography",
+      "claimId": "expansion-b298-unta-round",
+      "dossierId": "world-regional-malaz-unta",
+      "subjectIds": [],
+      "bookId": "dhg",
+      "scene": "The Cull at Judgement's Round",
+      "status": "observed",
+      "voice": "Narration of the priest entering the Round and Felisin looking beyond its walls",
+      "summary": "In Unta, the Avenue of Souls leads into Judgement's Round, where a fountain occupies the central area. Beyond its enclosing walls rise painted spires and domes; the wider coastal setting includes a bay, reef, salt marshes and sunken islands. The scene does not locate the Round at a measured distance from the shore.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0003.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0008.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Unta",
+          "Avenue of Souls",
+          "Judgement's Round",
+          "bay",
+          "reef"
+        ],
+        "orderedStops": [
+          "Avenue of Souls",
+          "Judgement's Round"
+        ],
+        "travelMode": "street approach",
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-letheras-canal-tier",
+      "kind": "geography",
+      "claimId": "expansion-b299-letheras-canal-tier",
+      "dossierId": "world-regional-letheras-water",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "Brys attends the morning Drownings",
+      "status": "observed",
+      "voice": "Brys finds Eberict above the canal",
+      "summary": "Brys finds Eberict on the Second Tier overlooking the canal used for the Drownings. This establishes a raised viewing level beside an urban waterway and a specific coercive use of that space. The passage does not name this canal or establish a bridge, an unobstructed swimming route, or a full canal network.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0184.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Letheras",
+          "Second Tier",
+          "unnamed canal"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-gedry-return-estimate",
+      "kind": "geography",
+      "claimId": "expansion-b299-gedry-return-estimate",
+      "dossierId": "world-regional-letheras-water",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "The royal council discusses the returning delegation",
+      "status": "planned",
+      "voice": "The Preda gives an expedited estimate; Brys adds the upstream leg",
+      "summary": "The Preda expects the hastened delegation to reach the Mouth at Gedry within a week. Brys then reckons three days upstream to the court's city. The two estimates describe separate legs and different source voices; they are not a measured journey already completed or a guarantee for ordinary river traffic.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0702.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Mouth at Gedry",
+          "Letheras"
+        ],
+        "orderedStops": [
+          "Mouth at Gedry",
+          "Letheras"
+        ],
+        "travelMode": "upstream river passage",
+        "measurements": [
+          {
+            "text": "a week or less to Gedry; then three days upstream",
+            "status": "Preda estimate followed by Brys reckoning"
+          }
+        ],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-edur-fleet-inference",
+      "kind": "geography",
+      "claimId": "expansion-b299-edur-fleet-inference",
+      "dossierId": "world-regional-letheras-water",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "Bugg briefs Tehol on the war",
+      "status": "inferred-from-report",
+      "voice": "Bugg separates believed fleet position from inferred intent",
+      "summary": "Bugg reports that the Edur fleet is believed to be in the Ouster Sea opposite Lenth, at the edge of Gedry Bay. From that position he infers an intention to sail up the Lether River, perhaps coordinating with the land armies against Letheras. His inference must not be presented as a witnessed completed voyage.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0987.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Ouster Sea",
+          "Lenth",
+          "Gedry Bay",
+          "Lether River",
+          "Letheras"
+        ],
+        "orderedStops": [
+          "reported Ouster Sea position",
+          "Gedry Bay",
+          "Lether River",
+          "Letheras"
+        ],
+        "travelMode": "inferred fleet approach",
+        "measurements": [],
+        "obstacles": [
+          "war",
+          "uncertain coordination"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-hiroth-north-beach",
+      "kind": "geography",
+      "claimId": "expansion-b300-hiroth-north-beach",
+      "dossierId": "world-regional-edur-north",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "Trull waits for the midnight council",
+      "status": "observed",
+      "voice": "Trull walks to the shore after failing to sleep",
+      "summary": "Trull walks to a pebble beach north of the Hiroth village and the river mouth. The midnight council is still ahead of him. This is a local shore relationship, without a measured separation, a named river or proof of a constructed road along the beach.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0037.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Hiroth village",
+          "river mouth",
+          "north pebble beach"
+        ],
+        "orderedStops": [
+          "Hiroth village",
+          "north pebble beach"
+        ],
+        "travelMode": "walking",
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-hiroth-south-strand",
+      "kind": "geography",
+      "claimId": "expansion-b300-hiroth-south-strand",
+      "dossierId": "world-regional-edur-north",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "Udinaas works on the Sengar fishing nets",
+      "status": "observed-with-background",
+      "voice": "Udinaas work and restricted movements are described",
+      "summary": "Udinaas repairs nets and attaches stone weights on the strand south of the river mouth for the Sengar family's four Knarri fisherboats. As a former sailor held in slavery, he is forbidden to leave land. His restricted access cannot be treated as a rule applying to all residents or as evidence that the water itself is impassable.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0044.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Hiroth village",
+          "river mouth",
+          "south working strand"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [
+          {
+            "text": "four Knarri fisherboats",
+            "status": "household fleet, not harbour capacity"
+          }
+        ],
+        "obstacles": [
+          "enslaved worker forbidden to leave land"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-edur-trate-descent",
+      "kind": "geography",
+      "claimId": "expansion-b300-edur-trate-descent",
+      "dossierId": "world-regional-edur-north",
+      "subjectIds": [],
+      "bookId": "mt",
+      "scene": "Seren and Buruk leave Edur territory on foot",
+      "status": "planned",
+      "voice": "Seren assesses the remaining descent and intended boat hire",
+      "summary": "Near the edge of Edur territory, Seren expects another day descending to the river and another day by hired boat down to Trate. Without their wagons, she carries their possessions and supplies while Buruk struggles with a staff. These are journey-specific expectations, and the boat has not yet been hired in this scene.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0740.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Edur territory boundary",
+          "river",
+          "Trate"
+        ],
+        "orderedStops": [
+          "Edur territory boundary",
+          "river",
+          "Trate"
+        ],
+        "travelMode": "walking then intended hired riverboat",
+        "measurements": [
+          {
+            "text": "about one day to the river; another downstream",
+            "status": "Seren estimates"
+          }
+        ],
+        "obstacles": [
+          "fatigue",
+          "lost wagon transport"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-drene-expedition-range",
+      "kind": "geography",
+      "claimId": "expansion-b301-drene-expedition-range",
+      "dossierId": "world-regional-awl-drene",
+      "subjectIds": [],
+      "bookId": "rg",
+      "scene": "Bivatt reaches the northern shore in King Dishonor's last days",
+      "status": "reported",
+      "voice": "Narrated expedition distance and relative city position",
+      "summary": "Bivatt's expedition is twenty-one days by wagon from Drene. At the shore, Drene is described as the nearest city, three weeks away to the southwest, with Awl lands directly south. These mutually compatible descriptions belong to this expedition and period; they do not justify calculating a fixed road length from an assumed wagon speed.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0033.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0035.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Drene",
+          "northern shore",
+          "Awl lands"
+        ],
+        "orderedStops": [
+          "Drene",
+          "northern shore"
+        ],
+        "travelMode": "wagon-supported expedition",
+        "measurements": [
+          {
+            "text": "twenty-one days / three weeks",
+            "status": "this expedition distance in time"
+          }
+        ],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-northern-shore-hazard",
+      "kind": "geography",
+      "claimId": "expansion-b301-northern-shore-hazard",
+      "dossierId": "world-regional-awl-drene",
+      "subjectIds": [],
+      "bookId": "rg",
+      "scene": "Bivatt examines the coast reached by shipwrecked fishermen",
+      "status": "observed-with-background",
+      "voice": "Bivatt sees the storm coast; narration recounts the fishing boat loss",
+      "summary": "The exposed coast is battered by heavy seas and wind. The fishermen who found the site reached land after their boat was wrecked, and the bluff is undercut above the strand. This supports a dangerous landing environment at this site, not a claim that every northern Letherii port is unusable.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0033.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0034.txt"
+      ],
+      "detail": {
+        "locations": [
+          "northern shore",
+          "undercut bluff",
+          "strand"
+        ],
+        "orderedStops": [],
+        "travelMode": "hazardous sea landing",
+        "measurements": [],
+        "obstacles": [
+          "heavy surf",
+          "wrecked boat",
+          "undercut bluff"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-canoes-inland-uncertainty",
+      "kind": "geography",
+      "claimId": "expansion-b301-canoes-inland-uncertainty",
+      "dossierId": "world-regional-awl-drene",
+      "subjectIds": [],
+      "bookId": "rg",
+      "scene": "Bivatt studies the beached war canoes",
+      "status": "inferred-from-report",
+      "voice": "Bivatt reasons from intact, deliberately beached craft",
+      "summary": "Bivatt sees rows of intact war canoes drawn high onto the beach. She infers that their occupants disembarked and probably moved inland, but lacks the expected reports from Awl territory. The canoes' presence is observed; the inland route, destinations and identity of the absent travellers are not established by these pages.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0034.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0035.txt"
+      ],
+      "detail": {
+        "locations": [
+          "northern shore",
+          "Awl lands",
+          "unknown inland destination"
+        ],
+        "orderedStops": [
+          "beached canoes",
+          "unknown inland destination"
+        ],
+        "travelMode": "inferred disembarkation and inland movement",
+        "measurements": [],
+        "obstacles": [
+          "missing reports",
+          "unknown route"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-estobanse-testimony",
+      "kind": "geography",
+      "claimId": "expansion-b302-estobanse-testimony",
+      "dossierId": "world-regional-kolanse-marches",
+      "subjectIds": [],
+      "bookId": "tcg",
+      "scene": "Kalyth describes Kolanse to Gesler and Stormy",
+      "status": "reported",
+      "voice": "Kalyth supplies regional geography and acknowledges uncertainty about drought timing",
+      "summary": "Kalyth describes Estobanse as a spring-fed valley province between northern and southern mountain ranges, with sea to the east and plains to the west. She distinguishes it from drought-stricken territories and the dry Elan Plains. This is her regional testimony; her admitted uncertainty does not establish when the drought began or a universal condition across Kolanse.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0114.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0115.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Estobanse Province",
+          "northern mountains",
+          "southern mountains",
+          "eastern sea",
+          "western plains",
+          "Elan Plains"
+        ],
+        "orderedStops": [],
+        "travelMode": null,
+        "measurements": [],
+        "obstacles": [],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-glass-desert-plan",
+      "kind": "geography",
+      "claimId": "expansion-b302-glass-desert-plan",
+      "dossierId": "world-regional-kolanse-marches",
+      "subjectIds": [],
+      "bookId": "tcg",
+      "scene": "Tavore explains the divided invasion plan",
+      "status": "planned",
+      "voice": "Tavore states her intended route; Abrastal objects and names an alternative",
+      "summary": "Tavore chooses the Glass Desert to the east, intending to emerge southwest of Estobanse and draw enemy forces. Abrastal calls the southern caravan tracks the viable overland routes; the Perish are assigned the southern approach. This records competing assessments and a plan, not proof at this moment that either force has completed its crossing.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0270.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0271.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Glass Desert",
+          "southwest of Estobanse",
+          "southern caravan tracks",
+          "Bay of Kolanse",
+          "Spire"
+        ],
+        "orderedStops": [
+          "Bonehunter position",
+          "Glass Desert",
+          "southwest of Estobanse"
+        ],
+        "travelMode": "planned army march",
+        "measurements": [],
+        "obstacles": [
+          "water and food limits",
+          "reputedly impassable terrain"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "regional-glass-desert-ground",
+      "kind": "geography",
+      "claimId": "expansion-b302-glass-desert-ground",
+      "dossierId": "world-regional-kolanse-marches",
+      "subjectIds": [],
+      "bookId": "tcg",
+      "scene": "Officers report after a difficult desert march",
+      "status": "reported",
+      "voice": "Faradan Sort and Kindly report transport losses and failed magical prospecting",
+      "summary": "Faradan Sort reports that broken ground is damaging wagons and laming draught animals. The mages cannot access their warrens here and therefore cannot establish whether deep groundwater exists. Proposed wells would cost days with uncertain benefit. Magical inability to locate water is not evidence that the desert contains no water at any depth.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0432.txt"
+      ],
+      "detail": {
+        "locations": [
+          "Glass Desert",
+          "route toward Kolanse"
+        ],
+        "orderedStops": [],
+        "travelMode": "wagons and marching troops",
+        "measurements": [],
+        "obstacles": [
+          "rough ground",
+          "lame animals",
+          "water shortage",
+          "uncertain groundwater"
+        ],
+        "geometry": "not-established"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    }
+  ]
+}

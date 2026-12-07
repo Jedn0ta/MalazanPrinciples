@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "package": "B294-B313",
+  "kind": "character-state",
+  "scope": "Selected regional settings, travel evidence and character states from all ten novels. Eighteen supplements and two linked registers, not exhaustive maps, complete biographies or a rereading of every novel. Structured refinements may revisit previously documented events.",
+  "gameAdmission": "not-admitted",
+  "entries": [
+    {
+      "entryId": "state-fiddler-short-sword",
+      "kind": "character-state",
+      "claimId": "expansion-b304-fiddler-short-sword",
+      "dossierId": "world-states-bridgeburner-equipment",
+      "subjectIds": [
+        "character-fiddler",
+        "character-whiskeyjack"
+      ],
+      "bookId": "gotm",
+      "scene": "Rainy watch on the palace turret",
+      "status": "observed-with-testimony",
+      "voice": "Narrated handling of equipment and Fiddler comments",
+      "summary": "On watch with Whiskeyjack, Fiddler unstraps his sword belt and sets down the scabbarded shortsword. He dislikes carrying it and speaks of his earlier stone-cutting work. This is a sapper's equipment and personal account in this scene, not proof that he is permanently unarmed or incapable of close combat.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0145.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0146.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "equipment",
+          "service-background"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-fiddler-hedge-arbalest",
+      "kind": "character-state",
+      "claimId": "expansion-b304-fiddler-hedge-arbalest",
+      "dossierId": "world-states-bridgeburner-equipment",
+      "subjectIds": [
+        "character-fiddler",
+        "character-hedge"
+      ],
+      "bookId": "gotm",
+      "scene": "Squad preparation in Darujhistan",
+      "status": "observed",
+      "voice": "Narrated maintenance activity",
+      "summary": "Fiddler and Hedge have dismantled their large arbalest and are cleaning and examining its parts while the squad prepares for a fight. The weapon is present but disassembled at this moment. The scene does not show either man carrying it ready to fire or establish a full standard equipment list for every sapper.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0522.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "equipment",
+          "readiness"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-whiskeyjack-parley-kit",
+      "kind": "character-state",
+      "claimId": "expansion-b304-whiskeyjack-parley-kit",
+      "dossierId": "world-states-bridgeburner-equipment",
+      "subjectIds": [
+        "character-whiskeyjack",
+        "character-dujek-onearm"
+      ],
+      "bookId": "moi",
+      "scene": "Arrival at the parley with Brood",
+      "status": "observed-with-identification",
+      "voice": "The Mhybe describes the riders and Korlat identifies Whiskeyjack",
+      "summary": "At the parley, the grey-bearded officer Korlat identifies as Whiskeyjack wears a visored helm, chain camail and battered calf-length mail repaired with leather stitching. He rides beside Dujek's unprotected left side. Dujek wears plain armour, a standard shortsword and a grey cape with a silver fastening. These are distinct personal appearances at this meeting.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0086.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0087.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "appearance",
+          "equipment",
+          "position"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-cutter-return-blades",
+      "kind": "character-state",
+      "claimId": "expansion-b305-cutter-return-blades",
+      "dossierId": "world-states-daru-cast",
+      "subjectIds": [
+        "character-crokus",
+        "character-rallick-nom"
+      ],
+      "bookId": "tth",
+      "scene": "Unexpected confrontation outside the Phoenix Inn",
+      "status": "observed",
+      "voice": "Narrated exchange of blades before recognition",
+      "summary": "On his return, Cutter attacks an unidentified approaching man with thrown and replacement knives. The opponent wields two heavy tjaluks; recognition ends the fight. This is an armed and reflexive Cutter in the later novel, not an equipment template for the young thief in the first book.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0267.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0268.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "equipment",
+          "behaviour"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-rallick-recognition-limit",
+      "kind": "character-state",
+      "claimId": "expansion-b305-rallick-recognition-limit",
+      "dossierId": "world-states-daru-cast",
+      "subjectIds": [
+        "character-crokus",
+        "character-rallick-nom"
+      ],
+      "bookId": "tth",
+      "scene": "Conversation immediately after the mistaken attack",
+      "status": "disputed-assumption",
+      "voice": "Rallick asks about Guild membership and Cutter explicitly denies it",
+      "summary": "Rallick reads the changed fighting style as a possible sign of Guild membership, but Cutter denies belonging to the Guild. The exchange distinguishes apparent training from confirmed affiliation. Rallick's first guess must not become a faction assignment or establish who taught Cutter every technique.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0267.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0268.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "affiliation",
+          "observer-knowledge"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-rallick-dust-application",
+      "kind": "character-state",
+      "claimId": "expansion-b305-rallick-dust-application",
+      "dossierId": "world-states-daru-cast",
+      "subjectIds": [
+        "character-rallick-nom"
+      ],
+      "bookId": "gotm",
+      "scene": "Preparation while hunting Ocelot",
+      "status": "observed-with-warning",
+      "voice": "Rallick recalls Baruk warning, then applies the powder himself",
+      "summary": "Rallick carries Baruk's old pouch of reddish powder and rubs its contents into his skin despite remembering a warning against skin contact. He uses the supply up, turns the stained pouch inside out and continues the hunt. This establishes preparation and custody at this point; he does not yet know the extent or duration of any resulting change.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0520.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0521.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "equipment",
+          "bodily-exposure",
+          "custody"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-duiker-dosu-cover",
+      "kind": "character-state",
+      "claimId": "expansion-b306-duiker-dosu-cover",
+      "dossierId": "world-states-seven-cities-cast",
+      "subjectIds": [
+        "character-duiker"
+      ],
+      "bookId": "dhg",
+      "scene": "Duiker moves through the uprising near Hissar",
+      "status": "observed-performance",
+      "voice": "Duiker speaks as an apparent Dosii sympathizer while narration retains his actual viewpoint",
+      "summary": "Duiker claims kin in Hissar and support for liberation to pass armed groups, then deliberately draws out a Dosii accent when questioned by mutineers. These statements belong to his cover. They do not establish his true family relations, political allegiance or agreement with the violence he is investigating.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0212.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0218.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "disguise",
+          "allegiance",
+          "observer-knowledge"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-fiddler-gral-cover",
+      "kind": "character-state",
+      "claimId": "expansion-b306-fiddler-gral-cover",
+      "dossierId": "world-states-seven-cities-cast",
+      "subjectIds": [
+        "character-fiddler"
+      ],
+      "bookId": "dhg",
+      "scene": "Departure through Caravan Gate and along the coastal road",
+      "status": "observed-with-private-concern",
+      "voice": "The Red Blade treats him as Gral; Fiddler fears recognition by actual Gral travellers",
+      "summary": "Fiddler wears a desert veil, rides a Gral gelding and sustains the impression that he is a Gral traveller. His private fear of meeting a real Gral tribesman makes the disguise explicit. The horse, clothing and social performance do not change his origin or guarantee that the disguise will survive every encounter.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0117.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0118.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "disguise",
+          "equipment",
+          "travel"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-felisin-cull-state",
+      "kind": "character-state",
+      "claimId": "expansion-b306-felisin-cull-state",
+      "dossierId": "world-states-seven-cities-cast",
+      "subjectIds": [
+        "character-felisin-paran"
+      ],
+      "bookId": "dhg",
+      "scene": "Felisin waits in the chained line at Judgement's Round",
+      "status": "observed-with-memory",
+      "voice": "Felisin contrasts protected childhood with her current imprisonment",
+      "summary": "Felisin now stands shackled among the Cull's prisoners while Lady Gaesen recognizes her as the youngest daughter of House Paran. Her memories contrast this exposure with the sealed, guarded family home during an earlier Season of Rot. Noble identity persists as recognition, but no longer supplies the physical protection she once enjoyed.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0004.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0005.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0008.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "social-position",
+          "captivity",
+          "identity"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-strings-squad-command",
+      "kind": "character-state",
+      "claimId": "expansion-b307-strings-squad-command",
+      "dossierId": "world-states-bonehunter-service",
+      "subjectIds": [
+        "character-fiddler"
+      ],
+      "bookId": "hoc",
+      "scene": "Strings introduces himself to the new Fourth Squad",
+      "status": "reported-office",
+      "voice": "Strings states the current chain of command to his recruits",
+      "summary": "Strings announces that he is the Fourth Squad's sergeant under Lieutenant Ranal in the Ninth Company, commanded by Keneb. The unit is undermanned and another recruit is expected. This is an early service arrangement, not a permanent command chart for the army's later campaigns or a statement that all soldiers already know their officers personally.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0276.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "office",
+          "unit",
+          "scene-date"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-tarr-corporal-appointment",
+      "kind": "character-state",
+      "claimId": "expansion-b307-tarr-corporal-appointment",
+      "dossierId": "world-states-bonehunter-service",
+      "subjectIds": [
+        "character-tarr",
+        "character-fiddler"
+      ],
+      "bookId": "hoc",
+      "scene": "The squad's first naming and assignment conversation",
+      "status": "observed-appointment",
+      "voice": "Strings appoints Tarr; other recruits describe his training",
+      "summary": "Strings makes Tarr corporal during the conversation. Koryk praises Tarr's resistance behind a shield and later his crossbow loading, while Tarr says he counterattacks when opponents tire. The appointment is directly given; the combat qualities are testimony in this exchange, not quantified statistics or proof of every claimed training feat.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0277.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "office",
+          "reported-skills"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-masan-bonehunter-badge",
+      "kind": "character-state",
+      "claimId": "expansion-b307-masan-bonehunter-badge",
+      "dossierId": "world-states-bonehunter-service",
+      "subjectIds": [
+        "character-masan-gilani"
+      ],
+      "bookId": "bh",
+      "scene": "On deck after the fleet confrontation",
+      "status": "observed",
+      "voice": "Narration describes Masan clothing and her own handiwork",
+      "summary": "Masan Gilani has removed her armour and wrapped herself in a heavy woollen cloak against the cold. Her newly sewn Bonehunter badge uses silver, crimson and gold thread. This is a documented later garment state and one soldier's handiwork; the text here does not define the badge's complete design or require every soldier to wear an identical version.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1130.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "appearance",
+          "equipment",
+          "unit-insignia"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-rhulad-funerary-body",
+      "kind": "character-state",
+      "claimId": "expansion-b308-rhulad-funerary-body",
+      "dossierId": "world-states-lether-edur-service",
+      "subjectIds": [
+        "character-rhulad",
+        "character-udinaas"
+      ],
+      "bookId": "mt",
+      "scene": "Udinaas prepares Rhulad in the House of the Dead",
+      "status": "observed",
+      "voice": "Narration follows the preparation of the frozen corpse",
+      "summary": "Rhulad's frozen body still holds the strange sword while Udinaas prepares it with heated gold coins and wax. Gold is chosen for his noble and blooded status; the work proceeds across the body in stages. The coating is funerary preparation, not ordinary battle armour voluntarily donned by a living warrior.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0446.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0450.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0451.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0452.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "bodily-state",
+          "equipment",
+          "social-position"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-rhulad-returned-state",
+      "kind": "character-state",
+      "claimId": "expansion-b308-rhulad-returned-state",
+      "dossierId": "world-states-lether-edur-service",
+      "subjectIds": [
+        "character-rhulad",
+        "character-udinaas"
+      ],
+      "bookId": "mt",
+      "scene": "Udinaas reflects on the return from the House of the Dead",
+      "status": "reported-aftermath",
+      "voice": "Udinaas remembers the living, screaming Rhulad and speculates about what comes next",
+      "summary": "Udinaas now understands that Rhulad has returned alive, trapped in the coins and wax of the funerary preparation. He recalls having quieted Rhulad's screams. His expectations about madness, removing the coins and the sword's purpose remain his interpretations, rather than a clinical prognosis or an observed later removal of the coating.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0540.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0541.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0542.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "bodily-state",
+          "pain",
+          "interpretation"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-brohl-drene-overseer",
+      "kind": "character-state",
+      "claimId": "expansion-b308-brohl-drene-overseer",
+      "dossierId": "world-states-lether-edur-service",
+      "subjectIds": [
+        "character-brohl-handar"
+      ],
+      "bookId": "rg",
+      "scene": "Brohl watches the looting of an Awl camp",
+      "status": "observed-office",
+      "voice": "Narration names his new appointment and describes his discomfort",
+      "summary": "Brohl Handar appears as the newly appointed Tiste Edur Overseer of Drene, seated awkwardly on an unfamiliar saddle beside the Atri-Preda. He witnesses the looting and capture of herds for the Factor. The office and his participation in this expedition are established; they do not make every action of the Letherii troops his personal order.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0057.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "office",
+          "affiliation",
+          "appearance"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-trull-shorning",
+      "kind": "character-state",
+      "claimId": "expansion-b309-trull-shorning",
+      "dossierId": "world-states-tiste",
+      "subjectIds": [
+        "character-trull-sengar"
+      ],
+      "bookId": "hoc",
+      "scene": "Trull is bound and Shorn",
+      "status": "observed-punishment",
+      "voice": "Prologue narration describes the punishment and its social meaning",
+      "summary": "Trull is chained, marked across the forehead, stripped of his braid and treated with an unguent intended to remove the remaining hair. The Shorning makes him an outcast whom his brothers formally disown. This imposed condition belongs to this stage of his story and cannot be projected onto earlier scenes simply because those scenes occur in a later-published book.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0005.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "appearance",
+          "captivity",
+          "affiliation"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-trull-released-needs",
+      "kind": "character-state",
+      "claimId": "expansion-b309-trull-released-needs",
+      "dossierId": "world-states-tiste",
+      "subjectIds": [
+        "character-trull-sengar",
+        "character-onrack"
+      ],
+      "bookId": "hoc",
+      "scene": "Trull stands after Onrack frees him",
+      "status": "observed-with-testimony",
+      "voice": "Trull struggles upright and explains the return of ordinary bodily needs",
+      "summary": "After release, Trull can stand only slowly and wants clean water. He says Onrack's sword severed the Shorning's sustaining sorcery and that ordinary bodily needs have returned. Physical release and this reported magical change do not establish restored social membership or the reversal of every mark of the punishment.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0308.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "mobility",
+          "bodily-state",
+          "affiliation"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-spinnock-heirloom",
+      "kind": "character-state",
+      "claimId": "expansion-b309-spinnock-heirloom",
+      "dossierId": "world-states-tiste",
+      "subjectIds": [
+        "character-spinnock-durav"
+      ],
+      "bookId": "tth",
+      "scene": "Spinnock oils his sword while seated on his bed",
+      "status": "observed-with-history",
+      "voice": "Narration describes the weapon and its remembered lineage",
+      "summary": "Spinnock tends a copper-hued iron sword associated with House Durav and the Hust Forge in Kharkanas. Its horn grip, shaped edges and faint glyphs belong to this particular heirloom; oiling it awakens a minor protection against corrosion. The account also imagines possible future owners, which must not be recorded as completed changes of custody.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0188.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0189.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "equipment",
+          "custody",
+          "maintenance"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-onrack-broken-state",
+      "kind": "character-state",
+      "claimId": "expansion-b310-onrack-broken-state",
+      "dossierId": "world-states-nonhuman",
+      "subjectIds": [
+        "character-onrack"
+      ],
+      "bookId": "hoc",
+      "scene": "After the attack by the freed Hounds",
+      "status": "observed-with-self-assessment",
+      "voice": "Narration records bodily destruction; Onrack identifies lost capacities",
+      "summary": "Onrack loses his left arm, suffers a shattered chest and finds that he cannot become dust. He understands his connection to the Ritual as broken and later says he can no longer sense gates, although he can still rise, walk and retrieve his sword. This is loss and continued function in the same scene, not total immobility or ordinary human mortality.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0424.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0425.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0426.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "injury",
+          "mobility",
+          "capacity-change"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-onrack-living-state",
+      "kind": "character-state",
+      "claimId": "expansion-b310-onrack-living-state",
+      "dossierId": "world-states-nonhuman",
+      "subjectIds": [
+        "character-onrack"
+      ],
+      "bookId": "rg",
+      "scene": "Arrival through Quick Ben's gate into the cold realm",
+      "status": "observed-with-uncertainty",
+      "voice": "Quick Ben and Trull see a breathing flesh-and-blood Onrack",
+      "summary": "Onrack emerges breathing, with smooth skin, green eyes and a muscular living body, still wearing remnants of rotted fur. He asks whether this is mortality, illusion or a spirit journey. Quick Ben thinks it is real but is unsure of the realm's identification. The visible transformation is supported without claiming a proven mechanism or permanent condition in every realm.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0648.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0649.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0650.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "appearance",
+          "bodily-state",
+          "uncertain-mechanism"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-gurull-new-flight-form",
+      "kind": "character-state",
+      "claimId": "expansion-b310-gurull-new-flight-form",
+      "dossierId": "world-states-nonhuman",
+      "subjectIds": [
+        "character-gu-rull"
+      ],
+      "bookId": "dod",
+      "scene": "GuRull launches from Ampelas Rooted on reconnaissance",
+      "status": "observed",
+      "voice": "Narration follows the assassin adapting to newly altered anatomy",
+      "summary": "Gu'Rull deploys wings described as a month old and opens two new eyes beneath his jaw for the first time. The combined forward and downward views initially confuse him before he separates them into a usable panorama. This recent bodily configuration and adjustment should not be assigned to every earlier appearance or to all K'Chain individuals.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0035.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0036.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "appearance",
+          "anatomy-change",
+          "sensory-adjustment"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-whiskeyjack-leg-parley",
+      "kind": "character-state",
+      "claimId": "expansion-b311-whiskeyjack-leg-parley",
+      "dossierId": "world-states-wounds-recovery",
+      "subjectIds": [
+        "character-whiskeyjack"
+      ],
+      "bookId": "moi",
+      "scene": "The Mhybe observes the arriving officer",
+      "status": "observed",
+      "voice": "External observation at the parley",
+      "summary": "The officer identified as Whiskeyjack sits upright but holds his left leg awkwardly, with the boot out of its stirrup. This supplies an observable mobility accommodation at the parley. It does not by itself reveal the injury's full cause, what treatment has been refused or any later consequence.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0086.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0087.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "injury",
+          "posture",
+          "observer-knowledge"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-itkovian-sealed-pain",
+      "kind": "character-state",
+      "claimId": "expansion-b311-itkovian-sealed-pain",
+      "dossierId": "world-states-wounds-recovery",
+      "subjectIds": [
+        "character-itkovian",
+        "character-karnadas"
+      ],
+      "bookId": "moi",
+      "scene": "Itkovian wakes after emergency treatment",
+      "status": "observed-with-concealment",
+      "voice": "Itkovian privately experiences severe pain while reassuring Karnadas",
+      "summary": "Itkovian's flesh has been closed, yet turning his head, sitting up and flexing his knee cause substantial pain. He keeps his expression controlled and minimizes the discomfort to Karnadas. A witness hearing that reassurance would not necessarily know his actual condition; sealed wounds and readiness for unrestricted exertion are separate states.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0623.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "injury",
+          "recovery",
+          "concealed-pain"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-rallick-hand-shoulder",
+      "kind": "character-state",
+      "claimId": "expansion-b311-rallick-hand-shoulder",
+      "dossierId": "world-states-wounds-recovery",
+      "subjectIds": [
+        "character-rallick-nom",
+        "character-crokus"
+      ],
+      "bookId": "tth",
+      "scene": "Immediately after the mistaken encounter outside the inn",
+      "status": "observed",
+      "voice": "Blood is visible from Rallick hand; he identifies the thrown knife in his shoulder",
+      "summary": "Rallick's palm is cut during the encounter, and when Cutter searches the ground for his thrown knife, Rallick directs him to his left shoulder. The conversation continues despite these wounds. Continuing to speak and fight does not establish that the injuries are trivial, treated or already healed.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0267.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0268.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "injury",
+          "equipment-state",
+          "recovery-unknown"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-strings-fiddler-reveal",
+      "kind": "character-state",
+      "claimId": "expansion-b312-strings-fiddler-reveal",
+      "dossierId": "world-states-identity-office",
+      "subjectIds": [
+        "character-fiddler"
+      ],
+      "bookId": "hoc",
+      "scene": "Strings reflects on Braven Tooth and the origin of military names",
+      "status": "narrative-identification",
+      "voice": "The same focalized scene names Strings and recalls Fiddler own naming",
+      "summary": "The squad scene follows Strings and then explicitly recalls Fiddler's own naming by Whiskeyjack. This connects the current sergeant to the established character for readers at this disclosure point. It does not give every recruit access to his earlier identity or permit the later name to appear automatically in earlier scenes.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0276.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0277.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0278.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "identity",
+          "reader-knowledge",
+          "office"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-cutter-crokus-reveal",
+      "kind": "character-state",
+      "claimId": "expansion-b312-cutter-crokus-reveal",
+      "dossierId": "world-states-identity-office",
+      "subjectIds": [
+        "character-crokus",
+        "character-rallick-nom"
+      ],
+      "bookId": "tth",
+      "scene": "Recognition ends the encounter with Rallick",
+      "status": "explicit-identification",
+      "voice": "Cutter names himself Crokus Younghand and Rallick recognizes him",
+      "summary": "Cutter interrupts the fight by identifying himself as Crokus Younghand, and Rallick accepts that recognition. His account of leaving with the Malazans and returning this night belongs to the conversation. The identity link does not erase the changes between the young thief and the later traveller or make the exchange known to absent characters.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0267.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0268.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "identity",
+          "relationship",
+          "observer-knowledge"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    },
+    {
+      "entryId": "state-gruntle-office-background",
+      "kind": "character-state",
+      "claimId": "expansion-b312-gruntle-office-background",
+      "dossierId": "world-states-identity-office",
+      "subjectIds": [
+        "character-gruntle"
+      ],
+      "bookId": "moi",
+      "scene": "Gruntle talks with the new Mortal Sword of Togg and Fanderay",
+      "status": "explicit-office-with-testimony",
+      "voice": "The interlocutor names Gruntle office; Gruntle recounts his former work and reluctance",
+      "summary": "Gruntle is addressed as Trake's Mortal Sword and replies that he had been a caravan guard who did not ask for this role. Their conversation exposes uncertainty about what the office demands. A confirmed title should therefore not be treated as proof of formal theological education, willing acceptance of all obligations or a complete set of powers.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1147.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1148.txt"
+      ],
+      "detail": {
+        "aspects": [
+          "office",
+          "service-background",
+          "knowledge-limit"
+        ],
+        "validity": "cited-scene-only",
+        "identityMerge": "not-performed"
+      },
+      "gameAdmission": "not-admitted",
+      "knowledgeAdmission": "not-granted"
+    }
+  ]
+}

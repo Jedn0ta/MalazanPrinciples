@@ -1,3 +1,5 @@
+> [Regional geography — B303](work/malazan_design/whole_bible_expansion_batch_303.md) · [Character states — B313](work/malazan_design/whole_bible_expansion_batch_313.md) · [Current status](work/malazan_design/production/STAV_BIBLE_PO_B313.md).
+
 > [Individual magical capabilities - B284-B293](work/malazan_design/whole_bible_expansion_batch_293.md). [Current status](work/malazan_design/production/STAV_BIBLE_PO_B293.md).
 
 > [Magic systems and exceptions — B274–B283](work/malazan_design/whole_bible_expansion_batch_283.md). [Current status](work/malazan_design/production/STAV_BIBLE_PO_B283.md).

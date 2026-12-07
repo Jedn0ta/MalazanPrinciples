@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "updatedOn": "2026-12-07",
-  "currentBiblePackage": "B284-B293",
-  "predecessorBiblePackage": "B274-B283",
-  "baseCommit": "e488f69ebc8a5959bcbc86b6ae17d093e919f418",
+  "currentBiblePackage": "B294-B313",
+  "predecessorBiblePackage": "B284-B293",
+  "baseCommit": "d7a0e7e418ba5dda7dbc028e832b5540bfb96764",
   "authority": "The version of this file on main identifies the integrated package. A local copy alone is not proof of publication; verify the remote branch and its commit before continuing.",
   "contentStatus": "completed-in-declared-scope",
   "wholeBibleComplete": false,
-  "nextNewBibleBatch": "B294",
+  "nextNewBibleBatch": "B314",
   "reservedBatchRange": {
     "from": "B206",
     "to": "B233",
     "purpose": "Separate game pilot; completion and publication are not asserted by this bible package."
   },
   "currentSources": {
-    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B293.md",
-    "evidence": "work/malazan_design/production/b284-b293-evidence-review.json",
-    "validation": "work/malazan_design/production/b284-b293-validation.json",
+    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B313.md",
+    "evidence": "work/malazan_design/production/b294-b313-evidence-review.json",
+    "validation": "work/malazan_design/production/b294-b313-validation.json",
     "magicCases": "work/malazan_design/production/magic-use-register.json",
     "sceneDossiers": "work/malazan_design/production/scene-dossier-register.json",
     "relationshipStates": "work/malazan_design/production/relationship-state-register.json",
@@ -25,7 +25,9 @@
     "darujhistanAtlas": "work/malazan_design/production/darujhistan-textual-atlas.json",
     "program": "work/malazan_design/production/b264-b363-program.json",
     "magicAtlas": "work/malazan_design/production/magic-system-atlas.json",
-    "individualCapabilities": "work/malazan_design/production/individual-capability-register.json"
+    "individualCapabilities": "work/malazan_design/production/individual-capability-register.json",
+    "regionalGeography": "work/malazan_design/production/regional-geography-register.json",
+    "characterStates": "work/malazan_design/production/character-state-register.json"
   },
   "completionCriteria": [
     "Every stated claim has an original-book source and bounded disclosure gate.",
@@ -34,7 +36,7 @@
     "Only the reviewed publication manifest is integrated into the current remote main branch.",
     "The published tree is compared with the prepared files before delivery."
   ],
-  "remainingScope": "Continue B294-B303 regional geography and travel. Full personal repertoires, all scenes and exhaustive novel coverage are not claimed complete.",
+  "remainingScope": "Continue B314-B323 chronology, relationships and knowledge. Exhaustive regional maps, personal histories and all novel scenes remain outside this package.",
   "activeProgram": "B264-B363",
-  "programStatus": "30-completed-70-planned"
+  "programStatus": "50-completed-50-planned"
 }

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "package": "B294-B313",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "d7a0e7e418ba5dda7dbc028e832b5540bfb96764",
+  "scope": "Prepared content and local validation; publication must be verified against a remote commit.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test --test-reporter=tap tools/bible.test.mjs",
+      "passed": 126,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 8814,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 54,
+    "worldDossiers": 18,
+    "regionalEntries": 27,
+    "characterStateEntries": 27,
+    "charactersInNewRegister": 20
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 173,
+    "legacySceneRecords": 611,
+    "catalogCards": 2080,
+    "centralClaims": 1603
+  },
+  "sourceReview": {
+    "reviewedExtractionPages": 77,
+    "books": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "completeCitedPagesRead": true,
+    "hashAndCorpusComparison": "passed",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "preservation": {
+    "baseBlobsVerified": 1257,
+    "priorClaimsPreserved": 1549,
+    "priorCardBodiesPreserved": 2062,
+    "protectedFilesUnchanged": 437,
+    "changedMarkdownLinksChecked": 9366,
+    "darujhistanAtlas": "unchanged",
+    "magicSystemsAtlas": "unchanged",
+    "individualCapabilities": "unchanged",
+    "gameAndApprovedBookSources": "unchanged",
+    "historicalSnapshots": "unchanged",
+    "errors": []
+  },
+  "program": {
+    "approvedBatches": 100,
+    "completedInDeclaredScope": 50,
+    "plannedNotStarted": 50,
+    "next": "B314"
+  },
+  "limitations": [
+    "Selected regional and character states, not exhaustive maps, biographies or novel coverage.",
+    "Structured refinements may revisit already discussed events.",
+    "Planned travel, attributed estimates and observed arrivals remain distinct.",
+    "Character conditions are scene-specific; publication order is not story chronology.",
+    "No automatic game mechanics, NPC knowledge or identity merges.",
+    "Source pages use extraction numbering; no new visual PDF verification."
+  ],
+  "integrationCorrections": [
+    "Current nextPackage names B314-B323 consistently with nextBatch B314.",
+    "Historical tests retain frozen inventories and compare current continuation separately.",
+    "Current book inventories include character-state claims through explicit dossier membership; older state claims are not silently re-certified."
+  ]
+}

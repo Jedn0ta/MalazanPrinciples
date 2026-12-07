@@ -1,3 +1,4 @@
+import {loadRegionalCharacterStates,renderRegionalCharacterStates} from './regional-character-states.mjs';
 import {loadIndividualCapabilities,renderIndividualCapabilities} from './individual-capabilities.mjs';
 import {loadMagicSystemAtlas,renderMagicSystemAtlas} from './magic-system-atlas.mjs';
 import {loadDarujhistanAtlas,renderDarujhistanAtlas} from './darujhistan-atlas.mjs';
@@ -19,6 +20,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(sourcePath(root,p),'utf8');
 const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const {cards,manifest}=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
 const errors=[];let links=0;
+const regionalStates=loadRegionalCharacterStates(read,cards);
+for(const [kind,batch,key] of [['geography',303,'regionalGeographyEntryCount'],['character-state',313,'characterStateEntryCount']]){if(read('work/malazan_design/whole_bible_expansion_batch_'+batch+'.md')!==renderRegionalCharacterStates(regionalStates,kind))errors.push('Stale register: '+kind);if(manifest[key]!==regionalStates.entries.filter(e=>e.kind===kind).length)errors.push('Stale register count: '+kind);}
 const capabilities=loadIndividualCapabilities(read,cards);
 if(read('work/malazan_design/whole_bible_expansion_batch_293.md')!==renderIndividualCapabilities(capabilities))errors.push('Stale individual capabilities');
 if(manifest.individualCapabilityCount!==capabilities.entries.length)errors.push('Stale capability count');
@@ -28,8 +31,8 @@ if(manifest.magicSystemEntryCount!==systems.entries.length)errors.push('Stale ma
 const atlas=loadDarujhistanAtlas(read,cards);
 if(read('work/malazan_design/whole_bible_expansion_batch_273.md')!==renderDarujhistanAtlas(atlas))errors.push('Stale Darujhistan atlas');
 const coverage=buildBookCoverage(read);
-if(JSON.stringify(coverage)!==JSON.stringify(JSON.parse(read('work/malazan_design/production/book-coverage-after-b293.json'))))errors.push('Stale book coverage inventory');
-for(const b of coverage.books){const p='work/malazan_design/production/coverage-'+b.book+'-after-b293.md';if(read(p)!==renderBookCoverage(b,'B293'))errors.push('Stale book coverage page: '+b.book);for(const m of read(p).matchAll(/\[[^\]]*\]\(([^)]+)\)/g)){if(/^https?:/.test(m[1]))continue;links++;const target=path.resolve(root,path.dirname(p),m[1].split('#')[0]);if(!fs.existsSync(target))errors.push('Broken inventory link: '+p+' -> '+m[1]);}}
+if(JSON.stringify(coverage)!==JSON.stringify(JSON.parse(read('work/malazan_design/production/book-coverage-after-b313.json'))))errors.push('Stale book coverage inventory');
+for(const b of coverage.books){const p='work/malazan_design/production/coverage-'+b.book+'-after-b313.md';if(read(p)!==renderBookCoverage(b,'B313'))errors.push('Stale book coverage page: '+b.book);for(const m of read(p).matchAll(/\[[^\]]*\]\(([^)]+)\)/g)){if(/^https?:/.test(m[1]))continue;links++;const target=path.resolve(root,path.dirname(p),m[1].split('#')[0]);if(!fs.existsSync(target))errors.push('Broken inventory link: '+p+' -> '+m[1]);}}
 const thematic=loadThematicScenes(read,cards);
 if(read('work/malazan_design/whole_bible_expansion_batch_253.md')!==renderThematicScenes(thematic))errors.push('Stale thematic scene document');
 if(manifest.editorialSceneDossierCount!==thematic.scenes.length||manifest.relationshipStateCount!==thematic.states.length)errors.push('Stale thematic counts');
