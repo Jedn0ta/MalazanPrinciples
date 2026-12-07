@@ -26,3 +26,7 @@ Každé tvrzení zachovává knihu, konkrétní strany a povahu informace. Rozli
 Veřejným výchozím stavem je B205. Čísla B206–B233 jsou vyhrazena samostatné místní práci na herním pilotu; tento zápis nepotvrzuje její dokončení ani zveřejnění. Původní herní soubory se touto dávkou nemění.
 
 Zůstává další obsah románů, dosud nepokryté regiony, řemesla a [sémantické otázky](semantic-review-queue.json). Přesná geometrie, ceny, výkon zařízení a herní pravidla se z těchto scén automaticky nedoplňují. Starší zdrojové texty, census, historické inventury a schválené podklady jsou zachovány.
+
+## Dokončení přerušené integrace
+
+Při obnovení práce bylo znovu přečteno všech 34 uvedených stran a ověřeno všech 31 tvrzení. [Záznam tří zpřesnění](b234-b243-recovery-review.json) odděluje polohu dolu od přesného geometrického středu, zachovává nejasnost započtení Harridict a odstraňuje nedoložené označení sousední budovy. Tyto opravy nejsou počítány jako nová tvrzení. [Stav pro další pokračování](CONTINUATION_STATE.json) rozlišuje dokončení konkrétní dávky od úplnosti celé bible.

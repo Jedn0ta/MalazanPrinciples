@@ -1,22 +1,8 @@
-> Aktuálně po B243: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B243.md).
-
-> Aktuálně po B205: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B205.md).
-
-> Aktuálně po B195: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B195.md).
-
 # Malazan Principles
 
-Aktuálně: [dokončeno všech 20 dávek B166–B185](work/malazan_design/production/STAV_BIBLE_PO_B185.md). Přibylo 19 kapitol světa, 58 tvrzení, 15 událostních kotev a přiřazení zdrojů míst a kultur. Starší datované přehledy níže jsou historie.
+**Aktuální obsah bible: B234–B243.** Deset dokončených kapitol světa, 31 doložených tvrzení a 10 vazeb. [Rozsah a výsledky](work/malazan_design/production/STAV_BIBLE_PO_B243.md) · [Jednoznačný stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
 
-Aktuálně: [dokončeno všech 15 dávek B151–B165](work/malazan_design/production/STAV_BIBLE_PO_B165.md). Všech 1 260 přijatých záznamů má čitelný text; dosavadní konkrétní fronta je uzavřena. Starší datované přehledy níže jsou historie.
-
-Aktuálně: [dokončeno B141–B150](work/malazan_design/production/STAV_BIBLE_PO_B150.md), 49 nových souhrnů a pět kapitol světa. Další fronta: B151–B160. Starší datované přehledy níže jsou historie.
-
-Aktuálně: [dokončeno B131–B140](work/malazan_design/production/STAV_BIBLE_PO_B140.md), 47 nových souhrnů a pět kapitol světa. Další fronta: B141–B150. Starší datované přehledy níže jsou historie.
-
-Aktuálně: [dokončeno B121–B130](work/malazan_design/production/STAV_BIBLE_PO_B130.md), 49 nových souhrnů a pět navazujících kapitol světa. Další fronta: B131–B140.
-
-Aktuálně: [dokončeno B111–B120](work/malazan_design/production/STAV_BIBLE_PO_B120.md), 49 nových souhrnů, pět kapitol světa a přehledy všech deseti knih.
+Tato verze začleňuje dříve připravenou dávku nad B205. B206–B233 jsou vyhrazena samostatné herní práci a nejsou touto bibliografickou dávkou prohlášena za dokončená. Celá série není prohlášena za vyčerpávajícím způsobem zpracovanou.
 
 **Podklady pro herní příběh:** [výběr podle cílové knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.
 
@@ -48,3 +34,26 @@ Interní bible a její index obsahují spoilery napříč deseti knihami. Označ
 Knižní fakt, interpretace, výtvarná volba a herní adaptace mají odlišný status. Technická validace ani počet odkazů nejsou důkazem úplnosti nebo správnosti interpretace.
 
 Repozitář nyní obsahuje dokumentaci; cesty do původního lokálního knižního korpusu a historických nástrojů nejsou automaticky dostupné na GitHubu. Zachovávejte je jako provenienci. Chybějící zdroj označte jako nedostupný, nikoli nově ověřený. Celé knihy ani textovou cache kvůli opravě těchto cest nenahrávejte.
+
+## Historické milníky
+
+Následující přehledy zachycují stav v době vzniku. Jejich tehdejší další kroky nejsou současným zadáním.
+
+> Stav po B243: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B243.md).
+
+> Stav po B205: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B205.md).
+
+> Stav po B195: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B195.md).
+
+Milník: [dokončeno všech 20 dávek B166–B185](work/malazan_design/production/STAV_BIBLE_PO_B185.md). Přibylo 19 kapitol světa, 58 tvrzení, 15 událostních kotev a přiřazení zdrojů míst a kultur. Starší datované přehledy níže jsou historie.
+
+Milník: [dokončeno všech 15 dávek B151–B165](work/malazan_design/production/STAV_BIBLE_PO_B165.md). Všech 1 260 přijatých záznamů má čitelný text; dosavadní konkrétní fronta je uzavřena. Starší datované přehledy níže jsou historie.
+
+Milník: [dokončeno B141–B150](work/malazan_design/production/STAV_BIBLE_PO_B150.md), 49 nových souhrnů a pět kapitol světa. Další fronta: B151–B160. Starší datované přehledy níže jsou historie.
+
+Milník: [dokončeno B131–B140](work/malazan_design/production/STAV_BIBLE_PO_B140.md), 47 nových souhrnů a pět kapitol světa. Další fronta: B141–B150. Starší datované přehledy níže jsou historie.
+
+Milník: [dokončeno B121–B130](work/malazan_design/production/STAV_BIBLE_PO_B130.md), 49 nových souhrnů a pět navazujících kapitol světa. Další fronta: B131–B140.
+
+Milník: [dokončeno B111–B120](work/malazan_design/production/STAV_BIBLE_PO_B120.md), 49 nových souhrnů, pět kapitol světa a přehledy všech deseti knih.
+

@@ -1,3 +1,5 @@
+> **Platný stav pro navázání:** [B234–B243 a hranice dokončení](production/CONTINUATION_STATE.json). Rozpracovaná dávka je v této verzi začleněna; následující nové číslo bible je B244. Starší datované oddíly jsou historie.
+
 ## Dokončeno B234–B243 — 7. prosince 2026
 
 Deset nových kapitol ze všech deseti knih: **31 tvrzení, 10 vazeb a 34 doložených textových stran**. Sklady, služby, trhy, důlní provoz, zásobování a tlak na zdroje. [Aktuální stav](production/STAV_BIBLE_PO_B243.md), [doklady](production/b234-b243-evidence-review.json), [kontroly](production/b234-b243-validation.json). B206–B233 jsou vyhrazeny samostatnému hernímu pilotu; starší datované oddíly níže zachycují historii.

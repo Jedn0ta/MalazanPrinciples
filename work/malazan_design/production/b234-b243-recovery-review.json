@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "package": "B234-B243",
+  "reviewedOn": "2026-12-07",
+  "baseCommit": "04119e49f58adb36b3faed2bcf457458664c0bb0",
+  "completePagesReread": 34,
+  "sourceHashMatches": 34,
+  "corpusMatches": 34,
+  "claimsReviewed": 31,
+  "corrections": [
+    {
+      "claimId": "expansion-b237-karsa-s-lakeside-raid-trading-street-storage-loft-and-captive-quarters-loft-cellar",
+      "reason": "The cited page establishes a warehouse opposite his position, but does not independently name the building he has just left. Remove the unsupported building classification.",
+      "before": "A warehouse opposite the barn has a high interior, a loading loft beneath a slate roof, hanging chains and pulleys, and ground-level doors being barred. Karsa climbs to the open loft. When he subsequently crashes through the floor, the cellar below is empty but smells of salted fish and contains salty scales. These traces suggest prior storage; they do not establish an intact fish stock, a safe load rating or a universal warehouse design.",
+      "after": "The warehouse Karsa approaches has a high interior, a loading loft beneath a slate roof, hanging chains and pulleys, and ground-level doors being barred. Karsa climbs to the open loft. When he subsequently crashes through the floor, the cellar below is empty but smells of salted fish and contains salty scales. These traces suggest prior storage; they do not establish an intact fish stock, a safe load rating or a universal warehouse design.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0106.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0107.txt"
+      ]
+    },
+    {
+      "claimId": "expansion-b241-humble-measure-s-mine-settlement-labour-and-environmental-damage-settlement",
+      "reason": "Equidistance is not a surveyed midpoint on a straight road. Preserve the source relation without inventing map geometry.",
+      "before": "Humble Measure's mine is described as an enormous pit facing a tunnelled cliff, midway between Darujhistan and Gredfallan Annexe and linked by raised roads. Its town-sized settlement has eight hundred people, including indentured workers, enslaved people, prisoners, guards and numerous service trades. The figure is the settlement's population, not eight hundred miners or a population estimate for Darujhistan.",
+      "after": "Humble Measure's mine is described as an enormous pit facing a tunnelled cliff, at equal distances from Darujhistan and Gredfallan Annexe and linked by raised roads. Its town-sized settlement has eight hundred people, including indentured workers, enslaved people, prisoners, guards and numerous service trades. The figure is the settlement's population, not eight hundred miners or a population estimate for Darujhistan.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0541.txt"
+      ]
+    },
+    {
+      "claimId": "expansion-b242-brys-s-expedition-legion-support-training-and-delegated-command-organization",
+      "reason": "The retained Harridict brigade and the five newly described legions must not be forced into either a five- or six-legion total without further evidence.",
+      "before": "Brys's reorganization is described in terms of five legions: four with two thousand soldiers and support elements, and a fifth containing most of the supply train, mobile hospital, livestock, drovers and other personnel. The Harridict organization is retained at the request of Malazan soldiers who worked with it. These figures and the stated exception must be preserved without inventing a sixth legion or treating support personnel as an exact additional census.",
+      "after": "The passage describes Brys creating five legions: four with two thousand soldiers and support elements, and a fifth containing most of the supply train, mobile hospital, livestock, drovers and other personnel. It separately says that he spared the Harridict brigade from restructuring at the request of Malazan soldiers who worked with it. These statements do not unambiguously settle whether the retained Harridict is counted within the five. Preserve the exception and the stated figures without deriving a total for the whole expedition or an additional census of support personnel.",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0658.txt"
+      ]
+    }
+  ],
+  "scope": "Recovery and integration of the previously prepared package. No new claim count is credited for wording corrections; no full book text is included."
+}

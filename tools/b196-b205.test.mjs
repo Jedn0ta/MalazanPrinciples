@@ -33,7 +33,7 @@ test('chronological validation rejects cycles, self edges, duplicates and foreig
  invalid('event_b196_briefing',c=>c.sequenceId='',/Invalid editorial chronology/);
 });
 test('B205 current inventory uses explicit snapshot labels and preserves dated inventories',()=>{
- const coverage=json(d+'production/book-coverage-after-b205.json'),prior=json(d+'production/book-coverage-after-b195.json'),ledger=json(d+'production/b196-b205-evidence-review.json');assert.deepEqual(coverage,json(d+'production/book-coverage-after-b205.json'));assert.equal(coverage.package,'B196-B205');
+ const coverage=json(d+'production/book-coverage-after-b205.json'),prior=json(d+'production/book-coverage-after-b195.json'),ledger=json(d+'production/b196-b205-evidence-review.json');assert.equal(coverage.package,'B196-B205');
  for(const b of coverage.books){const text=renderBookCoverage(b,'B205');assert.equal(read(d+'production/coverage-'+b.book+'-after-b205.md'),text);assert.match(text,/Stav inventury B205/);assert.match(text,new RegExp('Tematický odkaz pochází z '+b.batch));assert.doesNotMatch(text,/\[Nová kapitola\]/);const expected=ledger.claimSourceMap.filter(c=>c.bookGates.includes(b.book));assert.deepEqual(new Set(b.claims.filter(c=>ledger.claimSourceMap.some(s=>s.claimId===c.id)).map(c=>c.id)),new Set(expected.map(c=>c.claimId)));assert.ok(prior.books.find(p=>p.book===b.book).claims.every(c=>b.claims.some(n=>n.id===c.id)));}
  for(const b of prior.books)assert.equal(read(d+'production/coverage-'+b.book+'-after-b195.md'),renderBookCoverage(b,'B195'));
  const q=json(d+'production/expansion-backlog.json');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>+b.batch.slice(1)>=196&&+b.batch.slice(1)<=205&&b.status==='completed-in-declared-scope').length,10);
