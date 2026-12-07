@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "scope": "Current explicit-source inventory. This package adds Darujhistan evidence in GotM, MoI and TtH only; other books retain earlier thematic references.",
+  "scope": "Current explicit-source inventory; new magic refinements in nine books and explicit reuse of an unchanged TtH claim. Counts do not assert exhaustive magic coverage.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B272",
-      "dossierId": "world-darujhistan-landmark-states",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md",
+      "batch": "B282",
+      "dossierId": "world-magic-invested-objects",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_282.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -44,6 +44,11 @@
           "batch": "B254",
           "dossierId": "world-magic-individual-access",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_254.md"
+        },
+        {
+          "batch": "B272",
+          "dossierId": "world-darujhistan-landmark-states",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md"
         }
       ],
       "completedFollowups": [
@@ -73,9 +78,9 @@
     {
       "book": "dhg",
       "title": "Deadhouse Gates",
-      "batch": "B255",
-      "dossierId": "world-magic-cost-and-failure",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_255.md",
+      "batch": "B281",
+      "dossierId": "world-magic-azath-containment",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_281.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -107,6 +112,11 @@
           "batch": "B247",
           "dossierId": "world-materials-streets-and-equipment",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_247.md"
+        },
+        {
+          "batch": "B255",
+          "dossierId": "world-magic-cost-and-failure",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_255.md"
         }
       ],
       "completedFollowups": [
@@ -136,9 +146,9 @@
     {
       "book": "moi",
       "title": "Memories of Ice",
-      "batch": "B272",
-      "dossierId": "world-darujhistan-landmark-states",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md",
+      "batch": "B282",
+      "dossierId": "world-magic-invested-objects",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_282.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -175,6 +185,11 @@
           "batch": "B257",
           "dossierId": "world-magic-healing-outcomes",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_257.md"
+        },
+        {
+          "batch": "B272",
+          "dossierId": "world-darujhistan-landmark-states",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md"
         }
       ],
       "completedFollowups": [
@@ -204,9 +219,9 @@
     {
       "book": "hoc",
       "title": "House of Chains",
-      "batch": "B259",
-      "dossierId": "world-magic-passage-conditions",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_259.md",
+      "batch": "B282",
+      "dossierId": "world-magic-invested-objects",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_282.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -238,6 +253,11 @@
           "batch": "B252",
           "dossierId": "world-relationships-and-private-knowledge",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_252.md"
+        },
+        {
+          "batch": "B259",
+          "dossierId": "world-magic-passage-conditions",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_259.md"
         }
       ],
       "completedFollowups": [
@@ -267,9 +287,9 @@
     {
       "book": "mt",
       "title": "Midnight Tides",
-      "batch": "B256",
-      "dossierId": "world-magic-defence-interruption",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_256.md",
+      "batch": "B281",
+      "dossierId": "world-magic-azath-containment",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_281.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -301,6 +321,11 @@
           "batch": "B246",
           "dossierId": "world-money-law-and-administration",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_246.md"
+        },
+        {
+          "batch": "B256",
+          "dossierId": "world-magic-defence-interruption",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_256.md"
         }
       ],
       "completedFollowups": [
@@ -330,9 +355,9 @@
     {
       "book": "bh",
       "title": "The Bonehunters",
-      "batch": "B260",
-      "dossierId": "world-magic-invested-tools",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_260.md",
+      "batch": "B278",
+      "dossierId": "world-magic-ritual-preparation",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_278.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -359,6 +384,11 @@
           "batch": "B250",
           "dossierId": "world-magic-limits-and-explanations",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_250.md"
+        },
+        {
+          "batch": "B260",
+          "dossierId": "world-magic-invested-tools",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_260.md"
         }
       ],
       "completedFollowups": [
@@ -381,9 +411,9 @@
     {
       "book": "rg",
       "title": "Reaper’s Gale",
-      "batch": "B262",
-      "dossierId": "world-magic-sensory-evidence",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_262.md",
+      "batch": "B276",
+      "dossierId": "world-magic-holds-tiles-cedance",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_276.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -410,6 +440,11 @@
           "batch": "B249",
           "dossierId": "world-religion-in-ordinary-life",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_249.md"
+        },
+        {
+          "batch": "B262",
+          "dossierId": "world-magic-sensory-evidence",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_262.md"
         }
       ],
       "completedFollowups": [
@@ -488,9 +523,9 @@
     {
       "book": "dod",
       "title": "Dust of Dreams",
-      "batch": "B257",
-      "dossierId": "world-magic-healing-outcomes",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_257.md",
+      "batch": "B275",
+      "dossierId": "world-magic-elder-realms",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_275.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -517,6 +552,11 @@
           "batch": "B251",
           "dossierId": "world-local-causal-sequences",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_251.md"
+        },
+        {
+          "batch": "B257",
+          "dossierId": "world-magic-healing-outcomes",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_257.md"
         }
       ],
       "completedFollowups": [
@@ -539,9 +579,9 @@
     {
       "book": "tcg",
       "title": "The Crippled God",
-      "batch": "B261",
-      "dossierId": "world-magic-distinct-power-contexts",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_261.md",
+      "batch": "B279",
+      "dossierId": "world-magic-otataral-boundaries",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_279.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -568,6 +608,11 @@
           "batch": "B248",
           "dossierId": "world-language-and-social-comprehension",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_248.md"
+        },
+        {
+          "batch": "B261",
+          "dossierId": "world-magic-distinct-power-contexts",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_261.md"
         }
       ],
       "completedFollowups": [
@@ -588,6 +633,6 @@
       ]
     }
   ],
-  "package": "B264-B273",
+  "package": "B274-B283",
   "updatedOn": "2026-12-07"
 }

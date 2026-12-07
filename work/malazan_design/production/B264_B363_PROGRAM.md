@@ -1,6 +1,6 @@
 # B264–B363 — approved expansion program
 
-Darujhistan comes first. The program contains 100 fixed scopes. Ten are complete within their stated evidence boundary; ninety are planned, not started. New discoveries go to a separate future queue.
+Darujhistan first. Of the 100 fixed scopes, 20 are complete within their stated evidence boundaries; 80 are planned and not started. New discoveries go to a separate future queue.
 
 ## B264–B273 — Darujhistan city atlas
 
@@ -17,16 +17,16 @@ Darujhistan comes first. The program contains 100 fixed scopes. Ten are complete
 
 ## B274–B283 — Atlas of magic systems
 
-- **B274**: Named human warrens — planned-not-started
-- **B275**: Elder warrens — planned-not-started
-- **B276**: Holds and Tiles — planned-not-started
-- **B277**: Divine patronage and offices — planned-not-started
-- **B278**: Ritual access and preparation — planned-not-started
-- **B279**: Otataral and bounded suppression — planned-not-started
-- **B280**: Souls and possession — planned-not-started
-- **B281**: Azath and containment — planned-not-started
-- **B282**: Invested objects and channels — planned-not-started
-- **B283**: Cross-system evidence and exception index — planned-not-started
+- **B274**: Named human warrens — completed-in-declared-scope; [output](../whole_bible_expansion_batch_274.md)
+- **B275**: Elder warrens — completed-in-declared-scope; [output](../whole_bible_expansion_batch_275.md)
+- **B276**: Holds and Tiles — completed-in-declared-scope; [output](../whole_bible_expansion_batch_276.md)
+- **B277**: Divine patronage and offices — completed-in-declared-scope; [output](../whole_bible_expansion_batch_277.md)
+- **B278**: Ritual access and preparation — completed-in-declared-scope; [output](../whole_bible_expansion_batch_278.md)
+- **B279**: Otataral and bounded suppression — completed-in-declared-scope; [output](../whole_bible_expansion_batch_279.md)
+- **B280**: Souls and possession — completed-in-declared-scope; [output](../whole_bible_expansion_batch_280.md)
+- **B281**: Azath and containment — completed-in-declared-scope; [output](../whole_bible_expansion_batch_281.md)
+- **B282**: Invested objects and channels — completed-in-declared-scope; [output](../whole_bible_expansion_batch_282.md)
+- **B283**: Cross-system evidence and exception index — completed-in-declared-scope; [output](../whole_bible_expansion_batch_283.md)
 
 ## B284–B293 — Individual magical capabilities
 
@@ -134,4 +134,4 @@ Darujhistan comes first. The program contains 100 fixed scopes. Ten are complete
 
 ## Completion
 
-The fixed listed scopes must have reviewed evidence and integrated output, or an explicit source limit. Newly discovered side topics do not silently extend the program. No quota of new claims and no exhaustive-ten-book completion assertion. Existing profiles are not automatically restarted. Numeric game rules and invented art details belong in game/, separate from canon. B206–B233 remain reserved for the separate game pilot.
+The fixed listed scopes must have reviewed evidence and integrated output, or an explicit source limit. Newly discovered side topics do not silently extend the program. No quota of new claims and no exhaustive-ten-book completion assertion. Existing profiles are not automatically restarted. Numeric game rules belong in game/. B206–B233 remain reserved for the separate game pilot.

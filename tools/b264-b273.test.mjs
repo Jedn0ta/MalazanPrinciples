@@ -27,13 +27,13 @@ test('Darujhistan evidence cannot drift independently of reviewed prose, page, o
  const id=json(p+'b264-b273-evidence-review.json').claimSourceMap[0].claimId;
  for(const change of [c=>c.evidenceRefs[0].page++,c=>c.evidenceRefs[0].bookId='tth',c=>c.safeVisibleFromBook='tth',c=>c.claimSummary='Unreviewed replacement',c=>c.evidenceRefs.pop()])assert.throws(()=>loadDarujhistanAtlas(mutate(d+'canon_evidence_index_seed.json',x=>change(x.claims.find(c=>c.claimId===id))),data.cards));
 });
-test('B273 current inventory retains frozen earlier snapshots and accounts for new content only in its three books',()=>{
- const current=buildBookCoverage(read);assert.deepEqual(current,json(p+'book-coverage-after-b273.json'));assert.equal(current.package,'B264-B273');
+test('B273 historical inventory retains frozen earlier snapshots and accounts for new content only in its three books',()=>{
+ const current=json(p+'book-coverage-after-b273.json'),live=buildBookCoverage(read);assert.equal(current.package,'B264-B273');for(const b of current.books)assert.ok(b.claims.every(c=>live.books.find(n=>n.book===b.book).claims.some(v=>v.id===c.id)));
  const prior=json(p+'book-coverage-after-b263.json'),ledger=json(p+'b264-b273-evidence-review.json');
  for(const b of current.books){assert.equal(read(p+'coverage-'+b.book+'-after-b273.md'),renderBookCoverage(b,'B273'));const old=prior.books.find(x=>x.book===b.book);assert.ok(old.claims.every(c=>b.claims.some(n=>n.id===c.id)));const added=b.claims.filter(c=>!old.claims.some(v=>v.id===c.id));assert.equal(added.length,ledger.claimSourceMap.filter(c=>c.bookGates.includes(b.book)).length);}
  for(const b of prior.books)assert.equal(read(p+'coverage-'+b.book+'-after-b263.md'),renderBookCoverage(b,'B263'));
 });
-test('Approved program keeps Darujhistan first, ninety scopes unstarted, and game-pilot numbering reserved',()=>{
+test('Approved program keeps Darujhistan first, eighty scopes unstarted, and game-pilot numbering reserved',()=>{
  const pr=json(p+'b264-b363-program.json'),rows=pr.blocks.flatMap(b=>b.batches),q=json(p+'expansion-backlog.json'),state=json(p+'CONTINUATION_STATE.json');
- assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,90);assert.equal(pr.completedBatches,10);assert.equal(pr.nextBatch,'B274');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,'B264-B273');assert.equal(state.reservedBatchRange.to,'B233');
+ assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,80);assert.equal(pr.completedBatches,20);assert.equal(pr.nextBatch,'B284');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,'B274-B283');assert.equal(state.reservedBatchRange.to,'B233');
 });

@@ -1,3 +1,5 @@
+> [Magic systems and exceptions — B274–B283](work/malazan_design/whole_bible_expansion_batch_283.md). [Current status](work/malazan_design/production/STAV_BIBLE_PO_B283.md).
+
 > [Darujhistan textual atlas — B264–B273](work/malazan_design/whole_bible_expansion_batch_273.md). [Approved 100-batch expansion, Darujhistan first](work/malazan_design/production/B264_B363_PROGRAM.md).
 
 # Malazan Principles

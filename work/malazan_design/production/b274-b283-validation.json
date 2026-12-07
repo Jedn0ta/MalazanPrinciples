@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "package": "B274-B283",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "3f83d6cff52f54becb68d2e5d6a66c2c5119f2d5",
+  "scope": "Prepared content and local validation; publication must be verified against a remote commit.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test --test-reporter=tap tools/bible.test.mjs",
+      "passed": 115,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 8436,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 35,
+    "worldDossiers": 9,
+    "atlasEntries": 35,
+    "reusedClaimsNotCountedAsNew": 1
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 146,
+    "legacySceneRecords": 611,
+    "catalogCards": 2053,
+    "centralClaims": 1518
+  },
+  "sourceReview": {
+    "reviewedExtractionPages": 87,
+    "books": [
+      "gotm",
+      "dhg",
+      "moi",
+      "hoc",
+      "mt",
+      "bh",
+      "rg",
+      "tth",
+      "dod",
+      "tcg"
+    ],
+    "newClaimsSourceBooks": [
+      "gotm",
+      "moi",
+      "dhg",
+      "dod",
+      "mt",
+      "rg",
+      "bh",
+      "tcg",
+      "hoc"
+    ],
+    "reusedTthPages": 2,
+    "completeCitedPagesRead": true,
+    "hashAndCorpusComparison": "passed",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "preservation": {
+    "baseBlobsVerified": 1201,
+    "priorClaimsPreserved": 1483,
+    "priorCardBodiesPreserved": 2044,
+    "protectedFilesUnchanged": 233,
+    "changedMarkdownLinksChecked": 9164,
+    "darujhistanAtlas": "unchanged",
+    "gameAndApprovedBookSources": "unchanged",
+    "historicalSnapshots": "unchanged",
+    "errors": []
+  },
+  "program": {
+    "approvedBatches": 100,
+    "completedInDeclaredScope": 20,
+    "plannedNotStarted": 80,
+    "next": "B284"
+  },
+  "limitations": [
+    "Selected scene scope, not an exhaustive taxonomy or full personal repertoires.",
+    "Newly structured refinements can revisit already discussed events.",
+    "Source voices, uncertain outcomes and book/scene/perspective gates remain distinct.",
+    "No automatic game mechanics or NPC knowledge admission.",
+    "Path of the Sky extraction spelling has not received visual page verification."
+  ]
+}

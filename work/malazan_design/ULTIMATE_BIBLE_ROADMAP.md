@@ -1,3 +1,5 @@
+> **Current continuation:** B274–B283 magic reference expansion is integrated in the containing published revision. Darujhistan B264–B273 is preserved. The fixed program has 20 completed scopes and 80 planned scopes; B284–B293 individual magical capabilities are next. [Current scope](production/STAV_BIBLE_PO_B283.md) · [Magic atlas](whole_bible_expansion_batch_283.md). Older dated sections below are historical.
+
 > **Current continuation:** B264–B273 Darujhistan expansion is integrated in the containing published revision. The approved B264–B363 program starts with Darujhistan; B274–B283 magic systems are next. [Current scope](production/STAV_BIBLE_PO_B273.md) · [Program](production/B264_B363_PROGRAM.md). Older dated sections below are historical.
 
 # Ultimate Malazan Bible Roadmap
