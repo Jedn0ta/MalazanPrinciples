@@ -33,7 +33,7 @@ test('B273 historical inventory retains frozen earlier snapshots and accounts fo
  for(const b of current.books){assert.equal(read(p+'coverage-'+b.book+'-after-b273.md'),renderBookCoverage(b,'B273'));const old=prior.books.find(x=>x.book===b.book);assert.ok(old.claims.every(c=>b.claims.some(n=>n.id===c.id)));const added=b.claims.filter(c=>!old.claims.some(v=>v.id===c.id));assert.equal(added.length,ledger.claimSourceMap.filter(c=>c.bookGates.includes(b.book)).length);}
  for(const b of prior.books)assert.equal(read(p+'coverage-'+b.book+'-after-b263.md'),renderBookCoverage(b,'B263'));
 });
-test('Approved program keeps Darujhistan first, eighty scopes unstarted, and game-pilot numbering reserved',()=>{
+test('Approved program keeps Darujhistan first, seventy scopes unstarted, and game-pilot numbering reserved',()=>{
  const pr=json(p+'b264-b363-program.json'),rows=pr.blocks.flatMap(b=>b.batches),q=json(p+'expansion-backlog.json'),state=json(p+'CONTINUATION_STATE.json');
- assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,80);assert.equal(pr.completedBatches,20);assert.equal(pr.nextBatch,'B284');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,'B274-B283');assert.equal(state.reservedBatchRange.to,'B233');
+ assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,70);assert.equal(pr.completedBatches,30);assert.equal(pr.nextBatch,'B294');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,'B284-B293');assert.equal(state.reservedBatchRange.to,'B233');
 });

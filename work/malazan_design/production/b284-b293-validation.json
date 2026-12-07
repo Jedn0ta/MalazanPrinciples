@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "package": "B284-B293",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "e488f69ebc8a5959bcbc86b6ae17d093e919f418",
+  "scope": "Prepared content and local validation; publication must be verified against a remote commit.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test --test-reporter=tap tools/bible.test.mjs",
+      "passed": 120,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 8573,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 31,
+    "worldDossiers": 9,
+    "capabilityEntries": 31,
+    "practitioners": 14
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 155,
+    "legacySceneRecords": 611,
+    "catalogCards": 2062,
+    "centralClaims": 1549
+  },
+  "sourceReview": {
+    "reviewedExtractionPages": 67,
+    "books": [
+      "gotm",
+      "dhg",
+      "moi",
+      "mt",
+      "bh",
+      "rg",
+      "dod"
+    ],
+    "completeCitedPagesRead": true,
+    "hashAndCorpusComparison": "passed",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "preservation": {
+    "baseBlobsVerified": 1229,
+    "priorClaimsPreserved": 1518,
+    "priorCardBodiesPreserved": 2053,
+    "protectedFilesUnchanged": 258,
+    "changedMarkdownLinksChecked": 9046,
+    "darujhistanAtlas": "unchanged",
+    "magicSystemsAtlas": "unchanged",
+    "gameAndApprovedBookSources": "unchanged",
+    "historicalSnapshots": "unchanged",
+    "errors": []
+  },
+  "program": {
+    "approvedBatches": 100,
+    "completedInDeclaredScope": 30,
+    "plannedNotStarted": 70,
+    "next": "B294"
+  },
+  "limitations": [
+    "Selected scene states for fourteen practitioners, not complete personal repertoires.",
+    "Newly structured refinements can revisit already discussed events.",
+    "Source voices, disputed explanations, external assistance and book/scene/perspective gates remain distinct.",
+    "No automatic game mechanics, NPC knowledge or repertoire admission.",
+    "Source pages use extraction numbering; no new visual PDF verification."
+  ],
+  "integrationCorrections": [
+    "Current nextPackage now names B294-B303 consistently with nextBatch B294.",
+    "Historical tests keep frozen inventories and compare current continuation separately."
+  ],
+  "publicationScope": {
+    "files": 57,
+    "allNewContentIncluded": true,
+    "omittedUpdates": [
+      {
+        "path": "work/malazan_design/TASKS.md",
+        "change": "Duplicate current-continuation header only; all historical text stays byte-identical to public main.",
+        "reason": "Automated approval review rejected uploading the historical document. The update is omitted, not transferred through another mechanism.",
+        "currentState": "work/malazan_design/production/CONTINUATION_STATE.json"
+      },
+      {
+        "path": "work/malazan_design/ULTIMATE_BIBLE_ROADMAP.md",
+        "change": "Duplicate current-continuation header only; all historical text stays byte-identical to public main.",
+        "reason": "Automated approval review rejected uploading the historical document. The update is omitted, not transferred through another mechanism.",
+        "currentState": "work/malazan_design/production/CONTINUATION_STATE.json"
+      }
+    ]
+  }
+}

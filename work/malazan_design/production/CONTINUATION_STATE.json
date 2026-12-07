@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "updatedOn": "2026-12-07",
-  "currentBiblePackage": "B274-B283",
-  "predecessorBiblePackage": "B264-B273",
-  "baseCommit": "3f83d6cff52f54becb68d2e5d6a66c2c5119f2d5",
+  "currentBiblePackage": "B284-B293",
+  "predecessorBiblePackage": "B274-B283",
+  "baseCommit": "e488f69ebc8a5959bcbc86b6ae17d093e919f418",
   "authority": "The version of this file on main identifies the integrated package. A local copy alone is not proof of publication; verify the remote branch and its commit before continuing.",
   "contentStatus": "completed-in-declared-scope",
   "wholeBibleComplete": false,
-  "nextNewBibleBatch": "B284",
+  "nextNewBibleBatch": "B294",
   "reservedBatchRange": {
     "from": "B206",
     "to": "B233",
     "purpose": "Separate game pilot; completion and publication are not asserted by this bible package."
   },
   "currentSources": {
-    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B283.md",
-    "evidence": "work/malazan_design/production/b274-b283-evidence-review.json",
-    "validation": "work/malazan_design/production/b274-b283-validation.json",
+    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B293.md",
+    "evidence": "work/malazan_design/production/b284-b293-evidence-review.json",
+    "validation": "work/malazan_design/production/b284-b293-validation.json",
     "magicCases": "work/malazan_design/production/magic-use-register.json",
     "sceneDossiers": "work/malazan_design/production/scene-dossier-register.json",
     "relationshipStates": "work/malazan_design/production/relationship-state-register.json",
@@ -24,7 +24,8 @@
     "semanticQuestions": "work/malazan_design/production/semantic-review-queue.json",
     "darujhistanAtlas": "work/malazan_design/production/darujhistan-textual-atlas.json",
     "program": "work/malazan_design/production/b264-b363-program.json",
-    "magicAtlas": "work/malazan_design/production/magic-system-atlas.json"
+    "magicAtlas": "work/malazan_design/production/magic-system-atlas.json",
+    "individualCapabilities": "work/malazan_design/production/individual-capability-register.json"
   },
   "completionCriteria": [
     "Every stated claim has an original-book source and bounded disclosure gate.",
@@ -33,7 +34,7 @@
     "Only the reviewed publication manifest is integrated into the current remote main branch.",
     "The published tree is compared with the prepared files before delivery."
   ],
-  "remainingScope": "Continue B284-B293 individual capabilities. Full magic taxonomy, map alignment and further scene discovery are not claimed complete.",
+  "remainingScope": "Continue B294-B303 regional geography and travel. Full personal repertoires, all scenes and exhaustive novel coverage are not claimed complete.",
   "activeProgram": "B264-B363",
-  "programStatus": "20-completed-80-planned"
+  "programStatus": "30-completed-70-planned"
 }
