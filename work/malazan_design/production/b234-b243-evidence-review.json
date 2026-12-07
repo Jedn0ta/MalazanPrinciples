@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-07",
+  "baseCommit": "04119e49f58adb36b3faed2bcf457458664c0bb0",
+  "predecessorPackage": "B196-B205",
+  "batches": [
+    "B234",
+    "B235",
+    "B236",
+    "B237",
+    "B238",
+    "B239",
+    "B240",
+    "B241",
+    "B242",
+    "B243"
+  ],
+  "scope": "Ten scene-bounded dossiers across all ten supplied novels: working spaces, services, markets, resource pressures and military support.",
+  "publicFullTextIncluded": false,
+  "pagination": "Supplied PDF extraction indices; not printed pagination.",
+  "verification": "Complete cited text pages read and matched after CRLF and trailing-space normalization. No visual PDF inspection claimed.",
+  "reviewedPageCount": 34,
+  "pages": [
+    {
+      "book": "gotm",
+      "page": 399,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0399.txt",
+      "sha256": "d898074a5e2900fcfb9d4955e7b1b8557405e2248d413b1b43a355c8b2c42890",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "gotm",
+      "page": 405,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0405.txt",
+      "sha256": "1faa4abda161c5bc93d7b882263311078e0e6facf0153c9872036b9464e433f0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "gotm",
+      "page": 406,
+      "path": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0406.txt",
+      "sha256": "8d90b28bde773674fbcaa7e8d64dcfd4dba5144272e74e65e21a925bd53100d6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 790,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0790.txt",
+      "sha256": "7fa882aae8a306564267f605c1c28dcf91f0b3f441ab627203befe27930dc61f",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 812,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0812.txt",
+      "sha256": "73e206d63aa75bd2865a630aeccf77ab1ac5de0c58dee7f27f50f5842e4e8ef0",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 813,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0813.txt",
+      "sha256": "acfc3d036b8025a4cc8315adbeff86a5d800c18a505c54ac3a0af90faf6aaf35",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dhg",
+      "page": 814,
+      "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0814.txt",
+      "sha256": "7efc6d3bb7b5c6d424bbaeda19ed1dd00e1a106f974fe65a4a7bbf147a84ffbc",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 366,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0366.txt",
+      "sha256": "2beee3d9a46e20146040a58444b004561ab8030d71779b2e8905a4d912c2e795",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 367,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0367.txt",
+      "sha256": "26ed9d76931bdd7ac2852bf1f10906a6dc980b8273265c611980466b546dec45",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 368,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0368.txt",
+      "sha256": "a84586a6b446a16fdc20091a816ff0d78e9c609cb2f9186552627caaf1d1386c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "moi",
+      "page": 369,
+      "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0369.txt",
+      "sha256": "f17c5e6a5bf54e89f19031d7e29f039cce1a4f888d60d045d5e0b2f20055af3b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 101,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0101.txt",
+      "sha256": "e8311b6363f5752ba06abaff7c74c4f747899d2dde1cf111cfc7ee110c014cf5",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 106,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0106.txt",
+      "sha256": "92884ae2062dd6e8810fd3b7a2ae8fcbb6320834665f20635b88b384ebb5bdb3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 107,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0107.txt",
+      "sha256": "71a8da11ec12080dbfc2d28ba5c8a11ab093f934c7d36fe27dfa5dc952e2c8bd",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 111,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0111.txt",
+      "sha256": "99cab11d6085da9e0186fb74b088fb7dcf9e98216fdf82f23e9535e9e38eb664",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "hoc",
+      "page": 112,
+      "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0112.txt",
+      "sha256": "9a41bc04e363ccaf58b797b783b1e302e83caaab3f740e5edf3159e8d0342a98",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 93,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0093.txt",
+      "sha256": "f4264786eb6781506116fa1f5efff52f5c132cdf7bc39cd6e0e75ae885acabb6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 94,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0094.txt",
+      "sha256": "5fb6c8a62f814404e7ece2041225b9cb2f2d5190c12d21289ef3b0d6fa250617",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "mt",
+      "page": 95,
+      "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0095.txt",
+      "sha256": "791d05dac7de8c8a26c01915fe8de7410c609e944b5d25a34740ced6a6fe3794",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 25,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0025.txt",
+      "sha256": "1eef52fc77159a7f19c7af26260b3f56e7f07b2c36984876a884e6d00995007c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 26,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0026.txt",
+      "sha256": "2470c24b780c885adebc4bb8eb1c179b1e03a2f87d18da2056324cd173b96db6",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "bh",
+      "page": 27,
+      "path": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0027.txt",
+      "sha256": "c159baeb7a7868c716991f8448e974f705910f0e103cde7d1e5c8eb07d482ca2",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 105,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0105.txt",
+      "sha256": "c16c3c7d92f05111e0cee0b8cbf801c1f231e9272070e4712625780c23c4caa1",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 106,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0106.txt",
+      "sha256": "d9a8f7d45f4a0622ab8e7bd25932b692703e1296ad4d14fa7d013476a9dbfd21",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 286,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0286.txt",
+      "sha256": "f17515ea1c3b1bb4fffebc8aa51853aa6edaddb2551795c3c187e499bc8439f7",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "rg",
+      "page": 287,
+      "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0287.txt",
+      "sha256": "de76622ab05b7b2c49bae7b254ac5bd8c70772af19c203dacbe7301ffb011ac3",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 541,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0541.txt",
+      "sha256": "2619600fa72f02247d1685990955eea6e9c671e0af97af1dd77266270f43646c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 542,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0542.txt",
+      "sha256": "0b45c696f7860d665864ab6ece8140389edfdf69acd12e6a229f85191479289b",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tth",
+      "page": 543,
+      "path": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0543.txt",
+      "sha256": "a85c1116c4db3d313ce7714486c31442db28386d049492f732061080f411154c",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 658,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0658.txt",
+      "sha256": "a4f0a2f31e8b48fbfae7f5a9c095215dc871712de8463fcda7ba3e8267c8e8bc",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "dod",
+      "page": 659,
+      "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0659.txt",
+      "sha256": "7c6f3540f9cccb1d8e6f504b3bdcd62540149abc370b5eb5bc9b856a01c82f19",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 111,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0111.txt",
+      "sha256": "73db2d120a513a5eb7db5abcd7a8fbd5c5cc48b63d8b08f59656387e529d194e",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 112,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0112.txt",
+      "sha256": "77b72ebe8af97e0840bc0fdc4f59dc5c39f5ddc566e83a06568fd6f0960367e9",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    },
+    {
+      "book": "tcg",
+      "page": 113,
+      "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt",
+      "sha256": "4dd9c4dc6cbbcdc51c33741f777c8a7206d35c71ecc8970a9abfb3f322696d93",
+      "verification": "complete-cache-page-read-and-corpus-match"
+    }
+  ],
+  "claimSourceMap": [
+    {
+      "claimId": "expansion-b234-darujhistan-warehouse-entrances-courtyards-and-night-visibility-harbour-approach",
+      "subject": "Darujhistan: warehouse entrances, courtyards and night visibility",
+      "entityId": "world-darujhistan-warehouse-courtyards",
+      "field": "harbour_approach",
+      "summary": "On Kalam and Quick Ben's approach to the harbour-front, the buildings are described as large and single-storeyed. Street lighting is sparse apart from warehouse double-door entrances, where occasional private guards linger. Sewage and fish taint the air. This is the particular approach at night, not a census of every waterfront building or a claim that the entire port is unlit.",
+      "evidenceType": "narrated approach through Kalam’s pursuit",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_234.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0405.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0406.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B234",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b234-darujhistan-warehouse-entrances-courtyards-and-night-visibility-courtyard",
+      "subject": "Darujhistan: warehouse entrances, courtyards and night visibility",
+      "entityId": "world-darujhistan-warehouse-courtyards",
+      "field": "courtyard",
+      "summary": "Near the warehouse courtyard, Kalam waits at the edge of a two-storeyed clearing house and asks for a clear view. Quick Ben leads him to another building. Rallick watches the flat, empty courtyard from the warehouse roof, with deep shadow immediately beneath him. These observations establish different roof heights and obstructed visibility; they do not supply a measured floor plan or an ordinary pedestrian roof route.",
+      "evidenceType": "narrated positions and explicit request for a sightline",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_234.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0406.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B234",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b234-darujhistan-warehouse-entrances-courtyards-and-night-visibility-loading-grounds",
+      "subject": "Darujhistan: warehouse entrances, courtyards and night visibility",
+      "entityId": "world-darujhistan-warehouse-courtyards",
+      "field": "loading_grounds",
+      "summary": "Ocelot orders Rallick to draw the apparent enemy to Tarlow's warehouse loading grounds and to leave the inn through its front door. Rallick has just used the kitchen and its door into an alley to meet him. The named loading ground is the intended ambush destination; the order does not itself document a completed lure or the warehouse's lawful trade.",
+      "evidenceType": "Ocelot’s instructions distinguished from Rallick’s observed movement",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_234.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0399.txt"
+      ],
+      "bookGates": [
+        "gotm"
+      ],
+      "batch": "B234",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b235-malaz-city-warehouse-access-stored-tools-and-adjoining-streets-front-street",
+      "subject": "Malaz City: warehouse access, stored tools and adjoining streets",
+      "entityId": "world-malaz-warehouse-access-tools",
+      "field": "front_street",
+      "summary": "At Ragstopper's arrival, the lower waterfront street faces the piers with old warehouses interspersed among taverns, inns and tenement houses. Later, cargo carts crowd locked warehouse doors on Front Street. This combines two observations during the Malaz visit; it does not locate every establishment or establish permanently parked carts.",
+      "evidenceType": "narrated harbour view and later street observation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_235.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0790.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0812.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B235",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b235-malaz-city-warehouse-access-stored-tools-and-adjoining-streets-separate-entries",
+      "subject": "Malaz City: warehouse access, stored tools and adjoining streets",
+      "entityId": "world-malaz-warehouse-access-tools",
+      "field": "separate_entries",
+      "summary": "The warehouse Kalam reaches has a large cargo entrance formed by two chained, padlocked sliding panels and a smaller padlocked side door. The side door's fittings give way while its lock resists. Inside, a backroom door opens to the alley behind the building. This is one building with distinct access points, not proof that all warehouses share the design or that any lock is easily defeated.",
+      "evidenceType": "narrated entry and search of the building",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_235.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0813.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0814.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B235",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b235-malaz-city-warehouse-access-stored-tools-and-adjoining-streets-stored-tools",
+      "subject": "Malaz City: warehouse access, stored tools and adjoining streets",
+      "entityId": "world-malaz-warehouse-access-tools",
+      "field": "stored_tools",
+      "summary": "A rack inside the warehouse holds pick-tongs, a hatchet, cloth-tacks and a worn work-knife with a broken tip. Kalam also finds a blacksmith's leather workshirt with tool loops. He takes these objects for immediate use; their presence does not identify the warehouse owner, establish a working forge there or define a standardized assassin kit.",
+      "evidenceType": "narrated contents and improvised selection",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_235.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0814.txt"
+      ],
+      "bookGates": [
+        "dhg"
+      ],
+      "batch": "B235",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b236-pannion-border-abandoned-roadside-services-and-surviving-enclosure-approach",
+      "subject": "Pannion border: abandoned roadside services and surviving enclosure",
+      "entityId": "world-pannion-border-roadside-services",
+      "field": "approach",
+      "summary": "The party crosses a ridge marked by border cairns and sees abandoned stone enclosures, overgrown flagstone byways, three farmhouses and a streamside hamlet. No livestock or chimney smoke is visible at that moment. These signs describe the observed approach from Lamatath into the Domin; they do not prove that the entire valley has no inhabitants.",
+      "evidenceType": "narrated landscape and absence of visible activity",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_236.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0366.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0367.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B236",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b236-pannion-border-abandoned-roadside-services-and-surviving-enclosure-lost-services",
+      "subject": "Pannion border: abandoned roadside services and surviving enclosure",
+      "entityId": "world-pannion-border-roadside-services",
+      "field": "lost_services",
+      "summary": "The hamlet's former travellers' inn includes stables and a low-walled compound for merchant carts. It is empty and partly dismantled: the kitchen wall has been scavenged, exposing brick ovens among growing plants. Nearby are lifeless smithy and tack facilities and the tithe-collector's office and residence. This documents the remains of a service cluster, not operating shops, current tax collection or a dated account of its abandonment.",
+      "evidenceType": "narrated building functions and current dereliction",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_236.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0368.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B236",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b236-pannion-border-abandoned-roadside-services-and-surviving-enclosure-maintained-enclosure",
+      "subject": "Pannion border: abandoned roadside services and surviving enclosure",
+      "entityId": "world-pannion-border-roadside-services",
+      "field": "maintained_enclosure",
+      "summary": "Across the shallow ford, the only structure showing upkeep is a gated, high-walled enclosure with a polished copper roof peak visible inside. Toc guesses it is a temple; Envy agrees and says a priest has detected them and can be induced to offer accommodation. The maintained building is observed, while the priest's awareness and anticipated welcome are Envy's account rather than an already completed lodging arrangement.",
+      "evidenceType": "observed enclosure, Toc’s identification and Envy’s claims",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_236.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0369.txt"
+      ],
+      "bookGates": [
+        "moi"
+      ],
+      "batch": "B236",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b237-karsa-s-lakeside-raid-trading-street-storage-loft-and-captive-quarters-shore-access",
+      "subject": "Karsa’s lakeside raid: trading street, storage loft and captive quarters",
+      "entityId": "world-lakeside-trading-town-storage",
+      "field": "shore_access",
+      "summary": "During the Teblor raid, a broad side street lined with dwellings, trading premises and warehouses leads to the lake. It stops short of the shore; a timber-planked loadway continues through rubbish and huts towards docks and piers. The narration gives twenty paces between street end and shore. This is a local connection, not a scale for the whole town or a surveyed shoreline.",
+      "evidenceType": "narrated route during the raid",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_237.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0101.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B237",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b237-karsa-s-lakeside-raid-trading-street-storage-loft-and-captive-quarters-loft-cellar",
+      "subject": "Karsa’s lakeside raid: trading street, storage loft and captive quarters",
+      "entityId": "world-lakeside-trading-town-storage",
+      "field": "loft_cellar",
+      "summary": "A warehouse opposite the barn has a high interior, a loading loft beneath a slate roof, hanging chains and pulleys, and ground-level doors being barred. Karsa climbs to the open loft. When he subsequently crashes through the floor, the cellar below is empty but smells of salted fish and contains salty scales. These traces suggest prior storage; they do not establish an intact fish stock, a safe load rating or a universal warehouse design.",
+      "evidenceType": "observed structure, narrated collapse and residual contents",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_237.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0106.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0107.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B237",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b237-karsa-s-lakeside-raid-trading-street-storage-loft-and-captive-quarters-captive-quarters",
+      "subject": "Karsa’s lakeside raid: trading street, storage loft and captive quarters",
+      "entityId": "world-lakeside-trading-town-storage",
+      "field": "captive_quarters",
+      "summary": "Another description places two slave-pit trenches beneath a large warehouse near the lake, reached by a trapdoor and damp staircase. One has a log with restraints and space awaiting the Sunyd net-haulers; the other holds sick and dying captives, with sewage along its bottom. Karsa is confined in the latter. The passages do not establish that this is the same warehouse whose floor he broke, nor that the sick trench provides medical care.",
+      "evidenceType": "narrated confinement and explicit separation of the two trenches",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_237.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0111.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0112.txt"
+      ],
+      "bookGates": [
+        "hoc"
+      ],
+      "batch": "B237",
+      "domain": "geography"
+    },
+    {
+      "claimId": "expansion-b238-letheras-cul-street-storage-a-yard-watchman-and-market-access-street-storage",
+      "subject": "Letheras: Cul Street storage, a yard watchman and market access",
+      "entityId": "world-cul-street-yard-and-market",
+      "field": "street_storage",
+      "summary": "Tehol leaves his house through a very narrow, rubbish-filled aisle and threads between stacked crates from Biri's overstocked warehouse. Biri treats the end of Cul Street on this side of Quillas Canal as his personal compound. A recessed niche opposite shelters a Nerek mother and two children. This describes occupied public-facing space and claimed control; it is not a title deed or proof of a formal street closure.",
+      "evidenceType": "narrated street conditions and Biri’s attitude",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_238.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0093.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B238",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b238-letheras-cul-street-storage-a-yard-watchman-and-market-access-yard-watch",
+      "subject": "Letheras: Cul Street storage, a yard watchman and market access",
+      "entityId": "world-cul-street-yard-and-market",
+      "field": "yard_watch",
+      "summary": "Chalas watches the yard from a bench where Cul Street opens onto Burl Square, with a leather-wrapped club on his thighs. He says the Nerek have caused no trouble and that there are fewer rats, while Tehol asks him to discourage Biri from troubling them. The exchange records informal protection and a watchman's assessment, not guaranteed tenancy, a municipal police office or a verified explanation of the rat decline.",
+      "evidenceType": "observed watchman and attributed conversation",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_238.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0093.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0094.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B238",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b238-letheras-cul-street-storage-a-yard-watchman-and-market-access-market-route",
+      "subject": "Letheras: Cul Street storage, a yard watchman and market access",
+      "entityId": "world-cul-street-yard-and-market",
+      "field": "market_route",
+      "summary": "The Down Markets open onto Burl Square from three sides. Tehol crosses the crowded square into Red Lane and, thirty strides along, reaches Huldo's arched entrance; a shaded passage leads to a courtyard with occupied tables. These are narrated connections and one local distance. Tehol's contempt for the merchandise and purchasers remains his opinion, not an objective valuation of the whole market.",
+      "evidenceType": "narrated walk distinguished from Tehol’s commercial commentary",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_238.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0094.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0095.txt"
+      ],
+      "bookGates": [
+        "mt"
+      ],
+      "batch": "B238",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b239-barathol-s-hamlet-exhausted-timber-caravan-services-and-informal-leadership-resource-history",
+      "subject": "Barathol’s hamlet: exhausted timber, caravan services and informal leadership",
+      "entityId": "world-barathol-hamlet-resource-decline",
+      "field": "resource_history",
+      "summary": "The hamlet once prospered by making sarcophagi from distinctive hardwood trees on the southern ridge, with a reputation reaching distant cities. The narration connects the industry's end to the last tree, then goat grazing and lost topsoil to rapid settlement decline. This is a local historical account; it gives no sustainable cutting rate, production recipe or general explanation for every abandoned Seven Cities settlement.",
+      "evidenceType": "narrated economic and environmental history",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_239.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0025.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B239",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b239-barathol-s-hamlet-exhausted-timber-caravan-services-and-informal-leadership-remaining-services",
+      "subject": "Barathol’s hamlet: exhausted timber, caravan services and informal leadership",
+      "entityId": "world-barathol-hamlet-resource-decline",
+      "field": "remaining_services",
+      "summary": "At the opening scene eighteen residents remain, supplying water and repairing tack for dwindling caravan traffic. An imperial visitor two years earlier mentioned a raised road and garrison outpost in connection with illicit raw-otataral traffic, which has since dried up through other imperial efforts. A proposed road or garrison must not be mapped as completed infrastructure, and the population figure belongs to this moment.",
+      "evidenceType": "narrated present services and remembered official proposal",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_239.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0025.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B239",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b239-barathol-s-hamlet-exhausted-timber-caravan-services-and-informal-leadership-leadership",
+      "subject": "Barathol’s hamlet: exhausted timber, caravan services and informal leadership",
+      "entityId": "world-barathol-hamlet-resource-decline",
+      "field": "leadership",
+      "summary": "Barathol is described as the hamlet's nominal, unofficial leader and its blacksmith, the only resident not born there. When unknown figures appear, he sends two residents to retrieve equipment from a trunk in the smithy and tells the others to remain in their homes. This demonstrates personal authority during a specific emergency, without establishing an elected office, permanent militia or chain of imperial command.",
+      "evidenceType": "narrated social role and emergency instructions",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_239.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0025.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0026.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0027.txt"
+      ],
+      "bookGates": [
+        "bh"
+      ],
+      "batch": "B239",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b240-drene-the-high-market-and-disputed-supply-resilience-market-space",
+      "subject": "Drene: the High Market and disputed supply resilience",
+      "entityId": "world-drene-market-and-trade-debate",
+      "field": "market_space",
+      "summary": "Drene's main thoroughfare reaches an open arched gateway into the High Market, a large concourse crowded with stalls, carts, livestock and people. Brohl's carriage stands beside an open sewer while drovers and hawkers work among the crowds. These are narrated material and movement conditions, distinct from Brohl's analogy between commerce and a religious gathering.",
+      "evidenceType": "observed market approach through Brohl’s viewpoint",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_240.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0105.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0106.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B240",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b240-drene-the-high-market-and-disputed-supply-resilience-commodities",
+      "subject": "Drene: the High Market and disputed supply resilience",
+      "entityId": "world-drene-market-and-trade-debate",
+      "field": "commodities",
+      "summary": "The market passage describes roasting meat, vegetables and fish, untreated myrid hides and tanned rodara skins. Seal ivory appears both as raw tusks and as carvings, including religious imitations and gaming pieces; amber and bloodwood also become ornaments or utensils. Brohl's reaction exposes differing valuations of these materials, but the display does not provide prices, provenance for every object or a rule that all Edur reject trade.",
+      "evidenceType": "narrated wares and Brohl’s cultural comparison",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_240.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0106.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B240",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b240-drene-the-high-market-and-disputed-supply-resilience-supply-dispute",
+      "subject": "Drene: the High Market and disputed supply resilience",
+      "entityId": "world-drene-market-and-trade-debate",
+      "field": "supply_dispute",
+      "summary": "Bivatt describes Bluerose as a source of metals, timber and cod, with Drene exporting surplus grain, and insists that existing roads and sea transport prevent shortages. Brohl argues that military demand cannot be separated from civilian supply and worries about the mountain route and undeclared trade. Their exchange establishes competing assessments and reported commodities, not a verified balance sheet or a demonstrated outcome of the anticipated war.",
+      "evidenceType": "contrasting logistical assessments by Bivatt and Brohl",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_240.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0286.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0287.txt"
+      ],
+      "bookGates": [
+        "rg"
+      ],
+      "batch": "B240",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b241-humble-measure-s-mine-settlement-labour-and-environmental-damage-settlement",
+      "subject": "Humble Measure’s mine: settlement, labour and environmental damage",
+      "entityId": "world-humble-measure-mining-settlement",
+      "field": "settlement",
+      "summary": "Humble Measure's mine is described as an enormous pit facing a tunnelled cliff, midway between Darujhistan and Gredfallan Annexe and linked by raised roads. Its town-sized settlement has eight hundred people, including indentured workers, enslaved people, prisoners, guards and numerous service trades. The figure is the settlement's population, not eight hundred miners or a population estimate for Darujhistan.",
+      "evidenceType": "narrated location, population and mixed workforce",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_241.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0541.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B241",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b241-humble-measure-s-mine-settlement-labour-and-environmental-damage-support-and-damage",
+      "subject": "Humble Measure’s mine: settlement, labour and environmental damage",
+      "entityId": "world-humble-measure-mining-settlement",
+      "field": "support_and_damage",
+      "summary": "The settlement includes cooks, carpenters, potters, rope and clothing workers, charcoal makers, cutters, nurses, butchers and bakers. Women search tailings for slag and poor coal. The adjoining landscape has no standing trees within half a league; a shallow-grave cemetery lies towards the lake, whose nearby water is stained and described as lifeless. These observations join service labour to damage around this mine without specifying the source of every pollutant or the cause of each death.",
+      "evidenceType": "narrated occupations and environmental observations",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_241.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0541.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0542.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B241",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b241-humble-measure-s-mine-settlement-labour-and-environmental-damage-coerced-work",
+      "subject": "Humble Measure’s mine: settlement, labour and environmental damage",
+      "entityId": "world-humble-measure-mining-settlement",
+      "field": "coerced_work",
+      "summary": "The workmaster tells Gorlas that children enter narrow fissures and encounter bad air before stronger workers, that some are bought from poor families, and that sick miners can be moved to supervisory work. He claims a miner lasts about five years and identifies arsenic as a major killer of prisoners working dangerous veins. His estimates and justifications remain attributed; they are not independent medical measurements, assurances of protection or a universal mining code.",
+      "evidenceType": "workmaster’s explicit account of coercion and mortality",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_241.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0542.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0543.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B241",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b241-humble-measure-s-mine-settlement-labour-and-environmental-damage-management",
+      "subject": "Humble Measure’s mine: settlement, labour and environmental damage",
+      "entityId": "world-humble-measure-mining-settlement",
+      "field": "management",
+      "summary": "Gorlas nominally manages the operation while its workmaster handles daily necessities. When the workmaster speaks of buying an estate, Gorlas offers financing and privately anticipates gaining the property after the man's death without heirs. The conversation distinguishes an offered financial arrangement and hidden motive from a completed purchase, signed loan or established inheritance rule for the whole city.",
+      "evidenceType": "narrated division of work, direct offer and Gorlas’s private intent",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_241.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0542.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0543.txt"
+      ],
+      "bookGates": [
+        "tth"
+      ],
+      "batch": "B241",
+      "domain": "institutions"
+    },
+    {
+      "claimId": "expansion-b242-brys-s-expedition-legion-support-training-and-delegated-command-organization",
+      "subject": "Brys’s expedition: legion support, training and delegated command",
+      "entityId": "world-brys-legion-support-reform",
+      "field": "organization",
+      "summary": "Brys's reorganization is described in terms of five legions: four with two thousand soldiers and support elements, and a fifth containing most of the supply train, mobile hospital, livestock, drovers and other personnel. The Harridict organization is retained at the request of Malazan soldiers who worked with it. These figures and the stated exception must be preserved without inventing a sixth legion or treating support personnel as an exact additional census.",
+      "evidenceType": "narrated expeditionary restructuring with an explicit exception",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_242.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0658.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B242",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b242-brys-s-expedition-legion-support-training-and-delegated-command-distributed-support",
+      "subject": "Brys’s expedition: legion support, training and delegated command",
+      "entityId": "world-brys-legion-support-reform",
+      "field": "distributed_support",
+      "summary": "Each combat legion, including the Harridict, has its own kitchen, smithy, armourers, triage, mounted scouts, messengers and heavy assault weapons. The fifth legion also includes five hundred mounted troops learning to use new fixed stirrups under Malazan instruction. Distributed triage and the mobile hospital are distinct elements; the text supplies neither standardized weapon models nor a completed training assessment.",
+      "evidenceType": "narrated services and ongoing training",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_242.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0658.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0659.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B242",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b242-brys-s-expedition-legion-support-training-and-delegated-command-delegated-command",
+      "subject": "Brys’s expedition: legion support, training and delegated command",
+      "entityId": "world-brys-legion-support-reform",
+      "field": "delegated_command",
+      "summary": "Brys selects officers for competence and self-reliance and places greater responsibility on legion commanders and their staffs. Their clashes are already apparent in briefings; his expectation that rivalry will turn towards the neighbouring Malazan force is still a prediction. His wish for an adaptable army and appeal to First Empire legion history do not establish that the reform has already succeeded in battle.",
+      "evidenceType": "narrated appointments, observed friction and Brys’s forecast",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_242.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0659.txt"
+      ],
+      "bookGates": [
+        "dod"
+      ],
+      "batch": "B242",
+      "domain": "organizations"
+    },
+    {
+      "claimId": "expansion-b243-the-elan-resource-conflict-collapse-and-the-limits-of-trader-reports-herd-conflict",
+      "subject": "The Elan: resource conflict, collapse and the limits of trader reports",
+      "entityId": "world-elan-herds-and-trader-reports",
+      "field": "herd_conflict",
+      "summary": "Kalyth tells Stormy and Gesler that the Elan both kept myrid and rodara and hunted wild herds. She describes fighting over herds and crossings, poisoning animals when defeated and destroying crossings so migrating animals drowned. This is her account of destructive resource conflict, not a neutral census of every Elan community or a practical rule for animal husbandry.",
+      "evidenceType": "Kalyth’s retrospective testimony",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_243.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0111.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0112.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B243",
+      "domain": "cultures"
+    },
+    {
+      "claimId": "expansion-b243-the-elan-resource-conflict-collapse-and-the-limits-of-trader-reports-collapse-responsibility",
+      "subject": "The Elan: resource conflict, collapse and the limits of trader reports",
+      "entityId": "world-elan-herds-and-trader-reports",
+      "field": "collapse_responsibility",
+      "summary": "Kalyth links vanished wild animals and drying land to the continuation of her people's practices, then describes warfare and the arrival of the Adjudicators. She condemns her own flight and abandonment of her children; Stormy answers that responsibility for the killing lies with the Adjudicators. The ecological interpretation, survivor's self-accusation and Stormy's moral response are distinct voices, not a narrator's endorsement of extermination as deserved punishment.",
+      "evidenceType": "Kalyth’s interpretation and Stormy’s explicit disagreement",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_243.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0112.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B243",
+      "domain": "cultures"
+    },
+    {
+      "claimId": "expansion-b243-the-elan-resource-conflict-collapse-and-the-limits-of-trader-reports-news-channels",
+      "subject": "The Elan: resource conflict, collapse and the limits of trader reports",
+      "entityId": "world-elan-herds-and-trader-reports",
+      "field": "news_channels",
+      "summary": "Kalyth says the first accounts of the Adjudicators reaching Elan camps came from traders and caravan guards. She explicitly calls her knowledge of their foreign origin and arrival second-hand, and gives a rough interval of fifty or sixty years when asked about the takeover of Kolanse. This identifies channels and uncertainty of historical news; it does not turn her entire account into eyewitness testimony or fix an absolute calendar year.",
+      "evidenceType": "explicitly second-hand report and approximate recollection",
+      "profileSource": "work/malazan_design/whole_bible_expansion_batch_243.md",
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0113.txt"
+      ],
+      "bookGates": [
+        "tcg"
+      ],
+      "batch": "B243",
+      "domain": "cultures"
+    }
+  ]
+}

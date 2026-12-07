@@ -1,3 +1,5 @@
+> Aktuálně po B243: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B243.md).
+
 > Aktuálně po B205: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B205.md).
 
 > Aktuálně po B195: [nové kapitoly, rozsah a kontroly](work/malazan_design/production/STAV_BIBLE_PO_B195.md).

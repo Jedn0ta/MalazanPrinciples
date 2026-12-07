@@ -24,6 +24,7 @@ const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier
 const inputs=new Map([...world.inputs,...scenes.inputs]);
 const coverage=buildBookCoverage(read);
 for(const [p,h] of Object.entries(coverage.sourceFingerprints))inputs.set(p,h);
+const b234EvidencePath=dir+'production/b234-b243-evidence-review.json';inputs.set(b234EvidencePath,hash(read(b234EvidencePath)));
 const b196EvidencePath=dir+'production/b196-b205-evidence-review.json';inputs.set(b196EvidencePath,hash(read(b196EvidencePath)));
 const b186EvidencePath=dir+'production/b186-b195-evidence-review.json';inputs.set(b186EvidencePath,hash(read(b186EvidencePath)));
 const b166EvidencePath=dir+'production/b166-b185-evidence-review.json';inputs.set(b166EvidencePath,hash(read(b166EvidencePath)));
@@ -33,8 +34,8 @@ const b131EvidencePath=dir+'production/b131-b140-evidence-review.json';inputs.se
 const b121EvidencePath=dir+'production/b121-b130-evidence-review.json';inputs.set(b121EvidencePath,hash(read(b121EvidencePath)));
 const b111EvidencePath=dir+'production/b111-b120-evidence-review.json';inputs.set(b111EvidencePath,hash(read(b111EvidencePath)));
 const b101EvidencePath=dir+'production/b101-b110-evidence-review.json';inputs.set(b101EvidencePath,hash(read(b101EvidencePath)));
-write(dir+'production/book-coverage-after-b205.json',JSON.stringify(coverage,null,2)+'\n');
-for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b205.md',renderBookCoverage(book,'B205'));
+write(dir+'production/book-coverage-after-b243.json',JSON.stringify(coverage,null,2)+'\n');
+for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b243.md',renderBookCoverage(book,'B243'));
 const b91EvidencePath=dir+'production/b91-b94-evidence-review.json';inputs.set(b91EvidencePath,hash(read(b91EvidencePath)));
 const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
 const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
@@ -103,5 +104,5 @@ write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document dec
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b205.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
+write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b243.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
 console.log(JSON.stringify({characters:characters.length,places:places.length,substantiveViews:manifest.substantiveCharacterViews,briefs:briefs.length,requiresReview:results.filter(x=>x.status==='requires-review').length}));

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "package": "B234-B243",
+  "status": "passed",
+  "asOf": "2026-12-07",
+  "baseCommit": "04119e49f58adb36b3faed2bcf457458664c0bb0",
+  "predecessorPackage": "B196-B205",
+  "tests": {
+    "command": "node --test tools/bible.test.mjs",
+    "passed": 94,
+    "failed": 0
+  },
+  "catalogCheck": {
+    "cards": 2017,
+    "characters": 1260,
+    "places": 36,
+    "linksChecked": 7774,
+    "briefs": 3,
+    "errors": []
+  },
+  "sourceVerification": {
+    "citedPages": 34,
+    "sha256Matched": 34,
+    "completeTextCorpusMatches": 34,
+    "visualPdfInspection": false
+  },
+  "preservation": {
+    "sourcePagesVerified": 34,
+    "books": 10,
+    "priorClaimsPreserved": 1323,
+    "priorCardsPreserved": 2007,
+    "priorCardBodiesPreserved": 2007,
+    "readerGameFilesUnchanged": 29,
+    "historicalInventoriesUnchanged": 94,
+    "newDossiers": 10,
+    "newClaims": 31,
+    "newRelationships": 10,
+    "wholeBibleComplete": false
+  },
+  "newDocumentLinksChecked": 45,
+  "scope": "Ten scene-bounded dossiers across all ten supplied novels. Original paraphrases and source metadata only; no full books or text caches."
+}
