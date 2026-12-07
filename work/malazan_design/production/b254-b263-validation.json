@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "package": "B254-B263",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "d23b90387bb5b57128c85f6c6e6355e5b0fdc6f6",
+  "scope": "Content preparation and local integration. Publication is established by the containing remote commit and verified tree, not by this file alone.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 105,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 8222,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 38,
+    "worldDossiers": 9,
+    "worldRelationships": 38,
+    "magicCases": 26,
+    "timelineAnchors": 0,
+    "relationshipStates": 0
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 128,
+    "legacySceneRecords": 611,
+    "editorialSceneDossiers": 23,
+    "magicCases": 26,
+    "catalogCards": 2035,
+    "centralClaims": 1437,
+    "magicClaims": 270,
+    "worldRelationships": 200,
+    "timelineAnchors": 53
+  },
+  "sourceReview": {
+    "claimPages": 65,
+    "sourceBooks": 10,
+    "fullCitedExtractionPagesRead": true,
+    "rawPageHashes": "SHA-256",
+    "corpusComparison": "CRLF normalization and trim",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "negativeChecks": [
+    "Later or mismatched book gates and source pages",
+    "False game, knowledge or repertoire admission",
+    "Unknown actors or promotion of passenger to caster",
+    "Unreviewed power names or certainty",
+    "Change of proposed result into a completed cure",
+    "Invented numeric casting rules or other unsupported schema fields",
+    "Mismatched sources, voices or dossier joins",
+    "Missing cases and source evidence"
+  ],
+  "limitations": [
+    "Selected scene-bounded coverage, not an exhaustive audit of the novels or magic.",
+    "Some incidents overlap earlier discussions; 38 counts added structured claims, not first discoveries.",
+    "Book disclosure does not authorize a scene or NPC knowledge.",
+    "Role indexes and profile navigation do not grant a repertoire, later aliases or facts.",
+    "Earlier semantic questions remain open."
+  ],
+  "preservation": {
+    "schemaVersion": 1,
+    "package": "B254-B263",
+    "verifiedOn": "2026-12-07",
+    "baseCommit": "d23b90387bb5b57128c85f6c6e6355e5b0fdc6f6",
+    "priorClaimsPreserved": 1399,
+    "priorCardBodiesPreserved": 2026,
+    "protectedFilesUnchanged": 163,
+    "newClaims": 38,
+    "newCards": 9,
+    "changedMarkdownLinksChecked": 8742,
+    "errors": [],
+    "baseBlobsVerified": 1143,
+    "claimEvidencePages": 65,
+    "identityRoutingPages": 0,
+    "allSourceHashesAndCorpusMatches": "passed",
+    "historicalSnapshots": "unchanged",
+    "gameAndApprovedBookSources": "unchanged"
+  }
+}

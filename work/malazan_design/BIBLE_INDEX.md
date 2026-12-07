@@ -1,4 +1,8 @@
-> **Platný stav pro navázání:** [B244–B253 a hranice dokončení](production/CONTINUATION_STATE.json). Všech deset dávek je začleněno; další volné číslo bible je B254. Nové pokračování není automaticky rozpracováno.
+> **Platný stav pro navázání:** [B254–B263 a hranice dokončení](production/CONTINUATION_STATE.json). Všech deset dávek je začleněno; další volné číslo bible je B264. Nové pokračování není automaticky rozpracováno.
+
+## Dokončeno B254–B263 — 7. prosince 2026
+
+Všech deset dávek o magii: **38 nových strukturovaných tvrzení, 9 tematických kapitol a 26 propojených karet situací**. Doklady ze všech deseti knih, 65 stran textové extrakce. [Stav a obsah](production/STAV_BIBLE_PO_B263.md), [karty magie](whole_bible_expansion_batch_263.md), [doklady](production/b254-b263-evidence-review.json), [kontroly](production/b254-b263-validation.json). Starší milníky níže jsou historie.
 
 ## Dokončeno B244–B253 — 7. prosince 2026
 

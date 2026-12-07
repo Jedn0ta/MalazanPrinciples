@@ -1,0 +1,1347 @@
+{
+  "schemaVersion": 1,
+  "package": "B254-B263",
+  "scope": "26 evidence-bounded editorial cases, separate from legacy and B253 scene counts. Role lists are not spell repertoires or knowledge grants. Full-profile links are editorial navigation only.",
+  "cases": [
+    {
+      "caseId": "magic-b263-baruk-study",
+      "bookId": "gotm",
+      "title": "Baruk receives Crone",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Unspecified Baruk workings",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-baruk",
+          "role": "caster",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-crone",
+          "role": "visitor",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-and-unreleased",
+      "boundary": "Storage and repair occur; the readied attack is not released and the ward bypass is unexplained.",
+      "claimIds": [
+        "expansion-b254-baruk-held-cast",
+        "expansion-b256-baruk-ward-breach",
+        "expansion-b260-baruk-note-storage",
+        "expansion-b262-baruk-glass"
+      ],
+      "worldDossierIds": [
+        "world-magic-individual-access",
+        "world-magic-defence-interruption",
+        "world-magic-invested-tools",
+        "world-magic-sensory-evidence"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0195.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0196.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b254-baruk-held-cast",
+          "sourceBook": "gotm",
+          "voice": "Baruk focalization and narrated preparation",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b256-baruk-ward-breach",
+          "sourceBook": "gotm",
+          "voice": "Baruk’s expectation contradicted by Crone’s arrival",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b260-baruk-note-storage",
+          "sourceBook": "gotm",
+          "voice": "Narrated cantrip and displacement sound",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b262-baruk-glass",
+          "sourceBook": "gotm",
+          "voice": "Baruk watches the result of his spoken mending spell",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-bottle-camp",
+      "bookId": "hoc",
+      "title": "Bottle listens beyond the camp",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Older creature-linked practices; Meanas separately discussed",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-bottle",
+          "role": "practitioner",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-balgrid",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-tavos-pond",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-fiddler",
+          "role": "recipient",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "Bottle hears and later reports; recognition of a portal does not grant its creation or others access to his private method.",
+      "claimIds": [
+        "expansion-b254-bottle-portal-sense",
+        "expansion-b258-bottle-eavesdropping",
+        "expansion-b261-bottle-older-ways"
+      ],
+      "worldDossierIds": [
+        "world-magic-individual-access",
+        "world-magic-perception-and-resistance",
+        "world-magic-distinct-power-contexts"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0479.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0480.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b254-bottle-portal-sense",
+          "sourceBook": "hoc",
+          "voice": "Bottle reports a sensed portal; the other squad mages express uncertainty",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b258-bottle-eavesdropping",
+          "sourceBook": "hoc",
+          "voice": "Bottle focalization and the other mages’ inability to identify his activity",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b261-bottle-older-ways",
+          "sourceBook": "hoc",
+          "voice": "Bottle recalls his grandmother’s teaching and contrasts it with his interest in Meanas",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-quell-medicine",
+      "bookId": "tth",
+      "title": "Prepared healing offered near the carriage",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Invested Denul and High Denul preparations",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-master-quell",
+          "role": "supplier",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-gruntle",
+          "role": "interlocutor",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported-and-proposed",
+      "boundary": "Supplies and charges are described; treatment and recovery are not shown.",
+      "claimIds": [
+        "expansion-b254-quell-prepared-denul"
+      ],
+      "worldDossierIds": [
+        "world-magic-individual-access"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1116.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1117.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b254-quell-prepared-denul",
+          "sourceBook": "tth",
+          "voice": "Quell explains his supplies and qualifications to Gruntle",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-beak-stable",
+      "bookId": "rg",
+      "title": "Concealment, recovered bones and a planned fire",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Mockra, Hood and Tellann named by Beak; Purple unidentified",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-beak",
+          "role": "caster",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-faradan-sort",
+          "role": "participant",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-and-planned",
+      "boundary": "Faradan reaches the stable and bones are placed; the delayed fire and its final limits are predicted, not observed here.",
+      "claimIds": [
+        "expansion-b254-beak-bones",
+        "expansion-b260-beak-stone-maintenance",
+        "expansion-b262-beak-candles-and-bones"
+      ],
+      "worldDossierIds": [
+        "world-magic-individual-access",
+        "world-magic-invested-tools",
+        "world-magic-sensory-evidence"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0831.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0832.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0833.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0829.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0830.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b254-beak-bones",
+          "sourceBook": "rg",
+          "voice": "Beak focalization; extraction, transport and placement are narrated",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b260-beak-stone-maintenance",
+          "sourceBook": "rg",
+          "voice": "Beak’s deliberate preparation while maintaining an ongoing deception",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b262-beak-candles-and-bones",
+          "sourceBook": "rg",
+          "voice": "Beak’s internal colours are distinguished from narrated exterior movement",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-chain-healers",
+      "bookId": "dhg",
+      "title": "Duiker reports a healer’s bodily failure",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Healing warrens, unspecified individual",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-duiker",
+          "role": "reporter",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-lull",
+          "role": "listener",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported",
+      "boundary": "Eyewitness report of a broken arm; no universal casting threshold.",
+      "claimIds": [
+        "expansion-b255-healer-fragility"
+      ],
+      "worldDossierIds": [
+        "world-magic-cost-and-failure"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0583.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b255-healer-fragility",
+          "sourceBook": "dhg",
+          "voice": "Duiker’s eyewitness report within conversation with Lull",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-wickan-marks",
+      "bookId": "dhg",
+      "title": "The warlocks’ marked hands",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Wickan ritual aftermath",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-nether",
+          "role": "observed-subject",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-nil",
+          "role": "reported-subject",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-duiker",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-lull",
+          "role": "reporter",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported-and-observed",
+      "boundary": "Permanent marks on both are reported; Nether’s condition is later directly seen.",
+      "claimIds": [
+        "expansion-b255-wickan-marks"
+      ],
+      "worldDossierIds": [
+        "world-magic-cost-and-failure"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0585.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0618.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b255-wickan-marks",
+          "sourceBook": "dhg",
+          "voice": "Lull reports blackened blood and hands; Duiker later sees Nether’s hands",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-capustan-triage",
+      "bookId": "moi",
+      "title": "Karnadas treats casualties under strain",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Denul",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-karnadas",
+          "role": "healer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-itkovian",
+          "role": "patient",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-brukhalian",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-and-planned",
+      "boundary": "Horse bleeding is stopped; surgery on Itkovian and the healer’s death remain prospective in these pages.",
+      "claimIds": [
+        "expansion-b255-karnadas-damage",
+        "expansion-b257-triage-sequence"
+      ],
+      "worldDossierIds": [
+        "world-magic-cost-and-failure",
+        "world-magic-healing-outcomes"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0614.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0613.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b255-karnadas-damage",
+          "sourceBook": "moi",
+          "voice": "Narration through Brukhalian, including his prognosis",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b257-triage-sequence",
+          "sourceBook": "moi",
+          "voice": "Completed treatment of a horse followed by a planned surgical role",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-mallet-last",
+      "bookId": "tth",
+      "title": "Mallet attempts self-treatment under attack",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "High Denul",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-mallet",
+          "role": "caster-and-patient",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "attempt-ended-in-death",
+      "boundary": "An additional attack kills him before a completed cure is shown.",
+      "claimIds": [
+        "expansion-b255-mallet-interrupted"
+      ],
+      "worldDossierIds": [
+        "world-magic-cost-and-failure"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0662.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0663.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b255-mallet-interrupted",
+          "sourceBook": "tth",
+          "voice": "Mallet’s attempted self-treatment followed by the assassin’s action",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-beak-sacrifice",
+      "bookId": "rg",
+      "title": "Beak holds the defence at fatal cost",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Multiple workings represented by internal candles",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-beak",
+          "role": "caster",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-faradan-sort",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "The dome holds through the hostile collapse; Faradan sees his burnt remains afterwards.",
+      "claimIds": [
+        "expansion-b255-beak-burnout"
+      ],
+      "worldDossierIds": [
+        "world-magic-cost-and-failure"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1438.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1439.txt",
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p1440.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b255-beak-burnout",
+          "sourceBook": "rg",
+          "voice": "Beak’s internal effort, an enemy commander’s observation and Faradan Sort’s aftermath",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-ganath-sword",
+      "bookId": "bh",
+      "title": "Ganath detects the sheathed sword",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Otataral containment",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-ganath",
+          "role": "detector-and-commentator",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-ganoes-paran",
+          "role": "bearer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-and-attributed",
+      "boundary": "Detection occurs; explanations of shielding and local creatures remain attributed.",
+      "claimIds": [
+        "expansion-b256-sheathed-otataral"
+      ],
+      "worldDossierIds": [
+        "world-magic-defence-interruption"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0665.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b256-sheathed-otataral",
+          "sourceBook": "bh",
+          "voice": "Paran’s account of the sheath and Ganath’s contrary assessment",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-soul-anchor",
+      "bookId": "bh",
+      "title": "Quick Ben’s departure and watched tether",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Soul link; named warren not specified in this window",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-quick-ben",
+          "role": "practitioner",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-kalam",
+          "role": "apparatus-operator",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-fiddler",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "departure-with-unexecuted-retrieval",
+      "boundary": "The substitute knife and tether are prepared; the return procedure is specified but not performed.",
+      "claimIds": [
+        "expansion-b256-anchor-knife-choice",
+        "expansion-b259-quick-spirit-departure",
+        "expansion-b260-retrieval-protocol"
+      ],
+      "worldDossierIds": [
+        "world-magic-defence-interruption",
+        "world-magic-passage-conditions",
+        "world-magic-invested-tools"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0934.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0935.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b256-anchor-knife-choice",
+          "sourceBook": "bh",
+          "voice": "Quick Ben corrects Kalam during preparation",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b259-quick-spirit-departure",
+          "sourceBook": "bh",
+          "voice": "Narration of the soul link and Kalam’s assessment of departure",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b260-retrieval-protocol",
+          "sourceBook": "bh",
+          "voice": "Quick Ben constructs the apparatus; Kalam states the response he is to perform",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-ripath-storm",
+      "bookId": "dhg",
+      "title": "Kulp’s protection of the Ripath fails",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Kulp’s warren; attacking source not identified",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-kulp",
+          "role": "defender",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-gesler",
+          "role": "crew",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "partial-protection-then-breach",
+      "boundary": "Illusion fails; protection buys time and eventually breaks while seamanship helps the vessel reach shore.",
+      "claimIds": [
+        "expansion-b256-kulp-shell-breaks"
+      ],
+      "worldDossierIds": [
+        "world-magic-defence-interruption"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0284.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0285.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0286.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b256-kulp-shell-breaks",
+          "sourceBook": "dhg",
+          "voice": "Kulp’s reconstruction and narrated shipboard defence",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-cedance-clash",
+      "bookId": "mt",
+      "title": "Prepared Cedance against Hannan Mosag",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Cedance; opposing Edur power kept separately attributed",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-kuru-qan",
+          "role": "caster",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-hannan-mosag",
+          "role": "opponent",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-brys-beddict",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-trull-sengar",
+          "role": "physical-intervenor",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-termination",
+      "boundary": "Successive magical exchanges damage the hall; the spear strike and displacement end the Ceda’s working.",
+      "claimIds": [
+        "expansion-b256-ceda-displacement",
+        "expansion-b261-cedance-preparation",
+        "expansion-b262-cedance-collateral"
+      ],
+      "worldDossierIds": [
+        "world-magic-defence-interruption",
+        "world-magic-distinct-power-contexts",
+        "world-magic-sensory-evidence"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1217.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1218.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1211.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1212.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1213.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1215.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1214.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1216.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b256-ceda-displacement",
+          "sourceBook": "mt",
+          "voice": "Trull’s attack and the observed termination of the working",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b261-cedance-preparation",
+          "sourceBook": "mt",
+          "voice": "Turudal’s explanation and the witnessed prepared confrontation",
+          "knowledgeAdmission": "not-granted"
+        },
+        {
+          "claimId": "expansion-b262-cedance-collateral",
+          "sourceBook": "mt",
+          "voice": "Trull and Brys observe light, pressure and changing stone during the clash",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-blend-recovery",
+      "bookId": "tth",
+      "title": "Blend after mixed magical and surgical care",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Common Denul",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-blend",
+          "role": "patient",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-partial-recovery",
+      "boundary": "An unnamed cutter partly repairs tissue and sutures wounds; major impairment persists.",
+      "claimIds": [
+        "expansion-b257-blend-partial-repair"
+      ],
+      "worldDossierIds": [
+        "world-magic-healing-outcomes"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0864.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b257-blend-partial-repair",
+          "sourceBook": "tth",
+          "voice": "Narrated aftermath from Blend’s perspective",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-ague-ward",
+      "bookId": "dod",
+      "title": "An exhausted healing service",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Denul",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-fiddler",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-cuttle",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported-exhaustion-observed-care",
+      "boundary": "An unnamed cutter reports healer exhaustion; water is still being administered and a remedy search is only beginning.",
+      "claimIds": [
+        "expansion-b257-ague-capacity"
+      ],
+      "worldDossierIds": [
+        "world-magic-healing-outcomes"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0553.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0554.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b257-ague-capacity",
+          "sourceBook": "dod",
+          "voice": "Ward observed by Fiddler and Cuttle; cutter reports exhaustion",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-rhulad-disabled",
+      "bookId": "mt",
+      "title": "Rhulad remains wounded after Brys’s intervention",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Sword-bound recovery claimed by Hannan Mosag",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-rhulad",
+          "role": "injured-subject",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-brys-beddict",
+          "role": "physical-intervenor",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-trull-sengar",
+          "role": "observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-hannan-mosag",
+          "role": "claimant",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-condition-unattempted-treatment",
+      "boundary": "No healing is observed; Hannan’s assertion that nobody can heal him is not an exhaustive demonstration.",
+      "claimIds": [
+        "expansion-b257-rhulad-refusal"
+      ],
+      "worldDossierIds": [
+        "world-magic-healing-outcomes"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1230.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1231.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p1232.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b257-rhulad-refusal",
+          "sourceBook": "mt",
+          "voice": "Observed continuing wounds, Brys’s explanation and Hannan Mosag’s claim",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-crone-disguise",
+      "bookId": "gotm",
+      "title": "Orr meets the apparent dog",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Illusion; warren unnamed",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-crone",
+          "role": "caster",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-baruk",
+          "role": "informed-observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-turban-orr",
+          "role": "deceived-observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "Orr responds to a dog; Baruk perceives the aura and understands the speech.",
+      "claimIds": [
+        "expansion-b258-crone-dog"
+      ],
+      "worldDossierIds": [
+        "world-magic-perception-and-resistance"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0199.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0200.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b258-crone-dog",
+          "sourceBook": "gotm",
+          "voice": "Crone announces the disguise; Orr’s response and Baruk’s perception differ",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-saygen-pursuit",
+      "bookId": "bh",
+      "title": "Saygen’s invested aids and concealment",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Invested aids; Mockra attributed to Banaschar",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-saygen-maral",
+          "role": "operator-and-focal-observer",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-banaschar",
+          "role": "observed-practitioner",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed-and-attributed",
+      "boundary": "Separate attention-dampening objects, a warning sliver and concealment; awareness-as-defence remains Saygen’s judgment.",
+      "claimIds": [
+        "expansion-b258-saygen-detection"
+      ],
+      "worldDossierIds": [
+        "world-magic-perception-and-resistance"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1337.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1338.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1339.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b258-saygen-detection",
+          "sourceBook": "bh",
+          "voice": "Saygen’s sensations and interpretation, followed by his pursuers passing the niche",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-jetty-defence",
+      "bookId": "bh",
+      "title": "Widdershins resists panic attacks",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Mockra",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-widdershins",
+          "role": "defender",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-koryk",
+          "role": "focal-combatant",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "ongoing-defence-relieved",
+      "boundary": "The mage weakens; the scene also depends on physical fighting and arriving reinforcements.",
+      "claimIds": [
+        "expansion-b258-widdershins-defence"
+      ],
+      "worldDossierIds": [
+        "world-magic-perception-and-resistance"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1415.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1416.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b258-widdershins-defence",
+          "sourceBook": "bh",
+          "voice": "Narrated battlefield activity within Koryk’s constrained viewpoint",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-paran-wall",
+      "bookId": "bh",
+      "title": "A route through G’danisban’s wall",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Unspecified marked passage",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-ganoes-paran",
+          "role": "route-maker",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-noto-boil",
+          "role": "passenger",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "Both cross with their horses, in different ways; following the route does not confer creation.",
+      "claimIds": [
+        "expansion-b259-paran-wall"
+      ],
+      "worldDossierIds": [
+        "world-magic-passage-conditions"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0936.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b259-paran-wall",
+          "sourceBook": "bh",
+          "voice": "Narrated marking and two successive crossings",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-quell-hood",
+      "bookId": "tth",
+      "title": "Entry into a guarded realm",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Hood’s warren",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-master-quell",
+          "role": "route-maker",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-gruntle",
+          "role": "passenger",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "entry-observed-future-access-opposed",
+      "boundary": "Entry succeeds before explicit warnings against future living intrusions; this is not blanket permission.",
+      "claimIds": [
+        "expansion-b259-quell-border-warning"
+      ],
+      "worldDossierIds": [
+        "world-magic-passage-conditions"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0821.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0822.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0823.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0826.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b259-quell-border-warning",
+          "sourceBook": "tth",
+          "voice": "Actual entry followed by explicit warnings from the realm’s inhabitants",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-onrack-nascent",
+      "bookId": "hoc",
+      "title": "Onrack cannot reach his kin",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Tellann within a Kurald Emurlahn fragment",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-onrack",
+          "role": "isolated-practitioner",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "situated-inability",
+      "boundary": "He remains bodily present and walks, but lacks the Bonecaster assistance needed to extend contact here.",
+      "claimIds": [
+        "expansion-b259-onrack-isolation"
+      ],
+      "worldDossierIds": [
+        "world-magic-passage-conditions"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0298.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0299.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0300.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b259-onrack-isolation",
+          "sourceBook": "hoc",
+          "voice": "Onrack’s situated limitation in the Nascent",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-trygalle-call",
+      "bookId": "bh",
+      "title": "Paran calls the waiting Guild",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Prepared rendezvous object; travel mechanism unspecified",
+        "attribution": "unspecified"
+      },
+      "participants": [
+        {
+          "entityId": "character-ganoes-paran",
+          "role": "object-operator",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-karpolan-demesand",
+          "role": "arriving-trade-master",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "The carriage arrives after use of the object; prior standby instructions constrain the inference.",
+      "claimIds": [
+        "expansion-b260-trygalle-call"
+      ],
+      "worldDossierIds": [
+        "world-magic-invested-tools"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0665.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0666.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b260-trygalle-call",
+          "sourceBook": "bh",
+          "voice": "Paran activates a rendezvous marker; the carriage actually arrives",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-destriant-link",
+      "bookId": "moi",
+      "title": "Grey Swords draw upon Karnadas",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "High Denul through a Destriant",
+        "attribution": "named-in-source"
+      },
+      "participants": [
+        {
+          "entityId": "character-itkovian",
+          "role": "reporter-and-beneficiary",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-karnadas",
+          "role": "power-provider",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-brukhalian",
+          "role": "interlocutor",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported-and-observed-strain",
+      "boundary": "Itkovian explains the link; Karnadas feels depletion while lacking details of the distant event.",
+      "claimIds": [
+        "expansion-b261-destriant-draw"
+      ],
+      "worldDossierIds": [
+        "world-magic-distinct-power-contexts"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0311.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0312.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0313.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b261-destriant-draw",
+          "sourceBook": "moi",
+          "voice": "Itkovian explains the shared power; Karnadas experiences the distant drain",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-kalyth-command",
+      "bookId": "tcg",
+      "title": "Kalyth reaches Gesler in battle",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Ve’Gath mind route under Matron guidance",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-kalyth",
+          "role": "communicator",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-gunth-mach",
+          "role": "guide",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-gesler",
+          "role": "recipient",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "observed",
+      "boundary": "An instruction is followed by Gesler hearing Kalyth, responding and receiving confirmation; no Denul or universal telepathy inferred.",
+      "claimIds": [
+        "expansion-b261-kalyth-network"
+      ],
+      "worldDossierIds": [
+        "world-magic-distinct-power-contexts"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1081.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1082.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b261-kalyth-network",
+          "sourceBook": "tcg",
+          "voice": "Gunth Mach’s instruction and Gesler’s subsequent reception of Kalyth’s voice",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    },
+    {
+      "caseId": "magic-b263-butterfly-route",
+      "bookId": "dhg",
+      "title": "A distant mage clears a route",
+      "recordKind": "editorial-magic-case",
+      "gameAdmission": "not-admitted",
+      "power": {
+        "label": "Unidentified warren opened repeatedly",
+        "attribution": "attributed"
+      },
+      "participants": [
+        {
+          "entityId": "character-nether",
+          "role": "interpreter",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        },
+        {
+          "entityId": "character-duiker",
+          "role": "listener",
+          "knowledgeAdmission": "not-granted",
+          "repertoireAdmission": "not-granted"
+        }
+      ],
+      "resultStatus": "reported-from-sensory-clue",
+      "boundary": "Irregular sound is heard; Nether supplies the explanation and fatigue inference.",
+      "claimIds": [
+        "expansion-b262-butterfly-intervals"
+      ],
+      "worldDossierIds": [
+        "world-magic-sensory-evidence"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0619.txt"
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b262-butterfly-intervals",
+          "sourceBook": "dhg",
+          "voice": "Duiker hears an irregular sound; Nether explains the distant working and infers fatigue",
+          "knowledgeAdmission": "not-granted"
+        }
+      ]
+    }
+  ]
+}

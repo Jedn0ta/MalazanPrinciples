@@ -1,3 +1,7 @@
+## Dokončeno B254–B263 — 7. prosince 2026
+
+Všech deset dávek o magii: **38 nových strukturovaných tvrzení, 9 tematických kapitol a 26 propojených karet situací**. Doklady ze všech deseti knih, 65 stran textové extrakce. [Stav a obsah](STAV_BIBLE_PO_B263.md), [karty magie](../whole_bible_expansion_batch_263.md), [doklady](b254-b263-evidence-review.json), [kontroly](b254-b263-validation.json). Starší milníky níže jsou historie.
+
 ## Dokončeno B244–B253 — 7. prosince 2026
 
 Všech deset tematických dávek: **45 nových tvrzení, 9 kapitol světa, 23 propojených scénových přehledů, 7 časových kotev a 5 stavů vztahů**. Podklady ze všech deseti knih; 61 stran dokladů tvrzení a 2 další strany ověřující totožnost Seerdomina. [Stav a obsah](STAV_BIBLE_PO_B253.md), [scénové přehledy](../whole_bible_expansion_batch_253.md), [doklady](b244-b253-evidence-review.json), [kontroly](b244-b253-validation.json). Starší milníky níže jsou historie.
