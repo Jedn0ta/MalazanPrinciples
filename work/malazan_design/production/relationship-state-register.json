@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "scope": "Claim-linked stages, preserving the observer’s belief, later correction and disclosure. No automatic knowledge transfer or game admission.",
+  "states": [
+    {
+      "stateId": "state-b252-torvald-loss",
+      "sequenceId": "relationship-b252-karsa-torvald",
+      "sequenceOrder": 1,
+      "bookId": "hoc",
+      "perspectiveEntityId": "character-karsa-orlong",
+      "otherEntityId": "character-torvald-nom",
+      "claimIds": [
+        "expansion-b252-torvald-believed-dead"
+      ],
+      "evidenceKind": "private-belief",
+      "boundary": "Karsa presumes death; do not treat it as Torvald’s actual life status.",
+      "priorStateId": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "stateId": "state-b252-torvald-return",
+      "sequenceId": "relationship-b252-karsa-torvald",
+      "sequenceOrder": 2,
+      "bookId": "hoc",
+      "perspectiveEntityId": "character-karsa-orlong",
+      "otherEntityId": "character-torvald-nom",
+      "claimIds": [
+        "expansion-b252-torvald-returns"
+      ],
+      "evidenceKind": "observation-and-testimony",
+      "boundary": "Living return corrects the belief; Gral rescue and trading arrangements remain Torvald’s account.",
+      "priorStateId": "state-b252-torvald-loss",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "stateId": "state-b252-torvald-parting",
+      "sequenceId": "relationship-b252-karsa-torvald",
+      "sequenceOrder": 3,
+      "bookId": "hoc",
+      "perspectiveEntityId": "character-karsa-orlong",
+      "otherEntityId": "character-torvald-nom",
+      "claimIds": [
+        "expansion-b252-torvald-farewell"
+      ],
+      "evidenceKind": "spoken-exchange",
+      "boundary": "Gratitude and invitation are expressed; a future reunion is not complete.",
+      "priorStateId": "state-b252-torvald-return",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "stateId": "state-b252-spinnock-withholds",
+      "sequenceId": "relationship-b252-spinnock-seerdomin",
+      "sequenceOrder": 1,
+      "bookId": "tth",
+      "perspectiveEntityId": "character-spinnock-durav",
+      "otherEntityId": "character-segda-travos",
+      "claimIds": [
+        "expansion-b252-spinnock-private"
+      ],
+      "evidenceKind": "private-belief",
+      "boundary": "Spinnock withholds his dependence; Seerdomin cannot be assigned the private thought.",
+      "priorStateId": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "stateId": "state-b252-seerdomin-learns",
+      "sequenceId": "relationship-b252-spinnock-seerdomin",
+      "sequenceOrder": 2,
+      "bookId": "tth",
+      "perspectiveEntityId": "character-segda-travos",
+      "otherEntityId": "character-spinnock-durav",
+      "claimIds": [
+        "expansion-b252-seerdomin-choice"
+      ],
+      "evidenceKind": "disclosure-and-choice",
+      "boundary": "The Redeemer’s disclosure motivates Seerdomin now; do not backdate it or guarantee success.",
+      "priorStateId": "state-b252-spinnock-withholds",
+      "gameAdmission": "not-admitted"
+    }
+  ]
+}

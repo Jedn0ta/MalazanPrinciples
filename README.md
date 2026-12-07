@@ -1,8 +1,8 @@
 # Malazan Principles
 
-**Aktuální obsah bible: B234–B243.** Deset dokončených kapitol světa, 31 doložených tvrzení a 10 vazeb. [Rozsah a výsledky](work/malazan_design/production/STAV_BIBLE_PO_B243.md) · [Jednoznačný stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
+**Aktuální obsah bible: B244–B253.** Všech deset dávek je dokončeno: 45 nových tvrzení, 9 tematických kapitol, 23 propojených scénových přehledů, 7 časových kotev a 5 stavů vztahů. [Obsah a výsledky](work/malazan_design/production/STAV_BIBLE_PO_B253.md) · [Scénové podklady](work/malazan_design/whole_bible_expansion_batch_253.md) · [Stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
 
-Tato verze začleňuje dříve připravenou dávku nad B205. B206–B233 jsou vyhrazena samostatné herní práci a nejsou touto bibliografickou dávkou prohlášena za dokončená. Celá série není prohlášena za vyčerpávajícím způsobem zpracovanou.
+Konkrétní rozsah těchto dávek je uzavřen. Úplnost celé série se tím netvrdí; B206–B233 zůstávají vyhrazeny samostatné herní práci.
 
 **Podklady pro herní příběh:** [výběr podle cílové knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.
 

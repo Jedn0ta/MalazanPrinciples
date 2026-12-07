@@ -1,4 +1,8 @@
-> **Platný stav pro navázání:** [B234–B243 a hranice dokončení](production/CONTINUATION_STATE.json). Rozpracovaná dávka je v této verzi začleněna; následující nové číslo bible je B244. Starší datované oddíly jsou historie.
+> **Platný stav pro navázání:** [B244–B253 a hranice dokončení](production/CONTINUATION_STATE.json). Všech deset dávek je začleněno; další volné číslo bible je B254. Nové pokračování není automaticky rozpracováno.
+
+## Dokončeno B244–B253 — 7. prosince 2026
+
+Všech deset tematických dávek: **45 nových tvrzení, 9 kapitol světa, 23 propojených scénových přehledů, 7 časových kotev a 5 stavů vztahů**. Podklady ze všech deseti knih; 61 stran dokladů tvrzení a 2 další strany ověřující totožnost Seerdomina. [Stav a obsah](production/STAV_BIBLE_PO_B253.md), [scénové přehledy](whole_bible_expansion_batch_253.md), [doklady](production/b244-b253-evidence-review.json), [kontroly](production/b244-b253-validation.json). Starší milníky níže jsou historie.
 
 ## Dokončeno B234–B243 — 7. prosince 2026
 

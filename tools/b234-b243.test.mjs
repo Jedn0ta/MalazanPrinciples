@@ -16,8 +16,8 @@ test('B234-B243 binds every published statement to its exact dossier and source 
  for(const p of ledger.pages)assert.match(p.sha256,/^[a-f0-9]{64}$/);
 });
 test('B243 inventories include old evidence and resolve the current thematic dossier for each book',()=>{
- const current=buildBookCoverage(read),prior=json(d+'production/book-coverage-after-b205.json'),world=new Map(json(d+'production/world-catalog.json').entries.map(e=>[e.id,e]));
- assert.deepEqual(current,json(d+'production/book-coverage-after-b243.json'));assert.equal(current.package,'B234-B243');assert.equal(current.asOf,'2026-12-07');
+ const current=json(d+'production/book-coverage-after-b243.json'),prior=json(d+'production/book-coverage-after-b205.json'),world=new Map(json(d+'production/world-catalog.json').entries.map(e=>[e.id,e]));
+ assert.equal(current.package,'B234-B243');assert.equal(current.asOf,'2026-12-07');
  for(const b of current.books){assert.equal(read(d+'production/coverage-'+b.book+'-after-b243.md'),renderBookCoverage(b,'B243'));assert.equal(world.get(b.dossierId).source,b.dossierSource);assert.ok(prior.books.find(p=>p.book===b.book).claims.every(c=>b.claims.some(n=>n.id===c.id)));const expected=ledger.claimSourceMap.filter(c=>c.bookGates.includes(b.book));assert.deepEqual(new Set(b.claims.filter(c=>ledger.claimSourceMap.some(s=>s.claimId===c.id)).map(c=>c.id)),new Set(expected.map(c=>c.claimId)));}
  for(const b of prior.books)assert.equal(read(d+'production/coverage-'+b.book+'-after-b205.md'),renderBookCoverage(b,'B205'));
 });
@@ -25,5 +25,5 @@ test('B243 relationships retain evidence voice and do not imply completion of th
  const graph=json(d+'production/world-relationships.json').relations,worldIds=new Set(ledger.claimSourceMap.map(c=>c.entityId));
  const relations=graph.filter(r=>worldIds.has(r.from));assert.equal(relations.length,10);
  for(const r of relations){const claims=r.claimIds.map(id=>facts.get(id));assert.ok(claims.every(c=>c.entityId===r.from));assert.equal(r.visibleFromBook,books[Math.max(...claims.map(c=>books.indexOf(c.safeVisibleFromBook)))]);assert.equal(r.voice,ledger.claimSourceMap.find(c=>c.claimId===r.claimIds[0]).evidenceType);}
- const q=json(d+'production/expansion-backlog.json');assert.equal(q.currentPackage,'B234-B243');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>ledger.batches.includes(b.batch)&&b.status==='completed-in-declared-scope').length,10);assert.match(q.numberingNote,/B206-B233/);assert.match(q.numberingNote,/does not assert their completion or publication/);
+ const q=json(d+'production/expansion-backlog.json');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>ledger.batches.includes(b.batch)&&b.status==='completed-in-declared-scope').length,10);assert.match(q.numberingNote,/B206-B233/);assert.match(q.numberingNote,/does not assert their completion or publication/);
 });

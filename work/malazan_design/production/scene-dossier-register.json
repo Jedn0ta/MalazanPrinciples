@@ -1,0 +1,1211 @@
+{
+  "schemaVersion": 1,
+  "package": "B244-B253",
+  "scope": "23 editorial reference dossiers; distinct from the 611 legacy scene records and from game scene approvals. Navigation references do not import the target card’s facts or aliases.",
+  "scenes": [
+    {
+      "sceneId": "scene-b253-lakefront",
+      "bookId": "gotm",
+      "title": "Circle Breaker on the lakefront",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b244-harbour",
+        "expansion-b244-silk-supply",
+        "expansion-b245-single-room"
+      ],
+      "worldDossierIds": [
+        "world-routes-and-controlled-access",
+        "world-daily-work-and-domestic-space"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0219.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0220.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0222.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0223.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-circle-breaker",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-darujhistan",
+          "editorialNavigationOnly": true
+        },
+        {
+          "entityId": "world-darujhistan-warehouse-courtyards",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b244-harbour",
+          "voice": "Circle Breaker focalization; present observation and separately dated childhood memory",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "gotm"
+        },
+        {
+          "claimId": "expansion-b244-silk-supply",
+          "voice": "Circle Breaker recognizes wares; narration within his walk",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "gotm"
+        },
+        {
+          "claimId": "expansion-b245-single-room",
+          "voice": "Narration of Circle Breaker’s lodging and private precautions",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "gotm"
+        }
+      ],
+      "knowledgeBoundary": "Private childhood memories and lodging precautions are focalized knowledge; visitors do not automatically know them.",
+      "materialContext": "Waterfront, silk stalls, tenement; no measured route.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-east-gate",
+      "bookId": "gotm",
+      "title": "Crokus at the East Gate",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b244-east-gate",
+        "expansion-b247-unread-coin"
+      ],
+      "worldDossierIds": [
+        "world-routes-and-controlled-access",
+        "world-materials-streets-and-equipment"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0234.txt",
+        "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0235.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-crokus",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-darujhistan",
+          "editorialNavigationOnly": true
+        },
+        {
+          "entityId": "place-pale",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b244-east-gate",
+          "voice": "Crokus focalization and narrated refugee route",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "gotm"
+        },
+        {
+          "claimId": "expansion-b247-unread-coin",
+          "voice": "Crokus examines and compares an unfamiliar coin",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "gotm"
+        }
+      ],
+      "knowledgeBoundary": "Crokus cannot translate the coin or identify its divine significance from inspection.",
+      "materialContext": "Gate, road, carts and carried coin.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-hissar-walk",
+      "bookId": "dhg",
+      "title": "Duiker walks through Hissar",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b247-hissar-streets",
+        "expansion-b247-telaba",
+        "expansion-b248-wall-signs"
+      ],
+      "worldDossierIds": [
+        "world-materials-streets-and-equipment",
+        "world-language-and-social-comprehension"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0043.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0044.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0042.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-duiker",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-seven-cities-subcontinent",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b247-hissar-streets",
+          "voice": "Duiker’s walk through changing street environments",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b247-telaba",
+          "voice": "Duiker’s chosen disguise and social presentation",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b248-wall-signs",
+          "voice": "Duiker’s interpretation with explicitly limited reading",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        }
+      ],
+      "knowledgeBoundary": "Disguise and interpreted signs do not establish actual origin or full literacy.",
+      "materialContext": "Gutters, awnings, cloak and painted signs.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-hissar-tent",
+      "bookId": "dhg",
+      "title": "The caravan tent and local performance",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b245-tent-meal",
+        "expansion-b246-hissar-price",
+        "expansion-b248-deb-rahl-performance",
+        "expansion-b249-forbidden-gesture",
+        "expansion-b249-circle-seasons"
+      ],
+      "worldDossierIds": [
+        "world-daily-work-and-domestic-space",
+        "world-money-law-and-administration",
+        "world-language-and-social-comprehension",
+        "world-religion-in-ordinary-life"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0044.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0045.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0053.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0046.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-duiker",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-seven-cities-subcontinent",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b245-tent-meal",
+          "voice": "Duiker observes and buys; vendor identifies the meat",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b246-hissar-price",
+          "voice": "Observed purchase; narrated equivalence for this payment",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b248-deb-rahl-performance",
+          "voice": "Duiker’s deliberate performance; Sormo later recognizes him",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b249-forbidden-gesture",
+          "voice": "Duiker deliberately performs a locally legible prohibited gesture",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b249-circle-seasons",
+          "voice": "Duiker witnesses a seer and child; religious interpretation and prophecy retain attribution",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        }
+      ],
+      "knowledgeBoundary": "The tent passage and later recognition on page 53 are linked explicitly; knowledge is not carried backwards from recognition. Seller and seer testimony remain attributed.",
+      "materialContext": "Food counter, local coins, gestures, religious performance.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-ancient-instrument",
+      "bookId": "dhg",
+      "title": "Oral mapping and the ancient instrument",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b248-oral-map",
+        "expansion-b250-time-instrument"
+      ],
+      "worldDossierIds": [
+        "world-language-and-social-comprehension",
+        "world-magic-limits-and-explanations"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0604.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0605.txt",
+        "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0606.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-mappo",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-icarium",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-fiddler",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-crokus",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b248-oral-map",
+          "voice": "Narration focalized through Mappo’s private memory",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        },
+        {
+          "claimId": "expansion-b250-time-instrument",
+          "voice": "Icarium explains preservation and calculates an uncertain elapsed time",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dhg"
+        }
+      ],
+      "knowledgeBoundary": "Mappo’s map is privately remembered. Icarium speaks his uncertain calculation; Fiddler and Crokus arrive later in that exchange.",
+      "materialContext": "Oral map and preserved measuring construction.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-torc-sale",
+      "bookId": "moi",
+      "title": "Picker and Blend negotiate for torcs",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b246-trader-conversion",
+        "expansion-b247-ivory-torcs",
+        "expansion-b249-treach-commerce"
+      ],
+      "worldDossierIds": [
+        "world-money-law-and-administration",
+        "world-materials-streets-and-equipment",
+        "world-religion-in-ordinary-life"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0052.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0051.txt",
+        "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0050.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-picker",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-blend",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b246-trader-conversion",
+          "voice": "Artisan’s quoted conversion and fee; Blend’s personal estimate",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "moi"
+        },
+        {
+          "claimId": "expansion-b247-ivory-torcs",
+          "voice": "Picker examines the objects; artisan separately asserts their powers",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "moi"
+        },
+        {
+          "claimId": "expansion-b249-treach-commerce",
+          "voice": "Artisan reports temple and priestly blessing; Picker challenges the religious claim",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "moi"
+        }
+      ],
+      "knowledgeBoundary": "The seller is unnamed at this passage; a later identity must not leak into scene presentation. Magical efficacy is asserted during a sale.",
+      "materialContext": "Ivory, doeskin, twine, coins and temple commerce.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-camp-fire",
+      "bookId": "hoc",
+      "title": "Torvald disrupts the hidden camp",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b247-camp-clothing"
+      ],
+      "worldDossierIds": [
+        "world-materials-streets-and-equipment"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0219.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0220.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-karsa-orlong",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-torvald-nom",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b247-camp-clothing",
+          "voice": "Karsa observes Torvald’s deliberate disruptive fire and the Arak response",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "hoc"
+        }
+      ],
+      "knowledgeBoundary": "Grass fuels a conspicuous fire; it is not clothing insulation. Arak intent and Torvald’s interpretation retain attribution.",
+      "materialContext": "Tunics, grass fuel, dung fires and blankets used to smother flames.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-rescue-farewell",
+      "bookId": "hoc",
+      "title": "Presumed death, return and parting",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b252-torvald-believed-dead",
+        "expansion-b252-torvald-returns",
+        "expansion-b252-torvald-farewell"
+      ],
+      "worldDossierIds": [
+        "world-relationships-and-private-knowledge"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0225.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0231.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0232.txt",
+        "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0233.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-karsa-orlong",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-torvald-nom",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-ehrlitan",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b252-torvald-believed-dead",
+          "voice": "Karsa’s mistaken belief in captivity",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "hoc"
+        },
+        {
+          "claimId": "expansion-b252-torvald-returns",
+          "voice": "Torvald’s living presence is witnessed; his rescue account is testimony",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "hoc"
+        },
+        {
+          "claimId": "expansion-b252-torvald-farewell",
+          "voice": "Karsa and Torvald’s exchange of gratitude, limits and future intention",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "hoc"
+        }
+      ],
+      "knowledgeBoundary": "This is a three-stage sequence, not one simultaneous knowledge state. Karsa’s earlier belief must not be overwritten.",
+      "materialContext": "Captivity, assistance and future invitation; unnamed fellow captive remains unnamed.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": [
+        "state-b252-torvald-loss",
+        "state-b252-torvald-return",
+        "state-b252-torvald-parting"
+      ]
+    },
+    {
+      "sceneId": "scene-b253-mountain-pass",
+      "bookId": "mt",
+      "title": "Seren and Buruk at the saddle pass",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b244-mountain-haul",
+        "expansion-b244-acquitor-access"
+      ],
+      "worldDossierIds": [
+        "world-routes-and-controlled-access"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0069.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0070.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0071.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-seren-pedac",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-buruk-the-pale",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-edur-homeland-blackwood-groves",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b244-mountain-haul",
+          "voice": "Seren Pedac focalization; observed haul and terrain",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        },
+        {
+          "claimId": "expansion-b244-acquitor-access",
+          "voice": "Seren Pedac focalization; treaty and service-contract account",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        }
+      ],
+      "knowledgeBoundary": "Seren’s contract assessment and Buruk’s attitude do not erase the distinction between person and contracted services.",
+      "materialContext": "Wagons, ropes, stop-blocks, furs and treaty access.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-drownings",
+      "bookId": "mt",
+      "title": "Ublala’s ordeal at the canal",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b246-drownings-rules",
+        "expansion-b251-ublala-sentence",
+        "expansion-b251-ublala-submerged",
+        "expansion-b251-ublala-emerges"
+      ],
+      "worldDossierIds": [
+        "world-money-law-and-administration",
+        "world-local-causal-sequences"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0184.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0185.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0186.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0187.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0188.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-brys-beddict",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-gerun-eberict",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-ublala-pung",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-letheras",
+          "editorialNavigationOnly": true
+        },
+        {
+          "entityId": "world-letheras-street-water",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b246-drownings-rules",
+          "voice": "Narrated local penal practice followed by Gerun’s particular account",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        },
+        {
+          "claimId": "expansion-b251-ublala-sentence",
+          "voice": "Gerun reports the sentence and wager; Brys watches preparations",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        },
+        {
+          "claimId": "expansion-b251-ublala-submerged",
+          "voice": "Brys observes disappearance and rope movement, then infers bottom walking",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        },
+        {
+          "claimId": "expansion-b251-ublala-emerges",
+          "voice": "Observed emergence followed by Gerun’s statement of freedom",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        }
+      ],
+      "knowledgeBoundary": "The earlier observer knows preparation before the result; bottom walking and anatomy are attributed explanations.",
+      "materialContext": "Coin burden, retrieval line, viewing tiers and canal.",
+      "linkedEventIds": [
+        "event_b251_ublala_sentence",
+        "event_b251_ublala_submerged",
+        "event_b251_ublala_emerges"
+      ],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-archive",
+      "bookId": "mt",
+      "title": "Brys questions the archive scribe",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b246-statistics"
+      ],
+      "worldDossierIds": [
+        "world-money-law-and-administration"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0588.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0589.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0590.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0591.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-brys-beddict",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-letheras",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b246-statistics",
+          "voice": "Unnamed scribe’s institutional explanation and Brys’s reaction",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        }
+      ],
+      "knowledgeBoundary": "Unnamed scribe reports official practice; projections and contract approval do not prove resolved disappearances.",
+      "materialContext": "Scrolls, blue edges, shelves and contract chamber.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-suppliers",
+      "bookId": "mt",
+      "title": "Brys reports military readiness",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b246-military-priority"
+      ],
+      "worldDossierIds": [
+        "world-money-law-and-administration"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0501.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0502.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0503.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-brys-beddict",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-triban-gnol",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-letheras",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b246-military-priority",
+          "voice": "Brys reports mandates and contracts to Triban Gnol; readiness is his opinion",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        }
+      ],
+      "knowledgeBoundary": "Readiness is Brys’s stated opinion, not the later result of a campaign.",
+      "materialContext": "Office, supply contracts and reported stores.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-lenses",
+      "bookId": "mt",
+      "title": "Kuru Qan’s sight and lenses",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b250-ceda-sight"
+      ],
+      "worldDossierIds": [
+        "world-magic-limits-and-explanations"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0106.txt",
+        "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0107.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-kuru-qan",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-brys-beddict",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-letheras",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b250-ceda-sight",
+          "voice": "Kuru Qan’s explanation; practical effect of polished lenses",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "mt"
+        }
+      ],
+      "knowledgeBoundary": "The Ceda explains his own injury; the mechanism is not generalized to all healing.",
+      "materialContext": "Polished lenses and practical visual aid.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-sorrit-site",
+      "bookId": "bh",
+      "title": "Sorrit and the displaced structure",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b250-sorrit-expectation",
+        "expansion-b250-blackwood-hypothesis"
+      ],
+      "worldDossierIds": [
+        "world-magic-limits-and-explanations"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0341.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0342.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0343.txt",
+        "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p0344.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-mappo",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-icarium",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b250-sorrit-expectation",
+          "voice": "Observed dead dragon; Mappo’s expectation is challenged rather than confirmed",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "bh"
+        },
+        {
+          "claimId": "expansion-b250-blackwood-hypothesis",
+          "voice": "Icarium reconstructs a possible displacement; Mappo assigns blame without proof",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "bh"
+        }
+      ],
+      "knowledgeBoundary": "The dragon is dead, not a speaking participant; the Edur accusation is not verified culpability.",
+      "materialContext": "Spike, blackwood, ice and physical traces.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-mourning-memory",
+      "bookId": "rg",
+      "title": "Brohl’s memory within the market",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b249-edur-mourning"
+      ],
+      "worldDossierIds": [
+        "world-religion-in-ordinary-life"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0106.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-brohl-handar",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "world-drene-market-and-trade-debate",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b249-edur-mourning",
+          "voice": "Brohl Handar’s remembered cultural comparison within a market scene",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "rg"
+        }
+      ],
+      "knowledgeBoundary": "Remembered funeral imagery is not a funeral currently occurring at the market.",
+      "materialContext": "Memory of surf, pyres and offerings.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-black-coral",
+      "bookId": "tth",
+      "title": "Household work beneath Night",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b245-rooftop-work"
+      ],
+      "worldDossierIds": [
+        "world-daily-work-and-domestic-space"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0105.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0106.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-silanah",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-black-coral-coral",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b245-rooftop-work",
+          "voice": "Narrated Black Coral activity beneath Night",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tth"
+        }
+      ],
+      "knowledgeBoundary": "Narration supplies city activity; presence above the city does not grant every resident the narrator’s full description.",
+      "materialContext": "Laundry and ordinary market errands.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-pilgrims",
+      "bookId": "tth",
+      "title": "Pilgrims and offerings",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b249-redeemer-gifts"
+      ],
+      "worldDossierIds": [
+        "world-religion-in-ordinary-life"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0105.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0106.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-silanah",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-black-coral-coral",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b249-redeemer-gifts",
+          "voice": "Narrated pilgrimage and varied material offerings",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tth"
+        }
+      ],
+      "knowledgeBoundary": "Material gifts are visible; motives and promised spiritual results cannot be inferred for every pilgrim.",
+      "materialContext": "Barrow approach, shells, stones, metal, jewellery and cloth.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-city-debate",
+      "bookId": "tth",
+      "title": "Samar and Karsa discuss cities",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b245-urban-comfort"
+      ],
+      "worldDossierIds": [
+        "world-daily-work-and-domestic-space"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0963.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-samar-dev",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-karsa-orlong",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b245-urban-comfort",
+          "voice": "Samar Dev recollection and Karsa Orlong’s opposing judgment",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tth"
+        }
+      ],
+      "knowledgeBoundary": "Two speakers offer recollection and criticism; absent listeners are not assumed to hear them.",
+      "materialContext": "Remembered sanitation, water, heat, ventilation and soap.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-private-friendship",
+      "bookId": "tth",
+      "title": "Spinnock and Seerdomin together",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b252-spinnock-private"
+      ],
+      "worldDossierIds": [
+        "world-relationships-and-private-knowledge"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0081.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0082.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-spinnock-durav",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-segda-travos",
+          "role": "participant or focal observer; presence is not a knowledge grant",
+          "sceneName": "Seerdomin"
+        }
+      ],
+      "navigationReferences": [
+        {
+          "entityId": "place-black-coral-coral",
+          "editorialNavigationOnly": true
+        }
+      ],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b252-spinnock-private",
+          "voice": "Spinnock’s private reflections alongside shared ale and conversation",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tth"
+        }
+      ],
+      "knowledgeBoundary": "Spinnock’s private reflections are not shared by Seerdomin; later disclosure remains later.",
+      "materialContext": "Ale and familiar companionship.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": [
+        "state-b252-spinnock-withholds"
+      ]
+    },
+    {
+      "sceneId": "scene-b253-redeemer-disclosure",
+      "bookId": "tth",
+      "title": "Seerdomin learns why Salind matters",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b252-seerdomin-choice"
+      ],
+      "worldDossierIds": [
+        "world-relationships-and-private-knowledge"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1332.txt",
+        "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1333.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-segda-travos",
+          "role": "participant or focal observer; presence is not a knowledge grant",
+          "sceneName": "Seerdomin"
+        },
+        {
+          "entityId": "character-itkovian",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-salind",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b252-seerdomin-choice",
+          "voice": "Redeemer’s disclosure prompts Seerdomin’s choice for his friend",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tth"
+        }
+      ],
+      "knowledgeBoundary": "Newly disclosed knowledge motivates a choice; its desired outcome is still unproven here.",
+      "materialContext": "Meeting and intervention, linked to the earlier friendship scene without backdating knowledge.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": [
+        "state-b252-seerdomin-learns"
+      ]
+    },
+    {
+      "sceneId": "scene-b253-nep-speech",
+      "bookId": "dod",
+      "title": "Unintelligible speech among marines",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b248-nep-dialect"
+      ],
+      "worldDossierIds": [
+        "world-language-and-social-comprehension"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0075.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0076.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-mulvan-dreader",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-nep-furrow",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-strap-mull",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b248-nep-dialect",
+          "voice": "Mulvan Dreader asks; Strap Mull guesses rather than translates",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dod"
+        }
+      ],
+      "knowledgeBoundary": "Common regional association does not establish mutual comprehension.",
+      "materialContext": "Spoken exchange; no fabricated translation.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-jail-release",
+      "bookId": "dod",
+      "title": "Confrontation and recovery of the prisoners",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b251-jail-impasse",
+        "expansion-b251-jail-order",
+        "expansion-b251-jail-return",
+        "expansion-b251-jail-warning"
+      ],
+      "worldDossierIds": [
+        "world-local-causal-sequences"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0076.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0077.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0078.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0079.txt",
+        "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0080.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-badan-gruk",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-norlo-trumb",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-sinter",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-kisswhere",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b251-jail-impasse",
+          "voice": "Badan Gruk confronts Norlo Trumb over authority and the detained marines",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dod"
+        },
+        {
+          "claimId": "expansion-b251-jail-order",
+          "voice": "Guards decline escalation; release and escort orders are given",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dod"
+        },
+        {
+          "claimId": "expansion-b251-jail-return",
+          "voice": "Visible state of Sinter and Kisswhere; narration and Norlo’s explanation differ",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dod"
+        },
+        {
+          "claimId": "expansion-b251-jail-warning",
+          "voice": "Observed ear wounds; Skim claims a twitch and Norlo alleges attempted murder",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "dod"
+        }
+      ],
+      "knowledgeBoundary": "Release order, visible return, disputed shooting and transport order are successive stages. A completed journey or physical recovery is not shown.",
+      "materialContext": "Seal, prison, crossbows and requested horses.",
+      "linkedEventIds": [
+        "event_b251_jail_impasse",
+        "event_b251_jail_order",
+        "event_b251_jail_return",
+        "event_b251_jail_warning"
+      ],
+      "linkedRelationshipStateIds": []
+    },
+    {
+      "sceneId": "scene-b253-language-switch",
+      "bookId": "tcg",
+      "title": "Ralata understands after the language switch",
+      "recordKind": "editorial-scene-dossier",
+      "gameAdmission": "not-admitted",
+      "claimIds": [
+        "expansion-b248-ralata-language"
+      ],
+      "worldDossierIds": [
+        "world-language-and-social-comprehension"
+      ],
+      "sourcePages": [
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0064.txt",
+        "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0065.txt"
+      ],
+      "participants": [
+        {
+          "entityId": "character-ralata",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-draconus",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        },
+        {
+          "entityId": "character-ublala-pung",
+          "role": "participant or focal observer; presence is not a knowledge grant"
+        }
+      ],
+      "navigationReferences": [],
+      "evidenceVoices": [
+        {
+          "claimId": "expansion-b248-ralata-language",
+          "voice": "Ralata’s partial understanding and Draconus’s language switch",
+          "knowledgeAdmission": "not-granted",
+          "sourceBook": "tcg"
+        }
+      ],
+      "knowledgeBoundary": "Words recognized before the switch do not imply earlier full comprehension.",
+      "materialContext": "Spoken languages and borrowed vocabulary.",
+      "linkedEventIds": [],
+      "linkedRelationshipStateIds": []
+    }
+  ]
+}

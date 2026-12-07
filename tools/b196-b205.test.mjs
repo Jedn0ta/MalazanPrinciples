@@ -16,7 +16,7 @@ test('B196-B205 claims retain source pages, attribution, dossier identity and co
  assert.deepEqual(new Set(ledger.pages.map(p=>p.path)),new Set(ledger.claimSourceMap.flatMap(c=>c.sourcePages)));
 });
 test('selected Pale and Raraku flashbacks separate narration from chronological precedence',()=>{
- const selected=validateEditorialSequences(all,facts),current=selected.filter(e=>/^sequence-b(?:19[6-9]|200)$/.test(e.chronology.sequenceId));assert.equal(current.length,20);assert.equal(all.length,46);
+ const selected=validateEditorialSequences(all,facts),current=selected.filter(e=>/^sequence-b(?:19[6-9]|200)$/.test(e.chronology.sequenceId));assert.equal(current.length,20);assert.equal(all.filter(e=>!e.eventId.startsWith('event_b251_')).length,46);
  for(const b of ['gotm','dhg','moi','hoc','bh'])assert.equal(current.filter(e=>e.bookId===b).length,4);
  for(const e of current){assert.deepEqual(e.gameAdaptation,{status:'not-authored',unlocks:[],locked:[]});assert.equal(e.chronology.calendarYear,null);assert.equal(e.bookLore.summary,facts.get(e.linkedClaimIds[0]).claimSummary);}
  const event=id=>current.find(e=>e.eventId===id);

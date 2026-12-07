@@ -1,3 +1,7 @@
+## Dokončeno B244–B253 — 7. prosince 2026
+
+Všech deset tematických dávek: **45 nových tvrzení, 9 kapitol světa, 23 propojených scénových přehledů, 7 časových kotev a 5 stavů vztahů**. Podklady ze všech deseti knih; 61 stran dokladů tvrzení a 2 další strany ověřující totožnost Seerdomina. [Stav a obsah](STAV_BIBLE_PO_B253.md), [scénové přehledy](../whole_bible_expansion_batch_253.md), [doklady](b244-b253-evidence-review.json), [kontroly](b244-b253-validation.json). Starší milníky níže jsou historie.
+
 ## Dokončeno B234–B243 — 7. prosince 2026
 
 Deset nových kapitol ze všech deseti knih: **31 tvrzení, 10 vazeb a 34 doložených textových stran**. Sklady, služby, trhy, důlní provoz, zásobování a tlak na zdroje. [Aktuální stav](STAV_BIBLE_PO_B243.md), [doklady](b234-b243-evidence-review.json), [kontroly](b234-b243-validation.json). B206–B233 jsou vyhrazeny samostatnému hernímu pilotu; starší datované oddíly níže zachycují historii.

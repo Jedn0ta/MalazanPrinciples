@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "scope": "Current explicit source inventories with one new service, trade or resource dossier for each book; historical inventory files remain unchanged.",
+  "scope": "Current explicit source inventories with thematic dossiers; historical inventories remain frozen. B253 scene dossiers have a separate linked inventory and are not added to legacy scene counts.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B234",
-      "dossierId": "world-darujhistan-warehouse-courtyards",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_234.md",
+      "batch": "B244",
+      "dossierId": "world-routes-and-controlled-access",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_244.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -29,6 +29,11 @@
           "batch": "B196",
           "dossierId": "world-council-procedure-contested-succession",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_196.md"
+        },
+        {
+          "batch": "B234",
+          "dossierId": "world-darujhistan-warehouse-courtyards",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_234.md"
         }
       ],
       "completedFollowups": [
@@ -58,9 +63,9 @@
     {
       "book": "dhg",
       "title": "Deadhouse Gates",
-      "batch": "B235",
-      "dossierId": "world-malaz-warehouse-access-tools",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_235.md",
+      "batch": "B247",
+      "dossierId": "world-materials-streets-and-equipment",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_247.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -82,6 +87,11 @@
           "batch": "B201",
           "dossierId": "world-ragstopper-drowned-rat-continuity",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_201.md"
+        },
+        {
+          "batch": "B235",
+          "dossierId": "world-malaz-warehouse-access-tools",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_235.md"
         }
       ],
       "completedFollowups": [
@@ -111,9 +121,9 @@
     {
       "book": "moi",
       "title": "Memories of Ice",
-      "batch": "B236",
-      "dossierId": "world-pannion-border-roadside-services",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_236.md",
+      "batch": "B249",
+      "dossierId": "world-religion-in-ordinary-life",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_249.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -135,6 +145,11 @@
           "batch": "B203",
           "dossierId": "world-caravan-saltoan-onward",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_203.md"
+        },
+        {
+          "batch": "B236",
+          "dossierId": "world-pannion-border-roadside-services",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_236.md"
         }
       ],
       "completedFollowups": [
@@ -164,9 +179,9 @@
     {
       "book": "hoc",
       "title": "House of Chains",
-      "batch": "B237",
-      "dossierId": "world-lakeside-trading-town-storage",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_237.md",
+      "batch": "B252",
+      "dossierId": "world-relationships-and-private-knowledge",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_252.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -188,6 +203,11 @@
           "batch": "B199",
           "dossierId": "world-bayen-eckar-historical-engagement",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_199.md"
+        },
+        {
+          "batch": "B237",
+          "dossierId": "world-lakeside-trading-town-storage",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_237.md"
         }
       ],
       "completedFollowups": [
@@ -217,9 +237,9 @@
     {
       "book": "mt",
       "title": "Midnight Tides",
-      "batch": "B238",
-      "dossierId": "world-cul-street-yard-and-market",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_238.md",
+      "batch": "B246",
+      "dossierId": "world-money-law-and-administration",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_246.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -241,6 +261,11 @@
           "batch": "B205",
           "dossierId": "world-tehol-government-concrete-changes",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_205.md"
+        },
+        {
+          "batch": "B238",
+          "dossierId": "world-cul-street-yard-and-market",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_238.md"
         }
       ],
       "completedFollowups": [
@@ -270,9 +295,9 @@
     {
       "book": "bh",
       "title": "The Bonehunters",
-      "batch": "B239",
-      "dossierId": "world-barathol-hamlet-resource-decline",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_239.md",
+      "batch": "B250",
+      "dossierId": "world-magic-limits-and-explanations",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_250.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -289,6 +314,11 @@
           "batch": "B200",
           "dossierId": "world-nemil-resupply-catal-crossing",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_200.md"
+        },
+        {
+          "batch": "B239",
+          "dossierId": "world-barathol-hamlet-resource-decline",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_239.md"
         }
       ],
       "completedFollowups": [
@@ -311,9 +341,9 @@
     {
       "book": "rg",
       "title": "Reaper’s Gale",
-      "batch": "B240",
-      "dossierId": "world-drene-market-and-trade-debate",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_240.md",
+      "batch": "B249",
+      "dossierId": "world-religion-in-ordinary-life",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_249.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -330,6 +360,11 @@
           "batch": "B153",
           "dossierId": "world-guild-organizers-collapse-aftermath",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_153.md"
+        },
+        {
+          "batch": "B240",
+          "dossierId": "world-drene-market-and-trade-debate",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_240.md"
         }
       ],
       "completedFollowups": [
@@ -352,9 +387,9 @@
     {
       "book": "tth",
       "title": "Toll the Hounds",
-      "batch": "B241",
-      "dossierId": "world-humble-measure-mining-settlement",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_241.md",
+      "batch": "B245",
+      "dossierId": "world-daily-work-and-domestic-space",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_245.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -371,6 +406,11 @@
           "batch": "B204",
           "dossierId": "world-dragnipur-later-exits",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_204.md"
+        },
+        {
+          "batch": "B241",
+          "dossierId": "world-humble-measure-mining-settlement",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_241.md"
         }
       ],
       "completedFollowups": [
@@ -393,9 +433,9 @@
     {
       "book": "dod",
       "title": "Dust of Dreams",
-      "batch": "B242",
-      "dossierId": "world-brys-legion-support-reform",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_242.md",
+      "batch": "B251",
+      "dossierId": "world-local-causal-sequences",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_251.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -412,6 +452,11 @@
           "batch": "B157",
           "dossierId": "world-wastelands-encounter-identification",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_157.md"
+        },
+        {
+          "batch": "B242",
+          "dossierId": "world-brys-legion-support-reform",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_242.md"
         }
       ],
       "completedFollowups": [
@@ -434,9 +479,9 @@
     {
       "book": "tcg",
       "title": "The Crippled God",
-      "batch": "B243",
-      "dossierId": "world-elan-herds-and-trader-reports",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_243.md",
+      "batch": "B248",
+      "dossierId": "world-language-and-social-comprehension",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_248.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -453,6 +498,11 @@
           "batch": "B159",
           "dossierId": "world-shake-postbattle-offices",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_159.md"
+        },
+        {
+          "batch": "B243",
+          "dossierId": "world-elan-herds-and-trader-reports",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_243.md"
         }
       ],
       "completedFollowups": [
@@ -473,6 +523,6 @@
       ]
     }
   ],
-  "package": "B234-B243",
+  "package": "B244-B253",
   "updatedOn": "2026-12-07"
 }

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "package": "B244-B253",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "ef28286bcb3969c9e7ec33dcaea4f3f3a341783b",
+  "scope": "Content preparation and local integration. Publication is established by the containing remote commit and verified tree, not by this file alone.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 100,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 7992,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 45,
+    "worldDossiers": 9,
+    "worldRelationships": 45,
+    "editorialSceneDossiers": 23,
+    "timelineAnchors": 7,
+    "relationshipStates": 5
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 119,
+    "legacySceneRecords": 611,
+    "editorialSceneDossiers": 23,
+    "catalogCards": 2026,
+    "centralClaims": 1399,
+    "worldRelationships": 162,
+    "timelineAnchors": 53
+  },
+  "sourceReview": {
+    "claimPages": 61,
+    "identityRoutingPages": 2,
+    "sourceBooks": 10,
+    "fullCitedExtractionPagesRead": true,
+    "rawPageHashes": "SHA-256",
+    "corpusComparison": "CRLF normalization and trim",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "negativeChecks": [
+    "Later or mismatched book gates",
+    "False game or character-knowledge admission",
+    "Unknown participants and Seerdomin/Kahlt identity confusion",
+    "Mismatched sources, voice, dossier, event or relationship stage",
+    "Missing claims and stages",
+    "Chronological cycles, future narrative predecessor and invented absolute year"
+  ],
+  "limitations": [
+    "Selected scene-bounded coverage, not an exhaustive audit of the novels or themes.",
+    "Book disclosure does not authorize a scene or NPC knowledge.",
+    "Scene navigation does not import profile aliases or later facts.",
+    "Earlier semantic questions remain open."
+  ],
+  "preservation": {
+    "schemaVersion": 1,
+    "package": "B244-B253",
+    "verifiedOn": "2026-12-07",
+    "baseCommit": "ef28286bcb3969c9e7ec33dcaea4f3f3a341783b",
+    "priorClaimsPreserved": 1354,
+    "priorCardBodiesPreserved": 2017,
+    "protectedFilesUnchanged": 143,
+    "newClaims": 45,
+    "newCards": 9,
+    "changedMarkdownLinksChecked": 8464,
+    "errors": [],
+    "baseBlobsVerified": 1114,
+    "claimEvidencePages": 61,
+    "identityRoutingPages": 2,
+    "allSourceHashesAndCorpusMatches": "passed",
+    "historicalSnapshots": "unchanged",
+    "gameAndApprovedBookSources": "unchanged"
+  }
+}

@@ -2114,6 +2114,324 @@
           "Evidence perspective: direct encounter and rescue dialogue"
         ]
       }
+    },
+    {
+      "eventId": "event_b251_ublala_sentence",
+      "sceneGateId": "event_b251_ublala_sentence_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 100,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Before Ublala enters the canal, Gerun tells Brys that the burden is forty-three hundred docks and that he has wagered eight hundred on survival. Brys watches the heavy sack being fitted. The sentence, wager and observed preparation are different quantities and evidence types; neither Gerun’s confidence nor Brys’s expectation settles the outcome in advance.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Gerun reports the sentence and wager; Brys watches preparations",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-ublala-sentence"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-mt",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Gerun reports the sentence and wager; Brys watches preparations"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_ublala_submerged",
+      "sceneGateId": "event_b251_ublala_submerged_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 200,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Ublala walks into the canal and disappears. Spectators initially react as though the result is settled, but the retrieval line keeps uncoiling. Brys infers that he is walking along the bottom. This occurs after entry and before emergence; the moving rope is witnessed, while the submerged movement is Brys’s explanation rather than an underwater observation.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Brys observes disappearance and rope movement, then infers bottom walking",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-ublala-submerged"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-mt",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b251_ublala_sentence",
+        "chronologicalAfterEventIds": [
+          "event_b251_ublala_sentence"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Brys observes disappearance and rope movement, then infers bottom walking"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_ublala_emerges",
+      "sceneGateId": "event_b251_ublala_emerges_editorial_only",
+      "bookId": "mt",
+      "eraTag": "mt-selected-sequence",
+      "orderHint": 300,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Ublala appears at the far-side launch covered in mud, after the continued movement of his retrieval line. Gerun declares him free and offers an anatomical explanation for his survival. The emergence resolves the immediate ordeal; the explanation remains attributed and does not become an independently observed examination of his internal anatomy.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Observed emergence followed by Gerun’s statement of freedom",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "mt",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-ublala-emerges"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-mt",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b251_ublala_submerged",
+        "chronologicalAfterEventIds": [
+          "event_b251_ublala_submerged"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Observed emergence followed by Gerun’s statement of freedom"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_jail_impasse",
+      "sceneGateId": "event_b251_jail_impasse_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 100,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Badan challenges Norlo Trumb over the detained marines. Norlo invokes procedural authority and a seal while execution threatens the prisoners. Their confrontation establishes the immediate obstacle to release. It does not prove that the claimed procedure is legitimate throughout Lether or that an execution has already occurred.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Badan Gruk confronts Norlo Trumb over authority and the detained marines",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-jail-impasse"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-dod",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Badan Gruk confronts Norlo Trumb over authority and the detained marines"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_jail_order",
+      "sceneGateId": "event_b251_jail_order_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 200,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Norlo’s guards do not carry out the threatened armed escalation against the marines. Norlo gives way and orders the prisoners released, with an escort sent to bring them. The order follows the confrontation and precedes the prisoners’ return to view; an instruction to fetch them is not itself proof of their condition or a completed departure from the town.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Guards decline escalation; release and escort orders are given",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-jail-order"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-dod",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b251_jail_impasse",
+        "chronologicalAfterEventIds": [
+          "event_b251_jail_impasse"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Guards decline escalation; release and escort orders are given"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_jail_return",
+      "sceneGateId": "event_b251_jail_return_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 300,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Sinter and Kisswhere are brought back visibly emaciated. Their condition exposes neglect; Norlo answers with an explanation about rations. Keep the women’s observed state and the narrative account separate from the official’s self-justification. This stage follows the release order and precedes the marines’ departure preparations.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Visible state of Sinter and Kisswhere; narration and Norlo’s explanation differ",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-jail-return"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-dod",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b251_jail_order",
+        "chronologicalAfterEventIds": [
+          "event_b251_jail_order"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Visible state of Sinter and Kisswhere; narration and Norlo’s explanation differ"
+        ]
+      }
+    },
+    {
+      "eventId": "event_b251_jail_warning",
+      "sceneGateId": "event_b251_jail_warning_editorial_only",
+      "bookId": "dod",
+      "eraTag": "dod-selected-sequence",
+      "orderHint": 400,
+      "eventType": "characterStateChange",
+      "bookLore": {
+        "summary": "Two bolts fired by Honey and Skim cut Norlo’s ears. Badan forbids reloading and orders spare horses for a slow return with the weakened women. Skim describes a twitch; Norlo calls it attempted murder. The wounds and subsequent orders are observed, while intention remains disputed. The page shows neither Norlo’s death nor the completed return journey or recovery of the prisoners.",
+        "canonStatus": "supported_with_limit",
+        "confidence": "scene-audited",
+        "doNotContradict": [
+          "Observed ear wounds; Skim claims a twitch and Norlo alleges attempted murder",
+          "Narrative order and causal precedence are separate fields; no absolute calendar date asserted."
+        ]
+      },
+      "gameAdaptation": {
+        "status": "not-authored",
+        "unlocks": [],
+        "locked": []
+      },
+      "spoiler": {
+        "safeVisibleFromBook": "dod",
+        "fallback": "Scene outcome withheld."
+      },
+      "linkedClaimIds": [
+        "expansion-b251-jail-warning"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b251-dod",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b251_jail_return",
+        "chronologicalAfterEventIds": [
+          "event_b251_jail_return"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local predecessor order established by the cited passage; no claim of immediate adjacency, fixed duration or alignment between novels."
+      },
+      "audit": {
+        "status": "editorial-scene-anchors",
+        "notes": [
+          "B244-B253 source review; not a game scene admission.",
+          "Observed ear wounds; Skim claims a twitch and Norlo alleges attempted murder"
+        ]
+      }
     }
   ],
   "timelineUseRules": {
