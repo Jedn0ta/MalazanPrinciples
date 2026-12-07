@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "package": "B264-B273",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "249878097bf3436fc5a1f526ab82cdcd302708fc",
+  "scope": "Prepared content and local validation. Publication requires a containing remote commit and verified tree.",
+  "requiredChecks": {
+    "build": {
+      "command": "node tools/build-bible.mjs",
+      "status": "passed"
+    },
+    "tests": {
+      "command": "node --test tools/bible.test.mjs",
+      "passed": 110,
+      "failed": 0
+    },
+    "catalog": {
+      "command": "node tools/check-bible.mjs",
+      "linksChecked": 8326,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "claims": 46,
+    "worldDossiers": 9,
+    "spatialRelations": 29,
+    "localPlaceReferences": 44,
+    "selectedRoutes": 1,
+    "buildingStateEntries": 4
+  },
+  "totals": {
+    "characters": 1260,
+    "places": 36,
+    "worldDossiers": 137,
+    "legacySceneRecords": 611,
+    "catalogCards": 2044,
+    "centralClaims": 1483
+  },
+  "sourceReview": {
+    "claimPages": 50,
+    "excludedContextPages": 1,
+    "books": [
+      "gotm",
+      "moi",
+      "tth"
+    ],
+    "completeCitedPagesRead": true,
+    "hashAndCorpusComparison": "passed",
+    "visualPdfInspection": false,
+    "mapImageInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "preservation": {
+    "baseBlobsVerified": 1171,
+    "priorClaimsPreserved": 1437,
+    "priorCardBodiesPreserved": 2035,
+    "protectedFilesUnchanged": 207,
+    "changedMarkdownLinksChecked": 9063,
+    "gameAndApprovedBookSources": "unchanged",
+    "historicalSnapshots": "unchanged",
+    "errors": []
+  },
+  "program": {
+    "approvedBatches": 100,
+    "completedInDeclaredScope": 10,
+    "plannedNotStarted": 90,
+    "next": "B274"
+  },
+  "limitations": [
+    "Selected scene scope, not full city or novel coverage.",
+    "Spatial relations do not establish coordinates, a navigation mesh or NPC knowledge.",
+    "Newly structured records can overlap earlier-covered incidents.",
+    "First-book city does not inherit later building states."
+  ]
+}

@@ -1,3 +1,4 @@
+import {loadDarujhistanAtlas,attachDarujhistanRoutes,renderDarujhistanAtlas} from './darujhistan-atlas.mjs';
 import {loadMagicCases,attachMagicRoutes,renderMagicCases} from './magic-cases.mjs';
 import {loadThematicScenes,attachThematicRoutes,renderThematicScenes} from './thematic-scenes.mjs';
 import fs from 'node:fs';
@@ -30,6 +31,9 @@ write(dir+'whole_bible_expansion_batch_253.md',renderThematicScenes(thematic));
 const magic=loadMagicCases(read,cards);
 for(const [p,h] of magic.inputs)inputs.set(p,h);
 write(dir+'whole_bible_expansion_batch_263.md',renderMagicCases(magic));
+const atlas=loadDarujhistanAtlas(read,cards);
+for(const [p,h] of atlas.inputs)inputs.set(p,h);
+write(dir+'whole_bible_expansion_batch_273.md',renderDarujhistanAtlas(atlas));
 const coverage=buildBookCoverage(read);
 for(const [p,h] of Object.entries(coverage.sourceFingerprints))inputs.set(p,h);
 const b234EvidencePath=dir+'production/b234-b243-evidence-review.json';inputs.set(b234EvidencePath,hash(read(b234EvidencePath)));
@@ -42,8 +46,8 @@ const b131EvidencePath=dir+'production/b131-b140-evidence-review.json';inputs.se
 const b121EvidencePath=dir+'production/b121-b130-evidence-review.json';inputs.set(b121EvidencePath,hash(read(b121EvidencePath)));
 const b111EvidencePath=dir+'production/b111-b120-evidence-review.json';inputs.set(b111EvidencePath,hash(read(b111EvidencePath)));
 const b101EvidencePath=dir+'production/b101-b110-evidence-review.json';inputs.set(b101EvidencePath,hash(read(b101EvidencePath)));
-write(dir+'production/book-coverage-after-b263.json',JSON.stringify(coverage,null,2)+'\n');
-for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b263.md',renderBookCoverage(book,'B263'));
+write(dir+'production/book-coverage-after-b273.json',JSON.stringify(coverage,null,2)+'\n');
+for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b273.md',renderBookCoverage(book,'B273'));
 const b91EvidencePath=dir+'production/b91-b94-evidence-review.json';inputs.set(b91EvidencePath,hash(read(b91EvidencePath)));
 const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
 const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
@@ -106,7 +110,8 @@ for(const c of cards){c.routes??=[];c.body??='';c.issues=queue.filter(q=>['open'
 const reviewScreen=attachReviewCandidates(cards,screen,read);
 attachThematicRoutes(cards,thematic);
 attachMagicRoutes(cards,magic);
-const manifest={schemaVersion:1,magicCaseCount:magic.cases.length,editorialSceneDossierCount:thematic.scenes.length,relationshipStateCount:thematic.states.length,scope:'Internal editorial catalog; contains all-book spoilers. Scene records can overlap and are not unique entities. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,sceneRecordCount:scenes.cards.length,sceneRecordsByDomain:scenes.counts,readableCharacterViews:characters.filter(c=>c.body).length,substantiveCharacterViews:characters.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:characters.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:characters.filter(c=>c.bodyKind==='bounded-note').length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
+attachDarujhistanRoutes(cards,atlas);
+const manifest={schemaVersion:1,darujhistanSpatialRelationCount:atlas.relations.length,magicCaseCount:magic.cases.length,editorialSceneDossierCount:thematic.scenes.length,relationshipStateCount:thematic.states.length,scope:'Internal editorial catalog; contains all-book spoilers. Scene records can overlap and are not unique entities. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,sceneRecordCount:scenes.cards.length,sceneRecordsByDomain:scenes.counts,readableCharacterViews:characters.filter(c=>c.body).length,substantiveCharacterViews:characters.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:characters.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:characters.filter(c=>c.bodyKind==='bounded-note').length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
 const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });
@@ -114,5 +119,5 @@ write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document dec
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-write('catalog/INDEX.md','# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\n[Karty magických situací B263](../work/malazan_design/whole_bible_expansion_batch_263.md) · [Propojené scénové podklady B253](../work/malazan_design/whole_bible_expansion_batch_253.md).\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b263.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
+write('catalog/INDEX.md','[Darujhistan textual atlas B273](../work/malazan_design/whole_bible_expansion_batch_273.md) · [Expansion program](../work/malazan_design/production/B264_B363_PROGRAM.md)\n\n# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\n[Karty magických situací B263](../work/malazan_design/whole_bible_expansion_batch_263.md) · [Propojené scénové podklady B253](../work/malazan_design/whole_bible_expansion_batch_253.md).\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b263.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
 console.log(JSON.stringify({characters:characters.length,places:places.length,substantiveViews:manifest.substantiveCharacterViews,briefs:briefs.length,requiresReview:results.filter(x=>x.status==='requires-review').length}));

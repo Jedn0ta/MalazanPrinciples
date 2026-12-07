@@ -1,3 +1,5 @@
+> **Current continuation:** B264–B273 Darujhistan expansion is integrated in the containing published revision. The approved B264–B363 program starts with Darujhistan; B274–B283 magic systems are next. [Current scope](production/STAV_BIBLE_PO_B273.md) · [Program](production/B264_B363_PROGRAM.md). Older dated sections below are historical.
+
 > **Platný stav pro navázání:** [B234–B243 a hranice dokončení](production/CONTINUATION_STATE.json). Rozpracovaná dávka je v této verzi začleněna; následující nové číslo bible je B244. Starší datované oddíly jsou historie.
 
 ## Dokončeno B234–B243 — 7. prosince 2026

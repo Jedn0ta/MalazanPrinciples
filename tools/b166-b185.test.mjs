@@ -34,5 +34,5 @@ test('B185 inventories are reproducible and close the declared integration gaps 
  const coverage=json(d+'production/book-coverage-after-b185.json'); // Frozen historical snapshot.
 assert.equal(coverage.package,'B166-B185');assert.equal(coverage.unassigned.profiles.length,0);assert.equal(coverage.unassigned.places.length,0);
  for(const b of coverage.books){assert.equal(read(d+'production/coverage-'+b.book+'-after-b185.md'),renderBookCoverage(b));assert.equal(b.gaps.filter(g=>/timeline-seed-absent|unassigned-profile-anchors/.test(g.id)).length,0);}
- const q=json(d+'production/expansion-backlog.json');assert.equal(q.nextPackage,null);assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>/^B1(?:6[6-9]|[78]\d)$/.test(b.batch)&&+b.batch.slice(1)<=185&&b.status==='completed-in-declared-scope').length,20);
+ const q=json(d+'production/expansion-backlog.json');assert.equal(q.nextPackage,'B274-B283');assert.equal(q.wholeBibleComplete,false);assert.equal(q.batches.filter(b=>/^B1(?:6[6-9]|[78]\d)$/.test(b.batch)&&+b.batch.slice(1)<=185&&b.status==='completed-in-declared-scope').length,20);
 });

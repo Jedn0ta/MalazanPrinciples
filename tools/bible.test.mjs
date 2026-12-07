@@ -1,3 +1,4 @@
+import './b264-b273.test.mjs';
 import './b254-b263.test.mjs';
 import './b244-b253.test.mjs';
 import './b234-b243.test.mjs';
@@ -448,13 +449,13 @@ test('new expansion covers every accepted tier-3 identity and preserves independ
  const context={window:{}};vm.runInNewContext(read('catalog/data.js'),context);const data=JSON.parse(gunzipSync(Buffer.from(context.window.BIBLE_PACKED,'base64')));
  for(const name of ledger.profileNames)assert.equal(data.cards.find(c=>c.name===name).bodySource,d+'character_tier3_profile_batch_83.md');
  assert.equal(data.manifest.sourceFingerprints[d+'whole_bible_expansion_batch_84.md'],hash(read(d+'whole_bible_expansion_batch_84.md')));
- assert.equal(JSON.parse(read(d+'production/expansion-backlog.json')).knownContinuationPlanComplete,true);
+ assert.equal(JSON.parse(read(d+'production/expansion-backlog.json')).knownContinuationPlanComplete,false);
 });
 
 test('world registry resolves source sections and keeps evidence outside game admission',()=>{
  const d='work/malazan_design/',read=p=>fs.readFileSync(path.join(root,p),'utf8');
  const base=[...parseCharacters(read(d+'named_character_information_catalog.md')),...parsePlaces(read(d+'places_geography_canon_bible.md'))];
- const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,128);assert.equal(world.relations.length,200);
+ const world=loadWorldCatalog(read,base);assert.equal(world.cards.length,137);assert.equal(world.relations.length,215);
  const all=[...base,...world.cards];attachWorldRelationships(all,world.relations);
  assert.ok(all.find(c=>c.id==='place-icarias').relationships.some(r=>r.target==='world-icarias-memory-engine'));
  const ledger=JSON.parse(read(d+'production/b85-b88-evidence-review.json')),index=JSON.parse(read(d+'canon_evidence_index_seed.json'));
@@ -482,7 +483,7 @@ test('world filter finds dossiers and renders evidence-backed peer links as text
  const window={addEventListener:()=>{}},context={window,document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#world-icarias-memory-engine'}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/data.js'),'utf8'),context);window.BIBLE_DATA=JSON.parse(gunzipSync(Buffer.from(window.BIBLE_PACKED,'base64')));
  vm.runInNewContext(fs.readFileSync(path.join(root,'catalog/app.js'),'utf8'),context);ids.open.onclick();assert.equal(ids.detail.children[0].textContent,'Icarias memory engine');
- ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,128);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
+ ids.kind.value='world';ids.kind.onchange();assert.equal(ids.list.children.length,137);ids.search.value='Chal Managal';ids.search.oninput();assert.equal(ids.list.children.length,1);
  const flatten=n=>[n,...n.children.flatMap(flatten)];assert.ok(flatten(ids.detail).some(n=>n.href==='#place-icarias'));
 });
 

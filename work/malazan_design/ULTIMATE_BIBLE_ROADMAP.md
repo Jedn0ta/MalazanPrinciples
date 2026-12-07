@@ -1,3 +1,5 @@
+> **Current continuation:** B264–B273 Darujhistan expansion is integrated in the containing published revision. The approved B264–B363 program starts with Darujhistan; B274–B283 magic systems are next. [Current scope](production/STAV_BIBLE_PO_B273.md) · [Program](production/B264_B363_PROGRAM.md). Older dated sections below are historical.
+
 # Ultimate Malazan Bible Roadmap
 
 ## Dokončeno B166–B185 — 2026-12-06

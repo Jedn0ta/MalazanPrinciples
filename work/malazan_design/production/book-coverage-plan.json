@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "scope": "Current explicit source inventories with thematic magic supplements; historical inventories remain frozen. B253 scenes and B263 magic cases have separate inventories and are not added to legacy scene counts.",
+  "scope": "Current explicit-source inventory. This package adds Darujhistan evidence in GotM, MoI and TtH only; other books retain earlier thematic references.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B254",
-      "dossierId": "world-magic-individual-access",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_254.md",
+      "batch": "B272",
+      "dossierId": "world-darujhistan-landmark-states",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -39,6 +39,11 @@
           "batch": "B244",
           "dossierId": "world-routes-and-controlled-access",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_244.md"
+        },
+        {
+          "batch": "B254",
+          "dossierId": "world-magic-individual-access",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_254.md"
         }
       ],
       "completedFollowups": [
@@ -131,9 +136,9 @@
     {
       "book": "moi",
       "title": "Memories of Ice",
-      "batch": "B257",
-      "dossierId": "world-magic-healing-outcomes",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_257.md",
+      "batch": "B272",
+      "dossierId": "world-darujhistan-landmark-states",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -165,6 +170,11 @@
           "batch": "B249",
           "dossierId": "world-religion-in-ordinary-life",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_249.md"
+        },
+        {
+          "batch": "B257",
+          "dossierId": "world-magic-healing-outcomes",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_257.md"
         }
       ],
       "completedFollowups": [
@@ -422,9 +432,9 @@
     {
       "book": "tth",
       "title": "Toll the Hounds",
-      "batch": "B254",
-      "dossierId": "world-magic-individual-access",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_254.md",
+      "batch": "B272",
+      "dossierId": "world-darujhistan-landmark-states",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_272.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -451,6 +461,11 @@
           "batch": "B245",
           "dossierId": "world-daily-work-and-domestic-space",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_245.md"
+        },
+        {
+          "batch": "B254",
+          "dossierId": "world-magic-individual-access",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_254.md"
         }
       ],
       "completedFollowups": [
@@ -573,6 +588,6 @@
       ]
     }
   ],
-  "package": "B254-B263",
+  "package": "B264-B273",
   "updatedOn": "2026-12-07"
 }

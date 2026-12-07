@@ -73566,6 +73566,1848 @@
         "B254-B263: complete cited extraction pages read and corpus-matched.",
         "Local access, observed effect, reported explanation and planned result must remain distinct. No automatic game or character-knowledge admission."
       ]
+    },
+    {
+      "claimId": "expansion-b264-eastward-tiers",
+      "entityId": "world-darujhistan-terrain-and-density",
+      "claimType": "place",
+      "claimSummary": "The harbour description places four rising tiers inland from Gadrobi harbour, ascending eastward. It names Marsh, Lakefront and Daru in the access sequence and puts noble and publicly known sorcerous estates on the fourth, highest tier. These are textual spatial constraints, not four equally spaced contour bands or a rectangular district grid.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 191,
+          "sceneContext": "Darujhistan: terraces, skyline and settlement scale — eastward-tiers",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "eastward tiers",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0191.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_264.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b264-mixed-skyline",
+      "entityId": "world-darujhistan-terrain-and-density",
+      "claimType": "place",
+      "claimSummary": "The skyline combines flat roofs, arched gables, conical towers, belfries and platforms. Buildings crowd together enough to shade much of the street network; daytime laundry and night-time lines occupy roofs. A flat-roof-only or uniformly spaced reconstruction would omit expressly described variety.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 175,
+          "sceneContext": "Darujhistan: terraces, skyline and settlement scale — mixed-skyline",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "mixed skyline",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0175.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: terraces, skyline and settlement scale — mixed-skyline",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "mixed skyline",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_264.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b264-alley-scale",
+      "entityId": "world-darujhistan-terrain-and-density",
+      "claimType": "place",
+      "claimSummary": "The city overview describes more than twenty thousand alleys, with passages scarcely wide enough for a two-wheeled cart. The figure concerns alleys, not buildings, households or a measured count of traversable game streets; it does not supply a footprint or population density.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: terraces, skyline and settlement scale — alley-scale",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "alley scale",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_264.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b264-population-attribution",
+      "entityId": "world-darujhistan-terrain-and-density",
+      "claimType": "place",
+      "claimSummary": "During the festival emergency Baruk speaks of three hundred thousand people in Darujhistan and says they are all in the streets. This is his urgent statement in dialogue, not a census or proof that every inhabitant is outdoors. It supports the scale imagined in that scene without determining the number of buildings.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 637,
+          "sceneContext": "Darujhistan: terraces, skyline and settlement scale — population-attribution",
+          "evidenceSummary": "Baruk speaking during the festival emergency",
+          "searchQuery": "population attribution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0637.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_264.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b265-trade-street-access",
+      "entityId": "world-darujhistan-gates-and-access",
+      "claimType": "place",
+      "claimSummary": "Five ramped, cobbled Trade Streets are described as the routes through Marsh District into Lakefront from the harbour approach. Their polished surfaces and ascent are explicit; their widths, exact alignments and equal spacing are not.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 191,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — trade-street-access",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "trade street access",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0191.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_265.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b265-two-gate-sets",
+      "entityId": "world-darujhistan-gates-and-access",
+      "claimType": "place",
+      "claimSummary": "The description distinguishes twelve wooden gates opening from Lakefront into Daru from a further twelve gates connecting Daru with the upper city, watched by the City Watch and fitted with iron portcullises. The two sets must remain distinct; neither is an inventory of outer city gates.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 191,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — two-gate-sets",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "two gate sets",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0191.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_265.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b265-east-gate-passage",
+      "entityId": "world-darujhistan-gates-and-access",
+      "claimType": "place",
+      "claimSummary": "At Crokus's daytime visit, the East Gate's narrow passage is congested with vegetable carts and incoming refugees. Worrytown stands outside the wall along Jatem's Worry. The scene provides a local traffic bottleneck and an exterior settlement, not a permanent closure schedule or a precise gate plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 234,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — east-gate-passage",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "east gate passage",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0234.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 235,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — east-gate-passage",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "east gate passage",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0235.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_265.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b265-south-worrytown-approach",
+      "entityId": "world-darujhistan-gates-and-access",
+      "claimType": "place",
+      "claimSummary": "Gruntle's caravan passes the fork at Urs, proceeds through South Worrytown on a narrow winding dirt track, then joins Jatem's Worry and traffic towards the city gate. At the confrontation it is still a hundred paces south of the main road. This distance belongs to that position; it is not the distance from the city gate or a radius for all Worrytown.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 117,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — south-worrytown-approach",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "south worrytown approach",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0117.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 118,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — south-worrytown-approach",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "south worrytown approach",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0118.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 119,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — south-worrytown-approach",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "south worrytown approach",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0119.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_265.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b265-tier-passages-in-pursuit",
+      "entityId": "world-darujhistan-gates-and-access",
+      "claimType": "place",
+      "claimSummary": "Picker's journey from the Lakefront market encounters the passage through Second Tier Wall with the tunnel through Third beyond it. The narration locates the market exit south of Borthen Park; Dester interprets her route as avoiding Daru streets. The observed passages and his interpretation remain separate, and the episode is not a map-wide shortcut guarantee.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 34,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — tier-passages-in-pursuit",
+          "evidenceSummary": "Picker focalization and Dester Thrin pursuit, with his route interpretation attributed",
+          "searchQuery": "tier passages in pursuit",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0034.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 35,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — tier-passages-in-pursuit",
+          "evidenceSummary": "Picker focalization and Dester Thrin pursuit, with his route interpretation attributed",
+          "searchQuery": "tier passages in pursuit",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0035.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 36,
+          "sceneContext": "Darujhistan: gates, tier passages and external approaches — tier-passages-in-pursuit",
+          "evidenceSummary": "Picker focalization and Dester Thrin pursuit, with his route interpretation attributed",
+          "searchQuery": "tier passages in pursuit",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0036.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_265.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b266-lake-not-sea",
+      "entityId": "world-darujhistan-working-waterfront",
+      "claimType": "place",
+      "claimSummary": "Darujhistan is situated on Lake Azur. Circle Breaker's waterfront walk includes merchant ships, gaslit stone piers and a bay. Maritime vocabulary and visiting traders do not turn this frontage into an ocean coast or establish tides and ocean surf.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 180,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — lake-not-sea",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lake not sea",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0180.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 219,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — lake-not-sea",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lake not sea",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0219.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 220,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — lake-not-sea",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lake not sea",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0220.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_266.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b266-pier-and-rocky-shore",
+      "entityId": "world-darujhistan-working-waterfront",
+      "claimType": "place",
+      "claimSummary": "Circle Breaker sits on the stone wall of a pier above a dark, rock-studded shore described as twenty feet below him, with broken glass and crockery. The local elevation and exposed shore should not be generalized into a uniform twenty-foot quay around the whole lakefront.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 220,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — pier-and-rocky-shore",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "pier and rocky shore",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0220.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_266.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b266-low-jetties-and-baskets",
+      "entityId": "world-darujhistan-working-waterfront",
+      "claimType": "place",
+      "claimSummary": "The morning fishing scene has low jetties, baskets of sliverfish hauled onto wet stone, and children seeking work stringing fish for market. Old women collect fallen fish beneath the inner docks among pylons. Low fishing structures and an under-dock working space coexist with other waterfront forms.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 116,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — low-jetties-and-baskets",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "low jetties and baskets",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0116.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 117,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — low-jetties-and-baskets",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "low jetties and baskets",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0117.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_266.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b266-navigation-report",
+      "entityId": "world-darujhistan-working-waterfront",
+      "claimType": "place",
+      "claimSummary": "Leff expects ships from Gredfallan in midmorning and attributes more predictable passage to new locks at Dhavran, describing an overnight stop at Gredfallan. This is Leff's contemporary travel account. It does not locate the locks in Darujhistan or establish that the same timetable existed in the first novel.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 116,
+          "sceneContext": "Darujhistan: the lake edge, quays and working docks — navigation-report",
+          "evidenceSummary": "Leff explaining expected arrivals to Scorch",
+          "searchQuery": "navigation report",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0116.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_266.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b267-spice-quarter-descent",
+      "entityId": "world-darujhistan-street-and-market-links",
+      "claimType": "place",
+      "claimSummary": "After leaving his watch at Despot's Barbican, Circle Breaker descends the winding Charms of Anise Street in the Spice Quarter towards the lakefront and a stone pier. The scene establishes a descent and a walking sequence, but not every intervening turn or the length of the street.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 219,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — spice-quarter-descent",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "spice quarter descent",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0219.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 220,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — spice-quarter-descent",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "spice quarter descent",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0220.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_267.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b267-lakefront-paved-walk",
+      "entityId": "world-darujhistan-street-and-market-links",
+      "claimType": "place",
+      "claimSummary": "On Lakefront Street at dawn, silk merchants spread their goods on a broad paved walk. The scene supports a trading frontage beside a pedestrian surface at that time; it does not supply permanent stall boundaries or a standard pavement width.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 222,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — lakefront-paved-walk",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lakefront paved walk",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0222.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_267.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b267-estates-gate-borthen",
+      "entityId": "world-darujhistan-street-and-market-links",
+      "claimType": "place",
+      "claimSummary": "Gruntle passes through the Estates Gate just south of Borthen Park and down a ramp into Lakefront, then takes twisting alleys with rubbish-filled bends. Preserve this local route as written alongside other descriptions of tier access; it does not by itself identify the gate with one of the unnamed gate sets of the first novel.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 122,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — estates-gate-borthen",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "estates gate borthen",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0122.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 123,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — estates-gate-borthen",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "estates gate borthen",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0123.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_267.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b267-estate-to-daru-walk",
+      "entityId": "world-darujhistan-street-and-market-links",
+      "claimType": "place",
+      "claimSummary": "Duiker and Scillara walk down from the Estate District through Third Tier Wall into Daru while heading to the Phoenix Inn, which they subsequently reach. This is an attested journey with unlisted intermediate streets, not evidence that the inn immediately adjoins the wall.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 549,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — estate-to-daru-walk",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "estate to daru walk",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0549.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 550,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — estate-to-daru-walk",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "estate to daru walk",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0550.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 551,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — estate-to-daru-walk",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "estate to daru walk",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0551.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_267.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b267-festival-street-pressure",
+      "entityId": "world-darujhistan-street-and-market-links",
+      "claimType": "place",
+      "claimSummary": "The festival crowd presses against and rocks Baruk's carriage. Baruk recommends K'rul's Belfry as a high vantage and estimates three hundred paces from their current position. This is a scene-local distance from the carriage, not from Worry Gate, Majesty Hall or the city centre.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 637,
+          "sceneContext": "Darujhistan: street links, markets and local route evidence — festival-street-pressure",
+          "evidenceSummary": "Narrated crowd pressure and Baruk speaking from the carriage",
+          "searchQuery": "festival street pressure",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0637.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_267.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-estate-roof-gap",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "On leaving the D'Arle estate Crokus crosses to an equally high flat roof less than six feet away, over an alley described as thirty feet below. This is one observed jump and one gap; it cannot define all roof spacing, all building heights or every character's jumping ability.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 182,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — estate-roof-gap",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "estate roof gap",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0182.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 183,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — estate-roof-gap",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "estate roof gap",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0183.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-monkey-road-distinction",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "Monkey Road consists of wrapped wires secured to walls among ordinary hemp clothes-lines. Crokus catches one across a gap too wide for his jump, hangs roughly twenty feet above the alley and moves along it. Ordinary clothes-lines subsequently break during his fall. Laundry lines therefore cannot all be treated as load-bearing routes.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 185,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — monkey-road-distinction",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "monkey road distinction",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0185.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 186,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — monkey-road-distinction",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "monkey road distinction",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0186.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-window-tree-window",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "Crokus's escape passes through Mammot's upper-floor room, out its window to a tree above the enclosed garden, then from a bending branch to a window of another apartment. The sequence establishes this local connection and its difficulty; it does not imply a public passage through the residence.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 186,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — window-tree-window",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "window tree window",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0186.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 187,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — window-tree-window",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "window tree window",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0187.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-ladder-and-roof-hatch",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "After entering the other apartment Crokus reaches its hallway, runs to the far end and climbs a ladder through a ceiling hatch to the roof. This is a specific interior-to-roof access, not an assumption that all tenements have ladders or open rooftop exits.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 187,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — ladder-and-roof-hatch",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "ladder and roof hatch",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0187.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 188,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — ladder-and-roof-hatch",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "ladder and roof hatch",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0188.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-awning-descent",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "Crokus drops ten feet from a roof onto a stretched canvas awning whose iron supports hold, then climbs to the street and reaches the Phoenix Inn at the corner. The awning is a local escape aid; its survival does not establish a safe drop height or universal awning strength.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 188,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — awning-descent",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "awning descent",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0188.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 189,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — awning-descent",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "awning descent",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0189.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-magical-roof-movement",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "During the later harbour pursuit Quick Ben flies, while Kalam's descent is slowed as he moves among roofs of different heights. Magical movement and the pair's route must not be used as evidence for an ordinary pedestrian connection or a wholly level roof network.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 405,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — magical-roof-movement",
+          "evidenceSummary": "Narrated pursuit with explicit magical movement",
+          "searchQuery": "magical roof movement",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0405.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 406,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — magical-roof-movement",
+          "evidenceSummary": "Narrated pursuit with explicit magical movement",
+          "searchQuery": "magical roof movement",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0406.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b268-belfry-approach",
+      "entityId": "world-darujhistan-roof-traversal",
+      "claimType": "place",
+      "claimSummary": "Talo reaches the temple roof from a neighbouring building, intending to descend the inner wall to the court and then ascend the belfry's spiral stair. The passage gives his proposed continuation and intended vantage; it must not be flattened into an observed, uninterrupted public stair route.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 181,
+          "sceneContext": "Darujhistan: roof routes, Monkey Road and movement constraints — belfry-approach",
+          "evidenceSummary": "Talo focalization: observed jump and planned continuation",
+          "searchQuery": "belfry approach",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0181.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_268.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b269-gas-network",
+      "entityId": "world-darujhistan-gas-and-water",
+      "claimType": "place",
+      "claimSummary": "The lighting description gives hollow shafts, iron holders for pumice stones, old copper pipes and gas drawn from large caverns under the city through massive valves. Greyfaces maintain the works beneath the streets. It supplies materials and functions but no surveyed tunnel network, cavity shapes or pipe diameters.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 175,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — gas-network",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "gas network",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0175.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — gas-network",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "gas network",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_269.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b269-lighting-distribution",
+      "entityId": "world-darujhistan-gas-and-water",
+      "claimType": "place",
+      "claimSummary": "Gaslight marks principal avenues and frequently used market passages, while many narrow alleys remain dark except for carried lights. Blue and green flames are explicitly described. Uniform lighting across every alley would erase the distinction in the source.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 175,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — lighting-distribution",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lighting distribution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0175.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — lighting-distribution",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "lighting distribution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_269.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b269-service-cycle",
+      "entityId": "world-darujhistan-gas-and-water",
+      "claimType": "place",
+      "claimSummary": "Near dawn Greyfaces prepare to close valves feeding avenue lamps, meeting at intersections before dispersing with the first bell. During the festival they light lamps with long pole sparkers. These two scenes document operations and tools; they do not establish an unvarying daily staffing timetable.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 429,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — service-cycle",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "service cycle",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0429.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 594,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — service-cycle",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "service cycle",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0594.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_269.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b269-water-and-gas-break",
+      "entityId": "world-darujhistan-gas-and-water",
+      "claimType": "place",
+      "claimSummary": "At the damaged garden near the festival climax, old copper pipes spill water into the pit while another broken pipe does not. Kalam checks that pipe and connects the intersection mines with main gas valves, urgently warning Quick Ben. The scene establishes distinct water and gas services and their dangerous proximity locally, not a complete plumbing or sewer plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 646,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — water-and-gas-break",
+          "evidenceSummary": "Narrated damaged pipes and Kalam's realization; Quick Ben's response",
+          "searchQuery": "water and gas break",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0646.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 647,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — water-and-gas-break",
+          "evidenceSummary": "Narrated damaged pipes and Kalam's realization; Quick Ben's response",
+          "searchQuery": "water and gas break",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0647.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_269.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b269-past-fire-risk",
+      "entityId": "world-darujhistan-gas-and-water",
+      "claimType": "place",
+      "claimSummary": "The overview recalls tenement fires rupturing pipes and producing high jets of flame, with Greyfaces struggling to control the gas. It describes a history of fire response rather than a prediction that every damaged pipe ignites or every fire destroys the city.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 175,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — past-fire-risk",
+          "evidenceSummary": "Narratorial account of earlier fires",
+          "searchQuery": "past fire risk",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0175.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: gaslight, service routines and buried pipes — past-fire-risk",
+          "evidenceSummary": "Narratorial account of earlier fires",
+          "searchQuery": "past fire risk",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_269.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b270-occupied-tenement",
+      "entityId": "world-darujhistan-building-types",
+      "claimType": "place",
+      "claimSummary": "The tenement Crokus enters has stone front steps, a dim narrow hall, curtained doorways, a busy stair, upper-floor rooms and an overgrown garden behind Mammot's window. Household sounds and children occupy the circulation spaces. The scene supports multiple domestic occupancies without giving a census of residents or a standard tenement plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 186,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — occupied-tenement",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "occupied tenement",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0186.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 187,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — occupied-tenement",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "occupied tenement",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0187.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_270.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b270-phoenix-entrance",
+      "entityId": "world-darujhistan-building-types",
+      "claimType": "place",
+      "claimSummary": "The Phoenix Inn is an old corner building with entrance steps, dirty windows admitting yellow light and a worn hanging bird sign. The pursuing hunter watches its doorway from a roof across the street. These are observed appearance and sightline details, not a full interior or a measured distance.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 188,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — phoenix-entrance",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "phoenix entrance",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0188.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 189,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — phoenix-entrance",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "phoenix entrance",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0189.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_270.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b270-boars-tears",
+      "entityId": "world-darujhistan-building-types",
+      "claimType": "place",
+      "claimSummary": "The Boar's Tears is the largest structure Crokus approaches in Worrytown, a rambling wooden tavern with an old three-legged-ram sign despite its name. It belongs outside the city wall in this scene. The sign should not be replaced with a boar merely to match the business name.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 234,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — boars-tears",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "boars tears",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0234.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 235,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — boars-tears",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "boars tears",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0235.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_270.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b270-blacksmith-workyard",
+      "entityId": "world-darujhistan-building-types",
+      "claimType": "place",
+      "claimSummary": "Barathol's Darujhistan workplace includes a work yard with two lit forges. At this stage guild pressure obstructs his material supplies and drives him to black-market alternatives. The two forges describe this workshop, not a uniform specification for all smithies.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 919,
+          "sceneContext": "Darujhistan: tenements, inns, warehouses and workshops — blacksmith-workyard",
+          "evidenceSummary": "Barathol focalization during the guild dispute",
+          "searchQuery": "blacksmith workyard",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0919.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_270.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b271-darle-avenue-position",
+      "entityId": "world-darujhistan-estates-and-gardens",
+      "claimType": "place",
+      "claimSummary": "The D'Arle estate is described as third from the summit of Old K'rul's Avenue, which climbs an inner-city hill to a round court with weeds and partly buried dolmens. K'rul Temple stands opposite that court. The wording gives an ordinal position and a local grouping, not a street number or compass bearing for the estate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 179,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — darle-avenue-position",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "darle avenue position",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0179.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_271.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b271-darle-garden",
+      "entityId": "world-darujhistan-estates-and-gardens",
+      "claimType": "place",
+      "claimSummary": "Below Crokus's position at the D'Arle estate lies a small garden with a flagstoned patio around a fountain, four corner gas lamps and a bench occupied by a guard. Water descends stone tiers to a shallow pool. The scene provides a specific enclosed garden arrangement rather than a template for every wealthy home.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 176,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — darle-garden",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "darle garden",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0176.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 177,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — darle-garden",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "darle garden",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_271.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b271-darle-balcony",
+      "entityId": "world-darujhistan-estates-and-gardens",
+      "claimType": "place",
+      "claimSummary": "The selected upper balcony of the D'Arle estate has carved painted wooden columns and a curved connecting arch, a handrail, glazed floor tiles, an iron table and a cushioned chair. Shutters cover a sliding door. Carved handholds help Crokus descend; the source does not establish that the balcony was designed as access from the roof.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 177,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — darle-balcony",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "darle balcony",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 178,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — darle-balcony",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "darle balcony",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_271.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b271-simtal-wall-vantage",
+      "entityId": "world-darujhistan-estates-and-gardens",
+      "claimType": "place",
+      "claimSummary": "Rallick watches Lady Sinital's second-floor balcony from the estate garden wall, sheltered beneath a gabled cornice. High garden walls, paved surfaces, trees or other leafy growth, night lighting and the balcony appear in this scene. His concealed vantage establishes a local sightline, not unrestricted visibility from every wall.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 197,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — simtal-wall-vantage",
+          "evidenceSummary": "Rallick focalization; Sinital spelling retained from the supplied first-book text",
+          "searchQuery": "simtal wall vantage",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 198,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — simtal-wall-vantage",
+          "evidenceSummary": "Rallick focalization; Sinital spelling retained from the supplied first-book text",
+          "searchQuery": "simtal wall vantage",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0198.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_271.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b271-baruk-study-window",
+      "entityId": "world-darujhistan-estates-and-gardens",
+      "claimType": "place",
+      "claimSummary": "At Baruk's house, broad shutters cover a glazed window with an outside ledge; the room contains a desk, a rug and a fireplace. Crone enters at the window after breaking its glass. This describes the room and an exceptional entry, not a normal visitor entrance or a complete layout of Baruk's estate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 194,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — baruk-study-window",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "baruk study window",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 195,
+          "sceneContext": "Darujhistan: estate approaches, balconies and gardens — baruk-study-window",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "baruk study window",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0195.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_271.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-majesty-hill-setting",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "Majesty Hall stands on a flat-topped hill at Old King's Walk and View Street. A narrow park circles the hill with sandy paths among old acacias. The Council gathers in the hall. Preserve the hill, park and hall as distinct features rather than one interchangeable building label.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 191,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — majesty-hill-setting",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "majesty hill setting",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0191.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-despots-barbican",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "Despot's Barbican is the rough stone gate surviving from the former castle, at the park entrance near High Gallows Hill. Its great lintel and cracked stone are described. It is a remnant in the civic landscape, not automatically a functioning outer-wall gate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 191,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — despots-barbican",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "despots barbican",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0191.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-krul-belfry-fabric",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "K'rul's square belfry rises from the temple's inner court. Four rose-marble corner posts support a pointed roof clad in green-stained bronze tiles; a spiral stair is described in Talo's intended ascent. Baruk places the tower near Worry Gate. These details belong to the old temple complex, not its later tavern fittings.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 179,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — krul-belfry-fabric",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "krul belfry fabric",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0179.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 181,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — krul-belfry-fabric",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "krul belfry fabric",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0181.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 637,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — krul-belfry-fabric",
+          "evidenceSummary": "Narration in the named Gardens of the Moon city scene",
+          "searchQuery": "krul belfry fabric",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0637.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-temple-to-bar",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "Paran explains that Picker and her partner bought K'rul Temple, including the belfry, and converted it into a tavern. The opening scene confirms K'rul's Bar, with a large main chamber, a hearth and an antechamber. The conversion is revealed in Memories of Ice and must not be projected into the first-book city.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 1155,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — temple-to-bar",
+          "evidenceSummary": "Paran's account followed by the narrated opening",
+          "searchQuery": "temple to bar",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1155.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1156,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — temple-to-bar",
+          "evidenceSummary": "Paran's account followed by the narrated opening",
+          "searchQuery": "temple to bar",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1156.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 1157,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — temple-to-bar",
+          "evidenceSummary": "Paran's account followed by the narrated opening",
+          "searchQuery": "temple to bar",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p1157.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-bar-main-floor",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "The later bar has thick stone walls and a broad, low-ceilinged taproom with a sunken floor. Along the back, inset pillars border a narrow corridor; the kitchen has three storerooms behind it. The former use of the taproom is presented as a transept or congregation space, so its original purpose remains qualified.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 655,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — bar-main-floor",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "bar main floor",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0655.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 656,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — bar-main-floor",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "bar main floor",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0656.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-bar-upper-floor",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "Steep worn stone stairs reach an upper landing and passages forming three sides of a square, with the facade interrupting the fourth. Each passage originally serves eight cell-like rooms; the inward-facing rear eight have been combined into three offices. Side rooms face the outer walls. Picker's office shutters give a view of the front third of the taproom and its entrance. These are later-state details and do not establish exact dimensions.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 656,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — bar-upper-floor",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "bar upper floor",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0656.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b272-bar-closure-state",
+      "entityId": "world-darujhistan-landmark-states",
+      "claimType": "place",
+      "claimSummary": "After the attack, K'rul's Bar is closed and boarded up, with walls washed and gutters flushed. This condition belongs to the aftermath scene. It must not replace the earlier operating tavern or be assumed to last indefinitely.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later city state withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 779,
+          "sceneContext": "Darujhistan: civic landmarks and the changing K'rul complex — bar-closure-state",
+          "evidenceSummary": "Narration in the named Toll the Hounds city scene",
+          "searchQuery": "bar closure state",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0779.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_272.md"
+      ],
+      "auditNotes": [
+        "B264-B273: complete cited extraction pages read and corpus-matched.",
+        "Only the described location and scene; no automatic game admission, universal dimensions, population census, complete street plan or NPC knowledge."
+      ]
     }
   ],
   "validatorRules": [

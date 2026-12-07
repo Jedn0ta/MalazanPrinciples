@@ -1,3 +1,5 @@
+> [Darujhistan textual atlas — B264–B273](work/malazan_design/whole_bible_expansion_batch_273.md). [Approved 100-batch expansion, Darujhistan first](work/malazan_design/production/B264_B363_PROGRAM.md).
+
 # Malazan Principles
 
 **Aktuální obsah bible: B254–B263.** Všech deset dávek o magii je dokončeno: 38 nových strukturovaných tvrzení, 9 tematických kapitol a 26 karet magických situací. [Obsah a výsledky](work/malazan_design/production/STAV_BIBLE_PO_B263.md) · [Karty magie](work/malazan_design/whole_bible_expansion_batch_263.md) · [Stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
