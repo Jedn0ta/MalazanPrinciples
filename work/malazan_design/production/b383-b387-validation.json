@@ -1,0 +1,1559 @@
+{
+  "schemaVersion": 1,
+  "package": "B383-B387",
+  "verifiedOn": "2026-12-08",
+  "baseCommit": "5187c65b1b3a852d46fdd98cb6326d83d1062ccb",
+  "status": "validated-local-package; not yet published",
+  "requiredChecks": {
+    "build": "passed",
+    "tests": {
+      "passed": 149,
+      "failed": 0,
+      "command": "node --test --test-reporter=tap tools/bible.test.mjs"
+    },
+    "catalog": {
+      "cards": 2129,
+      "characters": 1260,
+      "places": 54,
+      "linksChecked": 9280,
+      "briefs": 3,
+      "errors": []
+    }
+  },
+  "newContent": {
+    "reviewedDescriptiveClaims": 23,
+    "expandedCharacterProfiles": 5,
+    "correctedLegacyFields": 6,
+    "documentedSourceDisagreements": 1,
+    "bookBoundedTexts": 23
+  },
+  "sourceReview": {
+    "fullExtractionPagesRead": 32,
+    "books": [
+      "gotm",
+      "dhg"
+    ],
+    "visualPdfPagesChecked": 2,
+    "pageHashAndCorpusComparison": "passed",
+    "fullSourceTextPublished": false
+  },
+  "combinedPendingRange": {
+    "package": "B379-B387",
+    "claims": 35,
+    "distinctPlaceCards": 4,
+    "expandedCharacterProfiles": 5,
+    "distinctExtractionPages": 58
+  },
+  "preservation": {
+    "baseFilesVerified": 1426,
+    "priorClaimsPreserved": 1682,
+    "priorCardBodiesUnchanged": 2116,
+    "profilesExpanded": 5,
+    "correctedLegacyFields": 6,
+    "priorReaderTextsPreserved": 401,
+    "protectedFilesUnchanged": 793,
+    "preparedB382SnapshotsPreserved": 19,
+    "census": "unchanged",
+    "game": "unchanged",
+    "deletedFiles": 0
+  },
+  "totals": {
+    "claims": 1717,
+    "cards": 2129,
+    "characterCount": 1260,
+    "readableCharacterViews": 1260,
+    "substantiveCharacterViews": 660,
+    "summaryCharacterViews": 600,
+    "boundedCharacterNotes": 0,
+    "placeCount": 54,
+    "worldCount": 204,
+    "worldRelationshipCount": 257,
+    "sceneRecordCount": 611,
+    "magicClaims": 339,
+    "readerClaims": 436,
+    "referenceScopes": 50,
+    "referenceClaims": 338,
+    "knowledgeCases": 20,
+    "stateChains": 10,
+    "chronologyLinks": 35,
+    "openQuestions": 5,
+    "documentedAmbiguities": 15
+  },
+  "limits": [
+    "Interpretive personality descriptions cite concrete actions and retain the perspective of private reflections.",
+    "Clothes, injuries, grooming and mood are scene states rather than permanent specifications.",
+    "GotM brown and DHG black hair are a documented source difference for Crokus. No reconciliation is invented.",
+    "Only the new portrait passages and the named corrections are newly reviewed; retained biographical sections keep their original scope."
+  ],
+  "markdownLinks": {
+    "checked": 12786,
+    "broken": 0,
+    "retainedLocalSourceLinks": [
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0204.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0420.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0151.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0204.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0420.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0198.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0151.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0152.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1370.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0204.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0420.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0779.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1370.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0204.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0151.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0152.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0153.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0198.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0204.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0631.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0632.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0152.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0420.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1275.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1370.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0631.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0632.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0152.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1370.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0632.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0152.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0197.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0198.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0631.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0632.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0151.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0228.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0182.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0286.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0182.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0292.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0286.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1373.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0295.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0446.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0295.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0547.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0073.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0286.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1373.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0446.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0169.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0170.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0798.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0295.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0854.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0798.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0446.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0860.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0286.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1293.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0446.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1293.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0177.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0182.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0031.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0038.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_4_house_of_chains/p0295.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1405.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0561.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0594.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0173.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0236.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0561.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0236.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0560.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0560.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0594.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1377.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0236.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0561.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0173.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0173.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1397.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0236.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0562.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0236.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0561.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0562.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1397.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0562.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0560.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0179.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0180.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1036.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1036.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1037.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0050.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1054.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1053.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1035.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1052.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1053.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1054.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0478.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1035.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1037.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1036.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1039.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1040.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1037.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1038.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1053.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0050.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1036.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1055.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0549.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1036.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1054.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1056.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1053.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1054.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1055.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1056.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0212.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0227.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0520.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1035.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1052.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1054.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0200.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0064.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1475.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0200.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0434.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0064.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0434.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0563.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0434.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0434.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0064.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0434.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1401.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0563.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0064.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1401.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1475.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1499.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0206.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0064.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+        "target": "../source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1475.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1083.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1084.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1334.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1086.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0500.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0501.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0502.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0503.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0504.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0505.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0506.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0617.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0618.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0619.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0620.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0621.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0622.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1085.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1137.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1138.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1139.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1132.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1133.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1134.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1135.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0192.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0333.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0336.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0628.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0629.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0630.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0631.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0632.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0334.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0335.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0804.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      },
+      {
+        "source": "work/malazan_design/places_geography_canon_bible.md",
+        "target": "../source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0805.txt",
+        "status": "Inherited local-source locator, retained from historical audit; cache excluded from publication"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "package": "B379-B382",
+  "scope": "Four local reference cards, with book and scene states, attributed accounts and explicit physical limits. No inferred walking routes, coordinates or automatic game admission.",
+  "places": [
+    {
+      "placeId": "place-lowstone-pier",
+      "name": "Lowstone Pier",
+      "claimIds": [
+        "expansion-b379-moorage-confrontation",
+        "expansion-b379-later-harbour-notices",
+        "expansion-b168-darujhistan-waterfront-and-port-labour-occupations",
+        "expansion-b168-darujhistan-waterfront-and-port-labour-berthing"
+      ],
+      "newClaimIds": [
+        "expansion-b379-moorage-confrontation",
+        "expansion-b379-later-harbour-notices"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b168-darujhistan-waterfront-and-port-labour-occupations",
+        "expansion-b168-darujhistan-waterfront-and-port-labour-berthing"
+      ],
+      "scope": "Lowstone names the arrival berth. The later notices concern the same ship, but that later passage does not re-name its berth. No port-wide tariff, completed payment, impoundment or fixed berth throughout the novel is established.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-lakefront-market",
+      "name": "Lakefront Market",
+      "claimIds": [
+        "expansion-b380-market-crowd-and-guards",
+        "expansion-b380-traders-and-goods",
+        "expansion-b380-kruppe-market-theft"
+      ],
+      "newClaimIds": [
+        "expansion-b380-market-crowd-and-guards",
+        "expansion-b380-traders-and-goods",
+        "expansion-b380-kruppe-market-theft"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "The market is located beneath the Second Tier Wall in Lakefront. Damaged OCR in the street-name and some commodity wording is left unresolved. Named sellers represent this scene, not exclusive occupations or uniform beliefs of entire peoples. No prices or mapped route to the Phoenix Inn are supplied.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-stonny-s-duelling-school",
+      "name": "Stonny's Duelling School",
+      "claimIds": [
+        "expansion-b381-school-premises-and-later-state",
+        "expansion-b381-teaching-arrangement",
+        "expansion-b381-bellam-integrated-practice",
+        "expansion-b381-additional-instruction-fees"
+      ],
+      "newClaimIds": [
+        "expansion-b381-school-premises-and-later-state",
+        "expansion-b381-teaching-arrangement",
+        "expansion-b381-bellam-integrated-practice",
+        "expansion-b381-additional-instruction-fees"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "The label identifies the school associated with Stonny Menackis; it is not asserted to be its formal business name. Capacity, fees and teaching intentions are bounded to their speakers and scenes. The later cancellation is a temporary scene state, not permanent closure. No numerical combat rules or general Daru education system is inferred.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-darujhistan-gaol-barathol-s-imprisonment",
+      "name": "Darujhistan Gaol (Barathol's Imprisonment)",
+      "claimIds": [
+        "expansion-b382-gaol-fabric-and-breach",
+        "expansion-b382-survivors-and-request-for-healing",
+        "expansion-b382-cart-evacuation"
+      ],
+      "newClaimIds": [
+        "expansion-b382-gaol-fabric-and-breach",
+        "expansion-b382-survivors-and-request-for-healing",
+        "expansion-b382-cart-evacuation"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "The gaol is identified by the Barathol and Antsy episode, not a supplied official name, unique citywide prison designation or surveyed address. The opening to the alley is caused by destruction. Chaur is critically injured in these scenes; his later outcome is not inferred from Antsy's judgement or the evacuation.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    }
+  ],
+  "relations": [],
+  "profileIds": [],
+  "claimDigests": {
+    "expansion-b379-moorage-confrontation": "a6a9ffdcc36bbbd3b0dbc218ea2f1407e649f708c549c9563ecb955f7c174dfd",
+    "expansion-b379-later-harbour-notices": "af9ab738fe790ba6fb81a8f5c1ddb60bac97a486324ebeb35e38175d8b66ca72",
+    "expansion-b168-darujhistan-waterfront-and-port-labour-occupations": "e4b6ac2667a0f99f9d18a21209f12119c9b757b3656a438e13e6841ce2a2b60b",
+    "expansion-b168-darujhistan-waterfront-and-port-labour-berthing": "8ef158c0bca7894c3c46a8375697fc88cfe375063c08d4b56646e69353dc0702",
+    "expansion-b380-market-crowd-and-guards": "f97118a2c121545c0f42480a1f2c0673b8cd7377df0323afa201ca6af6098684",
+    "expansion-b380-traders-and-goods": "ac055c3d9582eaa9f957ba684f7a3f77ebe38703313d36ce2096ac91f6c517a2",
+    "expansion-b380-kruppe-market-theft": "06e1a40c767ed0c04b11a94275b990e163c83614c198cbde112949d076eeaefd",
+    "expansion-b381-school-premises-and-later-state": "9b8c0804ac343b4957d38371a5b77c680ea33f247113f88a6a44bb73e58176b0",
+    "expansion-b381-teaching-arrangement": "a51e23cec8c4faf3331844bd8a0231740dce34a6ba42479d05bd739698f6028f",
+    "expansion-b381-bellam-integrated-practice": "746596701067636b53c900b1291f3512598df9983b929e7b741f56533a0d8215",
+    "expansion-b381-additional-instruction-fees": "a5aeb97e3131264891b3b176be9ef5357404c7d6eb3c441f1f05f59a37c29da6",
+    "expansion-b382-gaol-fabric-and-breach": "33fd5c967d7f606d5a7b8ea051dff10b6ad0245743350f1a67ad18ca14cf3b87",
+    "expansion-b382-survivors-and-request-for-healing": "121115e931c8c8a9fe4a9207e63422fef74d6cbb459ad484d08ba4900469bb72",
+    "expansion-b382-cart-evacuation": "83acb2cb22d8dd82277176c28dcf6020553ca38f0a8f544a35b1340abf9e7417"
+  }
+}

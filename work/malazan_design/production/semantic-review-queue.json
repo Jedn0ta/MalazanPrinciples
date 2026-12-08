@@ -490,5 +490,32 @@
     "source": "work/malazan_design/whole_bible_expansion_batch_242.md",
     "reviewedOn": "2026-12-07",
     "evidenceSource": "work/malazan_design/production/b234-b243-evidence-review.json"
+  },
+  {
+    "id": "b384-crokus-source-hair-variation",
+    "priority": "normal",
+    "status": "documented-ambiguity",
+    "entities": [
+      "character-crokus"
+    ],
+    "finding": "The supplied GotM PDF page 213 describes long brown hair; the supplied DHG PDF page 38 describes long black hair. Both page images were checked.",
+    "impact": "Retain both descriptions at their own book gates. Do not invent a physical cause or silently let the later colour replace the earlier portrait.",
+    "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+    "evidenceSource": "work/malazan_design/production/b383-b387-evidence-review.json",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "id": "b383-rallick-portrait-omissions",
+    "priority": "high",
+    "status": "resolved",
+    "entities": [
+      "character-rallick-nom"
+    ],
+    "finding": "The selected older profile treated skin tone, hair colour and beard state as unestablished despite the explicit GotM 213 portrait.",
+    "resolution": "New active portrait and four corrected inherited fields restore the directly stated appearance and outfit. Original audit document remains historical.",
+    "source": "work/malazan_design/character_canon_b383_b387_portraits.md",
+    "resolutionSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+    "evidenceSource": "work/malazan_design/production/b383-b387-evidence-review.json",
+    "resolvedOn": "2026-12-08"
   }
 ]

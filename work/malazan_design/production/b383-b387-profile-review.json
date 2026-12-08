@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "package": "B383-B387",
+  "censusChanged": false,
+  "identityChanges": [],
+  "profiles": [
+    {
+      "id": "character-rallick-nom",
+      "name": "Rallick Nom",
+      "batch": "B383",
+      "previousSource": "work/malazan_design/character_audit_major_cross_series_batch_10b.md",
+      "previousBodySha256": "4486aa7e3070e6b7d71e58e370be6ff82fecc48aba9525b11fad308c65976cd9",
+      "newSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+      "newBodySha256": "9988486e874eb0465b742ae22ca0e71c4bae031a8f21cfb5bceb42f8f665d563",
+      "claimIds": [
+        "expansion-b383-visible-portrait",
+        "expansion-b383-purple-day-cloak",
+        "expansion-b383-working-manner",
+        "expansion-b383-loyalty-and-self-judgement",
+        "expansion-b383-protective-anger"
+      ],
+      "correctedLegacyFields": [
+        "body_and_silhouette",
+        "face_hair_beard_scars",
+        "clothing_and_equipment",
+        "visual_sources"
+      ],
+      "retainedBodySha256": "7c329163ad4e5942f7155d065ddc52b0dc0de86a44eb1b34ed39a654fa9c5ec6",
+      "scope": "New descriptive paragraphs and listed field corrections only; other original biographical sections retain their earlier review."
+    },
+    {
+      "id": "character-crokus",
+      "name": "Crokus",
+      "batch": "B384",
+      "previousSource": "work/malazan_design/character_audit_major_cross_series_batch_06.md",
+      "previousBodySha256": "80442e7b33538f0117ee19cb189f2e8a24966a3cb0fc74c7fe5fbdd0dc372d6e",
+      "newSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+      "newBodySha256": "fa3523af1803885feadc03f3d29fd3b0dc4ac07fdc31ca29069e25a6a5ee2272",
+      "claimIds": [
+        "expansion-b384-first-book-appearance",
+        "expansion-b384-rooftop-method",
+        "expansion-b384-embarrassment-and-curiosity",
+        "expansion-b384-reluctance-to-leave-coll",
+        "expansion-b384-second-book-appearance",
+        "expansion-b384-questioning-the-veterans"
+      ],
+      "correctedLegacyFields": [
+        "body_and_silhouette",
+        "face_hair_beard_scars"
+      ],
+      "retainedBodySha256": "d3316cecb01e79dafcd3026492651f2d45b1276c402def582e63fa7998d00fbb",
+      "scope": "New descriptive paragraphs and listed field corrections only; other original biographical sections retain their earlier review.",
+      "previousRoute": {
+        "id": "character-crokus",
+        "source": "work/malazan_design/character_audit_major_cross_series_batch_06.md",
+        "heading": "Crokus Younghand / Cutter",
+        "mode": "profile",
+        "batch": "B92",
+        "scopeNote": "Existující profil s vlastními scénovými a knižními hranicemi. B92 zpřístupňuje text, nepředstavuje nové obsahové ověření.",
+        "bodySha256": "80442e7b33538f0117ee19cb189f2e8a24966a3cb0fc74c7fe5fbdd0dc372d6e"
+      }
+    },
+    {
+      "id": "character-kruppe",
+      "name": "Kruppe",
+      "batch": "B385",
+      "previousSource": "work/malazan_design/character_audit_major_cross_series_batch_07.md",
+      "previousBodySha256": "3cfdf35ebb6a3663b2f3aaf3b2f801930bc4ab294f52aac40705c0aee93e28f5",
+      "newSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+      "newBodySha256": "c4a5deda068b4eebfb7c85cc9438c025606ae2b67fd0be3e6c00f96d417c6282",
+      "claimIds": [
+        "expansion-b385-round-portrait",
+        "expansion-b385-gestures-and-appetite",
+        "expansion-b385-ornate-conversation",
+        "expansion-b385-sudden-focus"
+      ],
+      "correctedLegacyFields": [],
+      "retainedBodySha256": "3cfdf35ebb6a3663b2f3aaf3b2f801930bc4ab294f52aac40705c0aee93e28f5",
+      "scope": "New descriptive paragraphs and listed field corrections only; other original biographical sections retain their earlier review."
+    },
+    {
+      "id": "character-murillio",
+      "name": "Murillio",
+      "batch": "B386",
+      "previousSource": "work/malazan_design/character_audit_major_cross_series_batch_11b.md",
+      "previousBodySha256": "df0897e1fc19c6486320aa94c6b98f91f6259c227cfec7d252adeb35b7531335",
+      "newSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+      "newBodySha256": "d707d1fa2959352f9b93632142d2f2212ffc9ff0a0017f3096a2cb8947700be7",
+      "claimIds": [
+        "expansion-b386-silhouette-and-clothes",
+        "expansion-b386-social-performance",
+        "expansion-b386-irony-and-impatience",
+        "expansion-b386-loyalty-under-risk"
+      ],
+      "correctedLegacyFields": [],
+      "retainedBodySha256": "df0897e1fc19c6486320aa94c6b98f91f6259c227cfec7d252adeb35b7531335",
+      "scope": "New descriptive paragraphs and listed field corrections only; other original biographical sections retain their earlier review."
+    },
+    {
+      "id": "character-baruk",
+      "name": "Baruk",
+      "batch": "B387",
+      "previousSource": "work/malazan_design/character_audit_major_cross_series_batch_07.md",
+      "previousBodySha256": "df8a3fbb5d9811da71ae745e060e5df64a19f95d7cd0e11765698b91b970751f",
+      "newSource": "work/malazan_design/character_canon_b383_b387_portraits.md",
+      "newBodySha256": "bc8cdd0c2ce443ffd6f41873e66a410b42506ba1057ca649dbdceed5ceadd104",
+      "claimIds": [
+        "expansion-b387-physical-presence",
+        "expansion-b387-controlled-humour",
+        "expansion-b387-restraint-with-information",
+        "expansion-b387-anger-for-the-city"
+      ],
+      "correctedLegacyFields": [],
+      "retainedBodySha256": "df8a3fbb5d9811da71ae745e060e5df64a19f95d7cd0e11765698b91b970751f",
+      "scope": "New descriptive paragraphs and listed field corrections only; other original biographical sections retain their earlier review."
+    }
+  ]
+}

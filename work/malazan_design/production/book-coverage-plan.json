@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "scope": "Explicit-source inventory including five new Darujhistan civic and tavern dossiers.",
+  "scope": "Explicit-source inventory after the character portrait package; previous world dossiers remain current source routes.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B377",
-      "dossierId": "world-daru-krul-temple-rooftop-scene",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_377.md",
+      "batch": "B380",
+      "dossierId": "world-daru-lakefront-market-trade",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_380.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -84,6 +84,11 @@
           "batch": "B370",
           "dossierId": "world-daru-simtal-reception",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_370.md"
+        },
+        {
+          "batch": "B377",
+          "dossierId": "world-daru-krul-temple-rooftop-scene",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_377.md"
         }
       ],
       "completedFollowups": [
@@ -622,9 +627,9 @@
     {
       "book": "tth",
       "title": "Toll the Hounds",
-      "batch": "B378",
-      "dossierId": "world-daru-quips-bar-contact",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_378.md",
+      "batch": "B382",
+      "dossierId": "world-daru-gaol-collapse-and-care",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_382.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -686,6 +691,11 @@
           "batch": "B372",
           "dossierId": "world-daru-smithy-and-guild-premises",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_372.md"
+        },
+        {
+          "batch": "B378",
+          "dossierId": "world-daru-quips-bar-contact",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_378.md"
         }
       ],
       "completedFollowups": [
@@ -833,6 +843,6 @@
       ]
     }
   ],
-  "package": "B374-B378",
+  "package": "B383-B387",
   "updatedOn": "2026-12-08"
 }

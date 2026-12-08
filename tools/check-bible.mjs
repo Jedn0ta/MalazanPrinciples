@@ -1,3 +1,4 @@
+import {loadCharacterPortraits} from './character-portraits.mjs';
 import {loadDarujhistanLocalPackages} from './darujhistan-local.mjs';
 import {CURRENT,renderCurrentStatus} from './current-release.mjs';
 import {loadCuratedReferences,renderCuratedReference} from './curated-reference.mjs';
@@ -29,6 +30,7 @@ if(read('work/malazan_design/production/CURRENT_STATUS.md')!==renderCurrentStatu
 const regionalStates=loadRegionalCharacterStates(read,cards);
 for(const [kind,batch,key] of [['geography',303,'regionalGeographyEntryCount'],['character-state',313,'characterStateEntryCount']]){if(read('work/malazan_design/whole_bible_expansion_batch_'+batch+'.md')!==renderRegionalCharacterStates(regionalStates,kind))errors.push('Stale register: '+kind);if(manifest[key]!==regionalStates.entries.filter(e=>e.kind===kind).length)errors.push('Stale register count: '+kind);}
 loadDarujhistanLocalPackages(read,cards);
+loadCharacterPortraits(read,cards);
 const capabilities=loadIndividualCapabilities(read,cards);
 if(read('work/malazan_design/whole_bible_expansion_batch_293.md')!==renderIndividualCapabilities(capabilities))errors.push('Stale individual capabilities');
 if(manifest.individualCapabilityCount!==capabilities.entries.length)errors.push('Stale capability count');

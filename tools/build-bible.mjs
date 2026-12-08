@@ -1,3 +1,4 @@
+import {loadCharacterPortraits} from './character-portraits.mjs';
 import {loadDarujhistanLocalPackages,attachDarujhistanLocalRoutes} from './darujhistan-local.mjs';
 import {CURRENT,renderCurrentStatus} from './current-release.mjs';
 import {loadCuratedReferences,renderCuratedReference,attachCuratedRoutes} from './curated-reference.mjs';
@@ -117,6 +118,7 @@ for(const n of docs){
  }
 }
 const routedBodies=attachCharacterBodies(read,characters);for(const [p,h] of routedBodies.inputs)inputs.set(p,h);
+const portraits=loadCharacterPortraits(read,cards);for(const [p,h] of portraits.inputs)inputs.set(p,h);
 const briefs=JSON.parse(read(dir+'production/briefs.json'));
 for(const [id,p] of Object.entries(overrides)){const c=cards.find(c=>c.id===id);if(!c||c.bodySource!==p)throw Error('Reviewed profile override not resolved: '+id);}
 for(const b of briefs){const errors=validateBrief(b);if(errors.length)throw Error(b.id+': '+errors.join('; '));}

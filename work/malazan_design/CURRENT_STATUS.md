@@ -1,3 +1,7 @@
+> **B383-B387:** [Five richer character portraits](production/B383_B387_CHARACTER_PORTRAITS.md), with source-checked appearance, speech and behaviour. Older milestones below are historical.
+
+> **B379-B382:** [Darujhistan trade, teaching and civic services](production/B379_B382_DARUJHISTAN.md). Four place cards and 12 source-scoped additions. Older milestones below are historical.
+
 > **Current continuation:** B294-B313 regional geography and character states are integrated in the containing published revision. The fixed program has 50 completed scopes and 50 planned scopes; B314-B323 chronology, relationships and knowledge are next. [Current scope](production/STAV_BIBLE_PO_B313.md) · [Regions](whole_bible_expansion_batch_303.md) · [Character states](whole_bible_expansion_batch_313.md). Older dated sections below are historical.
 
 > **Current continuation:** B284-B293 individual capability supplements are integrated in the containing published revision. The fixed program has 30 completed scopes and 70 planned scopes; B294-B303 regional geography and travel are next. [Current scope](production/STAV_BIBLE_PO_B293.md) · [Capability register](whole_bible_expansion_batch_293.md). Older dated sections below are historical.

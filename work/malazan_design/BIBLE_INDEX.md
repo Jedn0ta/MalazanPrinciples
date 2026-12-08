@@ -1,3 +1,7 @@
+> **B383-B387:** [Five richer character portraits](production/B383_B387_CHARACTER_PORTRAITS.md), with source-checked appearance, speech and behaviour. Older milestones below are historical.
+
+> **B379-B382:** [Darujhistan trade, teaching and civic services](production/B379_B382_DARUJHISTAN.md). Four place cards and 12 source-scoped additions. Older milestones below are historical.
+
 > **B374–B378:** [Darujhistan civic places and taverns](production/B374_B378_DARUJHISTAN.md). Five place cards with source-scoped additions. Older milestones below are historical.
 
 > **B364–B373:** [Darujhistan local places and residents](whole_bible_expansion_batch_373.md). Nine local place cards, a bounded Berrute profile and source-scoped additions. Older milestones below are historical.

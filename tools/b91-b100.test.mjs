@@ -14,7 +14,7 @@ const packed={window:{}};vm.runInNewContext(read('catalog/data.js'),packed);cons
 const chars=()=>parseCharacters(read(dir+'named_character_information_catalog.md'));
 const mutate=(p,fn)=>q=>{if(p!==q)return read(q);const o=json(q);fn(o);return JSON.stringify(o);};
 test('B92–B94 expose exact identities, distinguish bounded notes and preserve existing profiles',()=>{
- const c=chars();const historical=mutate(dir+'production/character-body-routes.json',o=>o.entries.push(...[...json(dir+'production/b314-b363-profile-review.json').profiles,...json(dir+'production/b364-b373-profile-review.json').profiles].map(p=>p.previousRoute)));attachCharacterBodies(historical,c);
+ const c=chars();const historical=mutate(dir+'production/character-body-routes.json',o=>o.entries.push(...[...json(dir+'production/b314-b363-profile-review.json').profiles,...json(dir+'production/b364-b373-profile-review.json').profiles,...json(dir+'production/b383-b387-profile-review.json').profiles].map(p=>p.previousRoute).filter(Boolean)));attachCharacterBodies(historical,c);
  assert.match(c.find(c=>c.id==='character-quick-ben').body,/identity/);
  const mammot=c.find(c=>c.id==='character-mammot');assert.equal(mammot.bodyKind,'bounded-note');assert.match(mammot.body,/^- Mammot:/);assert.doesNotMatch(mammot.body,/Circle Breaker:/);
  assert.equal(c.find(c=>c.id==='character-sin-b-alle'),undefined);
