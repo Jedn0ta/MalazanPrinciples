@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "status": "NÁVRH",
+  "unit": "prototype_metre",
+  "up": "+Z",
+  "outside": "-Y",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "reference": [
+    "Gardens of the Moon, project PDF pp. 176–179",
+    "Toll the Hounds, project PDF pp. 108 and 205"
+  ],
+  "prototype": {
+    "maxHandTransferHorizontal": 0.85,
+    "maxHandTransferVertical": 0.58,
+    "suggestedBodyOffset": 0.36,
+    "suggestedBodyRadius": 0.26
+  },
+  "assets": {
+    "grip_long": {
+      "name": "Dlouhá fasádní římsa",
+      "mesh": "models/grip_long.glb",
+      "mounting": "wall_overlay",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -1.1,
+              -0.27,
+              0
+            ],
+            [
+              1.1,
+              -0.27,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -1.2,
+            -0.28,
+            -0.067
+          ],
+          "max": [
+            1.2,
+            0.02200000000000002,
+            0.0
+          ]
+        }
+      ]
+    },
+    "grip_short": {
+      "name": "Krátká kamenná římsa",
+      "mesh": "models/grip_short.glb",
+      "mounting": "wall_overlay",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.41,
+              -0.24,
+              0
+            ],
+            [
+              0.41,
+              -0.24,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.49,
+            -0.25,
+            -0.067
+          ],
+          "max": [
+            0.49,
+            0.022000000000000006,
+            0.0
+          ]
+        }
+      ]
+    },
+    "grip_block": {
+      "name": "Jediný vystouplý kámen",
+      "mesh": "models/grip_block.glb",
+      "mounting": "wall_overlay",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.15,
+              -0.21,
+              0
+            ],
+            [
+              0.15,
+              -0.21,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.16,
+            -0.16099999999999998,
+            -0.178
+          ],
+          "max": [
+            0.16,
+            0.019000000000000003,
+            -0.044999999999999984
+          ]
+        },
+        {
+          "min": [
+            -0.21,
+            -0.2155,
+            -0.058
+          ],
+          "max": [
+            0.21,
+            0.009500000000000008,
+            0.0
+          ]
+        }
+      ]
+    },
+    "grip_sill": {
+      "name": "Hluboký parapet",
+      "mesh": "models/grip_sill.glb",
+      "mounting": "wall_overlay",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.44,
+              -0.32,
+              0
+            ],
+            [
+              0.44,
+              -0.32,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.535,
+            -0.33,
+            -0.067
+          ],
+          "max": [
+            0.535,
+            0.02200000000000002,
+            0.0
+          ]
+        }
+      ]
+    },
+    "grip_recess": {
+      "name": "Stěnové pole s hlubokým výklenkem",
+      "mesh": "models/grip_recess.glb",
+      "mounting": "replace_bay",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.58,
+              -0.18,
+              0.6
+            ],
+            [
+              0.58,
+              -0.18,
+              0.6
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -1.2,
+            0.2,
+            0
+          ],
+          "max": [
+            1.2,
+            0.36000000000000004,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            -1.2,
+            -0.0040000000000000036,
+            0
+          ],
+          "max": [
+            -0.5800000000000001,
+            0.216,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            0.5800000000000001,
+            -0.0040000000000000036,
+            0
+          ],
+          "max": [
+            1.2,
+            0.216,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            -0.58,
+            -0.0040000000000000036,
+            0
+          ],
+          "max": [
+            0.58,
+            0.216,
+            0.52
+          ]
+        },
+        {
+          "min": [
+            -0.58,
+            -0.0040000000000000036,
+            1.97
+          ],
+          "max": [
+            0.58,
+            0.216,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            -0.68,
+            -0.19,
+            0.5329999999999999
+          ],
+          "max": [
+            0.68,
+            0.021999999999999992,
+            0.5999999999999999
+          ]
+        }
+      ]
+    },
+    "grip_corner": {
+      "name": "Ručkovací římsa kolem vnějšího nároží",
+      "mesh": "models/grip_corner.glb",
+      "mounting": "outside_corner",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.87,
+              -0.25,
+              0
+            ],
+            [
+              0.18,
+              -0.25,
+              0
+            ],
+            [
+              0.25,
+              -0.18,
+              0
+            ],
+            [
+              0.25,
+              0.84,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0.707107,
+              -0.707107,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.94,
+            -0.255,
+            -0.065
+          ],
+          "max": [
+            0.2,
+            0.012,
+            0
+          ]
+        },
+        {
+          "min": [
+            -0.012,
+            -0.19,
+            -0.065
+          ],
+          "max": [
+            0.255,
+            0.91,
+            0
+          ]
+        }
+      ]
+    },
+    "grip_roof": {
+      "name": "Výlez přes okraj pochozí střechy",
+      "mesh": "models/grip_roof.glb",
+      "mounting": "roof_edge",
+      "gripEdges": [
+        {
+          "id": "lip",
+          "hands": [
+            [
+              -0.7,
+              -0.34,
+              0
+            ],
+            [
+              0.7,
+              -0.34,
+              0
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "exitStand": [
+            0,
+            0.51,
+            0
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.83,
+            -0.35,
+            -0.067
+          ],
+          "max": [
+            0.83,
+            0.02200000000000002,
+            0.0
+          ]
+        }
+      ]
+    },
+    "balcony_slim": {
+      "name": "Úzký balkon s kovaným zábradlím",
+      "mesh": "models/balcony_slim.glb",
+      "mounting": "door_bay",
+      "gripEdges": [
+        {
+          "id": "deck_edge",
+          "hands": [
+            [
+              -0.79,
+              -0.8310000000000001,
+              -0.08
+            ],
+            [
+              0.79,
+              -0.8310000000000001,
+              -0.08
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -0.91,
+            -0.81,
+            -0.2
+          ],
+          "max": [
+            0.91,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "min": [
+            -0.9025,
+            -0.81,
+            0
+          ],
+          "max": [
+            -0.7875,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            0.7875,
+            -0.81,
+            0
+          ],
+          "max": [
+            0.9025,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            -0.91,
+            -0.8260000000000001,
+            0
+          ],
+          "max": [
+            0.91,
+            -0.704,
+            0.83
+          ]
+        }
+      ],
+      "walkable": {
+        "height": 0,
+        "bounds": [
+          -0.91,
+          -0.81,
+          0.91,
+          0
+        ]
+      },
+      "doorAnchor": [
+        0,
+        0,
+        0
+      ]
+    },
+    "balcony_stone": {
+      "name": "Balkon s kamennou balustrádou",
+      "mesh": "models/balcony_stone.glb",
+      "mounting": "door_bay",
+      "gripEdges": [
+        {
+          "id": "deck_edge",
+          "hands": [
+            [
+              -1.04,
+              -1.101,
+              -0.08
+            ],
+            [
+              1.04,
+              -1.101,
+              -0.08
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -1.16,
+            -1.08,
+            -0.2
+          ],
+          "max": [
+            1.16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "min": [
+            -1.1525,
+            -1.08,
+            0
+          ],
+          "max": [
+            -1.0374999999999999,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            1.0374999999999999,
+            -1.08,
+            0
+          ],
+          "max": [
+            1.1525,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            -1.16,
+            -1.096,
+            0
+          ],
+          "max": [
+            1.16,
+            -0.9740000000000002,
+            0.83
+          ]
+        }
+      ],
+      "walkable": {
+        "height": 0,
+        "bounds": [
+          -1.16,
+          -1.08,
+          1.16,
+          0
+        ]
+      },
+      "doorAnchor": [
+        0,
+        0,
+        0
+      ]
+    },
+    "balcony_long": {
+      "name": "Dlouhý balkon",
+      "mesh": "models/balcony_long.glb",
+      "mounting": "door_bay",
+      "gripEdges": [
+        {
+          "id": "deck_edge",
+          "hands": [
+            [
+              -1.5899999999999999,
+              -1.1609999999999998,
+              -0.08
+            ],
+            [
+              1.5899999999999999,
+              -1.1609999999999998,
+              -0.08
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -1.71,
+            -1.14,
+            -0.2
+          ],
+          "max": [
+            1.71,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "min": [
+            -1.7025000000000001,
+            -1.14,
+            0
+          ],
+          "max": [
+            -1.5875,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            1.5875,
+            -1.14,
+            0
+          ],
+          "max": [
+            1.7025000000000001,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            -1.71,
+            -1.156,
+            0
+          ],
+          "max": [
+            1.71,
+            -1.034,
+            0.83
+          ]
+        }
+      ],
+      "walkable": {
+        "height": 0,
+        "bounds": [
+          -1.71,
+          -1.14,
+          1.71,
+          0
+        ]
+      },
+      "doorAnchor": [
+        0,
+        0,
+        0
+      ]
+    },
+    "balcony_gallery": {
+      "name": "Dvoupolová lodžie s dekorativní clonou",
+      "mesh": "models/balcony_gallery.glb",
+      "mounting": "door_bay",
+      "gripEdges": [
+        {
+          "id": "deck_edge",
+          "hands": [
+            [
+              -2.17,
+              -1.4109999999999998,
+              -0.08
+            ],
+            [
+              2.17,
+              -1.4109999999999998,
+              -0.08
+            ]
+          ],
+          "outwardPerSegment": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "min": [
+            -2.29,
+            -1.39,
+            -0.2
+          ],
+          "max": [
+            2.29,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "min": [
+            -2.2825,
+            -1.39,
+            0
+          ],
+          "max": [
+            -2.1675,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            2.1675,
+            -1.39,
+            0
+          ],
+          "max": [
+            2.2825,
+            0.0,
+            0.73
+          ]
+        },
+        {
+          "min": [
+            -2.29,
+            -1.406,
+            0
+          ],
+          "max": [
+            2.29,
+            -1.284,
+            0.83
+          ]
+        }
+      ],
+      "walkable": {
+        "height": 0,
+        "bounds": [
+          -2.29,
+          -1.39,
+          2.29,
+          0
+        ]
+      },
+      "doorAnchor": [
+        0,
+        0,
+        0
+      ]
+    },
+    "balcony_door_bay": {
+      "name": "Fasádní pole s průchozím vstupem na balkon",
+      "mesh": "models/balcony_door_bay.glb",
+      "mounting": "replace_bay",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            -1.2,
+            0.0,
+            0
+          ],
+          "max": [
+            -0.6000000000000001,
+            0.36,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            0.6000000000000001,
+            0.0,
+            0
+          ],
+          "max": [
+            1.2,
+            0.36,
+            2.8
+          ]
+        },
+        {
+          "min": [
+            -0.6,
+            0.0,
+            2.24
+          ],
+          "max": [
+            0.6,
+            0.36,
+            2.8000000000000003
+          ]
+        }
+      ],
+      "opening": {
+        "width": 1.2,
+        "height": 2.24,
+        "depth": 0.36
+      },
+      "passage": [
+        [
+          0,
+          0.76,
+          0
+        ],
+        [
+          0,
+          0.18,
+          0
+        ],
+        [
+          0,
+          -0.55,
+          0
+        ]
+      ],
+      "sockets": {
+        "balcony": [
+          0,
+          0,
+          0
+        ],
+        "doorLeaf": [
+          -0.575,
+          0.03,
+          0
+        ]
+      }
+    },
+    "balcony_door_leaf": {
+      "name": "Samostatné modré dveřní křídlo",
+      "mesh": "models/balcony_door_leaf.glb",
+      "mounting": "door_leaf",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            0.0,
+            -0.053,
+            0
+          ],
+          "max": [
+            1.13,
+            0.053,
+            2.19
+          ]
+        }
+      ]
+    },
+    "window_shutters_blue": {
+      "name": "Okno s otevřenými modrými okenicemi",
+      "mesh": "models/window_shutters_blue.glb",
+      "mounting": "window_socket",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            -0.479,
+            0.0049999999999999906,
+            0
+          ],
+          "max": [
+            0.479,
+            0.20500000000000002,
+            1.515
+          ]
+        }
+      ],
+      "openingFit": [
+        0.96,
+        1.52
+      ]
+    },
+    "window_wrought": {
+      "name": "Okno s jednoduchou kovanou mříží",
+      "mesh": "models/window_wrought.glb",
+      "mounting": "window_socket",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            -0.479,
+            0.0049999999999999906,
+            0
+          ],
+          "max": [
+            0.479,
+            0.20500000000000002,
+            1.515
+          ]
+        }
+      ],
+      "openingFit": [
+        0.96,
+        1.52
+      ]
+    },
+    "window_arched_grille": {
+      "name": "Okno s obloukovým ostěním a mříží",
+      "mesh": "models/window_arched_grille.glb",
+      "mounting": "window_socket",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            -0.479,
+            0.0049999999999999906,
+            0
+          ],
+          "max": [
+            0.479,
+            0.20500000000000002,
+            1.515
+          ]
+        }
+      ],
+      "openingFit": [
+        0.96,
+        1.52
+      ]
+    },
+    "window_wood_lattice": {
+      "name": "Okno s hustou dřevěnou mřížkou",
+      "mesh": "models/window_wood_lattice.glb",
+      "mounting": "window_socket",
+      "gripEdges": [],
+      "colliders": [
+        {
+          "min": [
+            -0.479,
+            0.0049999999999999906,
+            0
+          ],
+          "max": [
+            0.479,
+            0.20500000000000002,
+            1.515
+          ]
+        }
+      ],
+      "openingFit": [
+        0.96,
+        1.52
+      ]
+    },
+    "daru_pumice_gas": {
+      "name": "Nástěnné plynové svítidlo s měděným přívodem",
+      "mesh": "models/daru_pumice_gas.glb",
+      "mounting": "wall_overlay",
+      "gripEdges": [],
+      "colliders": []
+    },
+    "daru_roof_laundry": {
+      "name": "Střešní šňůra s prádlem",
+      "mesh": "models/daru_roof_laundry.glb",
+      "mounting": "roof_prop",
+      "gripEdges": [],
+      "colliders": []
+    }
+  },
+  "example": {
+    "placements": {
+      "01_long": {
+        "module": "grip_long",
+        "position": [
+          -3,
+          0,
+          1.68
+        ],
+        "quarterTurnsZ": 0
+      },
+      "02_short": {
+        "module": "grip_short",
+        "position": [
+          -1.18,
+          0,
+          2.11
+        ],
+        "quarterTurnsZ": 0
+      },
+      "03_block": {
+        "module": "grip_block",
+        "position": [
+          0,
+          0,
+          2.58
+        ],
+        "quarterTurnsZ": 0
+      },
+      "04_sill": {
+        "module": "grip_sill",
+        "position": [
+          0.62,
+          0,
+          2.99
+        ],
+        "quarterTurnsZ": 0
+      },
+      "05_recess": {
+        "module": "grip_recess",
+        "position": [
+          1.2,
+          0,
+          2.8
+        ],
+        "quarterTurnsZ": 0
+      },
+      "06_short": {
+        "module": "grip_short",
+        "position": [
+          2.45,
+          0,
+          3.83
+        ],
+        "quarterTurnsZ": 0
+      },
+      "07_short": {
+        "module": "grip_short",
+        "position": [
+          3.36,
+          0,
+          3.83
+        ],
+        "quarterTurnsZ": 0
+      },
+      "08_corner": {
+        "module": "grip_corner",
+        "position": [
+          4.8,
+          0,
+          3.83
+        ],
+        "quarterTurnsZ": 0
+      },
+      "09_side": {
+        "module": "grip_short",
+        "position": [
+          4.8,
+          1.42,
+          4.28
+        ],
+        "quarterTurnsZ": 1
+      },
+      "10_side": {
+        "module": "grip_block",
+        "position": [
+          4.8,
+          1.88,
+          4.77
+        ],
+        "quarterTurnsZ": 1
+      },
+      "11_side": {
+        "module": "grip_short",
+        "position": [
+          4.8,
+          2.31,
+          5.16
+        ],
+        "quarterTurnsZ": 1
+      },
+      "12_roof": {
+        "module": "grip_roof",
+        "position": [
+          4.8,
+          2.75,
+          5.6
+        ],
+        "quarterTurnsZ": 1
+      },
+      "left_balcony": {
+        "module": "balcony_stone",
+        "position": [
+          -3.6,
+          0,
+          2.8
+        ],
+        "quarterTurnsZ": 0
+      },
+      "left_door_bay": {
+        "module": "balcony_door_bay",
+        "position": [
+          -3.6,
+          0,
+          2.8
+        ],
+        "quarterTurnsZ": 0
+      },
+      "roof_laundry": {
+        "module": "daru_roof_laundry",
+        "position": [
+          -2.7,
+          2.9,
+          5.6
+        ],
+        "quarterTurnsZ": 0
+      },
+      "door_light": {
+        "module": "daru_pumice_gas",
+        "position": [
+          -4.27,
+          0,
+          2.33
+        ],
+        "quarterTurnsZ": 0
+      }
+    },
+    "route": [
+      "01_long",
+      "02_short",
+      "03_block",
+      "04_sill",
+      "05_recess",
+      "06_short",
+      "07_short",
+      "08_corner",
+      "09_side",
+      "10_side",
+      "11_side",
+      "12_roof"
+    ],
+    "initialGrab": {
+      "position": [
+        -3,
+        0,
+        0
+      ],
+      "hands": [
+        -3,
+        -0.27,
+        1.68
+      ]
+    },
+    "roofExit": [
+      4.29,
+      2.75,
+      5.6
+    ]
+  }
+}

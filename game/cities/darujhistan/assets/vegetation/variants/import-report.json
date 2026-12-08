@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "application": "Blender 4.0.2",
+  "libraries": [
+    {
+      "file": "vegetation_variants_lod0.glb",
+      "imported_meshes": 18,
+      "status": "PASS"
+    },
+    {
+      "file": "vegetation_variants_lod1.glb",
+      "imported_meshes": 18,
+      "status": "PASS"
+    }
+  ],
+  "standalone_families_checked": [
+    "bush",
+    "ground_cover",
+    "planter",
+    "tree",
+    "vine"
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 1,
+  "status": "NAVRH",
+  "unit": "prototype_unit_not_map_calibrated",
+  "up": "+Z",
+  "wallFace": "-Y",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "foliageMethod": "irregular cluster meshes; zero individual leaves; no textures",
+  "lodPolicy": "LOD1 reduces tessellation, keeping branch and cluster centres; select by screen size in engine",
+  "assets": {
+    "tree_broad_old": {
+      "name": "Starý rozložitý strom",
+      "status": "NAVRH",
+      "seed": 11,
+      "lods": [
+        {
+          "mesh": "models/tree_broad_old.glb",
+          "triangles": 4376,
+          "vertices": 2386,
+          "clusters": 39,
+          "bounds": {
+            "min": [
+              -3.404351234436035,
+              -3.3762965202331543,
+              -0.048107463866472244
+            ],
+            "max": [
+              4.114632606506348,
+              2.9704835414886475,
+              6.7008233070373535
+            ]
+          }
+        },
+        {
+          "mesh": "models/tree_broad_old_lod1.glb",
+          "triangles": 2556,
+          "vertices": 1476,
+          "clusters": 39,
+          "bounds": {
+            "min": [
+              -3.326141595840454,
+              -3.430415153503418,
+              -0.04439233988523483
+            ],
+            "max": [
+              3.9329748153686523,
+              2.818577289581299,
+              6.7008233070373535
+            ]
+          }
+        }
+      ],
+      "collision": [
+        {
+          "type": "capsule",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0.2,
+            0,
+            2.3
+          ],
+          "radius": 0.35
+        }
+      ]
+    },
+    "tree_crooked_silver": {
+      "name": "Pokroucený strom se světlou korunou",
+      "status": "NAVRH",
+      "seed": 27,
+      "lods": [
+        {
+          "mesh": "models/tree_crooked_silver.glb",
+          "triangles": 3452,
+          "vertices": 1882,
+          "clusters": 30,
+          "bounds": {
+            "min": [
+              -2.324218511581421,
+              -2.832731008529663,
+              -0.06693686544895172
+            ],
+            "max": [
+              3.7017195224761963,
+              2.64113450050354,
+              4.253790855407715
+            ]
+          }
+        },
+        {
+          "mesh": "models/tree_crooked_silver_lod1.glb",
+          "triangles": 2028,
+          "vertices": 1170,
+          "clusters": 30,
+          "bounds": {
+            "min": [
+              -2.4198765754699707,
+              -2.7993011474609375,
+              -0.06174130365252495
+            ],
+            "max": [
+              3.7739691734313965,
+              2.7987074851989746,
+              4.252446174621582
+            ]
+          }
+        }
+      ],
+      "collision": [
+        {
+          "type": "capsule",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0.2,
+            0,
+            2.3
+          ],
+          "radius": 0.35
+        }
+      ]
+    },
+    "tree_column_dark": {
+      "name": "Štíhlý tmavý strom",
+      "status": "NAVRH",
+      "seed": 49,
+      "lods": [
+        {
+          "mesh": "models/tree_column_dark.glb",
+          "triangles": 2780,
+          "vertices": 1514,
+          "clusters": 31,
+          "bounds": {
+            "min": [
+              -0.9919012784957886,
+              -0.9181280136108398,
+              -0.00455721840262413
+            ],
+            "max": [
+              1.0113978385925293,
+              0.9830536246299744,
+              6.0868000984191895
+            ]
+          }
+        },
+        {
+          "mesh": "models/tree_column_dark_lod1.glb",
+          "triangles": 1528,
+          "vertices": 888,
+          "clusters": 31,
+          "bounds": {
+            "min": [
+              -0.998226523399353,
+              -0.9086814522743225,
+              -0.004430334083735943
+            ],
+            "max": [
+              0.9969388246536255,
+              0.9675455093383789,
+              6.0868000984191895
+            ]
+          }
+        }
+      ],
+      "collision": [
+        {
+          "type": "capsule",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0.2,
+            0,
+            2.3
+          ],
+          "radius": 0.35
+        }
+      ]
+    },
+    "bush_dense": {
+      "name": "Hustý dvorní keř",
+      "status": "NAVRH",
+      "seed": 65,
+      "lods": [
+        {
+          "mesh": "models/bush_dense.glb",
+          "triangles": 1936,
+          "vertices": 1034,
+          "clusters": 22,
+          "bounds": {
+            "min": [
+              -1.0589319467544556,
+              -1.0059460401535034,
+              -0.007998934015631676
+            ],
+            "max": [
+              1.2429758310317993,
+              1.0982716083526611,
+              1.2191574573516846
+            ]
+          }
+        },
+        {
+          "mesh": "models/bush_dense_lod1.glb",
+          "triangles": 1012,
+          "vertices": 572,
+          "clusters": 22,
+          "bounds": {
+            "min": [
+              -1.0956008434295654,
+              -1.0421459674835205,
+              -0.007998934015631676
+            ],
+            "max": [
+              1.1412177085876465,
+              1.1560066938400269,
+              1.2191574573516846
+            ]
+          }
+        }
+      ],
+      "collision": []
+    },
+    "bush_tall": {
+      "name": "Vyšší nepravidelný keř",
+      "status": "NAVRH",
+      "seed": 71,
+      "lods": [
+        {
+          "mesh": "models/bush_tall.glb",
+          "triangles": 1936,
+          "vertices": 1034,
+          "clusters": 22,
+          "bounds": {
+            "min": [
+              -1.0193554162979126,
+              -1.2509669065475464,
+              0.0009358786046504974
+            ],
+            "max": [
+              1.1882089376449585,
+              1.0575164556503296,
+              1.8162754774093628
+            ]
+          }
+        },
+        {
+          "mesh": "models/bush_tall_lod1.glb",
+          "triangles": 1012,
+          "vertices": 572,
+          "clusters": 22,
+          "bounds": {
+            "min": [
+              -0.9365860819816589,
+              -1.2193894386291504,
+              0.0051283035427331924
+            ],
+            "max": [
+              1.1652579307556152,
+              0.9970749020576477,
+              1.8162754774093628
+            ]
+          }
+        }
+      ],
+      "collision": []
+    },
+    "bush_spreading": {
+      "name": "Nízký rozložitý keř",
+      "status": "NAVRH",
+      "seed": 87,
+      "lods": [
+        {
+          "mesh": "models/bush_spreading.glb",
+          "triangles": 2464,
+          "vertices": 1316,
+          "clusters": 28,
+          "bounds": {
+            "min": [
+              -1.365086317062378,
+              -1.3522535562515259,
+              -0.016510413959622383
+            ],
+            "max": [
+              1.4715334177017212,
+              1.3649598360061646,
+              1.2451740503311157
+            ]
+          }
+        },
+        {
+          "mesh": "models/bush_spreading_lod1.glb",
+          "triangles": 1288,
+          "vertices": 728,
+          "clusters": 28,
+          "bounds": {
+            "min": [
+              -1.3064675331115723,
+              -1.3614907264709473,
+              -0.012458821758627892
+            ],
+            "max": [
+              1.4651609659194946,
+              1.3268674612045288,
+              1.2451740503311157
+            ]
+          }
+        }
+      ],
+      "collision": []
+    },
+    "wall_ivy_dense_240": {
+      "name": "Hustě porostlá kamenná zeď",
+      "status": "NAVRH",
+      "seed": 101,
+      "lods": [
+        {
+          "mesh": "models/wall_ivy_dense_240.glb",
+          "triangles": 7992,
+          "vertices": 4306,
+          "clusters": 65,
+          "bounds": {
+            "min": [
+              -1.670112133026123,
+              -0.29302048683166504,
+              -0.006093577481806278
+            ],
+            "max": [
+              1.7014434337615967,
+              0.435,
+              3.0346591472625732
+            ]
+          }
+        },
+        {
+          "mesh": "models/wall_ivy_dense_240_lod1.glb",
+          "triangles": 5532,
+          "vertices": 3076,
+          "clusters": 65,
+          "bounds": {
+            "min": [
+              -1.693190097808838,
+              -0.3137845993041992,
+              -0.006093577481806278
+            ],
+            "max": [
+              1.6631312370300293,
+              0.435,
+              3.034513473510742
+            ]
+          }
+        }
+      ],
+      "collision": [
+        {
+          "type": "box",
+          "min": [
+            -1.2,
+            -0.06,
+            0
+          ],
+          "max": [
+            1.2,
+            0.45,
+            2.85
+          ]
+        }
+      ],
+      "sockets": {
+        "left": [
+          -1.2,
+          0.19,
+          0
+        ],
+        "right": [
+          1.2,
+          0.19,
+          0
+        ]
+      }
+    },
+    "wall_ivy_patchy_240": {
+      "name": "Zeď s ostrůvky porostu",
+      "status": "NAVRH",
+      "seed": 102,
+      "lods": [
+        {
+          "mesh": "models/wall_ivy_patchy_240.glb",
+          "triangles": 5040,
+          "vertices": 2710,
+          "clusters": 32,
+          "bounds": {
+            "min": [
+              -1.603469729423523,
+              -0.3159240484237671,
+              -0.005492787808179855
+            ],
+            "max": [
+              1.6723318099975586,
+              0.435,
+              3.059452772140503
+            ]
+          }
+        },
+        {
+          "mesh": "models/wall_ivy_patchy_240_lod1.glb",
+          "triangles": 3828,
+          "vertices": 2104,
+          "clusters": 32,
+          "bounds": {
+            "min": [
+              -1.6291494369506836,
+              -0.2835363745689392,
+              -0.005214650183916092
+            ],
+            "max": [
+              1.5538724660873413,
+              0.435,
+              3.059452772140503
+            ]
+          }
+        }
+      ],
+      "collision": [
+        {
+          "type": "box",
+          "min": [
+            -1.2,
+            -0.06,
+            0
+          ],
+          "max": [
+            1.2,
+            0.45,
+            2.85
+          ]
+        }
+      ],
+      "sockets": {
+        "left": [
+          -1.2,
+          0.19,
+          0
+        ],
+        "right": [
+          1.2,
+          0.19,
+          0
+        ]
+      }
+    },
+    "ivy_overlay_240": {
+      "name": "Samostatný porost na fasádu",
+      "status": "NAVRH",
+      "seed": 101,
+      "lods": [
+        {
+          "mesh": "models/ivy_overlay_240.glb",
+          "triangles": 5256,
+          "vertices": 2850,
+          "clusters": 57,
+          "bounds": {
+            "min": [
+              -1.5736823081970215,
+              -0.30392563343048096,
+              -0.005786788184195757
+            ],
+            "max": [
+              1.715012788772583,
+              0.3288261890411377,
+              3.0234901905059814
+            ]
+          }
+        },
+        {
+          "mesh": "models/ivy_overlay_240_lod1.glb",
+          "triangles": 3084,
+          "vertices": 1764,
+          "clusters": 57,
+          "bounds": {
+            "min": [
+              -1.5490039587020874,
+              -0.3078336715698242,
+              -0.005786788184195757
+            ],
+            "max": [
+              1.6968172788619995,
+              0.35507795214653015,
+              3.0234901905059814
+            ]
+          }
+        }
+      ],
+      "collision": []
+    },
+    "ivy_hanging_240": {
+      "name": "Převis porostu přes hranu",
+      "status": "NAVRH",
+      "seed": 104,
+      "lods": [
+        {
+          "mesh": "models/ivy_hanging_240.glb",
+          "triangles": 2952,
+          "vertices": 1596,
+          "clusters": 33,
+          "bounds": {
+            "min": [
+              -1.7327903509140015,
+              -0.2872551381587982,
+              0.7867075204849243
+            ],
+            "max": [
+              1.6015980243682861,
+              0.3243584632873535,
+              3.0169179439544678
+            ]
+          }
+        },
+        {
+          "mesh": "models/ivy_hanging_240_lod1.glb",
+          "triangles": 1704,
+          "vertices": 972,
+          "clusters": 33,
+          "bounds": {
+            "min": [
+              -1.6980301141738892,
+              -0.2901732921600342,
+              0.7867075204849243
+            ],
+            "max": [
+              1.6028810739517212,
+              0.3363918960094452,
+              3.0169179439544678
+            ]
+          }
+        }
+      ],
+      "collision": []
+    }
+  }
+}

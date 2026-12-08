@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "assets": 23,
+  "lod_meshes": 46,
+  "library_files": 2,
+  "checks": [
+    "GLB buffer validity",
+    "named nodes",
+    "finite positions and unit normals",
+    "nondegenerate indexed triangles",
+    "counts and bounds vs manifest",
+    "LOD budget",
+    "byte vertex colours",
+    "no textures",
+    "catalogue transforms",
+    "module sockets"
+  ],
+  "results": [
+    {
+      "asset": "quay_straight",
+      "lod0": 1500,
+      "lod1": 300,
+      "PASS": true
+    },
+    {
+      "asset": "quay_corner",
+      "lod0": 2280,
+      "lod1": 456,
+      "PASS": true
+    },
+    {
+      "asset": "quay_end",
+      "lod0": 1740,
+      "lod1": 348,
+      "PASS": true
+    },
+    {
+      "asset": "quay_parapet",
+      "lod0": 1800,
+      "lod1": 360,
+      "PASS": true
+    },
+    {
+      "asset": "quay_stairs",
+      "lod0": 1440,
+      "lod1": 288,
+      "PASS": true
+    },
+    {
+      "asset": "quay_slipway",
+      "lod0": 36,
+      "lod1": 36,
+      "PASS": true
+    },
+    {
+      "asset": "pier_straight",
+      "lod0": 3212,
+      "lod1": 1116,
+      "PASS": true
+    },
+    {
+      "asset": "pier_corner",
+      "lod0": 2912,
+      "lod1": 1056,
+      "PASS": true
+    },
+    {
+      "asset": "pier_ramp",
+      "lod0": 744,
+      "lod1": 168,
+      "PASS": true
+    },
+    {
+      "asset": "pier_broken",
+      "lod0": 2996,
+      "lod1": 1092,
+      "PASS": true
+    },
+    {
+      "asset": "shore_rock",
+      "lod0": 680,
+      "lod1": 356,
+      "PASS": true
+    },
+    {
+      "asset": "shore_gravel",
+      "lod0": 536,
+      "lod1": 284,
+      "PASS": true
+    },
+    {
+      "asset": "shore_sand",
+      "lod0": 248,
+      "lod1": 140,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_piles",
+      "lod0": 2256,
+      "lod1": 864,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_bollard",
+      "lod0": 164,
+      "lod1": 84,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_ring",
+      "lod0": 420,
+      "lod1": 120,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_rope",
+      "lod0": 1792,
+      "lod1": 548,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_driftwood",
+      "lod0": 152,
+      "lod1": 104,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_boulder",
+      "lod0": 72,
+      "lod1": 36,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_breakwater",
+      "lod0": 648,
+      "lod1": 324,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_reeds",
+      "lod0": 480,
+      "lod1": 204,
+      "PASS": true
+    },
+    {
+      "asset": "waterfront_grass",
+      "lod0": 280,
+      "lod1": 132,
+      "PASS": true
+    },
+    {
+      "asset": "rowboat_open",
+      "lod0": 620,
+      "lod1": 252,
+      "PASS": true
+    }
+  ]
+}

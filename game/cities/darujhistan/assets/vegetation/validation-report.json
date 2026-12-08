@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "assets": 10,
+  "glb_files": 20,
+  "checks": [
+    "GLB headers and buffers",
+    "finite vertex positions",
+    "index bounds",
+    "nondegenerate triangles",
+    "manifest triangle counts",
+    "local origin and axis conversion",
+    "zero textures",
+    "LOD triangle reduction",
+    "triangle budget"
+  ],
+  "results": [
+    {
+      "asset": "tree_broad_old",
+      "lod0_triangles": 4376,
+      "lod1_triangles": 2556,
+      "result": "PASS"
+    },
+    {
+      "asset": "tree_crooked_silver",
+      "lod0_triangles": 3452,
+      "lod1_triangles": 2028,
+      "result": "PASS"
+    },
+    {
+      "asset": "tree_column_dark",
+      "lod0_triangles": 2780,
+      "lod1_triangles": 1528,
+      "result": "PASS"
+    },
+    {
+      "asset": "bush_dense",
+      "lod0_triangles": 1936,
+      "lod1_triangles": 1012,
+      "result": "PASS"
+    },
+    {
+      "asset": "bush_tall",
+      "lod0_triangles": 1936,
+      "lod1_triangles": 1012,
+      "result": "PASS"
+    },
+    {
+      "asset": "bush_spreading",
+      "lod0_triangles": 2464,
+      "lod1_triangles": 1288,
+      "result": "PASS"
+    },
+    {
+      "asset": "wall_ivy_dense_240",
+      "lod0_triangles": 7992,
+      "lod1_triangles": 5532,
+      "result": "PASS"
+    },
+    {
+      "asset": "wall_ivy_patchy_240",
+      "lod0_triangles": 5040,
+      "lod1_triangles": 3828,
+      "result": "PASS"
+    },
+    {
+      "asset": "ivy_overlay_240",
+      "lod0_triangles": 5256,
+      "lod1_triangles": 3084,
+      "result": "PASS"
+    },
+    {
+      "asset": "ivy_hanging_240",
+      "lod0_triangles": 2952,
+      "lod1_triangles": 1704,
+      "result": "PASS"
+    }
+  ]
+}

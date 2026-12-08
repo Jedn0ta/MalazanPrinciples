@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "MAP-DARU-ONLINE-02",
+  "url": "https://www.malazanmaps.com/static/img/maps/darujhistan.webp",
+  "publisherComparisonUrl": "https://cdn.penguin.co.uk/dam-assets/books/9780553824469/9780553824469-sample.pdf#page=13",
+  "sha256": "65b550f822a6ea935237c50d3fca3cac0911b92cb2d50fd99ecce8aded470711",
+  "originalPx": [2103,1578],
+  "workingPreviewPx": [1400,1050],
+  "registration": {
+    "target": "MAP-TTH-DARU-01",
+    "note": "Two affine fits from manually matched landmarks, blended from x=625 to x=740 in the working preview. Approximate residuals below 4 target pixels at the fitted anchors. The obscured strip has no direct registration check.",
+    "blendX": [625,740],
+    "left": [[1.001738,0.018902,135.255763],[-0.019189,1.095943,259.175587]],
+    "right": [[0.986712,0.009808,124.302960],[-0.017182,1.103357,249.599611]],
+    "leftAnchors": [[[286,688],[435,1008]],[[296,406],[440,699]],[[490,611],[636,919]],[[560,659],[708,967]],[[623,694],[774,1011]]],
+    "rightAnchors": [[[740,531],[861,823]],[[801,548],[919,838]],[[854,397],[970,674]],[[960,345],[1075,613]],[[968,461],[1086,742]],[[946,493],[1061,776]],[[872,537],[990,830]]]
+  },
+  "trimExisting": {"main-axis-left":[0,-2],"main-axis-right":[2,null],"outer-wall-right-base":[1,null]},
+  "lines": [
+    {"id":"shore-centre","kind":"shore","joinFrom":"shore-left","joinTo":"shore-right","points":[[634,480],[644,473],[655,470],[670,464],[685,459],[695,453]]},
+    {"id":"second-tier-way-centre","kind":"primary","joinFrom":"main-axis-left","joinTo":"main-axis-right","points":[[600,602],[620,599],[642,594],[663,587],[689,575],[710,565],[735,551],[760,535]]},
+    {"id":"south-wall-east-of-gate","kind":"wall","joinTo":"outer-wall-right-base","points":[[642,700],[660,701],[680,702],[700,703],[724,704],[751,705]]},
+    {"id":"lakefront-harbour-lane","kind":"secondary","points":[[615,490],[620,506],[623,518],[623,538],[625,550],[621,563],[628,573],[638,575],[631,588],[631,597]]},
+    {"id":"lakefront-east-link","kind":"secondary","points":[[621,489],[634,501],[651,505],[670,510],[668,526],[661,541],[666,549],[680,553],[688,561],[685,578]]},
+    {"id":"quips-cross-lane","kind":"secondary","points":[[668,526],[684,522],[698,522],[710,527],[706,541],[707,550],[688,561]]},
+    {"id":"daru-north-lane","kind":"secondary","points":[[623,599],[630,607],[647,613],[657,620],[664,633],[676,634],[686,631],[701,634],[719,629],[736,620]]},
+    {"id":"daru-south-lane","kind":"secondary","points":[[622,687],[621,651],[647,658],[660,674],[672,672],[685,677],[700,666],[710,653],[721,650],[721,634]]},
+    {"id":"daru-east-spur","kind":"secondary","points":[[695,701],[703,687],[715,674],[722,662],[723,649],[719,629]]}
+  ],
+  "pointObservations": [
+    {"id":"map-poi-01","number":1,"label":"Arms Quarter","point":[490,611]},
+    {"id":"map-poi-02","number":2,"label":"Warden Barracks","point":[560,659]},
+    {"id":"map-poi-03","number":3,"label":"Quip's Bar","point":[740,531]},
+    {"id":"map-poi-05","number":5,"label":"Borthen Park","point":[854,397]},
+    {"id":"map-poi-07","number":7,"label":"Despot's Barbican","point":[967,414]},
+    {"id":"map-poi-09","number":9,"label":"Orr Estate","point":[921,475]},
+    {"id":"map-poi-12","number":12,"label":"Simtal Estate","point":[889,508]},
+    {"id":"inner-gate-label","label":"Two-Ox Gate","point":[296,406]},
+    {"id":"daru-district-label","label":"Daru District","point":[655,636]}
+  ]
+}

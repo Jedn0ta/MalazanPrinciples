@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "status": "NÁVRH",
+  "unit": "prototype_metre",
+  "up": "+Z",
+  "outside": "-Y",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "reference": [
+    {
+      "book": "Toll the Hounds",
+      "projectPdfPages": [
+        108,
+        205
+      ],
+      "scope": "Kámen, omítka, římsy a členěné fasády. Tvarování a patina jsou herní návrh."
+    }
+  ],
+  "assets": {
+    "aged_narrow_tower": {
+      "name": "Úzký vysoký dům s ustoupeným patrem",
+      "category": "building",
+      "mesh": "models/aged_narrow_tower.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {
+        "upper_roof": {
+          "height": 5.55,
+          "bounds": [
+            -1.1252,
+            -1.0443000000000002,
+            0.6612,
+            1.4043
+          ]
+        }
+      },
+      "footprintHint": [
+        2.32,
+        3.18
+      ],
+      "heightHint": 5.55,
+      "pivot": "ground_center",
+      "character": "tower"
+    },
+    "aged_overhanging_house": {
+      "name": "Dům s vysunutým dřevěným patrem",
+      "category": "building",
+      "mesh": "models/aged_overhanging_house.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {
+        "roof": {
+          "height": 4.27,
+          "bounds": [
+            -1.81,
+            -2.205,
+            1.65,
+            1.9249999999999998
+          ]
+        }
+      },
+      "footprintHint": [
+        3.46,
+        3.86
+      ],
+      "heightHint": 4.35,
+      "pivot": "ground_center",
+      "character": "overhang"
+    },
+    "aged_terrace_house": {
+      "name": "Nesouměrný terasový dům",
+      "category": "building",
+      "mesh": "models/aged_terrace_house.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {
+        "lower_terrace": {
+          "height": 3.25,
+          "bounds": [
+            0.30800000000000005,
+            -1.5562,
+            1.925,
+            1.9962
+          ]
+        },
+        "upper_terrace": {
+          "height": 5.55,
+          "bounds": [
+            -1.8865,
+            -1.4164,
+            -0.34650000000000003,
+            1.8364
+          ]
+        }
+      },
+      "footprintHint": [
+        3.85,
+        4.28
+      ],
+      "heightHint": 5.55,
+      "pivot": "ground_center",
+      "character": "terrace"
+    },
+    "aged_courtyard_house": {
+      "name": "Dům s průchodem do dvora a různě vysokými křídly",
+      "category": "building",
+      "mesh": "models/aged_courtyard_house.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {
+        "west_roof": {
+          "height": 4.77,
+          "bounds": [
+            -2.605,
+            -2.43,
+            -1.0419999999999998,
+            2.43
+          ]
+        },
+        "east_roof": {
+          "height": 4.039999999999999,
+          "bounds": [
+            1.0419999999999998,
+            -2.43,
+            2.605,
+            2.43
+          ]
+        },
+        "courtyard": {
+          "height": 0.313,
+          "bounds": [
+            -1.042,
+            -2.44215,
+            1.042,
+            1.03275
+          ]
+        }
+      },
+      "footprintHint": [
+        5.21,
+        4.86
+      ],
+      "heightHint": 4.77,
+      "pivot": "ground_center",
+      "character": "courtyard"
+    },
+    "aged_wall_bay": {
+      "name": "Stěnové pole s odhalenou spodní vrstvou zdiva",
+      "category": "wall_bay",
+      "mesh": "models/aged_wall_bay.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {
+        "wall": {
+          "min": [
+            -1.2,
+            0.07200000000000001,
+            0
+          ],
+          "max": [
+            1.2,
+            0.36,
+            2.8
+          ]
+        }
+      },
+      "walkable": {},
+      "mounting": "replace_bay",
+      "moduleSize": [
+        2.4,
+        2.8
+      ],
+      "pivot": "bottom_center_face"
+    },
+    "aged_exposed_masonry": {
+      "name": "Otlučená omítka s vystupujícími kameny",
+      "category": "weathering",
+      "mesh": "models/aged_exposed_masonry.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "wall_overlay"
+    },
+    "aged_plaster_repair": {
+      "name": "Nepravidelná oprava vápenné omítky",
+      "category": "weathering",
+      "mesh": "models/aged_plaster_repair.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "wall_overlay"
+    },
+    "aged_water_stains": {
+      "name": "Zateklé pruhy pod římsou",
+      "category": "weathering",
+      "mesh": "models/aged_water_stains.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "wall_overlay"
+    },
+    "aged_chipped_parapet": {
+      "name": "Nestejně vysoký otlučený parapet",
+      "category": "roof_edge",
+      "mesh": "models/aged_chipped_parapet.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "roof_overlay"
+    },
+    "aged_wall_buttress": {
+      "name": "Nízký kamenný opěrák se stupňovaným lícem",
+      "category": "projection",
+      "mesh": "models/aged_wall_buttress.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "wall_overlay"
+    },
+    "aged_timber_oriel": {
+      "name": "Vysunutý dřevěný arkýř na zalomených konzolách",
+      "category": "projection",
+      "mesh": "models/aged_timber_oriel.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "wall_overlay"
+    },
+    "aged_roof_pergola": {
+      "name": "Asymetrická střešní pergola",
+      "category": "roof_detail",
+      "mesh": "models/aged_roof_pergola.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "roof_overlay"
+    },
+    "aged_roof_pavilion": {
+      "name": "Střešní nástavba ve dvou výškách",
+      "category": "roof_detail",
+      "mesh": "models/aged_roof_pavilion.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "roof_overlay"
+    },
+    "aged_corner_stairs": {
+      "name": "Opotřebené kamenné schody na terasu",
+      "category": "ground_detail",
+      "mesh": "models/aged_corner_stairs.glb",
+      "status": "NÁVRH",
+      "decisionId": "GAME-020",
+      "colliders": {},
+      "walkable": {},
+      "mounting": "floor"
+    }
+  },
+  "example": {
+    "placements": {
+      "narrow": {
+        "module": "aged_narrow_tower",
+        "position": [
+          -6.2,
+          0.36,
+          0
+        ],
+        "headingDegrees": 4,
+        "scale": 1
+      },
+      "overhang": {
+        "module": "aged_overhanging_house",
+        "position": [
+          -3.04,
+          0.42,
+          0
+        ],
+        "headingDegrees": -2,
+        "scale": 1
+      },
+      "terrace": {
+        "module": "aged_terrace_house",
+        "position": [
+          0.8,
+          0.73,
+          0
+        ],
+        "headingDegrees": 2,
+        "scale": 1
+      },
+      "courtyard": {
+        "module": "aged_courtyard_house",
+        "position": [
+          5.85,
+          0.88,
+          0
+        ],
+        "headingDegrees": -3,
+        "scale": 1
+      },
+      "aged_parapet": {
+        "module": "aged_chipped_parapet",
+        "position": [
+          -6.38,
+          -0.69,
+          5.55
+        ],
+        "headingDegrees": 4,
+        "scale": 0.72
+      },
+      "pavilion": {
+        "module": "aged_roof_pavilion",
+        "position": [
+          -3.15,
+          0.88,
+          4.27
+        ],
+        "headingDegrees": -2,
+        "scale": 1
+      },
+      "roof_pergola": {
+        "module": "aged_roof_pergola",
+        "position": [
+          -0.31,
+          0.91,
+          5.56
+        ],
+        "headingDegrees": 2,
+        "scale": 0.73
+      },
+      "oriel": {
+        "module": "aged_timber_oriel",
+        "position": [
+          4.12,
+          -1.47,
+          2.66
+        ],
+        "headingDegrees": -3,
+        "scale": 1
+      },
+      "buttress": {
+        "module": "aged_wall_buttress",
+        "position": [
+          7.68,
+          -1.63,
+          0
+        ],
+        "headingDegrees": -3,
+        "scale": 1
+      },
+      "masonry": {
+        "module": "aged_exposed_masonry",
+        "position": [
+          -4.22,
+          -1.42,
+          1.71
+        ],
+        "headingDegrees": -2,
+        "scale": 1
+      },
+      "repair_patch": {
+        "module": "aged_plaster_repair",
+        "position": [
+          0.21,
+          -1.44,
+          0.45
+        ],
+        "headingDegrees": 2,
+        "scale": 1
+      },
+      "drips": {
+        "module": "aged_water_stains",
+        "position": [
+          7.93,
+          -1.66,
+          2.98
+        ],
+        "headingDegrees": -3,
+        "scale": 1
+      },
+      "steps": {
+        "module": "aged_corner_stairs",
+        "position": [
+          5.74,
+          -1.89,
+          0
+        ],
+        "headingDegrees": -3,
+        "scale": 0.435
+      },
+      "wall_bay": {
+        "module": "aged_wall_bay",
+        "position": [
+          -7.31,
+          0.64,
+          0
+        ],
+        "headingDegrees": 90,
+        "scale": 1
+      }
+    }
+  }
+}

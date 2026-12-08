@@ -1,0 +1,1468 @@
+{
+  "schemaVersion": 2,
+  "status": "NAVRH",
+  "unit": "prototype_unit_not_map_calibrated",
+  "up": "+Z",
+  "gltfPositionFromAuthoring": [
+    "x",
+    "z",
+    "-y"
+  ],
+  "quayTop": 0,
+  "waterLevel": -1.05,
+  "delivery": "Named-node libraries; catalogue transforms are display-only; instantiate local mesh at sockets.",
+  "scope": "Proposed lakefront and generic shore modules. No asserted canonical harbour layout or seashore location.",
+  "assets": {
+    "quay_straight": {
+      "name": "Rovná hrana nábřeží",
+      "status": "NAVRH",
+      "seed": 310,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_straight",
+          "triangles": 1500,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_straight_LOD1",
+          "triangles": 300,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "left": [
+          -1.2,
+          0.6,
+          0
+        ],
+        "right": [
+          1.2,
+          0.6,
+          0
+        ]
+      }
+    },
+    "quay_corner": {
+      "name": "Nároží nábřeží",
+      "status": "NAVRH",
+      "seed": 311,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_corner",
+          "triangles": 2280,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              2.4,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_corner_LOD1",
+          "triangles": 456,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              2.4,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "left": [
+          -1.2,
+          0.6,
+          0
+        ],
+        "turn": [
+          0.6,
+          2.4,
+          0
+        ]
+      }
+    },
+    "quay_end": {
+      "name": "Ukončení nábřeží",
+      "status": "NAVRH",
+      "seed": 312,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_end",
+          "triangles": 1740,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.21,
+              1.2,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_end_LOD1",
+          "triangles": 348,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.21,
+              1.2,
+              0.0
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "left": [
+          -1.2,
+          0.6,
+          0
+        ],
+        "right": [
+          1.2,
+          0.6,
+          0
+        ]
+      }
+    },
+    "quay_parapet": {
+      "name": "Nábřeží s nízkým zábradlím",
+      "status": "NAVRH",
+      "seed": 313,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_parapet",
+          "triangles": 1800,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.7
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_parapet_LOD1",
+          "triangles": 360,
+          "bounds": {
+            "min": [
+              -1.2,
+              -0.11,
+              -1.7000000000000002
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.7
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "left": [
+          -1.2,
+          0.6,
+          0
+        ],
+        "right": [
+          1.2,
+          0.6,
+          0
+        ]
+      }
+    },
+    "quay_stairs": {
+      "name": "Schody k vodě",
+      "status": "NAVRH",
+      "seed": 314,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_stairs",
+          "triangles": 1440,
+          "bounds": {
+            "min": [
+              -1.3800000000000001,
+              -2.415,
+              -1.7200000000000002
+            ],
+            "max": [
+              1.3800000000000001,
+              1.2000000000000002,
+              2.220446049250313e-16
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_stairs_LOD1",
+          "triangles": 288,
+          "bounds": {
+            "min": [
+              -1.3800000000000001,
+              -2.415,
+              -1.7200000000000002
+            ],
+            "max": [
+              1.3800000000000001,
+              1.2000000000000002,
+              2.220446049250313e-16
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "land": [
+          0,
+          1.2,
+          0
+        ],
+        "water": [
+          0,
+          -2.4,
+          -1.4
+        ]
+      }
+    },
+    "quay_slipway": {
+      "name": "Skluz k vodě",
+      "status": "NAVRH",
+      "seed": 315,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "quay_slipway",
+          "triangles": 36,
+          "bounds": {
+            "min": [
+              -1.2,
+              -3.014777660369873,
+              -1.7
+            ],
+            "max": [
+              1.2,
+              1.2151262760162354,
+              0.09227504581212997
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "quay_slipway_LOD1",
+          "triangles": 36,
+          "bounds": {
+            "min": [
+              -1.2,
+              -3.014777660369873,
+              -1.7
+            ],
+            "max": [
+              1.2,
+              1.2151262760162354,
+              0.09227504581212997
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            0.0,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "quay",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "collision": "solid_mesh_or_simplified_boxes",
+      "sockets": {
+        "land": [
+          0,
+          1.2,
+          0
+        ],
+        "water": [
+          0,
+          -3,
+          -1.4
+        ]
+      }
+    },
+    "pier_straight": {
+      "name": "Rovné dřevěné molo",
+      "status": "NAVRH",
+      "seed": 330,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "pier_straight",
+          "triangles": 3212,
+          "bounds": {
+            "min": [
+              -1.2096642543170626,
+              -3.6,
+              -2.1012861728668213
+            ],
+            "max": [
+              1.2100720055005787,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "pier_straight_LOD1",
+          "triangles": 1116,
+          "bounds": {
+            "min": [
+              -1.2096642543170626,
+              -3.6,
+              -2.101250410079956
+            ],
+            "max": [
+              1.2100720055005787,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "pier",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "sockets": {
+        "land": [
+          0,
+          0,
+          -0.115
+        ],
+        "end": [
+          0,
+          -3.6,
+          -0.115
+        ]
+      },
+      "collision": "deck_only; broken gap must remain open"
+    },
+    "pier_corner": {
+      "name": "Rohový díl mola",
+      "status": "NAVRH",
+      "seed": 331,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "pier_corner",
+          "triangles": 2912,
+          "bounds": {
+            "min": [
+              -1.1958594734874226,
+              -2.4,
+              -2.1012861728668213
+            ],
+            "max": [
+              1.2036486477742558,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "pier_corner_LOD1",
+          "triangles": 1056,
+          "bounds": {
+            "min": [
+              -1.1958594734874226,
+              -2.4,
+              -2.101250410079956
+            ],
+            "max": [
+              1.2036486477742558,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "pier",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "sockets": {
+        "land": [
+          0,
+          0,
+          -0.115
+        ],
+        "end": [
+          0,
+          -2.4,
+          -0.115
+        ],
+        "right": [
+          1.2,
+          -1.2,
+          -0.115
+        ]
+      },
+      "collision": "deck_only; broken gap must remain open"
+    },
+    "pier_ramp": {
+      "name": "Šikmý přístup na molo",
+      "status": "NAVRH",
+      "seed": 332,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "pier_ramp",
+          "triangles": 744,
+          "bounds": {
+            "min": [
+              -1.05,
+              -3.6247518062591553,
+              -1.0738669633865356
+            ],
+            "max": [
+              1.05,
+              0.02717709355056286,
+              0.02
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "pier_ramp_LOD1",
+          "triangles": 168,
+          "bounds": {
+            "min": [
+              -1.05,
+              -3.6247518062591553,
+              -1.0738669633865356
+            ],
+            "max": [
+              1.05,
+              0.02717709355056286,
+              0.02
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "pier",
+      "waterLevel": -1.05,
+      "walkable": true,
+      "sockets": {
+        "land": [
+          0,
+          0,
+          0.02
+        ],
+        "end": [
+          0,
+          -3.6,
+          -0.75
+        ]
+      },
+      "collision": "deck_only; broken gap must remain open"
+    },
+    "pier_broken": {
+      "name": "Poškozené molo s mezerou",
+      "status": "NAVRH",
+      "seed": 333,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "pier_broken",
+          "triangles": 2996,
+          "bounds": {
+            "min": [
+              -1.2083413626990651,
+              -3.6,
+              -2.1012861728668213
+            ],
+            "max": [
+              1.2128503625578222,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "pier_broken_LOD1",
+          "triangles": 1092,
+          "bounds": {
+            "min": [
+              -1.2083413626990651,
+              -3.6,
+              -2.101250410079956
+            ],
+            "max": [
+              1.2128503625578222,
+              0.0,
+              0.25116950273513794
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            5.8,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "pier",
+      "waterLevel": -1.05,
+      "walkable": false,
+      "sockets": {
+        "land": [
+          0,
+          0,
+          -0.115
+        ],
+        "end": [
+          0,
+          -3.6,
+          -0.115
+        ]
+      },
+      "collision": "deck_only; broken gap must remain open"
+    },
+    "shore_rock": {
+      "name": "Skalnatý břeh",
+      "status": "NAVRH",
+      "seed": 350,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "shore_rock",
+          "triangles": 680,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2937498092651367,
+              1.2,
+              0.22730684280395508
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            5.8,
+            0
+          ],
+          "clusters": 9
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "shore_rock_LOD1",
+          "triangles": 356,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.22714294493198395
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            5.8,
+            0
+          ],
+          "clusters": 9
+        }
+      ],
+      "category": "shore",
+      "waterLevel": -1.05,
+      "sockets": {
+        "left": [
+          -1.2,
+          0,
+          0
+        ],
+        "right": [
+          1.2,
+          0,
+          0
+        ]
+      },
+      "collision": "terrain_mesh"
+    },
+    "shore_gravel": {
+      "name": "Štěrkový břeh",
+      "status": "NAVRH",
+      "seed": 351,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "shore_gravel",
+          "triangles": 536,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            5.8,
+            0
+          ],
+          "clusters": 7
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "shore_gravel_LOD1",
+          "triangles": 284,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            5.8,
+            0
+          ],
+          "clusters": 7
+        }
+      ],
+      "category": "shore",
+      "waterLevel": -1.05,
+      "sockets": {
+        "left": [
+          -1.2,
+          0,
+          0
+        ],
+        "right": [
+          1.2,
+          0,
+          0
+        ]
+      },
+      "collision": "terrain_mesh"
+    },
+    "shore_sand": {
+      "name": "Písčitý břeh",
+      "status": "NAVRH",
+      "seed": 352,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "shore_sand",
+          "triangles": 248,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.06161757558584213
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            11.6,
+            0
+          ],
+          "clusters": 3
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "shore_sand_LOD1",
+          "triangles": 140,
+          "bounds": {
+            "min": [
+              -1.2,
+              -2.4,
+              -1.8
+            ],
+            "max": [
+              1.2,
+              1.2,
+              0.06161757558584213
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            11.6,
+            0
+          ],
+          "clusters": 3
+        }
+      ],
+      "category": "shore",
+      "waterLevel": -1.05,
+      "sockets": {
+        "left": [
+          -1.2,
+          0,
+          0
+        ],
+        "right": [
+          1.2,
+          0,
+          0
+        ]
+      },
+      "collision": "terrain_mesh"
+    },
+    "waterfront_piles": {
+      "name": "Svazek přístavních pilot",
+      "status": "NAVRH",
+      "seed": 370,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_piles",
+          "triangles": 2256,
+          "bounds": {
+            "min": [
+              -0.4404453635215759,
+              -0.30340465903282166,
+              -2.1011624336242676
+            ],
+            "max": [
+              0.4401204288005829,
+              0.5643800497055054,
+              0.5010570883750916
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_piles_LOD1",
+          "triangles": 864,
+          "bounds": {
+            "min": [
+              -0.41751712560653687,
+              -0.3050740659236908,
+              -2.101130247116089
+            ],
+            "max": [
+              0.4424777925014496,
+              0.5671762228012085,
+              0.5010570883750916
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": "manual_simple"
+    },
+    "waterfront_bollard": {
+      "name": "Vyvazovací pachole",
+      "status": "NAVRH",
+      "seed": 371,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_bollard",
+          "triangles": 164,
+          "bounds": {
+            "min": [
+              -0.3100000023841858,
+              -0.27,
+              0.0
+            ],
+            "max": [
+              0.3100000023841858,
+              0.27,
+              0.6499999761581421
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_bollard_LOD1",
+          "triangles": 84,
+          "bounds": {
+            "min": [
+              -0.3100000023841858,
+              -0.27,
+              0.0
+            ],
+            "max": [
+              0.3100000023841858,
+              0.27,
+              0.6499999761581421
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": "manual_simple"
+    },
+    "waterfront_ring": {
+      "name": "Vyvazovací kruh do zdi",
+      "status": "NAVRH",
+      "seed": 372,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_ring",
+          "triangles": 420,
+          "bounds": {
+            "min": [
+              -0.2199816107749939,
+              -0.1251814216375351,
+              -0.2175576090812683
+            ],
+            "max": [
+              0.2199816107749939,
+              0.05,
+              0.2175576090812683
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_ring_LOD1",
+          "triangles": 120,
+          "bounds": {
+            "min": [
+              -0.20571742951869965,
+              -0.1290770024061203,
+              -0.21387644112110138
+            ],
+            "max": [
+              0.2155369222164154,
+              0.05,
+              0.21277031302452087
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": null
+    },
+    "waterfront_rope": {
+      "name": "Stočené lano",
+      "status": "NAVRH",
+      "seed": 373,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_rope",
+          "triangles": 1792,
+          "bounds": {
+            "min": [
+              -0.42115387320518494,
+              -0.4161608815193176,
+              0.0025558769702911377
+            ],
+            "max": [
+              0.8233084082603455,
+              0.4174022674560547,
+              0.063444122672081
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_rope_LOD1",
+          "triangles": 548,
+          "bounds": {
+            "min": [
+              -0.4080767035484314,
+              -0.41976049542427063,
+              0.0036828257143497467
+            ],
+            "max": [
+              0.8236064314842224,
+              0.4204394221305847,
+              0.062317173928022385
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": null
+    },
+    "waterfront_driftwood": {
+      "name": "Naplavené dřevo",
+      "status": "NAVRH",
+      "seed": 374,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_driftwood",
+          "triangles": 152,
+          "bounds": {
+            "min": [
+              -0.25042498111724854,
+              -0.38435396552085876,
+              0.015077218413352966
+            ],
+            "max": [
+              1.305789589881897,
+              0.5692042112350464,
+              0.22945408523082733
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_driftwood_LOD1",
+          "triangles": 104,
+          "bounds": {
+            "min": [
+              -0.24742448329925537,
+              -0.39228346943855286,
+              0.020604334771633148
+            ],
+            "max": [
+              1.3040162324905396,
+              0.5655196905136108,
+              0.22945408523082733
+            ]
+          },
+          "cataloguePosition": [
+            14.5,
+            11.6,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": null
+    },
+    "waterfront_boulder": {
+      "name": "Pobřežní balvan",
+      "status": "NAVRH",
+      "seed": 375,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_boulder",
+          "triangles": 72,
+          "bounds": {
+            "min": [
+              -0.8458248972892761,
+              -0.6683343052864075,
+              -0.3145027160644531
+            ],
+            "max": [
+              0.9146363139152527,
+              0.8070016503334045,
+              0.9187999963760376
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            17.4,
+            0
+          ],
+          "clusters": 1
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_boulder_LOD1",
+          "triangles": 36,
+          "bounds": {
+            "min": [
+              -1.0003269910812378,
+              -0.46207427978515625,
+              -0.2847999930381775
+            ],
+            "max": [
+              0.7208162546157837,
+              0.7043050527572632,
+              0.9187999963760376
+            ]
+          },
+          "cataloguePosition": [
+            -14.5,
+            17.4,
+            0
+          ],
+          "clusters": 1
+        }
+      ],
+      "category": "prop",
+      "collision": "manual_simple"
+    },
+    "waterfront_breakwater": {
+      "name": "Skupina kamenů",
+      "status": "NAVRH",
+      "seed": 376,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_breakwater",
+          "triangles": 648,
+          "bounds": {
+            "min": [
+              -1.6806690692901611,
+              -1.119985818862915,
+              -0.2867193818092346
+            ],
+            "max": [
+              1.277124047279358,
+              0.953773558139801,
+              0.8099669218063354
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            17.4,
+            0
+          ],
+          "clusters": 9
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_breakwater_LOD1",
+          "triangles": 324,
+          "bounds": {
+            "min": [
+              -1.6323540210723877,
+              -1.0368118286132812,
+              -0.2677156627178192
+            ],
+            "max": [
+              1.4139419794082642,
+              0.9403042197227478,
+              0.8099669218063354
+            ]
+          },
+          "cataloguePosition": [
+            -8.7,
+            17.4,
+            0
+          ],
+          "clusters": 9
+        }
+      ],
+      "category": "prop",
+      "collision": "manual_simple"
+    },
+    "waterfront_reeds": {
+      "name": "Jezerní rákos",
+      "status": "NAVRH",
+      "seed": 377,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_reeds",
+          "triangles": 480,
+          "bounds": {
+            "min": [
+              -0.33900848031044006,
+              -0.4119490683078766,
+              -0.002990576671436429
+            ],
+            "max": [
+              0.5508797764778137,
+              0.4040362238883972,
+              1.845738410949707
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_reeds_LOD1",
+          "triangles": 204,
+          "bounds": {
+            "min": [
+              -0.2119046002626419,
+              -0.29859936237335205,
+              -0.002495806198567152
+            ],
+            "max": [
+              0.48822927474975586,
+              0.4040362238883972,
+              1.845738410949707
+            ]
+          },
+          "cataloguePosition": [
+            -2.9,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": null
+    },
+    "waterfront_grass": {
+      "name": "Suché pobřežní trsy",
+      "status": "NAVRH",
+      "seed": 378,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "waterfront_grass",
+          "triangles": 280,
+          "bounds": {
+            "min": [
+              -0.2759970426559448,
+              -0.5208091735839844,
+              -0.007335999980568886
+            ],
+            "max": [
+              0.4683058261871338,
+              0.5360685586929321,
+              0.6921181678771973
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "waterfront_grass_LOD1",
+          "triangles": 132,
+          "bounds": {
+            "min": [
+              -0.2759970426559448,
+              -0.5208091735839844,
+              -0.006257041357457638
+            ],
+            "max": [
+              0.4683058261871338,
+              0.3773881793022156,
+              0.6921181678771973
+            ]
+          },
+          "cataloguePosition": [
+            2.9,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "prop",
+      "collision": null
+    },
+    "rowboat_open": {
+      "name": "Otevřený člun s vesly",
+      "status": "NAVRH",
+      "seed": 390,
+      "lods": [
+        {
+          "file": "waterfront_lod0.glb",
+          "node": "rowboat_open",
+          "triangles": 620,
+          "bounds": {
+            "min": [
+              -0.6906585693359375,
+              -1.74,
+              -0.4617489278316498
+            ],
+            "max": [
+              0.6906585693359375,
+              1.74,
+              0.31
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        },
+        {
+          "file": "waterfront_lod1.glb",
+          "node": "rowboat_open_LOD1",
+          "triangles": 252,
+          "bounds": {
+            "min": [
+              -0.6935244202613831,
+              -1.74,
+              -0.4646088182926178
+            ],
+            "max": [
+              0.6935244202613831,
+              1.74,
+              0.31
+            ]
+          },
+          "cataloguePosition": [
+            8.7,
+            17.4,
+            0
+          ],
+          "clusters": 0
+        }
+      ],
+      "category": "boat",
+      "collision": "hull_only_manual",
+      "waterlineLocal": -0.38,
+      "animation": "none"
+    }
+  }
+}
