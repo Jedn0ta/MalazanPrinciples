@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-07",
-  "currentBiblePackage": "B314-B363",
-  "predecessorBiblePackage": "B294-B313",
-  "baseCommit": "c3d643513563b3a8fd779319bfaf236ba5fd3264",
+  "updatedOn": "2026-12-08",
+  "currentBiblePackage": "B364-B373",
+  "predecessorBiblePackage": "B314-B363",
+  "baseCommit": "7b355fac6eeec81b78755a8f1815e865b2db9115",
   "authority": "The version of this file on main identifies the integrated package. A local copy alone is not proof of publication; verify the remote branch and its commit before continuing.",
   "contentStatus": "completed-in-declared-scope",
   "wholeBibleComplete": false,
@@ -14,23 +14,24 @@
     "purpose": "Separate game pilot; completion and publication are not asserted by this bible package."
   },
   "currentSources": {
-    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B363.md",
-    "evidence": "work/malazan_design/production/b314-b363-evidence-review.json",
-    "validation": "work/malazan_design/production/b314-b363-validation.json",
+    "scope": "work/malazan_design/production/STAV_BIBLE_PO_B373.md",
+    "evidence": "work/malazan_design/production/b364-b373-evidence-review.json",
+    "validation": "work/malazan_design/production/b364-b373-validation.json",
     "magicCases": "work/malazan_design/production/magic-use-register.json",
     "sceneDossiers": "work/malazan_design/production/scene-dossier-register.json",
     "relationshipStates": "work/malazan_design/production/relationship-state-register.json",
     "backlog": "work/malazan_design/production/expansion-backlog.json",
     "semanticQuestions": "work/malazan_design/production/semantic-review-queue.json",
     "darujhistanAtlas": "work/malazan_design/production/darujhistan-textual-atlas.json",
-    "program": "work/malazan_design/production/b264-b363-program.json",
+    "program": "work/malazan_design/production/b364-b373-plan.json",
     "magicAtlas": "work/malazan_design/production/magic-system-atlas.json",
     "individualCapabilities": "work/malazan_design/production/individual-capability-register.json",
     "regionalGeography": "work/malazan_design/production/regional-geography-register.json",
     "characterStates": "work/malazan_design/production/character-state-register.json",
     "curatedReferences": "work/malazan_design/production/curated-reference-register.json",
     "chronologyKnowledge": "work/malazan_design/production/chronology-knowledge-register.json",
-    "currentRelease": "work/malazan_design/production/current-release.json"
+    "currentRelease": "work/malazan_design/production/current-release.json",
+    "localPlaces": "work/malazan_design/production/darujhistan-local-reference-b373.json"
   },
   "completionCriteria": [
     "Every stated claim has an original-book source and bounded disclosure gate.",
@@ -39,7 +40,8 @@
     "Only the reviewed publication manifest is integrated into the current remote main branch.",
     "The published tree is compared with the prepared files before delivery."
   ],
-  "remainingScope": "The fixed B264-B363 program is closed. Five semantic questions, fourteen documented ambiguities and exhaustive novel-wide discovery remain bounded follow-ups, not automatically scheduled new batches.",
-  "activeProgram": "B264-B363",
-  "programStatus": "100-completed-0-planned"
+  "remainingScope": "B364-B373 completes the selected local-place package, not all Darujhistan or all novels. B374 is the next available identifier, not a silently scheduled batch.",
+  "activeProgram": "B364-B373",
+  "programStatus": "10-completed-0-planned",
+  "nextAvailableBibleBatch": "B374"
 }

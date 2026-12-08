@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "package": "B364-B373",
+  "scope": "Nine local places and three explicit spatial or assignment links. Internal room relations remain in the individual claims. No coordinates or automatic game admission.",
+  "places": [
+    {
+      "placeId": "place-phoenix-inn",
+      "name": "Phoenix Inn",
+      "claimIds": [
+        "expansion-b364-gallery-and-bar",
+        "expansion-b364-chert-door-control",
+        "expansion-b364-scurve-service-payment",
+        "expansion-b371-upper-adjacent-rooms",
+        "expansion-b371-care-behind-counter",
+        "expansion-b371-rear-kitchen-alley",
+        "expansion-b270-phoenix-entrance",
+        "expansion-b267-estate-to-daru-walk"
+      ],
+      "newClaimIds": [
+        "expansion-b364-gallery-and-bar",
+        "expansion-b364-chert-door-control",
+        "expansion-b364-scurve-service-payment",
+        "expansion-b371-upper-adjacent-rooms",
+        "expansion-b371-care-behind-counter",
+        "expansion-b371-rear-kitchen-alley"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b270-phoenix-entrance",
+        "expansion-b267-estate-to-daru-walk"
+      ],
+      "scope": "GotM common-room evidence and TtH lodging, treatment and rear-alley evidence are separate states. No complete plan or room count.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-d-arle-estate",
+      "name": "D'Arle Estate",
+      "claimIds": [
+        "expansion-b365-bed-and-doors",
+        "expansion-b365-dressing-furniture",
+        "expansion-b365-sawn-balcony-lock",
+        "expansion-b271-darle-avenue-position",
+        "expansion-b271-darle-garden",
+        "expansion-b271-darle-balcony"
+      ],
+      "newClaimIds": [
+        "expansion-b365-bed-and-doors",
+        "expansion-b365-dressing-furniture",
+        "expansion-b365-sawn-balcony-lock"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b271-darle-avenue-position",
+        "expansion-b271-darle-garden",
+        "expansion-b271-darle-balcony"
+      ],
+      "scope": "Only the cited approach, garden, balcony and selected bedroom are described; the closed oak door has no identified destination.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-baruk-s-estate",
+      "name": "Baruk's Estate",
+      "claimIds": [
+        "expansion-b366-study-workplace",
+        "expansion-b366-street-work-sightline",
+        "expansion-b366-roald-visitor-control",
+        "expansion-b271-baruk-study-window"
+      ],
+      "newClaimIds": [
+        "expansion-b366-study-workplace",
+        "expansion-b366-street-work-sightline",
+        "expansion-b366-roald-visitor-control"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b271-baruk-study-window"
+      ],
+      "scope": "The working study and witnessed visitor sequence do not supply a plan of the whole estate or identify the road crew’s true purpose.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-white-gold-s-round",
+      "name": "White Gold's Round",
+      "claimIds": [
+        "expansion-b367-round-layout",
+        "expansion-b367-private-guards-and-grilles",
+        "expansion-b367-ruin-as-security-belief"
+      ],
+      "newClaimIds": [
+        "expansion-b367-round-layout",
+        "expansion-b367-private-guards-and-grilles",
+        "expansion-b367-ruin-as-security-belief"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "A market and its surrounding street, not the tower interior. Third Tier Road is an observed approach, not a measured map alignment.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-krute-s-shop",
+      "name": "Krute's Shop",
+      "claimIds": [
+        "expansion-b368-shop-interior-sequence",
+        "expansion-b368-hinged-panel-and-path",
+        "expansion-b368-cover-and-secrecy"
+      ],
+      "newClaimIds": [
+        "expansion-b368-shop-interior-sequence",
+        "expansion-b368-hinged-panel-and-path",
+        "expansion-b368-cover-and-secrecy"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "The concealed access is documented for Murillio’s visit. Its secrecy and availability to other people are not generalized.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-hinter-s-tower",
+      "name": "Hinter's Tower",
+      "claimIds": [
+        "expansion-b369-outer-fabric",
+        "expansion-b369-terrace-and-pond",
+        "expansion-b369-haunting-attribution"
+      ],
+      "newClaimIds": [
+        "expansion-b369-outer-fabric",
+        "expansion-b369-terrace-and-pond",
+        "expansion-b369-haunting-attribution"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "Grounds and outer entrance are observed. Rallick’s statements about wraiths and Hinter retain their attributed and partly hearsay status.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-simtal-s-estate-coll-s-estate",
+      "name": "Simtal's Estate / Coll's Estate",
+      "claimIds": [
+        "expansion-b370-gates-walk-main-doors",
+        "expansion-b370-chamber-garden-stair",
+        "expansion-b370-regular-and-elite-guard",
+        "expansion-b271-simtal-wall-vantage",
+        "expansion-b141-coll-restored-estate-council-and-political-opposition-restoration"
+      ],
+      "newClaimIds": [
+        "expansion-b370-gates-walk-main-doors",
+        "expansion-b370-chamber-garden-stair",
+        "expansion-b370-regular-and-elite-guard"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b271-simtal-wall-vantage",
+        "expansion-b141-coll-restored-estate-council-and-political-opposition-restoration"
+      ],
+      "scope": "The fete layout belongs to Simtal’s occupancy in GotM. The earlier restoration record explains the later ownership label, without proving that the furnishings or layout never changed.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-guild-of-blacksmiths-office",
+      "name": "Guild of Blacksmiths Office",
+      "claimIds": [
+        "expansion-b372-guild-front-counter",
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission",
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment"
+      ],
+      "newClaimIds": [
+        "expansion-b372-guild-front-counter"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission",
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment"
+      ],
+      "scope": "The administrative front room and clerk’s account are known. No working forge, full floor plan or independently verified legal code is implied.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-barathol-s-darujhistan-smithy",
+      "name": "Barathol's Darujhistan Smithy",
+      "claimIds": [
+        "expansion-b372-chaur-workshop-equipment",
+        "expansion-b372-drain-complaint",
+        "expansion-b372-decommissioning-order",
+        "expansion-b270-blacksmith-workyard"
+      ],
+      "newClaimIds": [
+        "expansion-b372-chaur-workshop-equipment",
+        "expansion-b372-drain-complaint",
+        "expansion-b372-decommissioning-order"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b270-blacksmith-workyard"
+      ],
+      "scope": "This is the later Darujhistan workplace, distinct from Barathol’s Seven Cities hamlet. Operation, temporary closure order and arrest are different stages.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    }
+  ],
+  "relations": [
+    {
+      "from": "place-white-gold-s-round",
+      "to": "place-hinter-s-tower",
+      "label": "Market encircles tower compound",
+      "claimIds": [
+        "expansion-b367-round-layout"
+      ],
+      "voice": "Narrated local arrangement",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "place-krute-s-shop",
+      "to": "place-hinter-s-tower",
+      "label": "Concealed rear panel to compound path and entrance",
+      "claimIds": [
+        "expansion-b368-hinged-panel-and-path"
+      ],
+      "voice": "Observed route by Murillio; no entry into tower interior",
+      "visibleFromBook": "gotm"
+    },
+    {
+      "from": "character-berrute",
+      "to": "place-simtal-s-estate-coll-s-estate",
+      "label": "Reported guard assignment accepted by a substitute",
+      "claimIds": [
+        "expansion-b373-family-and-duty",
+        "expansion-b373-accepted-substitution"
+      ],
+      "voice": "Berrute’s reported duty and observed agreement, not his attendance at the fete",
+      "visibleFromBook": "gotm"
+    }
+  ],
+  "profileIds": [
+    "character-berrute"
+  ],
+  "claimDigests": {
+    "expansion-b364-gallery-and-bar": "4029247c435248c0a56bf362afeb910ea6fe48637a779abe266caf6392dfe6e7",
+    "expansion-b364-chert-door-control": "245131e44a8972254806e60ed5a41c0437a76f124050ece147329327ce8821c3",
+    "expansion-b364-scurve-service-payment": "19fb14170a6ae69106394bf4a78d6753e73c7aa36a3e84ea52bbf01b93b5e81c",
+    "expansion-b371-upper-adjacent-rooms": "bef017f65c08c91121e2ea6c9aca496f4497c033aed5ecf6dee1e9c1bda99683",
+    "expansion-b371-care-behind-counter": "29e008caf3d03e4915bd0994e74a4e08386fdce17aaed83949f460a064357e93",
+    "expansion-b371-rear-kitchen-alley": "810a45f4ebd0be912562bda07c50b86cf8add83c2ea533e5efdb62d1b8eabd6b",
+    "expansion-b270-phoenix-entrance": "b0c3ed33d3e9629a1e98196b3ea01da96ab01b00be213aa02a004c30b96fbc25",
+    "expansion-b267-estate-to-daru-walk": "470da298900f75c99e7c733d1c2719eff890d1c8b97def6519ac18d185418588",
+    "expansion-b365-bed-and-doors": "1740256a34a32ac0253bebb359009621040e122f61945c07a49cc6bb2b6190d0",
+    "expansion-b365-dressing-furniture": "36b9f91efbf930832a99d15a65e870873cc530b60fded598cf5694e088c31423",
+    "expansion-b365-sawn-balcony-lock": "1d936b09584ba624eba255b902292fd457fb7c4da06388462ec9d4ff7aba20f5",
+    "expansion-b271-darle-avenue-position": "846013501e0a81be697f668b74f9e15dcbb1c6008268bc03a60dbcdf0d6a8ac1",
+    "expansion-b271-darle-garden": "93e8786b1907f790a33a7b0ee82a4cc2f0d853b615dc3feccbd421786ff1b8fa",
+    "expansion-b271-darle-balcony": "b51acd7bc484459354a43338aaa8fddaf337d5f2ad97bb7da5845713bb8243c6",
+    "expansion-b366-study-workplace": "c487c00ad6881f7ac4296a438e77664543708c88b4d292060d6b78f201203cdb",
+    "expansion-b366-street-work-sightline": "36e182a0665660680dcae22a2a15becffcff11be326c6e7f8515ebdfd6f6c77d",
+    "expansion-b366-roald-visitor-control": "5fc72930e40a84a0c5c370f8a173b155fca09a36c8412b3622e0342712d51f70",
+    "expansion-b271-baruk-study-window": "187200bdc51770a3459da29bcda51b961ca6484d7e2e1b03ce8def5344994498",
+    "expansion-b367-round-layout": "87cbc79b08558f42f9a061107cba40d0578244b5e827414438ea1a9a1632bb41",
+    "expansion-b367-private-guards-and-grilles": "6ffd7df21a965be9da957d788d84dc131866bea3f9e35a798f5ecd6b03eaa6af",
+    "expansion-b367-ruin-as-security-belief": "fb6f47876799d7ad569d9b1f0ce8d4001c159b9300426f3a98164d5f3000edf4",
+    "expansion-b368-shop-interior-sequence": "ca2634f4c84ed9060204e13156e8cf4e0786d4cb549fb83f2ffc86899d7ee82b",
+    "expansion-b368-hinged-panel-and-path": "5f9d111ab2ce38ab07fa2ecee6d4b25780519bd617927e04e86b906f87e49402",
+    "expansion-b368-cover-and-secrecy": "87c71ccd2d8f4da8caa7277ac615501086bd0a659a7ceedd58fbcf03d62c1786",
+    "expansion-b369-outer-fabric": "a7d3b905f08e7f5287f98010a10efe559ea7c580c28ec2b46073f6dbf4512806",
+    "expansion-b369-terrace-and-pond": "8d202662267e2b9b09a9ead75e2990e90d9b3649d6a595038d0ea414cb0daf55",
+    "expansion-b369-haunting-attribution": "6b82b6d3db235b71f7f3ccc388a3803d23f3a5f0ff0a1be9793879d03d59567a",
+    "expansion-b370-gates-walk-main-doors": "d9b800ef3831c1d18e859f47d9d91e52007ae3aed340f97c93d11391c94e95a8",
+    "expansion-b370-chamber-garden-stair": "8d09eeff79cc8c6ae1bbc84a574e823e0e16ddbc609cdeb1c7cb1c673bf16786",
+    "expansion-b370-regular-and-elite-guard": "bf6ce8761524c2136b26af5dadfd1a422ab67e0e4992a1cc3035db8479c489df",
+    "expansion-b271-simtal-wall-vantage": "f25e69eb335abf5935e23633865739a8570f164dd72fd5ca1b04b96079495bac",
+    "expansion-b141-coll-restored-estate-council-and-political-opposition-restoration": "96646c3ac8019e0d7a43bdceec61c26e8849f7ddd5e28601dfaed962486a3b0d",
+    "expansion-b372-guild-front-counter": "a413260996822ef1eccb41893d97c722c09545010f39172c29d74d3c32e40b86",
+    "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission": "2ddda7faa841617250e20fc9b5472c55028949382fbc079fe24421360806d24d",
+    "expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment": "b1fb864f4249147be8b9c675f81900c01cb21126be202a1e90090ff91c12a3bb",
+    "expansion-b372-chaur-workshop-equipment": "965ec397536c0184732d8edfd7b16e45dc819abe17024ea132644314f2e0d0e0",
+    "expansion-b372-drain-complaint": "1c7f4a83f7678da5bdb877ad55d3374bd178827f4cd316b2b6a6957c15eff3f5",
+    "expansion-b372-decommissioning-order": "ae4e1ec53fb18bba2daca36d06c29700829199e3bf51ab9ab9bc0984487a4ae3",
+    "expansion-b270-blacksmith-workyard": "52b706f7bc06d4608aef0b84b6851b5bd8c19f644ae2fe92d212f69c1404cdf0",
+    "expansion-b373-watch-appearance": "fb9898409be8c445da9f73af8a20c3398f73b4f7e1ee8922ad3d06d5541bbded",
+    "expansion-b373-family-and-duty": "8a958747bbb82599a453eaa71bbd18eb70eb25c9345d0c5d6fb9b27f0bd5379a",
+    "expansion-b373-accepted-substitution": "39e89874ed189ea78702444d927e4190f02b79c164b3fbce37c2b8b3861f393f"
+  }
+}

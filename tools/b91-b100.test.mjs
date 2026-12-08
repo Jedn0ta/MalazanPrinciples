@@ -14,7 +14,7 @@ const packed={window:{}};vm.runInNewContext(read('catalog/data.js'),packed);cons
 const chars=()=>parseCharacters(read(dir+'named_character_information_catalog.md'));
 const mutate=(p,fn)=>q=>{if(p!==q)return read(q);const o=json(q);fn(o);return JSON.stringify(o);};
 test('B92–B94 expose exact identities, distinguish bounded notes and preserve existing profiles',()=>{
- const c=chars();const historical=mutate(dir+'production/character-body-routes.json',o=>o.entries.push(...json(dir+'production/b314-b363-profile-review.json').profiles.map(p=>p.previousRoute)));attachCharacterBodies(historical,c);
+ const c=chars();const historical=mutate(dir+'production/character-body-routes.json',o=>o.entries.push(...[...json(dir+'production/b314-b363-profile-review.json').profiles,...json(dir+'production/b364-b373-profile-review.json').profiles].map(p=>p.previousRoute)));attachCharacterBodies(historical,c);
  assert.match(c.find(c=>c.id==='character-quick-ben').body,/identity/);
  const mammot=c.find(c=>c.id==='character-mammot');assert.equal(mammot.bodyKind,'bounded-note');assert.match(mammot.body,/^- Mammot:/);assert.doesNotMatch(mammot.body,/Circle Breaker:/);
  assert.equal(c.find(c=>c.id==='character-sin-b-alle'),undefined);
@@ -46,7 +46,7 @@ test('six scene catalogs retain their original records and domain-scoped identit
  const s=loadSceneCatalogs(read);assert.deepEqual(s.counts,{geography:90,ecology:131,institutions:112,items:109,languages:105,organizations:64});
  assert.equal(s.cards.length,611);assert.equal(new Set(s.cards.map(c=>c.id)).size,611);
  for(const c of s.cards){assert.ok(read(c.source).includes(c.body));assert.ok(c.claim&&c.attestedBooks&&c.pageTextPaths.length);assert.equal(c.kind,'scene');assert.ok(data.cards.some(x=>x.id===c.id&&x.body===c.body));}
- assert.equal(data.manifest.characterCount,CURRENT.counts.characterCount);assert.equal(data.manifest.placeCount,36);assert.ok(data.manifest.worldCount>=26);assert.equal(data.manifest.sceneRecordCount,CURRENT.counts.sceneRecordCount);assert.equal(data.cards.length,1260+36+data.manifest.worldCount+611);
+ assert.equal(data.manifest.characterCount,CURRENT.counts.characterCount);assert.equal(data.manifest.placeCount,CURRENT.counts.placeCount);assert.ok(data.manifest.worldCount>=26);assert.equal(data.manifest.sceneRecordCount,CURRENT.counts.sceneRecordCount);assert.equal(data.cards.length,CURRENT.counts.characterCount+CURRENT.counts.placeCount+data.manifest.worldCount+CURRENT.counts.sceneRecordCount);
  const p=dir+'production/scene-catalogs.json';assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs[0].source='game/lore.md')),/Game adaptation/);assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs[0].expectedRecords++)),/inventory changed/);assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs.push(o.catalogs[0]))),/domain/);
 });
 test('scene section links disambiguate duplicate headings and keep identically named scenes separate',()=>{

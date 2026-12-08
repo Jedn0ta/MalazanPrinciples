@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "scope": "Current explicit-source inventory. This package adds selected regional and character-state evidence from all ten books. Counts do not imply exhaustive maps, biographies or novel coverage.",
+  "scope": "Explicit-source inventory with Darujhistan additions in GotM and TtH; unchanged novels retain previous evidence membership.",
   "books": [
     {
       "book": "gotm",
       "title": "Gardens of the Moon",
-      "batch": "B305",
-      "dossierId": "world-states-daru-cast",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_305.md",
+      "batch": "B370",
+      "dossierId": "world-daru-simtal-reception",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_370.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -74,6 +74,11 @@
           "batch": "B304",
           "dossierId": "world-states-bridgeburner-equipment",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_304.md"
+        },
+        {
+          "batch": "B305",
+          "dossierId": "world-states-daru-cast",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_305.md"
         }
       ],
       "completedFollowups": [
@@ -612,9 +617,9 @@
     {
       "book": "tth",
       "title": "Toll the Hounds",
-      "batch": "B312",
-      "dossierId": "world-states-identity-office",
-      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_312.md",
+      "batch": "B372",
+      "dossierId": "world-daru-smithy-and-guild-premises",
+      "dossierSource": "work/malazan_design/whole_bible_expansion_batch_372.md",
       "followups": [],
       "priorDossiers": [
         {
@@ -666,6 +671,11 @@
           "batch": "B311",
           "dossierId": "world-states-wounds-recovery",
           "dossierSource": "work/malazan_design/whole_bible_expansion_batch_311.md"
+        },
+        {
+          "batch": "B312",
+          "dossierId": "world-states-identity-office",
+          "dossierSource": "work/malazan_design/whole_bible_expansion_batch_312.md"
         }
       ],
       "completedFollowups": [
@@ -813,6 +823,6 @@
       ]
     }
   ],
-  "package": "B314-B363",
-  "updatedOn": "2026-12-07"
+  "package": "B364-B373",
+  "updatedOn": "2026-12-08"
 }

@@ -135,6 +135,438 @@
       ],
       "scope": "Membership covers only the linked place claims; the legacy place-card prose is not re-certified wholesale.",
       "reviewBasis": "existing B84-B91 evidence reused for integration; no new full-page reading is claimed for these older anchors"
+    },
+    {
+      "placeId": "place-phoenix-inn",
+      "claimIds": [
+        "expansion-b364-gallery-and-bar",
+        "expansion-b364-chert-door-control",
+        "expansion-b364-scurve-service-payment",
+        "expansion-b371-upper-adjacent-rooms",
+        "expansion-b371-care-behind-counter",
+        "expansion-b371-rear-kitchen-alley",
+        "expansion-b270-phoenix-entrance",
+        "expansion-b267-estate-to-daru-walk"
+      ],
+      "scope": "GotM common-room evidence and TtH lodging, treatment and rear-alley evidence are separate states. No complete plan or room count.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b364-gallery-and-bar",
+          "entityId": "world-daru-phoenix-common-room",
+          "claimType": "place",
+          "sourceDigest": "4029247c435248c0a56bf362afeb910ea6fe48637a779abe266caf6392dfe6e7",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b364-chert-door-control",
+          "entityId": "world-daru-phoenix-common-room",
+          "claimType": "place",
+          "sourceDigest": "245131e44a8972254806e60ed5a41c0437a76f124050ece147329327ce8821c3",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b364-scurve-service-payment",
+          "entityId": "world-daru-phoenix-common-room",
+          "claimType": "place",
+          "sourceDigest": "19fb14170a6ae69106394bf4a78d6753e73c7aa36a3e84ea52bbf01b93b5e81c",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b371-upper-adjacent-rooms",
+          "entityId": "world-daru-phoenix-later-service",
+          "claimType": "place",
+          "sourceDigest": "bef017f65c08c91121e2ea6c9aca496f4497c033aed5ecf6dee1e9c1bda99683",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b371-care-behind-counter",
+          "entityId": "world-daru-phoenix-later-service",
+          "claimType": "place",
+          "sourceDigest": "29e008caf3d03e4915bd0994e74a4e08386fdce17aaed83949f460a064357e93",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b371-rear-kitchen-alley",
+          "entityId": "world-daru-phoenix-later-service",
+          "claimType": "place",
+          "sourceDigest": "810a45f4ebd0be912562bda07c50b86cf8add83c2ea533e5efdb62d1b8eabd6b",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b270-phoenix-entrance",
+          "entityId": "world-darujhistan-building-types",
+          "claimType": "place",
+          "sourceDigest": "b0c3ed33d3e9629a1e98196b3ea01da96ab01b00be213aa02a004c30b96fbc25",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-phoenix-inn",
+          "claimId": "expansion-b267-estate-to-daru-walk",
+          "entityId": "world-darujhistan-street-and-market-links",
+          "claimType": "place",
+          "sourceDigest": "470da298900f75c99e7c733d1c2719eff890d1c8b97def6519ac18d185418588",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-d-arle-estate",
+      "claimIds": [
+        "expansion-b365-bed-and-doors",
+        "expansion-b365-dressing-furniture",
+        "expansion-b365-sawn-balcony-lock",
+        "expansion-b271-darle-avenue-position",
+        "expansion-b271-darle-garden",
+        "expansion-b271-darle-balcony"
+      ],
+      "scope": "Only the cited approach, garden, balcony and selected bedroom are described; the closed oak door has no identified destination.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b365-bed-and-doors",
+          "entityId": "world-daru-darle-bedroom",
+          "claimType": "place",
+          "sourceDigest": "1740256a34a32ac0253bebb359009621040e122f61945c07a49cc6bb2b6190d0",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b365-dressing-furniture",
+          "entityId": "world-daru-darle-bedroom",
+          "claimType": "place",
+          "sourceDigest": "36b9f91efbf930832a99d15a65e870873cc530b60fded598cf5694e088c31423",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b365-sawn-balcony-lock",
+          "entityId": "world-daru-darle-bedroom",
+          "claimType": "place",
+          "sourceDigest": "1d936b09584ba624eba255b902292fd457fb7c4da06388462ec9d4ff7aba20f5",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b271-darle-avenue-position",
+          "entityId": "world-darujhistan-estates-and-gardens",
+          "claimType": "place",
+          "sourceDigest": "846013501e0a81be697f668b74f9e15dcbb1c6008268bc03a60dbcdf0d6a8ac1",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b271-darle-garden",
+          "entityId": "world-darujhistan-estates-and-gardens",
+          "claimType": "place",
+          "sourceDigest": "93e8786b1907f790a33a7b0ee82a4cc2f0d853b615dc3feccbd421786ff1b8fa",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-d-arle-estate",
+          "claimId": "expansion-b271-darle-balcony",
+          "entityId": "world-darujhistan-estates-and-gardens",
+          "claimType": "place",
+          "sourceDigest": "b51acd7bc484459354a43338aaa8fddaf337d5f2ad97bb7da5845713bb8243c6",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-baruk-s-estate",
+      "claimIds": [
+        "expansion-b366-study-workplace",
+        "expansion-b366-street-work-sightline",
+        "expansion-b366-roald-visitor-control",
+        "expansion-b271-baruk-study-window"
+      ],
+      "scope": "The working study and witnessed visitor sequence do not supply a plan of the whole estate or identify the road crew’s true purpose.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-baruk-s-estate",
+          "claimId": "expansion-b366-study-workplace",
+          "entityId": "world-daru-baruk-working-study",
+          "claimType": "place",
+          "sourceDigest": "c487c00ad6881f7ac4296a438e77664543708c88b4d292060d6b78f201203cdb",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-baruk-s-estate",
+          "claimId": "expansion-b366-street-work-sightline",
+          "entityId": "world-daru-baruk-working-study",
+          "claimType": "place",
+          "sourceDigest": "36e182a0665660680dcae22a2a15becffcff11be326c6e7f8515ebdfd6f6c77d",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-baruk-s-estate",
+          "claimId": "expansion-b366-roald-visitor-control",
+          "entityId": "world-daru-baruk-working-study",
+          "claimType": "place",
+          "sourceDigest": "5fc72930e40a84a0c5c370f8a173b155fca09a36c8412b3622e0342712d51f70",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-baruk-s-estate",
+          "claimId": "expansion-b271-baruk-study-window",
+          "entityId": "world-darujhistan-estates-and-gardens",
+          "claimType": "place",
+          "sourceDigest": "187200bdc51770a3459da29bcda51b961ca6484d7e2e1b03ce8def5344994498",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-white-gold-s-round",
+      "claimIds": [
+        "expansion-b367-round-layout",
+        "expansion-b367-private-guards-and-grilles",
+        "expansion-b367-ruin-as-security-belief"
+      ],
+      "scope": "A market and its surrounding street, not the tower interior. Third Tier Road is an observed approach, not a measured map alignment.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-white-gold-s-round",
+          "claimId": "expansion-b367-round-layout",
+          "entityId": "world-daru-white-gold-round",
+          "claimType": "place",
+          "sourceDigest": "87cbc79b08558f42f9a061107cba40d0578244b5e827414438ea1a9a1632bb41",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-white-gold-s-round",
+          "claimId": "expansion-b367-private-guards-and-grilles",
+          "entityId": "world-daru-white-gold-round",
+          "claimType": "place",
+          "sourceDigest": "6ffd7df21a965be9da957d788d84dc131866bea3f9e35a798f5ecd6b03eaa6af",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-white-gold-s-round",
+          "claimId": "expansion-b367-ruin-as-security-belief",
+          "entityId": "world-daru-white-gold-round",
+          "claimType": "place",
+          "sourceDigest": "fb6f47876799d7ad569d9b1f0ce8d4001c159b9300426f3a98164d5f3000edf4",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-krute-s-shop",
+      "claimIds": [
+        "expansion-b368-shop-interior-sequence",
+        "expansion-b368-hinged-panel-and-path",
+        "expansion-b368-cover-and-secrecy"
+      ],
+      "scope": "The concealed access is documented for Murillio’s visit. Its secrecy and availability to other people are not generalized.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-krute-s-shop",
+          "claimId": "expansion-b368-shop-interior-sequence",
+          "entityId": "world-daru-krute-shop",
+          "claimType": "place",
+          "sourceDigest": "ca2634f4c84ed9060204e13156e8cf4e0786d4cb549fb83f2ffc86899d7ee82b",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-krute-s-shop",
+          "claimId": "expansion-b368-hinged-panel-and-path",
+          "entityId": "world-daru-krute-shop",
+          "claimType": "place",
+          "sourceDigest": "5f9d111ab2ce38ab07fa2ecee6d4b25780519bd617927e04e86b906f87e49402",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-krute-s-shop",
+          "claimId": "expansion-b368-cover-and-secrecy",
+          "entityId": "world-daru-krute-shop",
+          "claimType": "place",
+          "sourceDigest": "87c71ccd2d8f4da8caa7277ac615501086bd0a659a7ceedd58fbcf03d62c1786",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-hinter-s-tower",
+      "claimIds": [
+        "expansion-b369-outer-fabric",
+        "expansion-b369-terrace-and-pond",
+        "expansion-b369-haunting-attribution"
+      ],
+      "scope": "Grounds and outer entrance are observed. Rallick’s statements about wraiths and Hinter retain their attributed and partly hearsay status.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-hinter-s-tower",
+          "claimId": "expansion-b369-outer-fabric",
+          "entityId": "world-daru-hinter-precinct",
+          "claimType": "place",
+          "sourceDigest": "a7d3b905f08e7f5287f98010a10efe559ea7c580c28ec2b46073f6dbf4512806",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-hinter-s-tower",
+          "claimId": "expansion-b369-terrace-and-pond",
+          "entityId": "world-daru-hinter-precinct",
+          "claimType": "place",
+          "sourceDigest": "8d202662267e2b9b09a9ead75e2990e90d9b3649d6a595038d0ea414cb0daf55",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-hinter-s-tower",
+          "claimId": "expansion-b369-haunting-attribution",
+          "entityId": "world-daru-hinter-precinct",
+          "claimType": "place",
+          "sourceDigest": "6b82b6d3db235b71f7f3ccc388a3803d23f3a5f0ff0a1be9793879d03d59567a",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-simtal-s-estate-coll-s-estate",
+      "claimIds": [
+        "expansion-b370-gates-walk-main-doors",
+        "expansion-b370-chamber-garden-stair",
+        "expansion-b370-regular-and-elite-guard",
+        "expansion-b271-simtal-wall-vantage",
+        "expansion-b141-coll-restored-estate-council-and-political-opposition-restoration"
+      ],
+      "scope": "The fete layout belongs to Simtal’s occupancy in GotM. The earlier restoration record explains the later ownership label, without proving that the furnishings or layout never changed.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-simtal-s-estate-coll-s-estate",
+          "claimId": "expansion-b370-gates-walk-main-doors",
+          "entityId": "world-daru-simtal-reception",
+          "claimType": "place",
+          "sourceDigest": "d9b800ef3831c1d18e859f47d9d91e52007ae3aed340f97c93d11391c94e95a8",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-simtal-s-estate-coll-s-estate",
+          "claimId": "expansion-b370-chamber-garden-stair",
+          "entityId": "world-daru-simtal-reception",
+          "claimType": "place",
+          "sourceDigest": "8d09eeff79cc8c6ae1bbc84a574e823e0e16ddbc609cdeb1c7cb1c673bf16786",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-simtal-s-estate-coll-s-estate",
+          "claimId": "expansion-b370-regular-and-elite-guard",
+          "entityId": "world-daru-simtal-reception",
+          "claimType": "place",
+          "sourceDigest": "bf6ce8761524c2136b26af5dadfd1a422ab67e0e4992a1cc3035db8479c489df",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-simtal-s-estate-coll-s-estate",
+          "claimId": "expansion-b271-simtal-wall-vantage",
+          "entityId": "world-darujhistan-estates-and-gardens",
+          "claimType": "place",
+          "sourceDigest": "f25e69eb335abf5935e23633865739a8570f164dd72fd5ca1b04b96079495bac",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-simtal-s-estate-coll-s-estate",
+          "claimId": "expansion-b141-coll-restored-estate-council-and-political-opposition-restoration",
+          "entityId": "world-coll-restoration-council",
+          "claimType": "institution",
+          "sourceDigest": "96646c3ac8019e0d7a43bdceec61c26e8849f7ddd5e28601dfaed962486a3b0d",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-guild-of-blacksmiths-office",
+      "claimIds": [
+        "expansion-b372-guild-front-counter",
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission",
+        "expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment"
+      ],
+      "scope": "The administrative front room and clerk’s account are known. No working forge, full floor plan or independently verified legal code is implied.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-guild-of-blacksmiths-office",
+          "claimId": "expansion-b372-guild-front-counter",
+          "entityId": "world-daru-smithy-and-guild-premises",
+          "claimType": "place",
+          "sourceDigest": "a413260996822ef1eccb41893d97c722c09545010f39172c29d74d3c32e40b86",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-guild-of-blacksmiths-office",
+          "claimId": "expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission",
+          "entityId": "world-daru-guild-work",
+          "claimType": "peopleCulture",
+          "sourceDigest": "2ddda7faa841617250e20fc9b5472c55028949382fbc079fe24421360806d24d",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-guild-of-blacksmiths-office",
+          "claimId": "expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment",
+          "entityId": "world-daru-guild-work",
+          "claimType": "peopleCulture",
+          "sourceDigest": "b1fb864f4249147be8b9c675f81900c01cb21126be202a1e90090ff91c12a3bb",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
+    },
+    {
+      "placeId": "place-barathol-s-darujhistan-smithy",
+      "claimIds": [
+        "expansion-b372-chaur-workshop-equipment",
+        "expansion-b372-drain-complaint",
+        "expansion-b372-decommissioning-order",
+        "expansion-b270-blacksmith-workyard"
+      ],
+      "scope": "This is the later Darujhistan workplace, distinct from Barathol’s Seven Cities hamlet. Operation, temporary closure order and arrest are different stages.",
+      "reviewBasis": "B364-B373 new page reviews plus explicitly identified inherited claim reviews; no map or visual PDF inspection.",
+      "reviewedBindings": [
+        {
+          "placeId": "place-barathol-s-darujhistan-smithy",
+          "claimId": "expansion-b372-chaur-workshop-equipment",
+          "entityId": "world-daru-smithy-and-guild-premises",
+          "claimType": "place",
+          "sourceDigest": "965ec397536c0184732d8edfd7b16e45dc819abe17024ea132644314f2e0d0e0",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-barathol-s-darujhistan-smithy",
+          "claimId": "expansion-b372-drain-complaint",
+          "entityId": "world-daru-smithy-and-guild-premises",
+          "claimType": "place",
+          "sourceDigest": "1c7f4a83f7678da5bdb877ad55d3374bd178827f4cd316b2b6a6957c15eff3f5",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-barathol-s-darujhistan-smithy",
+          "claimId": "expansion-b372-decommissioning-order",
+          "entityId": "world-daru-smithy-and-guild-premises",
+          "claimType": "place",
+          "sourceDigest": "ae4e1ec53fb18bba2daca36d06c29700829199e3bf51ab9ab9bc0984487a4ae3",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        },
+        {
+          "placeId": "place-barathol-s-darujhistan-smithy",
+          "claimId": "expansion-b270-blacksmith-workyard",
+          "entityId": "world-darujhistan-building-types",
+          "claimType": "place",
+          "sourceDigest": "52b706f7bc06d4608aef0b84b6851b5bd8c19f644ae2fe92d212f69c1404cdf0",
+          "reviewSource": "work/malazan_design/production/darujhistan-local-reference-b373.json"
+        }
+      ]
     }
   ]
 }

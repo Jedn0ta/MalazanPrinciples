@@ -44,9 +44,9 @@ test('Six investigated questions preserve uncertainty and disclose the bounded p
  const r=q.identityAssociation;assert.equal(r.visibleFromBook,'hoc');assert.deepEqual(r.claimIds,['expansion-b315-nawahl-clam-porter','expansion-b317-gryllen-wagon-identification']);assert.equal(queue.find(q=>q.id==='nawahl-persona-identity').status,'resolved-bounded-contextual-link');assert.equal(queue.filter(q=>q.status==='open').length,CURRENT.counts.openQuestions);
  assert.ok(data.cards.find(c=>c.id==='character-nawahl-ebur').relationships.some(e=>e.to==='character-gryllen'&&e.visibleFromBook==='hoc'));
 });
-test('Current book inventories are reproducible and preserve the frozen B313 memberships',()=>{
- const c=buildBookCoverage(read),prior=json(p+'book-coverage-after-b313.json');assert.deepEqual(c,json(p+'book-coverage-after-b363.json'));assert.equal(c.package,CURRENT.package);
- for(const b of c.books){assert.equal(read(p+'coverage-'+b.book+'-after-b363.md'),renderBookCoverage(b,CURRENT.snapshot));const old=prior.books.find(x=>x.book===b.book);assert.ok(old.claims.every(o=>b.claims.some(n=>n.id===o.id)));assert.equal(read(p+'coverage-'+b.book+'-after-b313.md'),renderBookCoverage(old,'B313'));}
+test('B363 historical inventories remain reproducible and preserved in live coverage',()=>{
+ const c=json(p+'book-coverage-after-b363.json'),prior=json(p+'book-coverage-after-b313.json'),live=buildBookCoverage(read);assert.equal(c.package,'B314-B363');for(const b of c.books)assert.ok(b.claims.every(o=>live.books.find(n=>n.book===b.book).claims.some(n=>n.id===o.id)));
+ for(const b of c.books){assert.equal(read(p+'coverage-'+b.book+'-after-b363.md'),renderBookCoverage(b,'B363'));const old=prior.books.find(x=>x.book===b.book);assert.ok(old.claims.every(o=>b.claims.some(n=>n.id===o.id)));assert.equal(read(p+'coverage-'+b.book+'-after-b313.md'),renderBookCoverage(old,'B313'));}
 });
 test('One current release declaration agrees with actual counts and closes only the fixed program',()=>{
  assert.equal(data.cards.length,CURRENT.counts.cards);assert.equal(index.claims.length,CURRENT.counts.claims);assert.equal(index.claims.filter(c=>c.claimType==='magic').length,CURRENT.counts.magicClaims);

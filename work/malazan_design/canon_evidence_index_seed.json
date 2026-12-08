@@ -82292,6 +82292,1281 @@
         "B314-B363: complete cited extraction pages read and matched to the local corpus.",
         "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
       ]
+    },
+    {
+      "claimId": "expansion-b364-gallery-and-bar",
+      "entityId": "world-daru-phoenix-common-room",
+      "claimType": "place",
+      "claimSummary": "Inside the Phoenix Inn, Kruppe sits at a table near the far wall beneath a gallery. Sorry moves through the crowded room to the bar; the entrance door is on the other side of the room from her later position there. This fixes a few interior relationships without supplying the gallery's full extent or a measured floor plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 369,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — gallery-and-bar",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "gallery and bar",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0369.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 370,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — gallery-and-bar",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "gallery and bar",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0370.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_364.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b364-chert-door-control",
+      "entityId": "world-daru-phoenix-common-room",
+      "claimType": "place",
+      "claimSummary": "The man stationed on the Phoenix Inn's steps screens arrivals through brief exchanges of recognition. He refuses the armed Sorry unescorted entry and attempts to coerce her; she kills him beside the steps and enters. Crokus subsequently identifies the victim as Chert. This is a particular doorkeeper's conduct and a breach of admission control, not a citywide ban on swords or a standing inn policy.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 368,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — chert-door-control",
+          "evidenceSummary": "Sorry’s observations, the narrated attack and Crokus’s identification",
+          "searchQuery": "chert door control",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0368.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 369,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — chert-door-control",
+          "evidenceSummary": "Sorry’s observations, the narrated attack and Crokus’s identification",
+          "searchQuery": "chert door control",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0369.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 370,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — chert-door-control",
+          "evidenceSummary": "Sorry’s observations, the narrated attack and Crokus’s identification",
+          "searchQuery": "chert door control",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0370.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_364.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b364-scurve-service-payment",
+      "entityId": "world-daru-phoenix-common-room",
+      "claimType": "place",
+      "claimSummary": "Scurve serves Sorry Gredfalan ale in the pewter tankard she requests, then pours two more ales at Meese's request. He requires Crokus to pay before drinking and compares his behaviour with Kruppe's. Service, vessel and a specific credit dispute are established; no price, universal credit rule or complete drinks list follows.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 370,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — scurve-service-payment",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "scurve service payment",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0370.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 371,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_364.md — scurve-service-payment",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "scurve service payment",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0371.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_364.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b365-bed-and-doors",
+      "entityId": "world-daru-darle-bedroom",
+      "claimType": "place",
+      "claimSummary": "From the balcony doorway Crokus sees a four-poster bed to his left, its headboard against the outer wall and mosquito netting pooled on the floor. Opposite are two doors: one opens into a bathing chamber, while the other is closed, made of banded oak and fitted with a large lock. The passage establishes this room's relationships, without identifying what lies beyond the closed door.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 178,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_365.md — bed-and-doors",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "bed and doors",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_365.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b365-dressing-furniture",
+      "entityId": "world-daru-darle-bedroom",
+      "claimType": "place",
+      "claimSummary": "The room's right-hand wall holds a clothes cupboard and a dressing stand with three hinged polished-silver mirrors. The middle mirror stands flush against the wall and the outer mirrors angle over the tabletop. These furnishings belong to the particular D'Arle room entered by Crokus; they are not a standard specification for noble bedrooms.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 178,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_365.md — dressing-furniture",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "dressing furniture",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 179,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_365.md — dressing-furniture",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "dressing furniture",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0179.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_365.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b365-sawn-balcony-lock",
+      "entityId": "world-daru-darle-bedroom",
+      "claimType": "place",
+      "claimSummary": "Crokus uses a fine-toothed, magically hardened saw taken from his uncle's tools to cut the restraining bolt of the balcony door's lock. The operation takes twenty minutes before he nudges the door open. This documents a forced entry and a particular tool, not an unlocked passage, an ordinary lock-pick or a general burglary time.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 178,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_365.md — sawn-balcony-lock",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "sawn balcony lock",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0178.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_365.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b366-study-workplace",
+      "entityId": "world-daru-baruk-working-study",
+      "claimType": "place",
+      "claimSummary": "Baruk's study has broad windows above the street, a map table, a high stool, an ornate silver inkwell and a shelf on which he puts the rolled map. He works on the map with diluted red ink. These observations describe a working room in this scene; the accidental spill is not evidence that the depicted territories have actually changed hands.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 243,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — study-workplace",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "study workplace",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0243.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 244,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — study-workplace",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "study workplace",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0244.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 245,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — study-workplace",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "study workplace",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_366.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b366-street-work-sightline",
+      "entityId": "world-daru-baruk-working-study",
+      "claimType": "place",
+      "claimSummary": "Looking down from his study window, Baruk sees workers removing the cobbles directly below: two use picks and three pass the broken stones towards a pile on the pavement, while a foreman studies a scroll beside a wagon. Baruk hears the work and later remarks on the dust. He does not know who controls road maintenance, so his viewpoint alone does not establish the crew's true employer or purpose.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 244,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — street-work-sightline",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "street work sightline",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0244.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 245,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — street-work-sightline",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "street work sightline",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_366.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b366-roald-visitor-control",
+      "entityId": "world-daru-baruk-working-study",
+      "claimType": "place",
+      "claimSummary": "Roald knocks at the study and announces an agent. Baruk tells him to have the visitor wait while he rolls away the map; Kruppe is subsequently admitted, and Roald withdraws and closes the door. The sequence shows mediated access and an attempt to put work away before a meeting, without proving that the visitor learned nothing about it. An OCR-damaged phrase in the entrance passage is not used to reconstruct additional people or actions.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 244,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — roald-visitor-control",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "roald visitor control",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0244.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 245,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_366.md — roald-visitor-control",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "roald visitor control",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0245.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_366.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b367-round-layout",
+      "entityId": "world-daru-white-gold-round",
+      "claimType": "place",
+      "claimSummary": "White Gold's Round encircles the abandoned Hinter's Tower. The goldsmiths' shops face outward onto the round street beneath coloured awnings, with narrow aisles between them leading towards the ruined compound. Murillio enters the Round from Third Tier Road. The text gives the arrangement and one approach, without a measured radius or a complete street connection map.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 239,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_367.md — round-layout",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "round layout",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0239.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_367.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b367-private-guards-and-grilles",
+      "entityId": "world-daru-white-gold-round",
+      "claimType": "place",
+      "claimSummary": "Individual goldsmith shops have their own guards outside. As afternoon gives way to dusk, the crowds thin, the guards become more wary, some iron storefront grilles are lowered and torches are lit at shops that remain open. This is a staggered closing scene, not proof of a universal curfew or a centrally timed market shutdown.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 239,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_367.md — private-guards-and-grilles",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "private guards and grilles",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0239.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_367.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b367-ruin-as-security-belief",
+      "entityId": "world-daru-white-gold-round",
+      "claimType": "place",
+      "claimSummary": "Stories of death and madness keep the tower compound empty and make its approach seem unlikely to the goldsmiths. Murillio nevertheless reaches the grounds through Krute's concealed rear panel. The juxtaposition separates the merchants' expectation of security from an observed access route; it does not settle the truth of every haunting story.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 239,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_367.md — ruin-as-security-belief",
+          "evidenceSummary": "Narrated reputation and security expectation contrasted with Murillio’s observed route",
+          "searchQuery": "ruin as security belief",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0239.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 240,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_367.md — ruin-as-security-belief",
+          "evidenceSummary": "Narrated reputation and security expectation contrasted with Murillio’s observed route",
+          "searchQuery": "ruin as security belief",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 241,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_367.md — ruin-as-security-belief",
+          "evidenceSummary": "Narrated reputation and security expectation contrasted with Murillio’s observed route",
+          "searchQuery": "ruin as security belief",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0241.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_367.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b368-shop-interior-sequence",
+      "entityId": "world-daru-krute-shop",
+      "claimType": "place",
+      "claimSummary": "Krute admits Murillio through a side door into his shop and leads him to a rear room. Black curtains cover the walls of the first room, and a curtain separates the two rooms. The shop is flanked by stores that are already unlit in this scene. The observed sequence does not specify the rooms' dimensions or make every surrounding shop part of the arrangement.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 239,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_368.md — shop-interior-sequence",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "shop interior sequence",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0239.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 240,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_368.md — shop-interior-sequence",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "shop interior sequence",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_368.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b368-hinged-panel-and-path",
+      "entityId": "world-daru-krute-shop",
+      "claimType": "place",
+      "claimSummary": "Krute opens a hinged panel in the back wall. Murillio crawls through over damp earth, stands outside facing Hinter's Tower and follows an overgrown cobbled path to its open arched entrance. Tree roots have displaced the cobbles. This is a continuous local route, but it does not establish a tunnel network, ordinary public access or entry into the tower's interior.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 240,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_368.md — hinged-panel-and-path",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "hinged panel and path",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_368.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b368-cover-and-secrecy",
+      "entityId": "world-daru-krute-shop",
+      "claimType": "place",
+      "claimSummary": "Krute initially presents the rear visit as an inspection of valuable stones, then tells Murillio that worthless stones and fool's gold have been left on the front counter and urges him to hurry. He also says the Guild dislikes Rallick's sharing of its secrets. The public sales performance, the temporary display and Krute's assertion about Guild secrecy remain distinct; no organization-wide access policy is demonstrated.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 239,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_368.md — cover-and-secrecy",
+          "evidenceSummary": "Observed sales performance and attributed remarks by Krute",
+          "searchQuery": "cover and secrecy",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0239.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 240,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_368.md — cover-and-secrecy",
+          "evidenceSummary": "Observed sales performance and attributed remarks by Krute",
+          "searchQuery": "cover and secrecy",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_368.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b369-outer-fabric",
+      "entityId": "world-daru-hinter-precinct",
+      "claimType": "place",
+      "claimSummary": "Hinter's Tower has mould-covered stone walls that glisten in the fading light. Its arched entrance has no door, and Murillio can see only darkness inside. He approaches the entrance from the compound path but does not inspect the interior in this scene. An unobstructed doorway therefore does not supply an interior plan or prove that entering is safe.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 240,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_369.md — outer-fabric",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "outer fabric",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0240.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_369.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b369-terrace-and-pond",
+      "entityId": "world-daru-hinter-precinct",
+      "claimType": "place",
+      "claimSummary": "Rallick leads Murillio to a lower terrace that once overlooked the garden. White stone benches stand amid yellow grass, with a muddy, algae-filled pond below; frogs and mosquitoes are present. They leave the terrace for the path after their discussion. These are local ground features rather than evidence for the design of the entire former garden.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 241,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_369.md — terrace-and-pond",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "terrace and pond",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0241.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 243,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_369.md — terrace-and-pond",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "terrace and pond",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0243.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_369.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b369-haunting-attribution",
+      "entityId": "world-daru-hinter-precinct",
+      "claimType": "place",
+      "claimSummary": "Rallick says that wraiths sometimes crowd the entrance and describes a story in which Hinter sleeps inside while trapping them in his nightmares. Murillio later looks back and sees only darkness beneath the arch. The account preserves Rallick's testimony, its explicitly reported element and Murillio's limited observation; it does not turn the conversation into a directly witnessed supernatural mechanism.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 241,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_369.md — haunting-attribution",
+          "evidenceSummary": "Rallick’s attributed testimony and hearsay; Murillio’s separate observation",
+          "searchQuery": "haunting attribution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0241.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 243,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_369.md — haunting-attribution",
+          "evidenceSummary": "Rallick’s attributed testimony and hearsay; Murillio’s separate observation",
+          "searchQuery": "haunting attribution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0243.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_369.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b370-gates-walk-main-doors",
+      "entityId": "world-daru-simtal-reception",
+      "claimType": "place",
+      "claimSummary": "At Simtal's fete, arriving carriages stop at the estate gates and guests approach along a paved walk towards wide steps and the main doors. Simtal speaks of escorting Orr into the main chamber, and the room beyond the wide doorway is already occupied. This connects the reception approach to the house without fixing distances or proving that invitations were checked at a particular point.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 595,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — gates-walk-main-doors",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "gates walk main doors",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0595.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 596,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — gates-walk-main-doors",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "gates walk main doors",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0596.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 597,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — gates-walk-main-doors",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "gates walk main doors",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0597.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_370.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b370-chamber-garden-stair",
+      "entityId": "world-daru-simtal-reception",
+      "claimType": "place",
+      "claimSummary": "Murillio and Rallick stand beside an open doorway leading to the patio and garden, with the entrance visible across the crowded chamber. A winding staircase rises from the reception space; Orr notices a guard to one side of it, and Rallick later throws his mask onto the carpeted stairs. These elements describe the fete's circulation and sightlines, not unrestricted visibility through the entire house.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 597,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — chamber-garden-stair",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chamber garden stair",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0597.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 598,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — chamber-garden-stair",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chamber garden stair",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0598.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 600,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — chamber-garden-stair",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chamber garden stair",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0600.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 602,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — chamber-garden-stair",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chamber garden stair",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0602.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_370.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b370-regular-and-elite-guard",
+      "entityId": "world-daru-simtal-reception",
+      "claimType": "place",
+      "claimSummary": "Orr distinguishes the guard at the staircase as a regular by his uniform and contrasts that uniform with the elites at Majesty Hall. He then recognizes the man from Despot's Barbican. The passage gives Orr's local recognition and comparison; it supplies neither a complete uniform design nor a universal rank table for the City Watch.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 600,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_370.md — regular-and-elite-guard",
+          "evidenceSummary": "Orr’s observation, recognition and comparison",
+          "searchQuery": "regular and elite guard",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0600.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_370.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b371-upper-adjacent-rooms",
+      "entityId": "world-daru-phoenix-later-service",
+      "claimType": "place",
+      "claimSummary": "The later Phoenix Inn has small rooms on an upper floor. In the described moment, the room containing a sleeping friend and a seated, sleeping councilman is immediately next to the room occupied by the injured assassin. This establishes neighbouring lodging spaces in Toll the Hounds; it does not establish their position in relation to the first-book gallery or the total number of rooms.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 278,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_371.md — upper-adjacent-rooms",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "upper adjacent rooms",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0278.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_371.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b371-care-behind-counter",
+      "entityId": "world-daru-phoenix-later-service",
+      "claimType": "place",
+      "claimSummary": "When Cutter brings the wounded Rallick into the Phoenix Inn, Meese takes charge and examines him on the floor behind the counter while a crowd gathers. She says he will live once the bleeding is stopped. This is an observed response and a contemporary prognosis, not proof of a dedicated infirmary, a formal medical qualification or guaranteed recovery.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 271,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_371.md — care-behind-counter",
+          "evidenceSummary": "Narrated intake and Meese’s attributed assessment",
+          "searchQuery": "care behind counter",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0271.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 272,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_371.md — care-behind-counter",
+          "evidenceSummary": "Narrated intake and Meese’s attributed assessment",
+          "searchQuery": "care behind counter",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0272.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_371.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b371-rear-kitchen-alley",
+      "entityId": "world-daru-phoenix-later-service",
+      "claimType": "place",
+      "claimSummary": "Hanut Orr waits in the alley behind the Phoenix Inn, expecting people to emerge through the kitchen door. Inside, his captive accomplice tells Coll that Orr is in the alley and another man is across the street out front. The narration locates Orr at the rear; the second man's position remains the captive's report. Neither source defines an automatic escape route or a view through the building.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1280,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_371.md — rear-kitchen-alley",
+          "evidenceSummary": "Narrated rear position; Hanut’s expectation; captive’s separate report",
+          "searchQuery": "rear kitchen alley",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1280.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1281,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_371.md — rear-kitchen-alley",
+          "evidenceSummary": "Narrated rear position; Hanut’s expectation; captive’s separate report",
+          "searchQuery": "rear kitchen alley",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1281.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_371.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b372-guild-front-counter",
+      "entityId": "world-daru-smithy-and-guild-premises",
+      "claimType": "place",
+      "claimSummary": "The Guild of Blacksmiths' office has a front room divided by a broad counter, with a clerk seated on a stool behind it using a wooden stylus. The narrator states that the clerk has never wielded the smith's hammer and tongs. The administrative encounter does not establish that the office is itself a working forge, or reveal the rest of the guild building.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 500,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — guild-front-counter",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "guild front counter",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0500.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 501,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — guild-front-counter",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "guild front counter",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0501.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_372.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b372-chaur-workshop-equipment",
+      "entityId": "world-daru-smithy-and-guild-premises",
+      "claimType": "place",
+      "claimSummary": "At Barathol's Darujhistan smithy, Chaur stands near the back door holding a cooling curl of bronze in tongs. His burn-marked leather apron exposes an insulating weave of aesgir grass, and oversized gloves of the same construction cover his hands and forearms. Barathol directs him to return the metal to the forge, then enters the work yard with its two lit forges. This describes the equipment and circulation in one working scene, not numerical protection ratings or a general workshop plan.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 918,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — chaur-workshop-equipment",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chaur workshop equipment",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0918.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 919,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — chaur-workshop-equipment",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "chaur workshop equipment",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p0919.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_372.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b372-drain-complaint",
+      "entityId": "world-daru-smithy-and-guild-premises",
+      "claimType": "place",
+      "claimSummary": "City guards announce the smithy's temporary closure on a waste-disposal charge brought by the Guild. Barathol says he uses sewage drains and spills nothing; the officer says an industrial drain runs alongside the common drain and should have been used. These are the parties' accounts during the enforcement action, not an independently surveyed drainage network or a final finding of guilt.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1025,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — drain-complaint",
+          "evidenceSummary": "Guard’s stated charge and explanation; Barathol’s response",
+          "searchQuery": "drain complaint",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1025.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1026,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — drain-complaint",
+          "evidenceSummary": "Guard’s stated charge and explanation; Barathol’s response",
+          "searchQuery": "drain complaint",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1026.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_372.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b372-decommissioning-order",
+      "entityId": "world-daru-smithy-and-guild-premises",
+      "claimType": "place",
+      "claimSummary": "The officer orders the smithy's gas valves sealed and materials and tools impounded pending adjudication and fines. A guard is left to supervise a qualified crew while the squad takes Barathol and Chaur away. The arrest and the supervising guard's remaining presence are narrated; the passage does not itself witness completion of every sealing or inventory task, or establish permanent closure.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tth",
+      "safeVisibleFromBook": "tth",
+      "spoilerGate": {
+        "visibleFromBook": "tth",
+        "gateType": "place",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tth",
+          "page": 1026,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — decommissioning-order",
+          "evidenceSummary": "Officer’s orders distinguished from the narrated arrests and departure",
+          "searchQuery": "decommissioning order",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1026.txt"
+        },
+        {
+          "bookId": "tth",
+          "page": 1027,
+          "sceneContext": "work/malazan_design/whole_bible_expansion_batch_372.md — decommissioning-order",
+          "evidenceSummary": "Officer’s orders distinguished from the narrated arrests and departure",
+          "searchQuery": "decommissioning order",
+          "sourcePath": "work/malazan_corpus/tth_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_08_toll_the_hounds/p1027.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_372.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b373-watch-appearance",
+      "entityId": "character-berrute",
+      "claimType": "character",
+      "claimSummary": "Berrute is the older, short, bandy-legged guard conversing with Circle Breaker at Worry Gate during the festival. His grin shows missing teeth, and he complains of sore feet. These are scene-specific observations and a reported discomfort, not an exact age or a medical diagnosis.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 567,
+          "sceneContext": "work/malazan_design/character_canon_b364_b373_profiles.md — watch-appearance",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "watch appearance",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0567.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 568,
+          "sceneContext": "work/malazan_design/character_canon_b364_b373_profiles.md — watch-appearance",
+          "evidenceSummary": "Narrated observation in the cited scene",
+          "searchQuery": "watch appearance",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0568.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_b364_b373_profiles.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b373-family-and-duty",
+      "entityId": "character-berrute",
+      "claimType": "character",
+      "claimSummary": "Berrute says he has three hours left at his present station before guard duty at Lady Simtal's fete, keeping him from joining his wife and children at the festival. He says the sergeant delivered the orders rather than devised them. These are his stated family circumstances and assignment, not a full Watch roster or proof of the order's ultimate author.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 568,
+          "sceneContext": "work/malazan_design/character_canon_b364_b373_profiles.md — family-and-duty",
+          "evidenceSummary": "Berrute’s attributed account",
+          "searchQuery": "family and duty",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0568.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_b364_b373_profiles.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
+    },
+    {
+      "claimId": "expansion-b373-accepted-substitution",
+      "entityId": "character-berrute",
+      "claimType": "character",
+      "claimSummary": "Circle Breaker offers to take Berrute's fete duty in exchange for time off on a later occasion. Berrute accepts and asks the other guard's name, which Circle Breaker tells him without the narration disclosing it. Circle Breaker's private motive is to obtain the position wanted by the Eel; Berrute is not shown learning that motive.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later place or personal information withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 567,
+          "sceneContext": "work/malazan_design/character_canon_b364_b373_profiles.md — accepted-substitution",
+          "evidenceSummary": "Observed agreement; separate private motive of Circle Breaker",
+          "searchQuery": "accepted substitution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0567.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 568,
+          "sceneContext": "work/malazan_design/character_canon_b364_b373_profiles.md — accepted-substitution",
+          "evidenceSummary": "Observed agreement; separate private motive of Circle Breaker",
+          "searchQuery": "accepted substitution",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0568.txt"
+        }
+      ],
+      "dependentFiles": [
+        "character_canon_b364_b373_profiles.md"
+      ],
+      "auditNotes": [
+        "B364-B373: complete cited extraction pages read and matched to supplied corpus.",
+        "Scope is the described scene and attributed voice. No invented measurements, complete interior plan, universal rule or automatic game admission."
+      ]
     }
   ],
   "validatorRules": [

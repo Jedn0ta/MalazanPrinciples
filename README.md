@@ -1,3 +1,5 @@
+> **B364–B373:** [Darujhistan local places and residents](work/malazan_design/whole_bible_expansion_batch_373.md). Nine local place cards, a bounded Berrute profile and source-scoped additions. Older milestones below are historical.
+
 # Malazan Principles
 
 [Aktuální stav bible a ověřené počty](work/malazan_design/production/CURRENT_STATUS.md) · [Uzavřený program B264–B363](work/malazan_design/production/B264_B363_PROGRAM.md) · [Stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).

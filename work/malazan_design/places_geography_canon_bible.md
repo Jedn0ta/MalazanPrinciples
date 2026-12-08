@@ -1124,3 +1124,110 @@ First implementation environment stack:
 4. noble estate infiltration
 5. old wall / gate / market square
 6. optional Shadow/Azath disturbance encounter
+
+
+## Darujhistan local places — B364–B373
+
+The following independently addressable cards retain the original inventory above. Each is a source-limited editorial reference; a later-book detail remains withheld from an earlier-book context. [Sources and local links](production/darujhistan-local-reference-b373.json).
+
+### Phoenix Inn
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — Inside the Phoenix Inn, Kruppe sits at a table near the far wall beneath a gallery. Sorry moves through the crowded room to the bar; the entrance door is on the other side of the room from her later position there. This fixes a few interior relationships without supplying the gallery's full extent or a measured floor plan. Claim: `expansion-b364-gallery-and-bar`; [dossier](whole_bible_expansion_batch_364.md).
+- **`gotm`** — The man stationed on the Phoenix Inn's steps screens arrivals through brief exchanges of recognition. He refuses the armed Sorry unescorted entry and attempts to coerce her; she kills him beside the steps and enters. Crokus subsequently identifies the victim as Chert. This is a particular doorkeeper's conduct and a breach of admission control, not a citywide ban on swords or a standing inn policy. Claim: `expansion-b364-chert-door-control`; [dossier](whole_bible_expansion_batch_364.md).
+- **`gotm`** — Scurve serves Sorry Gredfalan ale in the pewter tankard she requests, then pours two more ales at Meese's request. He requires Crokus to pay before drinking and compares his behaviour with Kruppe's. Service, vessel and a specific credit dispute are established; no price, universal credit rule or complete drinks list follows. Claim: `expansion-b364-scurve-service-payment`; [dossier](whole_bible_expansion_batch_364.md).
+- **`tth`** — The later Phoenix Inn has small rooms on an upper floor. In the described moment, the room containing a sleeping friend and a seated, sleeping councilman is immediately next to the room occupied by the injured assassin. This establishes neighbouring lodging spaces in Toll the Hounds; it does not establish their position in relation to the first-book gallery or the total number of rooms. Claim: `expansion-b371-upper-adjacent-rooms`; [dossier](whole_bible_expansion_batch_371.md).
+- **`tth`** — When Cutter brings the wounded Rallick into the Phoenix Inn, Meese takes charge and examines him on the floor behind the counter while a crowd gathers. She says he will live once the bleeding is stopped. This is an observed response and a contemporary prognosis, not proof of a dedicated infirmary, a formal medical qualification or guaranteed recovery. Claim: `expansion-b371-care-behind-counter`; [dossier](whole_bible_expansion_batch_371.md).
+- **`tth`** — Hanut Orr waits in the alley behind the Phoenix Inn, expecting people to emerge through the kitchen door. Inside, his captive accomplice tells Coll that Orr is in the alley and another man is across the street out front. The narration locates Orr at the rear; the second man's position remains the captive's report. Neither source defines an automatic escape route or a view through the building. Claim: `expansion-b371-rear-kitchen-alley`; [dossier](whole_bible_expansion_batch_371.md).
+- **`gotm`** — The Phoenix Inn is an old corner building with entrance steps, dirty windows admitting yellow light and a worn hanging bird sign. The pursuing hunter watches its doorway from a roof across the street. These are observed appearance and sightline details, not a full interior or a measured distance. Claim: `expansion-b270-phoenix-entrance`; [dossier](whole_bible_expansion_batch_270.md).
+- **`tth`** — Duiker and Scillara walk down from the Estate District through Third Tier Wall into Daru while heading to the Phoenix Inn, which they subsequently reach. This is an attested journey with unlisted intermediate streets, not evidence that the inn immediately adjoins the wall. Claim: `expansion-b267-estate-to-daru-walk`; [dossier](whole_bible_expansion_batch_267.md).
+
+**Limits:** GotM common-room evidence and TtH lodging, treatment and rear-alley evidence are separate states. No complete plan or room count.
+
+### D'Arle Estate
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — From the balcony doorway Crokus sees a four-poster bed to his left, its headboard against the outer wall and mosquito netting pooled on the floor. Opposite are two doors: one opens into a bathing chamber, while the other is closed, made of banded oak and fitted with a large lock. The passage establishes this room's relationships, without identifying what lies beyond the closed door. Claim: `expansion-b365-bed-and-doors`; [dossier](whole_bible_expansion_batch_365.md).
+- **`gotm`** — The room's right-hand wall holds a clothes cupboard and a dressing stand with three hinged polished-silver mirrors. The middle mirror stands flush against the wall and the outer mirrors angle over the tabletop. These furnishings belong to the particular D'Arle room entered by Crokus; they are not a standard specification for noble bedrooms. Claim: `expansion-b365-dressing-furniture`; [dossier](whole_bible_expansion_batch_365.md).
+- **`gotm`** — Crokus uses a fine-toothed, magically hardened saw taken from his uncle's tools to cut the restraining bolt of the balcony door's lock. The operation takes twenty minutes before he nudges the door open. This documents a forced entry and a particular tool, not an unlocked passage, an ordinary lock-pick or a general burglary time. Claim: `expansion-b365-sawn-balcony-lock`; [dossier](whole_bible_expansion_batch_365.md).
+- **`gotm`** — The D'Arle estate is described as third from the summit of Old K'rul's Avenue, which climbs an inner-city hill to a round court with weeds and partly buried dolmens. K'rul Temple stands opposite that court. The wording gives an ordinal position and a local grouping, not a street number or compass bearing for the estate. Claim: `expansion-b271-darle-avenue-position`; [dossier](whole_bible_expansion_batch_271.md).
+- **`gotm`** — Below Crokus's position at the D'Arle estate lies a small garden with a flagstoned patio around a fountain, four corner gas lamps and a bench occupied by a guard. Water descends stone tiers to a shallow pool. The scene provides a specific enclosed garden arrangement rather than a template for every wealthy home. Claim: `expansion-b271-darle-garden`; [dossier](whole_bible_expansion_batch_271.md).
+- **`gotm`** — The selected upper balcony of the D'Arle estate has carved painted wooden columns and a curved connecting arch, a handrail, glazed floor tiles, an iron table and a cushioned chair. Shutters cover a sliding door. Carved handholds help Crokus descend; the source does not establish that the balcony was designed as access from the roof. Claim: `expansion-b271-darle-balcony`; [dossier](whole_bible_expansion_batch_271.md).
+
+**Limits:** Only the cited approach, garden, balcony and selected bedroom are described; the closed oak door has no identified destination.
+
+### Baruk's Estate
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — Baruk's study has broad windows above the street, a map table, a high stool, an ornate silver inkwell and a shelf on which he puts the rolled map. He works on the map with diluted red ink. These observations describe a working room in this scene; the accidental spill is not evidence that the depicted territories have actually changed hands. Claim: `expansion-b366-study-workplace`; [dossier](whole_bible_expansion_batch_366.md).
+- **`gotm`** — Looking down from his study window, Baruk sees workers removing the cobbles directly below: two use picks and three pass the broken stones towards a pile on the pavement, while a foreman studies a scroll beside a wagon. Baruk hears the work and later remarks on the dust. He does not know who controls road maintenance, so his viewpoint alone does not establish the crew's true employer or purpose. Claim: `expansion-b366-street-work-sightline`; [dossier](whole_bible_expansion_batch_366.md).
+- **`gotm`** — Roald knocks at the study and announces an agent. Baruk tells him to have the visitor wait while he rolls away the map; Kruppe is subsequently admitted, and Roald withdraws and closes the door. The sequence shows mediated access and an attempt to put work away before a meeting, without proving that the visitor learned nothing about it. An OCR-damaged phrase in the entrance passage is not used to reconstruct additional people or actions. Claim: `expansion-b366-roald-visitor-control`; [dossier](whole_bible_expansion_batch_366.md).
+- **`gotm`** — At Baruk's house, broad shutters cover a glazed window with an outside ledge; the room contains a desk, a rug and a fireplace. Crone enters at the window after breaking its glass. This describes the room and an exceptional entry, not a normal visitor entrance or a complete layout of Baruk's estate. Claim: `expansion-b271-baruk-study-window`; [dossier](whole_bible_expansion_batch_271.md).
+
+**Limits:** The working study and witnessed visitor sequence do not supply a plan of the whole estate or identify the road crew’s true purpose.
+
+### White Gold's Round
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — White Gold's Round encircles the abandoned Hinter's Tower. The goldsmiths' shops face outward onto the round street beneath coloured awnings, with narrow aisles between them leading towards the ruined compound. Murillio enters the Round from Third Tier Road. The text gives the arrangement and one approach, without a measured radius or a complete street connection map. Claim: `expansion-b367-round-layout`; [dossier](whole_bible_expansion_batch_367.md).
+- **`gotm`** — Individual goldsmith shops have their own guards outside. As afternoon gives way to dusk, the crowds thin, the guards become more wary, some iron storefront grilles are lowered and torches are lit at shops that remain open. This is a staggered closing scene, not proof of a universal curfew or a centrally timed market shutdown. Claim: `expansion-b367-private-guards-and-grilles`; [dossier](whole_bible_expansion_batch_367.md).
+- **`gotm`** — Stories of death and madness keep the tower compound empty and make its approach seem unlikely to the goldsmiths. Murillio nevertheless reaches the grounds through Krute's concealed rear panel. The juxtaposition separates the merchants' expectation of security from an observed access route; it does not settle the truth of every haunting story. Claim: `expansion-b367-ruin-as-security-belief`; [dossier](whole_bible_expansion_batch_367.md).
+
+**Limits:** A market and its surrounding street, not the tower interior. Third Tier Road is an observed approach, not a measured map alignment.
+
+### Krute's Shop
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — Krute admits Murillio through a side door into his shop and leads him to a rear room. Black curtains cover the walls of the first room, and a curtain separates the two rooms. The shop is flanked by stores that are already unlit in this scene. The observed sequence does not specify the rooms' dimensions or make every surrounding shop part of the arrangement. Claim: `expansion-b368-shop-interior-sequence`; [dossier](whole_bible_expansion_batch_368.md).
+- **`gotm`** — Krute opens a hinged panel in the back wall. Murillio crawls through over damp earth, stands outside facing Hinter's Tower and follows an overgrown cobbled path to its open arched entrance. Tree roots have displaced the cobbles. This is a continuous local route, but it does not establish a tunnel network, ordinary public access or entry into the tower's interior. Claim: `expansion-b368-hinged-panel-and-path`; [dossier](whole_bible_expansion_batch_368.md).
+- **`gotm`** — Krute initially presents the rear visit as an inspection of valuable stones, then tells Murillio that worthless stones and fool's gold have been left on the front counter and urges him to hurry. He also says the Guild dislikes Rallick's sharing of its secrets. The public sales performance, the temporary display and Krute's assertion about Guild secrecy remain distinct; no organization-wide access policy is demonstrated. Claim: `expansion-b368-cover-and-secrecy`; [dossier](whole_bible_expansion_batch_368.md).
+
+**Limits:** The concealed access is documented for Murillio’s visit. Its secrecy and availability to other people are not generalized.
+
+### Hinter's Tower
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — Hinter's Tower has mould-covered stone walls that glisten in the fading light. Its arched entrance has no door, and Murillio can see only darkness inside. He approaches the entrance from the compound path but does not inspect the interior in this scene. An unobstructed doorway therefore does not supply an interior plan or prove that entering is safe. Claim: `expansion-b369-outer-fabric`; [dossier](whole_bible_expansion_batch_369.md).
+- **`gotm`** — Rallick leads Murillio to a lower terrace that once overlooked the garden. White stone benches stand amid yellow grass, with a muddy, algae-filled pond below; frogs and mosquitoes are present. They leave the terrace for the path after their discussion. These are local ground features rather than evidence for the design of the entire former garden. Claim: `expansion-b369-terrace-and-pond`; [dossier](whole_bible_expansion_batch_369.md).
+- **`gotm`** — Rallick says that wraiths sometimes crowd the entrance and describes a story in which Hinter sleeps inside while trapping them in his nightmares. Murillio later looks back and sees only darkness beneath the arch. The account preserves Rallick's testimony, its explicitly reported element and Murillio's limited observation; it does not turn the conversation into a directly witnessed supernatural mechanism. Claim: `expansion-b369-haunting-attribution`; [dossier](whole_bible_expansion_batch_369.md).
+
+**Limits:** Grounds and outer entrance are observed. Rallick’s statements about wraiths and Hinter retain their attributed and partly hearsay status.
+
+### Simtal's Estate / Coll's Estate
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`gotm`** — At Simtal's fete, arriving carriages stop at the estate gates and guests approach along a paved walk towards wide steps and the main doors. Simtal speaks of escorting Orr into the main chamber, and the room beyond the wide doorway is already occupied. This connects the reception approach to the house without fixing distances or proving that invitations were checked at a particular point. Claim: `expansion-b370-gates-walk-main-doors`; [dossier](whole_bible_expansion_batch_370.md).
+- **`gotm`** — Murillio and Rallick stand beside an open doorway leading to the patio and garden, with the entrance visible across the crowded chamber. A winding staircase rises from the reception space; Orr notices a guard to one side of it, and Rallick later throws his mask onto the carpeted stairs. These elements describe the fete's circulation and sightlines, not unrestricted visibility through the entire house. Claim: `expansion-b370-chamber-garden-stair`; [dossier](whole_bible_expansion_batch_370.md).
+- **`gotm`** — Orr distinguishes the guard at the staircase as a regular by his uniform and contrasts that uniform with the elites at Majesty Hall. He then recognizes the man from Despot's Barbican. The passage gives Orr's local recognition and comparison; it supplies neither a complete uniform design nor a universal rank table for the City Watch. Claim: `expansion-b370-regular-and-elite-guard`; [dossier](whole_bible_expansion_batch_370.md).
+- **`gotm`** — Rallick watches Lady Sinital's second-floor balcony from the estate garden wall, sheltered beneath a gabled cornice. High garden walls, paved surfaces, trees or other leafy growth, night lighting and the balcony appear in this scene. His concealed vantage establishes a local sightline, not unrestricted visibility from every wall. Claim: `expansion-b271-simtal-wall-vantage`; [dossier](whole_bible_expansion_batch_271.md).
+- **`tth`** — Kruppe announces after the Darujhistan fete that Simtal's estate has become Coll's. Rallick later explicitly says that their plan restored Coll's estate, name and self-respect. The later recollection corroborates the restoration without supplying a conveyance document or a precise reinstatement procedure. Claim: `expansion-b141-coll-restored-estate-council-and-political-opposition-restoration`; [dossier](whole_bible_expansion_batch_141.md).
+
+**Limits:** The fete layout belongs to Simtal’s occupancy in GotM. The earlier restoration record explains the later ownership label, without proving that the furnishings or layout never changed.
+
+### Guild of Blacksmiths Office
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`tth`** — The Guild of Blacksmiths' office has a front room divided by a broad counter, with a clerk seated on a stool behind it using a wooden stylus. The narrator states that the clerk has never wielded the smith's hammer and tongs. The administrative encounter does not establish that the office is itself a working forge, or reveal the rest of the guild building. Claim: `expansion-b372-guild-front-counter`; [dossier](whole_bible_expansion_batch_372.md).
+- **`tth`** — The Blacksmiths’ Guild clerk demands sponsorship by an accredited member. Barathol is refused an apprenticeship because he is already experienced and too old, yet cannot secure a sponsor as a newcomer. The described barrier is this guild’s procedure in this encounter, not a rule for every profession or Daru citizen. Claim: `expansion-b177-daru-guild-admission-exclusion-and-independent-work-admission`; [dossier](whole_bible_expansion_batch_177.md).
+- **`tth`** — When Barathol offers advance dues, the clerk says payment without sponsorship would be treated as a donation and invokes legal precedent. The claim of legal backing is the clerk’s assertion, not a reproduced city statute or an observed court judgment. Claim: `expansion-b177-daru-guild-admission-exclusion-and-independent-work-payment`; [dossier](whole_bible_expansion_batch_177.md).
+
+**Limits:** The administrative front room and clerk’s account are known. No working forge, full floor plan or independently verified legal code is implied.
+
+### Barathol's Darujhistan Smithy
+
+KNIHY / KANON — selected scene evidence, not a complete building survey.
+
+- **`tth`** — At Barathol's Darujhistan smithy, Chaur stands near the back door holding a cooling curl of bronze in tongs. His burn-marked leather apron exposes an insulating weave of aesgir grass, and oversized gloves of the same construction cover his hands and forearms. Barathol directs him to return the metal to the forge, then enters the work yard with its two lit forges. This describes the equipment and circulation in one working scene, not numerical protection ratings or a general workshop plan. Claim: `expansion-b372-chaur-workshop-equipment`; [dossier](whole_bible_expansion_batch_372.md).
+- **`tth`** — City guards announce the smithy's temporary closure on a waste-disposal charge brought by the Guild. Barathol says he uses sewage drains and spills nothing; the officer says an industrial drain runs alongside the common drain and should have been used. These are the parties' accounts during the enforcement action, not an independently surveyed drainage network or a final finding of guilt. Claim: `expansion-b372-drain-complaint`; [dossier](whole_bible_expansion_batch_372.md).
+- **`tth`** — The officer orders the smithy's gas valves sealed and materials and tools impounded pending adjudication and fines. A guard is left to supervise a qualified crew while the squad takes Barathol and Chaur away. The arrest and the supervising guard's remaining presence are narrated; the passage does not itself witness completion of every sealing or inventory task, or establish permanent closure. Claim: `expansion-b372-decommissioning-order`; [dossier](whole_bible_expansion_batch_372.md).
+- **`tth`** — Barathol's Darujhistan workplace includes a work yard with two lit forges. At this stage guild pressure obstructs his material supplies and drives him to black-market alternatives. The two forges describe this workshop, not a uniform specification for all smithies. Claim: `expansion-b270-blacksmith-workyard`; [dossier](whole_bible_expansion_batch_270.md).
+
+**Limits:** This is the later Darujhistan workplace, distinct from Barathol’s Seven Cities hamlet. Operation, temporary closure order and arrest are different stages.

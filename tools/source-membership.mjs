@@ -1,9 +1,19 @@
+import {createHash} from 'node:crypto';
 // Editorial membership follows evidence; disclosure gates are never evidence.
 export function resolvePlaceMembership(entries,places,facts,books){
  const ids=new Set(places.map(p=>p.id)),resolved=new Map();
  for(const entry of entries){
   if(!ids.has(entry.placeId)||resolved.has(entry.placeId)||!entry.claimIds?.length)throw Error('Invalid place membership: '+entry.placeId);
-  for(const id of entry.claimIds){const c=facts.get(id);if(!c||c.entityId!==entry.placeId||!['place','location'].includes(c.claimType)||!(c.evidenceRefs||[]).some(e=>books.includes(e.bookId)))throw Error('Unresolved place evidence: '+id);}
+  const bindings=new Map((entry.reviewedBindings||[]).map(b=>[b.claimId,b]));
+  if(bindings.size!==(entry.reviewedBindings||[]).length||[...bindings.keys()].some(id=>!entry.claimIds.includes(id)))throw Error('Invalid reviewed place bindings');
+  for(const id of entry.claimIds){
+   const c=facts.get(id),binding=bindings.get(id);
+   // A reviewed thematic dossier may describe a distinct place without changing
+   // its canonical claim owner or creating duplicate claim records.
+   const bound=c&&binding&&binding.placeId===entry.placeId&&binding.entityId===c.entityId&&binding.claimType===c.claimType&&binding.reviewSource==='work/malazan_design/production/darujhistan-local-reference-b373.json'&&binding.sourceDigest===createHash('sha256').update(JSON.stringify(c)).digest('hex')&&['place','location','institution','peopleCulture'].includes(c.claimType);
+   const direct=c&&c.entityId===entry.placeId&&['place','location'].includes(c.claimType);
+   if(!c||(!direct&&!bound)||!(c.evidenceRefs||[]).some(e=>books.includes(e.bookId)))throw Error('Unresolved place evidence: '+id);
+  }
   resolved.set(entry.placeId,{...entry,sourceBooks:books.filter(b=>entry.claimIds.some(id=>facts.get(id).evidenceRefs.some(e=>e.bookId===b)))});
  }
  return resolved;

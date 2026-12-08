@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "package": "B364-B373",
+  "censusChanged": false,
+  "identityChanges": [],
+  "profiles": [
+    {
+      "id": "character-berrute",
+      "previousSource": "work/malazan_design/character_tier4_summary_batch_12.md",
+      "previousBodySha256": "269799dc76075f6547f7721cfcc243b0770c025735fe9065d555230ff1e94885",
+      "previousRoute": {
+        "id": "character-berrute",
+        "source": "work/malazan_design/character_tier4_summary_batch_12.md",
+        "heading": "Berrute",
+        "mode": "summary",
+        "batch": "B93",
+        "scopeNote": "Existující stručný souhrn, nově zpřístupněný v B93. Původní knižní hranice a omezení platí; bez nového obsahového auditu či sloučení podle sdíleného aliasu.",
+        "bodySha256": "269799dc76075f6547f7721cfcc243b0770c025735fe9065d555230ff1e94885"
+      },
+      "newSource": "work/malazan_design/character_canon_b364_b373_profiles.md",
+      "claimIds": [
+        "expansion-b373-watch-appearance",
+        "expansion-b373-family-and-duty",
+        "expansion-b373-accepted-substitution"
+      ],
+      "scope": "Promotes a bounded summary to a readable scene profile with visible appearance, attributed family/duty and an observed substitution. Original source and body retained."
+    }
+  ]
+}

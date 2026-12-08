@@ -1,3 +1,5 @@
+> **B364–B373:** [Darujhistan local places and residents](whole_bible_expansion_batch_373.md). Nine local place cards, a bounded Berrute profile and source-scoped additions. Older milestones below are historical.
+
 > [Aktuální stav a počty](production/CURRENT_STATUS.md). Starší datované milníky níže jsou historie.
 
 > **Current continuation:** B294-B313 regional geography and character states are integrated in the containing published revision. The fixed program has 50 completed scopes and 50 planned scopes; B314-B323 chronology, relationships and knowledge are next. [Current scope](production/STAV_BIBLE_PO_B313.md) · [Regions](whole_bible_expansion_batch_303.md) · [Character states](whole_bible_expansion_batch_313.md). Older dated sections below are historical.

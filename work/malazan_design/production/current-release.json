@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "package": "B314-B363",
-  "snapshot": "B363",
-  "date": "2026-12-07",
+  "package": "B364-B373",
+  "snapshot": "B373",
+  "date": "2026-12-08",
   "nextBatch": null,
   "nextPackage": null,
   "knownContinuationPlanComplete": true,
   "wholeBibleComplete": false,
   "program": {
-    "id": "B264-B363",
-    "total": 100,
-    "completed": 100,
+    "id": "B364-B373",
+    "total": 10,
+    "completed": 10,
     "planned": 0
   },
   "counts": {
-    "claims": 1637,
-    "cards": 2093,
+    "claims": 1668,
+    "cards": 2111,
     "characterCount": 1260,
     "readableCharacterViews": 1260,
-    "substantiveCharacterViews": 659,
-    "summaryCharacterViews": 601,
+    "substantiveCharacterViews": 660,
+    "summaryCharacterViews": 600,
     "boundedCharacterNotes": 0,
-    "placeCount": 36,
-    "worldCount": 186,
-    "worldRelationshipCount": 216,
+    "placeCount": 45,
+    "worldCount": 195,
+    "worldRelationshipCount": 238,
     "sceneRecordCount": 611,
     "magicClaims": 339,
-    "readerClaims": 356,
+    "readerClaims": 387,
     "referenceScopes": 50,
     "referenceClaims": 338,
     "knowledgeCases": 20,
@@ -36,10 +36,13 @@
     "documentedAmbiguities": 14
   },
   "sources": {
-    "status": "work/malazan_design/production/STAV_BIBLE_PO_B363.md",
-    "evidence": "work/malazan_design/production/b314-b363-evidence-review.json",
+    "status": "work/malazan_design/production/STAV_BIBLE_PO_B373.md",
+    "evidence": "work/malazan_design/production/b364-b373-evidence-review.json",
     "references": "work/malazan_design/production/curated-reference-register.json",
     "knowledge": "work/malazan_design/production/chronology-knowledge-register.json",
-    "semanticReview": "work/malazan_design/production/b314-b363-semantic-review.json"
-  }
+    "semanticReview": "work/malazan_design/production/b314-b363-semantic-review.json",
+    "localPlaces": "work/malazan_design/production/darujhistan-local-reference-b373.json",
+    "plan": "work/malazan_design/production/b364-b373-plan.json"
+  },
+  "nextAvailableBatch": "B374"
 }

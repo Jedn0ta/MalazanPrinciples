@@ -1,3 +1,5 @@
+> **B364–B373:** [Darujhistan local places and residents](../whole_bible_expansion_batch_373.md). Nine local place cards, a bounded Berrute profile and source-scoped additions. Older milestones below are historical.
+
 > [Aktuální stav a počty](CURRENT_STATUS.md). Starší datované milníky níže jsou historie.
 
 ## Dokončeno B254–B263 — 7. prosince 2026

@@ -23,7 +23,7 @@ test('five event sequences retain narrative order separately from proven chronol
  const wrongBook=structuredClone(all);wrongBook.find(e=>e.eventId==='event_b174_plan').bookId='gotm';assert.throws(()=>validateEditorialSequences(wrongBook,facts),/event evidence/);
 });
 test('place membership requires exact subject and evidence book, not a visibility gate',()=>{
- const entries=json(d+'production/place-source-membership.json').entries,places=parsePlaces(read(d+'places_geography_canon_bible.md')),resolved=resolvePlaceMembership(entries,places,facts,books);assert.equal(resolved.size,14);assert.deepEqual(resolved.get('place-assail-north-assail').sourceBooks,['moi']);assert.match(resolved.get('place-assail-north-assail').scope,/North Assail.*unverified/);
+ const entries=json(d+'production/place-source-membership.json').entries,places=parsePlaces(read(d+'places_geography_canon_bible.md')),resolved=resolvePlaceMembership(entries,places,facts,books);assert.equal(resolved.size,entries.length);assert.equal(entries.filter(e=>!e.reviewedBindings).length,14);assert.deepEqual(resolved.get('place-assail-north-assail').sourceBooks,['moi']);assert.match(resolved.get('place-assail-north-assail').scope,/North Assail.*unverified/);
  const wrong=structuredClone(entries);wrong[0].claimIds=[entries[1].claimIds[0]];assert.throws(()=>resolvePlaceMembership(wrong,places,facts,books),/place evidence/);
  const noSource=new Map(facts),first=entries[0].claimIds[0];noSource.set(first,{...facts.get(first),evidenceRefs:[],safeVisibleFromBook:'gotm'});assert.throws(()=>resolvePlaceMembership(entries,places,noSource,books),/place evidence/);
 });
