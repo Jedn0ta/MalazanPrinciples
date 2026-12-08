@@ -36,7 +36,9 @@ test('all central composite gates follow their latest evidence, not first appear
 
 test('real late identities and outcomes cannot enter early prose, search or identifiers',()=>{
  const early=JSON.stringify(pack('gotm'));
- assert.doesNotMatch(early,/Turudal|Errastas|Ulfas|Ulshun|Unn:|Rucket|Rake's burial|Coral consequences|future|alias|bodySource|retiredCardIds/i);
+ assert.doesNotMatch(early,/Turudal|Errastas|Ulfas|Ulshun|Unn:|Rucket|Rake's burial|Coral consequences/i);
+ // Ordinary prose may discuss prediction; editorial metadata must still be absent.
+ assert.doesNotMatch(early,/"(?:future|alias|bodySource|retiredCardIds)"\s*:/i);
  const mt=pack('mt').cards.filter(c=>c.text.startsWith('Unn:'));
  assert.equal(mt.length,1);assert.match(mt[0].text,/harbour-front/);assert.doesNotMatch(mt[0].text,/Gerun|Rucket|killed/);
  assert.ok(pack('rg').cards.some(c=>c.text.startsWith('Unn:')&&c.text.includes('Rucket names Unn')));

@@ -1,3 +1,5 @@
+> **B374–B378:** [Darujhistan civic places and taverns](work/malazan_design/production/B374_B378_DARUJHISTAN.md). Five place cards with source-scoped additions. Older milestones below are historical.
+
 > **B364–B373:** [Darujhistan local places and residents](work/malazan_design/whole_bible_expansion_batch_373.md). Nine local place cards, a bounded Berrute profile and source-scoped additions. Older milestones below are historical.
 
 # Malazan Principles

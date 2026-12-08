@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {LOCAL_PLACE_PACKAGES} from './local-place-packages.mjs';
 // Editorial membership follows evidence; disclosure gates are never evidence.
 export function resolvePlaceMembership(entries,places,facts,books){
  const ids=new Set(places.map(p=>p.id)),resolved=new Map();
@@ -10,7 +11,7 @@ export function resolvePlaceMembership(entries,places,facts,books){
    const c=facts.get(id),binding=bindings.get(id);
    // A reviewed thematic dossier may describe a distinct place without changing
    // its canonical claim owner or creating duplicate claim records.
-   const bound=c&&binding&&binding.placeId===entry.placeId&&binding.entityId===c.entityId&&binding.claimType===c.claimType&&binding.reviewSource==='work/malazan_design/production/darujhistan-local-reference-b373.json'&&binding.sourceDigest===createHash('sha256').update(JSON.stringify(c)).digest('hex')&&['place','location','institution','peopleCulture'].includes(c.claimType);
+   const bound=c&&binding&&binding.placeId===entry.placeId&&binding.entityId===c.entityId&&binding.claimType===c.claimType&&LOCAL_PLACE_PACKAGES.some(p=>p.registry===binding.reviewSource)&&binding.sourceDigest===createHash('sha256').update(JSON.stringify(c)).digest('hex')&&['place','location','institution','peopleCulture'].includes(c.claimType);
    const direct=c&&c.entityId===entry.placeId&&['place','location'].includes(c.claimType);
    if(!c||(!direct&&!bound)||!(c.evidenceRefs||[]).some(e=>books.includes(e.bookId)))throw Error('Unresolved place evidence: '+id);
   }

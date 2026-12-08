@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "package": "B374-B378",
+  "scope": "Five separately addressable civic and tavern places; one reported information link, not an ordinary traversable route. No coordinates or automatic game admission.",
+  "places": [
+    {
+      "placeId": "place-majesty-hall",
+      "name": "Majesty Hall",
+      "claimIds": [
+        "expansion-b374-calendar-disc",
+        "expansion-b374-year-name-interpretation",
+        "expansion-b374-baruk-civic-account",
+        "expansion-b272-majesty-hill-setting"
+      ],
+      "newClaimIds": [
+        "expansion-b374-calendar-disc",
+        "expansion-b374-year-name-interpretation",
+        "expansion-b374-baruk-civic-account"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b272-majesty-hill-setting"
+      ],
+      "scope": "The calendar, surrounding park and Council are documented separately. No complete interior, voting procedure, verified prophecy or mechanically reconstructed calendar is supplied.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-despot-s-barbican",
+      "name": "Despot's Barbican",
+      "claimIds": [
+        "expansion-b375-basalt-and-night-watch",
+        "expansion-b375-meeting-observation",
+        "expansion-b375-postern-note-channel",
+        "expansion-b272-despots-barbican",
+        "expansion-b267-spice-quarter-descent"
+      ],
+      "newClaimIds": [
+        "expansion-b375-basalt-and-night-watch",
+        "expansion-b375-meeting-observation",
+        "expansion-b375-postern-note-channel"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b272-despots-barbican",
+        "expansion-b267-spice-quarter-descent"
+      ],
+      "scope": "The surviving civic gate is distinct from an outer-wall entrance. Recognizing visitors, reporting a meeting and knowing its purpose are different levels of knowledge.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-boar-s-tears",
+      "name": "Boar's Tears",
+      "claimIds": [
+        "expansion-b376-corner-table-and-wine",
+        "expansion-b376-unsold-darle-goods",
+        "expansion-b270-boars-tears"
+      ],
+      "newClaimIds": [
+        "expansion-b376-corner-table-and-wine",
+        "expansion-b376-unsold-darle-goods"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b270-boars-tears"
+      ],
+      "scope": "This is the tavern outside the East Gate in Worrytown. A particular meeting does not make the entire business a Guild office or provide a general price list.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-k-rul-temple",
+      "name": "K'rul Temple",
+      "claimIds": [
+        "expansion-b377-abandoned-temple-fabric",
+        "expansion-b377-belfry-arrival-and-misidentification",
+        "expansion-b377-spell-assisted-descent",
+        "expansion-b271-darle-avenue-position",
+        "expansion-b268-belfry-approach",
+        "expansion-b272-krul-belfry-fabric",
+        "expansion-b272-temple-to-bar",
+        "expansion-b272-bar-main-floor",
+        "expansion-b272-bar-upper-floor",
+        "expansion-b272-bar-closure-state"
+      ],
+      "newClaimIds": [
+        "expansion-b377-abandoned-temple-fabric",
+        "expansion-b377-belfry-arrival-and-misidentification",
+        "expansion-b377-spell-assisted-descent"
+      ],
+      "inheritedClaimIds": [
+        "expansion-b271-darle-avenue-position",
+        "expansion-b268-belfry-approach",
+        "expansion-b272-krul-belfry-fabric",
+        "expansion-b272-temple-to-bar",
+        "expansion-b272-bar-main-floor",
+        "expansion-b272-bar-upper-floor",
+        "expansion-b272-bar-closure-state"
+      ],
+      "scope": "GotM temple evidence, the MoI tavern conversion and TtH rooms and closure are separate states. A later arrival does not fill every omitted movement, and magical descent is not an ordinary traversable connection.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "placeId": "place-quip-s-bar",
+      "name": "Quip's Bar",
+      "claimIds": [
+        "expansion-b378-sloped-street-and-collision",
+        "expansion-b378-taproom-and-service-rooms",
+        "expansion-b378-temporary-trygalle-contact"
+      ],
+      "newClaimIds": [
+        "expansion-b378-sloped-street-and-collision",
+        "expansion-b378-taproom-and-service-rooms",
+        "expansion-b378-temporary-trygalle-contact"
+      ],
+      "inheritedClaimIds": [],
+      "scope": "All selected evidence is from TtH. The temporary presence of Trygalle shareholders is distinct from the Guild’s offices, and the street damage belongs to this incident.",
+      "coordinates": null,
+      "gameAdmission": "not-admitted"
+    }
+  ],
+  "relations": [
+    {
+      "from": "place-despot-s-barbican",
+      "to": "place-baruk-s-estate",
+      "label": "Reported information reaches Baruk through the postern note channel",
+      "claimIds": [
+        "expansion-b375-meeting-observation",
+        "expansion-b375-postern-note-channel"
+      ],
+      "voice": "Narrated observation and receipt; no surveyed route or witnessed note insertion",
+      "visibleFromBook": "gotm"
+    }
+  ],
+  "profileIds": [],
+  "claimDigests": {
+    "expansion-b374-calendar-disc": "8e9be23e2e307ddaf1ce4bd17dbc8d4fbb32e79b062cfc7a5a1609cc6dc9a040",
+    "expansion-b374-year-name-interpretation": "c820112d9d721424dcb67552bc03f45a73a29df650cd55c751c96c21002f23f9",
+    "expansion-b374-baruk-civic-account": "60562a2624afc609212c66f1d7e176643a7e7064e9a2b6205e98bbe00c172803",
+    "expansion-b272-majesty-hill-setting": "300c6704659091f5d1441a01c0d3112f5a5bb8bb8e5ef810f81b4996dec4fd73",
+    "expansion-b375-basalt-and-night-watch": "b55baca309148587b3a82a0093d2ab300f5ab9e1931317bd4aefc85121eeff91",
+    "expansion-b375-meeting-observation": "7d419b5418e1fb1d3737381bfaf1b5ed654dac86f6b09aeeb6346c34b0ef1847",
+    "expansion-b375-postern-note-channel": "5fe56dec4715e5bdf0fa6e4c04956b59a8e4d8884963d24cbda0aecc4e25e59c",
+    "expansion-b272-despots-barbican": "34e0ec936cfc0021f0ca0a43c3653639750790f9fcbaf8c61127a43e132add6e",
+    "expansion-b267-spice-quarter-descent": "fb3cf569d0975c026ba4b3c544d188ccfccee9402b1be521e6183c273f0004e9",
+    "expansion-b376-corner-table-and-wine": "f5b4e1121920222f5163acccfa1d3f7c0b6f37a1a98d885b834a8d889be00bb6",
+    "expansion-b376-unsold-darle-goods": "610ffe1065886f51b65dcf7757da0c862337f1e3ddac0d730f6fba4d7eafbc82",
+    "expansion-b270-boars-tears": "bdcc3cb9b0a44b37b75cad536bd8b87745ac88f0fc49be3adb3df72b696d6633",
+    "expansion-b377-abandoned-temple-fabric": "394de34b1529322a6ce40f98a1e370643e54e65c3047c341bdc15dc9781d2662",
+    "expansion-b377-belfry-arrival-and-misidentification": "ec960646c46d6a36418eb6ae5d30826159061a711a9d269b58bbb186689262ed",
+    "expansion-b377-spell-assisted-descent": "9f8acaf2b83f660b4fc53e2ba0f16b56553e109357c04356b80452dbc3f6eee6",
+    "expansion-b271-darle-avenue-position": "846013501e0a81be697f668b74f9e15dcbb1c6008268bc03a60dbcdf0d6a8ac1",
+    "expansion-b268-belfry-approach": "67a78bc8803e2a0213b2cc67e63d0ce5a87f1f19d81c15d471f90a8303a44d3e",
+    "expansion-b272-krul-belfry-fabric": "307b0869b66b78a2eba51a3674fee3686c1d9a1a112f6cff92cd8cbbebcccc17",
+    "expansion-b272-temple-to-bar": "1666e03703693d86c545cc936032fa3c22763ced36e1bf01ef62e553b70ccf75",
+    "expansion-b272-bar-main-floor": "b9755116dfe9dc09f0aed71c38baa8afefc6bd455fe998c0f542f00d0e7a2910",
+    "expansion-b272-bar-upper-floor": "9fae142f70f3fb105035c7d46851f5bc43a371feb2410a8120dcd39a8d49c6aa",
+    "expansion-b272-bar-closure-state": "f771ecf957c9662a1a8981182aee6003fce564dd4092d7e9691130a7faf75e72",
+    "expansion-b378-sloped-street-and-collision": "8471e7c0fc68afd9d8f630285d6ce466088246aa4c2d7f0a01e44ce5ed7edb55",
+    "expansion-b378-taproom-and-service-rooms": "cde20ef0df6afb4c62b2175b5b3b1568b31855f43dfb32375efb1ffbb7889043",
+    "expansion-b378-temporary-trygalle-contact": "5dcc9e87bffeb27e5631bb8ba235ac567440a37c03782737781117d49e3d0342"
+  }
+}

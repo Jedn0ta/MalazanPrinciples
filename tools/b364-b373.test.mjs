@@ -36,7 +36,7 @@ test('Every new reader text has a valid review and later premises remain unavail
 });
 test('Thematic evidence binds only to its separately reviewed place without duplicating claims',()=>{
  const entries=json(p+'place-source-membership.json').entries,places=parsePlaces(read(d+'places_geography_canon_bible.md')),facts=new Map(json(d+'canon_evidence_index_seed.json').claims.map(c=>[c.claimId,c]));
- const selected=entries.filter(e=>e.reviewedBindings);assert.equal(selected.length,9);
+ const selected=entries.filter(e=>e.reviewedBindings?.some(b=>b.reviewSource===p+'darujhistan-local-reference-b373.json'));assert.equal(selected.length,9);
  const resolved=resolvePlaceMembership(selected,places,facts,books);assert.deepEqual(resolved.get('place-phoenix-inn').sourceBooks,['gotm','tth']);
  assert.deepEqual(resolved.get('place-guild-of-blacksmiths-office').sourceBooks,['tth']);
  for(const change of [e=>e.placeId='place-darujhistan',e=>e.reviewedBindings[0].entityId='invented',e=>e.reviewedBindings[0].sourceDigest='bad',e=>e.reviewedBindings.pop()]){const changed=structuredClone(selected);change(changed[0]);assert.throws(()=>resolvePlaceMembership(changed,places,facts,books));}
