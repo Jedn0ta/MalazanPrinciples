@@ -1,0 +1,23 @@
+# Aktuální stav Malazské bible
+
+**B314-B363 — 2026-12-07.** Pevný program B264-B363: 100 / 100 témat dokončeno v deklarovaném rozsahu. Úplnost celé bible se netvrdí.
+
+| Evidence a katalog | Počet |
+| --- | ---: |
+| Strukturovaná tvrzení | 1637 |
+| Karty celkem | 2093 |
+| Postavy | 1260 |
+| Rozšířené profily | 659 |
+| Stručné souhrny postav | 601 |
+| Místa | 36 |
+| Tematické karty světa | 186 |
+| Starší scénové záznamy | 611 |
+| Prověřené knižní texty | 356 |
+| Otevřené otázky | 5 |
+| Zdokumentované nejednoznačnosti | 14 |
+
+Jednotky se překrývají. Počet tvrzení není počet jedinečných faktů a přístup podle knihy nenahrazuje posouzení scény ani znalostí postavy.
+
+[Obsah posledního balíku](STAV_BIBLE_PO_B363.md) · [Evidence](b314-b363-evidence-review.json) · [Přezkum nejasností](SEMANTIC_REVIEW_AFTER_B363.md) · [Pevný program](B264_B363_PROGRAM.md) · [Katalog](../../../catalog/INDEX.md) · [Knižní výběr](../../../catalog/index.html).
+
+Samostatné herní dávky B206–B233 nejsou tímto stavem označeny za dokončené. Další práce vychází z konkrétní nové evidence; nový číselný program není automaticky založen.

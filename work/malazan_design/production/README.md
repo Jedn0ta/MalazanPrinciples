@@ -1,3 +1,5 @@
+> [Aktuální stav a počty](CURRENT_STATUS.md). Starší datované milníky níže jsou historie.
+
 ## Dokončeno B254–B263 — 7. prosince 2026
 
 Všech deset dávek o magii: **38 nových strukturovaných tvrzení, 9 tematických kapitol a 26 propojených karet situací**. Doklady ze všech deseti knih, 65 stran textové extrakce. [Stav a obsah](STAV_BIBLE_PO_B263.md), [karty magie](../whole_bible_expansion_batch_263.md), [doklady](b254-b263-evidence-review.json), [kontroly](b254-b263-validation.json). Starší milníky níže jsou historie.

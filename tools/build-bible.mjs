@@ -1,3 +1,5 @@
+import {CURRENT,renderCurrentStatus} from './current-release.mjs';
+import {loadCuratedReferences,renderCuratedReference,attachCuratedRoutes} from './curated-reference.mjs';
 import {loadRegionalCharacterStates,attachRegionalCharacterRoutes,renderRegionalCharacterStates} from './regional-character-states.mjs';
 import {loadIndividualCapabilities,attachIndividualCapabilityRoutes,renderIndividualCapabilities} from './individual-capabilities.mjs';
 import {loadMagicSystemAtlas,attachMagicSystemRoutes,renderMagicSystemAtlas} from './magic-system-atlas.mjs';
@@ -21,13 +23,16 @@ const write=(p,t)=>{fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true
 const dir='work/malazan_design/';
 const characters=parseCharacters(read(dir+'named_character_information_catalog.md'));
 const places=parsePlaces(read(dir+'places_geography_canon_bible.md'));
+const curated=loadCuratedReferences(read);
+for(const entry of curated.registry.entries)write(entry.source,renderCuratedReference(curated,entry));
 const world=loadWorldCatalog(read,[...characters,...places]);
 const scenes=loadSceneCatalogs(read,[...characters,...places,...world.cards]);
 const cards=[...characters,...places,...world.cards,...scenes.cards];
 attachWorldRelationships(cards,world.relations);
 if(new Set(cards.map(c=>c.id)).size!==cards.length)throw Error('Duplicate canonical card IDs');
 const docs=fs.readdirSync(path.join(root,dir)).filter(n=>/^character_(audit|tier|canon).*\.md$/.test(n)).sort();
-const inputs=new Map([...world.inputs,...scenes.inputs]);
+const inputs=new Map([...world.inputs,...scenes.inputs,...curated.inputs]);
+for(const p of [dir+'production/current-release.json',dir+'production/b314-b363-semantic-review.json',dir+'production/b314-b363-profile-review.json'])inputs.set(p,hash(read(p)));
 const thematic=loadThematicScenes(read,cards);
 for(const [p,h] of thematic.inputs)inputs.set(p,h);
 write(dir+'whole_bible_expansion_batch_253.md',renderThematicScenes(thematic));
@@ -59,8 +64,8 @@ const b131EvidencePath=dir+'production/b131-b140-evidence-review.json';inputs.se
 const b121EvidencePath=dir+'production/b121-b130-evidence-review.json';inputs.set(b121EvidencePath,hash(read(b121EvidencePath)));
 const b111EvidencePath=dir+'production/b111-b120-evidence-review.json';inputs.set(b111EvidencePath,hash(read(b111EvidencePath)));
 const b101EvidencePath=dir+'production/b101-b110-evidence-review.json';inputs.set(b101EvidencePath,hash(read(b101EvidencePath)));
-write(dir+'production/book-coverage-after-b313.json',JSON.stringify(coverage,null,2)+'\n');
-for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b313.md',renderBookCoverage(book,'B313'));
+write(dir+'production/book-coverage-after-b363.json',JSON.stringify(coverage,null,2)+'\n');
+for(const book of coverage.books)write(dir+'production/coverage-'+book.book+'-after-b363.md',renderBookCoverage(book,CURRENT.snapshot));
 const b91EvidencePath=dir+'production/b91-b94-evidence-review.json';inputs.set(b91EvidencePath,hash(read(b91EvidencePath)));
 const worldEvidencePath=dir+'production/b85-b88-evidence-review.json';inputs.set(worldEvidencePath,hash(read(worldEvidencePath)));
 const kchainEvidencePath=dir+'production/b89-b90-evidence-review.json';inputs.set(kchainEvidencePath,hash(read(kchainEvidencePath)));
@@ -127,7 +132,8 @@ attachDarujhistanRoutes(cards,atlas);
 attachMagicSystemRoutes(cards,systems);
 attachIndividualCapabilityRoutes(cards,capabilities);
 attachRegionalCharacterRoutes(cards,regionalStates);
-const manifest={schemaVersion:1,regionalGeographyEntryCount:regionalStates.entries.filter(e=>e.kind==='geography').length,characterStateEntryCount:regionalStates.entries.filter(e=>e.kind==='character-state').length,individualCapabilityCount:capabilities.entries.length,magicSystemEntryCount:systems.entries.length,darujhistanSpatialRelationCount:atlas.relations.length,magicCaseCount:magic.cases.length,editorialSceneDossierCount:thematic.scenes.length,relationshipStateCount:thematic.states.length,scope:'Internal editorial catalog; contains all-book spoilers. Scene records can overlap and are not unique entities. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,sceneRecordCount:scenes.cards.length,sceneRecordsByDomain:scenes.counts,readableCharacterViews:characters.filter(c=>c.body).length,substantiveCharacterViews:characters.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:characters.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:characters.filter(c=>c.bodyKind==='bounded-note').length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
+attachCuratedRoutes(cards,curated);
+const manifest={schemaVersion:1,currentPackage:CURRENT.package,curatedReferenceCount:curated.registry.entries.length,knowledgeCaseCount:curated.links.knowledge.length,stateChainCount:curated.links.chains.length,regionalGeographyEntryCount:regionalStates.entries.filter(e=>e.kind==='geography').length,characterStateEntryCount:regionalStates.entries.filter(e=>e.kind==='character-state').length,individualCapabilityCount:capabilities.entries.length,magicSystemEntryCount:systems.entries.length,darujhistanSpatialRelationCount:atlas.relations.length,magicCaseCount:magic.cases.length,editorialSceneDossierCount:thematic.scenes.length,relationshipStateCount:thematic.states.length,scope:'Internal editorial catalog; contains all-book spoilers. Scene records can overlap and are not unique entities. Not a reader-safe filtered edition.',characterCount:characters.length,placeCount:places.length,worldCount:world.cards.length,worldRelationshipCount:world.relations.length,sceneRecordCount:scenes.cards.length,sceneRecordsByDomain:scenes.counts,readableCharacterViews:characters.filter(c=>c.body).length,substantiveCharacterViews:characters.filter(c=>c.bodyKind==='profile').length,summaryCharacterViews:characters.filter(c=>c.bodyKind==='summary').length,boundedCharacterNotes:characters.filter(c=>c.bodyKind==='bounded-note').length,sourceFingerprints:Object.fromEntries(inputs),reviewScreen,briefs:results};
 const batches=docs.filter(n=>/^character_tier3_profile_batch_/.test(n)).map(n=>{
  const text=read(dir+n);return {file:dir+n,status:text.match(/Status: ([^.\n]+)/)?.[1]||'unreported',profiles:[...text.matchAll(/^## (.+)$/gm)].map(m=>m[1]).filter(x=>x!=='Review boundary and propagation')};
 });
@@ -135,5 +141,6 @@ write(dir+'production/tier3-progress.json',JSON.stringify({meaning:'Document dec
 write('catalog/data.js','window.BIBLE_PACKED = '+JSON.stringify(gzipSync(JSON.stringify({manifest,cards,redirects})).toString('base64'))+';\n');
 write(dir+'production/impact-report.json',JSON.stringify(results,null,2)+'\n');
 write(dir+'production/catalog-manifest.json',JSON.stringify(manifest,null,2)+'\n');
-write('catalog/INDEX.md','[Regional geography B303](../work/malazan_design/whole_bible_expansion_batch_303.md) · [Character states B313](../work/malazan_design/whole_bible_expansion_batch_313.md) · [Individual capabilities B293](../work/malazan_design/whole_bible_expansion_batch_293.md) · [Magic systems and exceptions B283](../work/malazan_design/whole_bible_expansion_batch_283.md) · [Darujhistan textual atlas B273](../work/malazan_design/whole_bible_expansion_batch_273.md) · [Expansion program](../work/malazan_design/production/B264_B363_PROGRAM.md)\n\n# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\n[Karty magických situací B263](../work/malazan_design/whole_bible_expansion_batch_263.md) · [Propojené scénové podklady B253](../work/malazan_design/whole_bible_expansion_batch_253.md).\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b313.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
+write(dir+'production/CURRENT_STATUS.md',renderCurrentStatus(CURRENT));
+write('catalog/INDEX.md','[Current release](../work/malazan_design/production/CURRENT_STATUS.md) · [Chronology and knowledge](../work/malazan_design/whole_bible_expansion_batch_314.md) · [Objects and life](../work/malazan_design/whole_bible_expansion_batch_343.md) · [English art and writing](../work/malazan_design/whole_bible_expansion_batch_353.md) · [Program closure](../work/malazan_design/whole_bible_expansion_batch_363.md)\n\n[Regional geography B303](../work/malazan_design/whole_bible_expansion_batch_303.md) · [Character states B313](../work/malazan_design/whole_bible_expansion_batch_313.md) · [Individual capabilities B293](../work/malazan_design/whole_bible_expansion_batch_293.md) · [Magic systems and exceptions B283](../work/malazan_design/whole_bible_expansion_batch_283.md) · [Darujhistan textual atlas B273](../work/malazan_design/whole_bible_expansion_batch_273.md) · [Expansion program](../work/malazan_design/production/B264_B363_PROGRAM.md)\n\n# Jednotné karty bible\n\nInterní katalog se spoilery všech knih. HTML prohlížeč: stáhněte repozitář a otevřete `catalog/editor.html`; GitHub samotný HTML aplikaci nevykresluje. Stabilní URL karty je `editor.html#ID`.\n\n[Karty magických situací B263](../work/malazan_design/whole_bible_expansion_batch_263.md) · [Propojené scénové podklady B253](../work/malazan_design/whole_bible_expansion_batch_253.md).\n\nPokrytí všech deseti knih: '+coverage.books.map(b=>'['+b.title+'](../'+dir+'production/coverage-'+b.book+'-after-b363.md)').join(' · ')+'.\n\n'+cards.map(c=>`- **${c.name}** — ID: \`${c.id}\`; [podklad](../${c.source})${c.routes.length?' · '+c.routes.map(r=>`[${r.label}](../${r.path})`).join(' · '):''}`).join('\n')+'\n');
 console.log(JSON.stringify({characters:characters.length,places:places.length,substantiveViews:manifest.substantiveCharacterViews,briefs:briefs.length,requiresReview:results.filter(x=>x.status==='requires-review').length}));

@@ -80808,6 +80808,1490 @@
         "B294-B313: complete cited extraction pages read and corpus-matched.",
         "Evidence status and source voice remain explicit. A book disclosure gate is not chronological order, universal travel time or viewpoint knowledge."
       ]
+    },
+    {
+      "claimId": "expansion-b315-nawahl-clam-porter",
+      "entityId": "character-nawahl-ebur",
+      "claimType": "identity",
+      "claimSummary": "The merchant calls himself Nawahl Ebur of Pan'potsun. He addresses an undead servant as Clam; the servant begins to give his former name, Iryn Thalar, before his master silences him. This names the merchant persona and a particular porter in the encounter, without revealing another identity for the merchant in this book.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "identity",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "The merchant introduces himself and silences his porter",
+          "evidenceSummary": "Nawahl self-introduction and the undead servant's interrupted answer",
+          "searchQuery": "nawahl clam porter",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_315.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b317-gryllen-wagon-identification",
+      "entityId": "character-nawahl-ebur",
+      "claimType": "identity",
+      "claimSummary": "At the burned wagon Pearl identifies the rats as the D'ivers Gryllen, hears the surviving porter identify himself as Clam and confirms that the porter served Gryllen. He then explicitly identifies the gnawed remains at Gryllen's wagon as Kulp and the nearby burned body as Baudin, recalling the group with Felisin and Heboric. This is a contextual identification by the investigators; Pearl's uncertainty about Gryllen's current survival and Lostara's further deductions remain separate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "identity",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 643,
+          "sceneContext": "Pearl and Lostara investigate a burned wagon and nearby remains",
+          "evidenceSummary": "Pearl identification and reconstruction, with Lostara deductions",
+          "searchQuery": "gryllen wagon identification",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0643.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 644,
+          "sceneContext": "Pearl and Lostara investigate a burned wagon and nearby remains",
+          "evidenceSummary": "Pearl identification and reconstruction, with Lostara deductions",
+          "searchQuery": "gryllen wagon identification",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0644.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 645,
+          "sceneContext": "Pearl and Lostara investigate a burned wagon and nearby remains",
+          "evidenceSummary": "Pearl identification and reconstruction, with Lostara deductions",
+          "searchQuery": "gryllen wagon identification",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0645.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 646,
+          "sceneContext": "Pearl and Lostara investigate a burned wagon and nearby remains",
+          "evidenceSummary": "Pearl identification and reconstruction, with Lostara deductions",
+          "searchQuery": "gryllen wagon identification",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0646.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_317.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-circle-breaker-guard-network",
+      "entityId": "character-circle-breaker",
+      "claimType": "identity",
+      "claimSummary": "Circle Breaker serves as a city guard while covertly reporting to the Eel. He memorizes the faces of the councillors meeting at Despot's Barbican and sends information onward; Baruk receives a report naming Turban Orr and Feder. The guard's inconspicuous public features and private intelligence work are distinct parts of the same role.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "identity",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 193,
+          "sceneContext": "The watch at Despot's Barbican and Baruk reading the report",
+          "evidenceSummary": "Narration of the guard and the contents of his message",
+          "searchQuery": "circle breaker guard network",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0193.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 194,
+          "sceneContext": "The watch at Despot's Barbican and Baruk reading the report",
+          "evidenceSummary": "Narration of the guard and the contents of his message",
+          "searchQuery": "circle breaker guard network",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-circle-breaker-recipient-limit",
+      "entityId": "character-circle-breaker",
+      "claimType": "relationship",
+      "claimSummary": "Baruk knows Circle Breaker as the Eel's servant but has not established either man's identity. He considers investigating the writer and chooses to continue accepting the information without doing so. Receiving a useful report therefore does not imply personal acquaintance with its sender or knowledge of the entire network.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "relationship",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 194,
+          "sceneContext": "Baruk considers identifying the writer",
+          "evidenceSummary": "Baruk private deliberation",
+          "searchQuery": "circle breaker recipient limit",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0194.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-circle-breaker-retirement-order",
+      "entityId": "character-circle-breaker",
+      "claimType": "state",
+      "claimSummary": "At the fete Kruppe hands the guard a scroll ordering Circle Breaker's retirement. It directs him to the Enskalader at the Dhavran trader's pier and promises an estate and title in Dhavran. The passage establishes receipt of the instructions and the offered arrangements, not completed boarding, a witnessed sea voyage or arrival at the estate.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 607,
+          "sceneContext": "Kruppe delivers a scroll at the fete",
+          "evidenceSummary": "Observed delivery and the written retirement instructions",
+          "searchQuery": "circle breaker retirement order",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0607.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 608,
+          "sceneContext": "Kruppe delivers a scroll at the fete",
+          "evidenceSummary": "Observed delivery and the written retirement instructions",
+          "searchQuery": "circle breaker retirement order",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0608.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-circle-breaker-departure",
+      "entityId": "character-circle-breaker",
+      "claimType": "state",
+      "claimSummary": "After Turban Orr's death, Circle Breaker adjusts his sword belt and heads for the estate's doors. He passes the apparently sleeping man in the cherub mask and continues towards the streets, thinking his work finished. His departure is observed; neither explicit recognition of the Eel nor his later arrival in Dhavran is shown here.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 615,
+          "sceneContext": "The guard leaves the estate after the duel",
+          "evidenceSummary": "Circle Breaker viewpoint and narrated movement",
+          "searchQuery": "circle breaker departure",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0615.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-mammot-guardian",
+      "entityId": "character-mammot",
+      "claimType": "relationship",
+      "claimSummary": "Mammot raised Crokus after the boy's parents died of the Winged Plague when he was four. Crokus remembers an uncle who offered a scholarly upbringing, while he preferred the streets and rooftops. The family relationship and upbringing are supported without making Mammot the instructor of every criminal skill Crokus acquired.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "relationship",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 215,
+          "sceneContext": "Crokus reflects at the Phoenix Inn",
+          "evidenceSummary": "Crokus recollection of his childhood",
+          "searchQuery": "mammot guardian",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0215.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-mammot-household-and-values",
+      "entityId": "character-mammot",
+      "claimType": "identity",
+      "claimSummary": "Mammot prepares herbal tea in a modest room with a desk, scattered papers, two worn chairs and his winged companion Moby. He questions conventional ownership rights, worries about the risks Crokus takes and stresses concentration. These expressed views belong to Mammot; they are not a statement of Darujhistan's law or every scholar's ethics.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "identity",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 362,
+          "sceneContext": "Tea in Mammot's rooms",
+          "evidenceSummary": "Observed household and Mammot own explanation",
+          "searchQuery": "mammot household and values",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0362.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 363,
+          "sceneContext": "Tea in Mammot's rooms",
+          "evidenceSummary": "Observed household and Mammot own explanation",
+          "searchQuery": "mammot household and values",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0363.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-mammot-history-and-teaching",
+      "entityId": "character-mammot",
+      "claimType": "character",
+      "claimSummary": "Mammot is beginning the fifth volume of his history of Darujhistan and offers Crokus an education that could open civic doors. His estimate of roughly a year concerns full-time study, not a guaranteed Council appointment. His account of the city's origin and ancient peoples remains a scholar's telling to his nephew, with deliberate pauses and limits to what he explains.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "character",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 363,
+          "sceneContext": "Crokus asks about Mammot's writing",
+          "evidenceSummary": "Mammot discusses his work and proposes lessons",
+          "searchQuery": "mammot history and teaching",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0363.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 364,
+          "sceneContext": "Crokus asks about Mammot's writing",
+          "evidenceSummary": "Mammot discusses his work and proposes lessons",
+          "searchQuery": "mammot history and teaching",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0364.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 365,
+          "sceneContext": "Crokus asks about Mammot's writing",
+          "evidenceSummary": "Mammot discusses his work and proposes lessons",
+          "searchQuery": "mammot history and teaching",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0365.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-mammot-trance-and-return",
+      "entityId": "character-mammot",
+      "claimType": "state",
+      "claimSummary": "Rake explains Mammot's unresponsive state as a warren investigation trapped around the barrow. When Mammot later appears alert, he reports having withdrawn unnoticed; Baruk identifies him as one of the Cabal. The diagnosis, outward recovery and Mammot's reassurance are separate pieces of evidence, not proof that all danger has ended.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 513,
+          "sceneContext": "Baruk and Rake examine the trance; Mammot later returns",
+          "evidenceSummary": "Rake diagnosis followed by Mammot own report and Baruk identification",
+          "searchQuery": "mammot trance and return",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0513.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 565,
+          "sceneContext": "Baruk and Rake examine the trance; Mammot later returns",
+          "evidenceSummary": "Rake diagnosis followed by Mammot own report and Baruk identification",
+          "searchQuery": "mammot trance and return",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0565.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b314-mammot-possessed-body",
+      "entityId": "character-mammot",
+      "claimType": "state",
+      "claimSummary": "The possessed Mammot resists Quick Ben's assault before Hedge fires and an explosion destroys the spot where the old man stood. Quick Ben initially declares the Tyrant destroyed, but a man-shaped form then appears in the crater. The destruction of the host's visible body and the continuing hostile presence must remain distinct; the scene does not independently settle Mammot's soul's destination.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 643,
+          "sceneContext": "The fight on the fete terrace",
+          "evidenceSummary": "Narrated attack and witnesses who initially misread its outcome",
+          "searchQuery": "mammot possessed body",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0643.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 644,
+          "sceneContext": "The fight on the fete terrace",
+          "evidenceSummary": "Narrated attack and witnesses who initially misread its outcome",
+          "searchQuery": "mammot possessed body",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0644.txt"
+        },
+        {
+          "bookId": "gotm",
+          "page": 645,
+          "sceneContext": "The fight on the fete terrace",
+          "evidenceSummary": "Narrated attack and witnesses who initially misread its outcome",
+          "searchQuery": "mammot possessed body",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0645.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_314.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b319-agayla-doorway-and-household",
+      "entityId": "character-agayla",
+      "claimType": "visual",
+      "claimSummary": "Agayla is a tall, grey-haired woman who admits Bottle from the dangerous street into an apothecary smelling of herbs. She notices his filthy boots and prepares tea. The scene supplies a local appearance, workplace and act of shelter, without an exact age or a complete inventory of medicinal plants.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "visual",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1376,
+          "sceneContext": "Bottle reaches Agayla during the Malaz riots",
+          "evidenceSummary": "Observed appearance, entrance and household activity",
+          "searchQuery": "agayla doorway and household",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1376.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1377,
+          "sceneContext": "Bottle reaches Agayla during the Malaz riots",
+          "evidenceSummary": "Observed appearance, entrance and household activity",
+          "searchQuery": "agayla doorway and household",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1377.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_319.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b319-agayla-kinship-and-request",
+      "entityId": "character-agayla",
+      "claimType": "relationship",
+      "claimSummary": "Bottle claims a connection through an uncle's marriage and asks Agayla for help finding someone. He clarifies that seeking her out was his own idea, although he is acting on an assignment from the Adjunct. The convoluted kinship statement remains his account; the visit is not evidence that Tavore specifically ordered him to consult Agayla.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "relationship",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1377,
+          "sceneContext": "Bottle explains why he came",
+          "evidenceSummary": "Bottle kinship claim and clarification of the mission",
+          "searchQuery": "agayla kinship and request",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1377.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_319.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b319-agayla-doll-and-warning",
+      "entityId": "character-agayla",
+      "claimType": "magic",
+      "claimSummary": "Agayla takes a doll from Bottle's clothing, challenges his understanding of what he is using and asks whether it represents the man he must find. After his confirmation she returns it and agrees to talk. This shows recognition and assistance in a particular situation, not a demonstrated universal locating spell or a complete account of how the doll works.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "magic",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1377,
+          "sceneContext": "Agayla examines the doll",
+          "evidenceSummary": "Observed handling and Agayla response",
+          "searchQuery": "agayla doll and warning",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1377.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1378,
+          "sceneContext": "Agayla examines the doll",
+          "evidenceSummary": "Observed handling and Agayla response",
+          "searchQuery": "agayla doll and warning",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1378.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_319.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b319-agayla-bottle-destination",
+      "entityId": "character-agayla",
+      "claimType": "state",
+      "claimSummary": "After speaking with Agayla, Bottle makes his way through the Mouse to Coop's Hanged Man Inn and silently thanks her as he recognizes the destination. His gratitude supports her part in helping him find the place. It does not reveal the full intervening conversation or establish that she controlled his every step.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1433,
+          "sceneContext": "Bottle reaches Coop's Hanged Man Inn",
+          "evidenceSummary": "Bottle recollection and private thanks",
+          "searchQuery": "agayla bottle destination",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1433.txt"
+        },
+        {
+          "bookId": "bh",
+          "page": 1434,
+          "sceneContext": "Bottle reaches Coop's Hanged Man Inn",
+          "evidenceSummary": "Bottle recollection and private thanks",
+          "searchQuery": "agayla bottle destination",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1434.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_319.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b323-aparal-private-dissent",
+      "entityId": "character-aparal-forge",
+      "claimType": "identity",
+      "claimSummary": "Aparal Forge privately doubts Kadagar's justification for vengeance and fears the ruler's response to disagreement. He cautiously questions the claim that their god has failed them; Kadagar answers with a warning about treason. Aparal's internal opposition is known to the reader here, while only his qualified objection is spoken aloud.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "identity",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 27,
+          "sceneContext": "Aparal speaks with Kadagar near the barrier",
+          "evidenceSummary": "Private dissent contrasted with cautious spoken objections",
+          "searchQuery": "aparal private dissent",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0027.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 28,
+          "sceneContext": "Aparal speaks with Kadagar near the barrier",
+          "evidenceSummary": "Private dissent contrasted with cautious spoken objections",
+          "searchQuery": "aparal private dissent",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0028.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_323.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b323-aparal-eleint-blood",
+      "entityId": "character-aparal-forge",
+      "claimType": "state",
+      "claimSummary": "Aparal feels an alien fury after taking the dragon's blood and looks on Kessobahn pinned to the slope. Iparth reports that the last drinker has died, leaving Kadagar first among thirteen. Kadagar orders them to veer and tear the dragon apart; that order is an intention at this point, not itself the witnessed completion of the killing.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 28,
+          "sceneContext": "The Thirteen are counted beside Kessobahn",
+          "evidenceSummary": "Aparal bodily response, the reported death of the last drinker and Kadagar commands",
+          "searchQuery": "aparal eleint blood",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0028.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 29,
+          "sceneContext": "The Thirteen are counted beside Kessobahn",
+          "evidenceSummary": "Aparal bodily response, the reported death of the last drinker and Kadagar commands",
+          "searchQuery": "aparal eleint blood",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0029.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_323.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b323-aparal-warning-and-office",
+      "entityId": "character-aparal-forge",
+      "claimType": "relationship",
+      "claimSummary": "Aparal warns that four of the Thirteen no longer return from dragon form and may outgrow Kadagar's cause. He continues arguing despite renewed threats, and Kadagar sends him to command the legions' assault. The exchange preserves dissent and service together; it does not make Aparal a defector or turn Kadagar's confident assessment of the defenders into an established fact.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "relationship",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 497,
+          "sceneContext": "Aparal counsels Kadagar after an attack",
+          "evidenceSummary": "Aparal reports the loss of control; Kadagar gives a command",
+          "searchQuery": "aparal warning and office",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0497.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 498,
+          "sceneContext": "Aparal counsels Kadagar after an attack",
+          "evidenceSummary": "Aparal reports the loss of control; Kadagar gives a command",
+          "searchQuery": "aparal warning and office",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0498.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 499,
+          "sceneContext": "Aparal counsels Kadagar after an attack",
+          "evidenceSummary": "Aparal reports the loss of control; Kadagar gives a command",
+          "searchQuery": "aparal warning and office",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0499.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_323.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b323-aparal-walking-choice",
+      "entityId": "character-aparal-forge",
+      "claimType": "state",
+      "claimSummary": "Aparal could take dragon form but chooses to walk to his soldiers so they see a Tiste Liosan commander among them. This is a deliberate presentation at this moment, not loss of the ability to transform. His private concern about retaining himself cannot automatically be assigned to the troops who watch him arrive.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "state",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 500,
+          "sceneContext": "Aparal descends to the troops",
+          "evidenceSummary": "Narration gives an available form and his private reason for remaining on foot",
+          "searchQuery": "aparal walking choice",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0500.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_323.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b323-aparal-public-assault",
+      "entityId": "character-aparal-forge",
+      "claimType": "speechRegister",
+      "claimSummary": "Aparal prepares a confident speech while privately struggling with doubt, then uses the piled Liosan dead to rally the troops. He orders Seventh Legion into arrow formation and directs Gaelar Throe to seek the human commander. Public confidence, private deliberation and an issued order are distinct; neither the speech nor Gaelar's vow proves the assault succeeds.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "speechRegister",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 501,
+          "sceneContext": "Aparal addresses the assembled force",
+          "evidenceSummary": "Private preparation followed by public exhortation and orders",
+          "searchQuery": "aparal public assault",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0501.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 502,
+          "sceneContext": "Aparal addresses the assembled force",
+          "evidenceSummary": "Private preparation followed by public exhortation and orders",
+          "searchQuery": "aparal public assault",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0502.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_323.md",
+        "character_canon_b314_b363_profiles.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b324-council-supply-finance",
+      "entityId": "world-reference-b324",
+      "claimType": "institution",
+      "claimSummary": "D'Arle says the Council must use private enterprises to supply the allied armies. Coll warns that an overland train will strain their capacity when the commanders choose a route north of the river. Kruppe describes competing noble commercial interests and the circular arrangement of lending money that the armies will spend on supplies. His explanation is an attributed account of this negotiation, not a published city budget.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "moi",
+      "safeVisibleFromBook": "moi",
+      "spoilerGate": {
+        "visibleFromBook": "moi",
+        "gateType": "institution",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "moi",
+          "page": 184,
+          "sceneContext": "The allied commanders meet Darujhistan's representatives",
+          "evidenceSummary": "D'Arle and Coll explain constraints; Kruppe interprets the interests behind them",
+          "searchQuery": "council supply finance",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0184.txt"
+        },
+        {
+          "bookId": "moi",
+          "page": 185,
+          "sceneContext": "The allied commanders meet Darujhistan's representatives",
+          "evidenceSummary": "D'Arle and Coll explain constraints; Kruppe interprets the interests behind them",
+          "searchQuery": "council supply finance",
+          "sourcePath": "work/malazan_corpus/moi_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0185.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_324.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b325-white-wall-punishment",
+      "entityId": "world-reference-b325",
+      "claimType": "institution",
+      "claimSummary": "The White Wall bears the remains of people condemned as traitors, and Kadagar invokes that punishment while warning Aparal. In their later argument Aparal identifies opponents, including priests, among the dead. These scenes show a coercive practice and its use to silence disagreement, without supplying a complete Liosan legal code or a universal rule for all Tiste societies.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "institution",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 28,
+          "sceneContext": "Kadagar threatens treason and Aparal looks at the White Wall",
+          "evidenceSummary": "Visible remains, a spoken threat and Aparal explanation",
+          "searchQuery": "white wall punishment",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0028.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 29,
+          "sceneContext": "Kadagar threatens treason and Aparal looks at the White Wall",
+          "evidenceSummary": "Visible remains, a spoken threat and Aparal explanation",
+          "searchQuery": "white wall punishment",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0029.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 498,
+          "sceneContext": "Kadagar threatens treason and Aparal looks at the White Wall",
+          "evidenceSummary": "Visible remains, a spoken threat and Aparal explanation",
+          "searchQuery": "white wall punishment",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0498.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_325.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b329-phoenix-breakfast",
+      "entityId": "world-reference-b329",
+      "claimType": "institution",
+      "claimSummary": "Sulty serves Crokus bread fried in butter, goat cheese, local grapes and bitter coffee from Callows. This is an observed inn breakfast and a named provenance for the coffee. It does not establish a standard Daru diet, the meal's price or the availability of the same produce in every season.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "institution",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 215,
+          "sceneContext": "Sulty brings breakfast at the Phoenix Inn",
+          "evidenceSummary": "Narrated food service",
+          "searchQuery": "phoenix breakfast",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0215.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_329.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b335-market-produce-and-fuel",
+      "entityId": "world-reference-b335",
+      "claimType": "ecology",
+      "claimSummary": "The market includes smoked fish carried by Daru fishermen, bitter fruit and sweet tubers sold from Gredfalan farmers' wagons, and wood hauled through the crowd for sale. Cheese and fermented milk are also present. The scene supports a mixed supply of food and fuel without identifying every plant species, the cultivation method or the products' nutritional values.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "ecology",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 367,
+          "sceneContext": "The festival market street",
+          "evidenceSummary": "Narrated vendors and displayed goods",
+          "searchQuery": "market produce and fuel",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0367.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_335.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b338-nawahl-transformation",
+      "entityId": "world-reference-b338",
+      "claimType": "magic",
+      "claimSummary": "The man who introduces himself as Nawahl Ebur maintains a sheltered camp with undead servants and reassuring promises. When Kulp turns away, the merchant blurs into a flood of rats that engulfs the mage; the external bear breaks through the weakening barrier during the attack. This is direct evidence of the merchant's rat transformation and deception, but these pages do not explicitly name him Gryllen.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "magic",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 549,
+          "sceneContext": "The merchant camp within the Whirlwind",
+          "evidenceSummary": "Self-introduction followed by Felisin witnessing the attack",
+          "searchQuery": "nawahl transformation",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0549.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "The merchant camp within the Whirlwind",
+          "evidenceSummary": "Self-introduction followed by Felisin witnessing the attack",
+          "searchQuery": "nawahl transformation",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 553,
+          "sceneContext": "The merchant camp within the Whirlwind",
+          "evidenceSummary": "Self-introduction followed by Felisin witnessing the attack",
+          "searchQuery": "nawahl transformation",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0553.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 554,
+          "sceneContext": "The merchant camp within the Whirlwind",
+          "evidenceSummary": "Self-introduction followed by Felisin witnessing the attack",
+          "searchQuery": "nawahl transformation",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0554.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 555,
+          "sceneContext": "The merchant camp within the Whirlwind",
+          "evidenceSummary": "Self-introduction followed by Felisin witnessing the attack",
+          "searchQuery": "nawahl transformation",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0555.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_338.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b338-perception-can-miss-hostility",
+      "entityId": "world-reference-b338",
+      "claimType": "magic",
+      "claimSummary": "Before the attack, Heboric senses greed but no ill will, while Kulp recognizes powerful protective castings without identifying the danger within the camp. Nawahl's later transformation overturns the apparent reassurance. The contrast is a local failure to detect hostility, not proof that all sorcerous perception is useless or that the merchant's account of his past is true.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "magic",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 549,
+          "sceneContext": "Kulp and Heboric assess the apparently helpful merchant",
+          "evidenceSummary": "Initial assessments contrasted with the observed attack",
+          "searchQuery": "perception can miss hostility",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0549.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "Kulp and Heboric assess the apparently helpful merchant",
+          "evidenceSummary": "Initial assessments contrasted with the observed attack",
+          "searchQuery": "perception can miss hostility",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 553,
+          "sceneContext": "Kulp and Heboric assess the apparently helpful merchant",
+          "evidenceSummary": "Initial assessments contrasted with the observed attack",
+          "searchQuery": "perception can miss hostility",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0553.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 554,
+          "sceneContext": "Kulp and Heboric assess the apparently helpful merchant",
+          "evidenceSummary": "Initial assessments contrasted with the observed attack",
+          "searchQuery": "perception can miss hostility",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0554.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_338.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b339-bridgehead-equipment-state",
+      "entityId": "world-reference-b339",
+      "claimType": "item",
+      "claimSummary": "Koryk holds a crossbow while his longsword and shield rest on the stones behind him; Smiles holds a sharper and Cuttle lays out munitions on a rain-cape. Koryk challenges the presence of a cusser because of the people and ships nearby. Readiness, carried equipment and the danger of the proposed explosive remain specific to this defensive position.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "bh",
+      "safeVisibleFromBook": "bh",
+      "spoilerGate": {
+        "visibleFromBook": "bh",
+        "gateType": "item",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "bh",
+          "page": 1378,
+          "sceneContext": "Koryk, Smiles and Cuttle prepare by the ships",
+          "evidenceSummary": "Narrated equipment positions and Koryk warning",
+          "searchQuery": "bridgehead equipment state",
+          "sourcePath": "work/malazan_corpus/bh_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_6_the_bonehunters/p1378.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_339.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b340-flint-method-disagreement",
+      "entityId": "world-reference-b340",
+      "claimType": "item",
+      "claimSummary": "Halad predicts that the spar cannot yield a blade large enough for Karsa and proposes heating it before using cold water. Karsa rejects that method, prepares a striking platform and detaches a long flake with a blow from his shortsword's pommel. The observed result contradicts Halad's local prediction; it does not provide dimensions, a universal manufacturing recipe or a guarantee for ordinary flint.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "item",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 602,
+          "sceneContext": "Karsa prepares a blade from the abandoned flint spar",
+          "evidenceSummary": "Halad prediction and Karsa observed method",
+          "searchQuery": "flint method disagreement",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0602.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 603,
+          "sceneContext": "Karsa prepares a blade from the abandoned flint spar",
+          "evidenceSummary": "Halad prediction and Karsa observed method",
+          "searchQuery": "flint method disagreement",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0603.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 604,
+          "sceneContext": "Karsa prepares a blade from the abandoned flint spar",
+          "evidenceSummary": "Halad prediction and Karsa observed method",
+          "searchQuery": "flint method disagreement",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0604.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_340.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b342-flint-investment-boundary",
+      "entityId": "world-reference-b342",
+      "claimType": "item",
+      "claimSummary": "Karsa privately addresses Bairoth Gild and Delum Thord, perceives their consent and sees them enter the flint before he strikes. After he draws the blade and cuts his hands, Urugal offers an investment that would prevent breakage. The private experience, the physical blade and the promised further working are separate stages; the offer alone is not a witnessed indestructibility test.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "item",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 603,
+          "sceneContext": "Karsa makes the blade and the Unbound offer to invest it",
+          "evidenceSummary": "Karsa private encounter with his companions and a later spoken promise",
+          "searchQuery": "flint investment boundary",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0603.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 604,
+          "sceneContext": "Karsa makes the blade and the Unbound offer to invest it",
+          "evidenceSummary": "Karsa private encounter with his companions and a later spoken promise",
+          "searchQuery": "flint investment boundary",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0604.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_342.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b344-gedderone-street-festival",
+      "entityId": "world-reference-b344",
+      "claimType": "peopleCulture",
+      "claimSummary": "For Gedderone's celebration, banners hang above Trallit's Walk and painted flowers, bark and dried plants decorate doors and crossings. Gadrobi herders, Rhivi traders and Catlin weavers join the crowds. Crokus privately questions whether celebration distracts people from the approaching Empire; his criticism is not a shared opinion of every participant.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "gotm",
+      "safeVisibleFromBook": "gotm",
+      "spoilerGate": {
+        "visibleFromBook": "gotm",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "gotm",
+          "page": 361,
+          "sceneContext": "Crokus walks home as the fete approaches",
+          "evidenceSummary": "Observed decorations and crowds; Crokus private criticism",
+          "searchQuery": "gedderone street festival",
+          "sourcePath": "work/malazan_corpus/gotm_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_1_gardens_of_the_moon/p0361.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_344.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b347-hiroth-worker-restriction",
+      "entityId": "world-reference-b347",
+      "claimType": "peopleCulture",
+      "claimSummary": "Udinaas repairs fishing nets and attaches stone weights for the Sengar household while being forbidden to leave land. His former experience as a sailor does not give him access to the boats in his enslaved condition. This individual constraint distinguishes skill, assigned labour and permitted movement without defining the status of every Letherii person in Edur territory.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "mt",
+      "safeVisibleFromBook": "mt",
+      "spoilerGate": {
+        "visibleFromBook": "mt",
+        "gateType": "peopleCulture",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "mt",
+          "page": 44,
+          "sceneContext": "Udinaas works on the southern strand",
+          "evidenceSummary": "Narrated work and restriction on the enslaved sailor",
+          "searchQuery": "hiroth worker restriction",
+          "sourcePath": "work/malazan_corpus/mt_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0044.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_347.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b350-public-presentation-and-private-doubt",
+      "entityId": "world-reference-b350",
+      "claimType": "visual",
+      "claimSummary": "Aparal approaches his warriors on foot and later raises his drawn sword while issuing orders. His choice to remain visibly Liosan serves a purpose explained in his private thoughts. A visual reference can show the walking commander and sword, but cannot turn those internal motives into visible labels or assume the troops know them.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "tcg",
+      "safeVisibleFromBook": "tcg",
+      "spoilerGate": {
+        "visibleFromBook": "tcg",
+        "gateType": "visual",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "tcg",
+          "page": 500,
+          "sceneContext": "Aparal approaches and addresses the legions",
+          "evidenceSummary": "Observed walking, drawn sword and public address; private motive remains separate",
+          "searchQuery": "public presentation and private doubt",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0500.txt"
+        },
+        {
+          "bookId": "tcg",
+          "page": 502,
+          "sceneContext": "Aparal approaches and addresses the legions",
+          "evidenceSummary": "Observed walking, drawn sword and public address; private motive remains separate",
+          "searchQuery": "public presentation and private doubt",
+          "sourcePath": "work/malazan_corpus/tcg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0502.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_350.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b351-named-bearer-and-title-limit",
+      "entityId": "world-reference-b351",
+      "claimType": "alias",
+      "claimSummary": "Haran'alle is addressed as Antler From Summer in the early discussion. Much later Karsa names Halad the Giant, and a figure called Halad steps forward as the largest of the seven. These anchors preserve named speakers and a physical description but do not by themselves establish that every Halad title denotes Haran'alle. Further identity reconciliation must retain the missing link.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "hoc",
+      "safeVisibleFromBook": "hoc",
+      "spoilerGate": {
+        "visibleFromBook": "hoc",
+        "gateType": "alias",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "hoc",
+          "page": 15,
+          "sceneContext": "The Unbound speak among themselves and later appear before Karsa",
+          "evidenceSummary": "Names in two scenes, without an explicit cross-identification in these anchors",
+          "searchQuery": "named bearer and title limit",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 601,
+          "sceneContext": "The Unbound speak among themselves and later appear before Karsa",
+          "evidenceSummary": "Names in two scenes, without an explicit cross-identification in these anchors",
+          "searchQuery": "named bearer and title limit",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0601.txt"
+        },
+        {
+          "bookId": "hoc",
+          "page": 602,
+          "sceneContext": "The Unbound speak among themselves and later appear before Karsa",
+          "evidenceSummary": "Names in two scenes, without an explicit cross-identification in these anchors",
+          "searchQuery": "named bearer and title limit",
+          "sourcePath": "work/malazan_corpus/hoc_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0602.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_351.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
+    },
+    {
+      "claimId": "expansion-b352-merchant-politeness-and-coercion",
+      "entityId": "world-reference-b352",
+      "claimType": "speechRegister",
+      "claimSummary": "Nawahl's deferential merchant language sits beside abrupt commands silencing his undead servants and pressure on Felisin. His later attack exposes the unreliability of the reassuring performance. These contrasting registers belong to this speaker and encounter; they should not become a universal accent or moral rule for merchants, Seven Cities residents or shapeshifters.",
+      "canonStatus": "supported_with_limit",
+      "confidence": "scene-audited",
+      "firstAppearsBook": "dhg",
+      "safeVisibleFromBook": "dhg",
+      "spoilerGate": {
+        "visibleFromBook": "dhg",
+        "gateType": "speechRegister",
+        "fallback": "Later scene evidence withheld."
+      },
+      "evidenceRefs": [
+        {
+          "bookId": "dhg",
+          "page": 550,
+          "sceneContext": "Nawahl hosts the travellers before attacking",
+          "evidenceSummary": "Courteous self-presentation, orders to servants and the ensuing action",
+          "searchQuery": "merchant politeness and coercion",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 551,
+          "sceneContext": "Nawahl hosts the travellers before attacking",
+          "evidenceSummary": "Courteous self-presentation, orders to servants and the ensuing action",
+          "searchQuery": "merchant politeness and coercion",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0551.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 552,
+          "sceneContext": "Nawahl hosts the travellers before attacking",
+          "evidenceSummary": "Courteous self-presentation, orders to servants and the ensuing action",
+          "searchQuery": "merchant politeness and coercion",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0552.txt"
+        },
+        {
+          "bookId": "dhg",
+          "page": 554,
+          "sceneContext": "Nawahl hosts the travellers before attacking",
+          "evidenceSummary": "Courteous self-presentation, orders to servants and the ensuing action",
+          "searchQuery": "merchant politeness and coercion",
+          "sourcePath": "work/malazan_corpus/dhg_pages.jsonl",
+          "pageTextPath": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0554.txt"
+        }
+      ],
+      "dependentFiles": [
+        "whole_bible_expansion_batch_352.md"
+      ],
+      "auditNotes": [
+        "B314-B363: complete cited extraction pages read and matched to the local corpus.",
+        "Source voice and scene scope remain explicit; disclosure does not grant NPC knowledge."
+      ]
     }
   ],
   "validatorRules": [

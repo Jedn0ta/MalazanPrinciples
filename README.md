@@ -1,16 +1,8 @@
-> [Regional geography — B303](work/malazan_design/whole_bible_expansion_batch_303.md) · [Character states — B313](work/malazan_design/whole_bible_expansion_batch_313.md) · [Current status](work/malazan_design/production/STAV_BIBLE_PO_B313.md).
-
-> [Individual magical capabilities - B284-B293](work/malazan_design/whole_bible_expansion_batch_293.md). [Current status](work/malazan_design/production/STAV_BIBLE_PO_B293.md).
-
-> [Magic systems and exceptions — B274–B283](work/malazan_design/whole_bible_expansion_batch_283.md). [Current status](work/malazan_design/production/STAV_BIBLE_PO_B283.md).
-
-> [Darujhistan textual atlas — B264–B273](work/malazan_design/whole_bible_expansion_batch_273.md). [Approved 100-batch expansion, Darujhistan first](work/malazan_design/production/B264_B363_PROGRAM.md).
-
 # Malazan Principles
 
-**Aktuální obsah bible: B254–B263.** Všech deset dávek o magii je dokončeno: 38 nových strukturovaných tvrzení, 9 tematických kapitol a 26 karet magických situací. [Obsah a výsledky](work/malazan_design/production/STAV_BIBLE_PO_B263.md) · [Karty magie](work/malazan_design/whole_bible_expansion_batch_263.md) · [Stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
+[Aktuální stav bible a ověřené počty](work/malazan_design/production/CURRENT_STATUS.md) · [Uzavřený program B264–B363](work/malazan_design/production/B264_B363_PROGRAM.md) · [Stav pro pokračování](work/malazan_design/production/CONTINUATION_STATE.json).
 
-Rozsah uvedených pasáží je uzavřen; úplnost celé série se tím netvrdí. B206–B233 zůstávají vyhrazeny samostatné herní práci.
+Dokončení pevně vymezeného programu neznamená úplnost celé série. B206–B233 zůstávají samostatnou herní vrstvou.
 
 **Podklady pro herní příběh:** [výběr podle cílové knihy](catalog/index.html), [pravidla a současné pokrytí](work/malazan_design/production/SPOILER_POLICY.md). HTML otevřete po stažení repozitáře. Chráněná část zatím obsahuje pouze prověřený výběr; úplná redakční bible níže zůstává neomezená.
 

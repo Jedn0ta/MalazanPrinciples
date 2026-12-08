@@ -1,3 +1,4 @@
+import {CURRENT} from './current-release.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -15,7 +16,7 @@ test('B111-B120 evidence agrees with prose and central claims without reader adm
  for(const p of ledger.pages){assert.match(p.sha256,/^[a-f0-9]{64}$/);assert.equal(p.verification,'complete-cache-page-read-and-corpus-match');}
  for(const c of ledger.claimSourceMap){const fact=facts.find(f=>f.claimId===c.claimId);assert.ok(fact,c.claimId);assert.equal(fact.entityId,c.entityId);assert.equal(fact.claimSummary,c.summary);assert.equal(fact.safeVisibleFromBook,c.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),c.sourcePages);assert.equal(admitted.has(c.claimId),false);assert.ok(read(c.profileSource).includes(c.summary));assert.ok(c.sourcePages.every(p=>ledger.pages.some(e=>e.path===p)));assert.deepEqual(c.bookGates,books.filter(b=>fact.evidenceRefs.some(e=>e.bookId===b)));}
  const routes=json(dir+'production/character-body-routes.json').entries.filter(r=>Number(r.batch.slice(1))>=111&&Number(r.batch.slice(1))<=120);assert.equal(routes.length,49);for(const r of routes){assert.equal(card(r.id).bodyKind,'summary');assert.equal(card(r.id).bodySource,r.source);assert.match(card(r.id).body,/\*\*summary:\*\*/);}
- const m=data.manifest;assert.equal(m.characterCount,1260);assert.equal(m.readableCharacterViews,1260);assert.equal(m.summaryCharacterViews,603);assert.equal(m.substantiveCharacterViews,655);assert.equal(m.boundedCharacterNotes,2);assert.equal(m.worldCount,173);assert.equal(m.worldRelationshipCount,215);assert.equal(m.sceneRecordCount,611);assert.equal(data.cards.length,2080);
+ const m=data.manifest;assert.equal(m.characterCount,CURRENT.counts.characterCount);assert.equal(m.readableCharacterViews,CURRENT.counts.readableCharacterViews);assert.equal(m.summaryCharacterViews,CURRENT.counts.summaryCharacterViews);assert.equal(m.substantiveCharacterViews,CURRENT.counts.substantiveCharacterViews);assert.equal(m.boundedCharacterNotes,CURRENT.counts.boundedCharacterNotes);assert.equal(m.worldCount,CURRENT.counts.worldCount);assert.equal(m.worldRelationshipCount,CURRENT.counts.worldRelationshipCount);assert.equal(m.sceneRecordCount,CURRENT.counts.sceneRecordCount);assert.equal(data.cards.length,CURRENT.counts.cards);
 });
 test('Otataral Dragon reconciliation retains the original ledger record and Korabas profile',()=>{
  const census=json(dir+'named_character_census.json'),alias=census.records.find(r=>r.characterId==='otataral_dragon'),canonical=census.records.find(r=>r.characterId==='korabas');
@@ -41,5 +42,5 @@ test('B120 inventory remains a reproducible historical rendering',()=>{
  assert.ok(o.books.find(b=>b.book==='bh').claims.some(c=>c.id==='expansion-b111-northern-maps-lake-country-and-sepik-reports-terrain'&&c.domain==='geography'));
  assert.ok(o.books.find(b=>b.book==='tth').claims.some(c=>c.id==='expansion-b115-household-pest-control-geas-in-darujhistan-binding'&&c.domain==='magic'));
  assert.ok(o.books.find(b=>b.book==='tcg').claims.some(c=>c.id==='expansion-b119-children-s-guard-and-refuge-at-the-first-shore-defenders'&&c.domain==='organizations'));
- const backlog=json(dir+'production/expansion-backlog.json');assert.equal(backlog.nextPackage,'B314-B323');assert.equal(backlog.wholeBibleComplete,false);assert.equal(backlog.batches.filter(b=>Number(b.batch.slice(1))>=111&&Number(b.batch.slice(1))<=120).every(b=>b.status==='completed-in-declared-scope'),true);
+ const backlog=json(dir+'production/expansion-backlog.json');assert.equal(backlog.nextPackage,CURRENT.nextPackage);assert.equal(backlog.wholeBibleComplete,false);assert.equal(backlog.batches.filter(b=>Number(b.batch.slice(1))>=111&&Number(b.batch.slice(1))<=120).every(b=>b.status==='completed-in-declared-scope'),true);
 });

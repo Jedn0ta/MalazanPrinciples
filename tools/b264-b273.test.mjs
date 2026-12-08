@@ -1,3 +1,4 @@
+import {CURRENT} from './current-release.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -35,5 +36,5 @@ test('B273 historical inventory retains frozen earlier snapshots and accounts fo
 });
 test('Approved program keeps Darujhistan first, fifty scopes unstarted, and game-pilot numbering reserved',()=>{
  const pr=json(p+'b264-b363-program.json'),rows=pr.blocks.flatMap(b=>b.batches),q=json(p+'expansion-backlog.json'),state=json(p+'CONTINUATION_STATE.json');
- assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,50);assert.equal(pr.completedBatches,50);assert.equal(pr.nextBatch,'B314');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,'B294-B313');assert.equal(state.reservedBatchRange.to,'B233');
+ assert.equal(rows.length,100);assert.deepEqual(rows.map(b=>b.batch),Array.from({length:100},(_,i)=>'B'+(264+i)));assert.equal(rows.filter(b=>b.status==='planned-not-started').length,CURRENT.program.planned);assert.equal(pr.completedBatches,CURRENT.program.completed);assert.equal(pr.nextBatch,CURRENT.nextBatch);assert.equal(q.knownContinuationPlanComplete,CURRENT.knownContinuationPlanComplete);assert.equal(state.wholeBibleComplete,false);assert.equal(state.currentBiblePackage,CURRENT.package);assert.equal(state.reservedBatchRange.to,'B233');
 });

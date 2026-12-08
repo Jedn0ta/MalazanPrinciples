@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-07",
+  "scope": "Ten supplied extraction corpora; normalized exact terms. Hits are lexical candidates, not authenticated identities. Contextual variants remain a source limitation.",
+  "fullTextIncluded": false,
+  "entries": [
+    {
+      "id": "gallimada-narrative-identification",
+      "status": "open",
+      "searchPattern": "\\bGallimada\\b",
+      "candidatePages": [
+        {
+          "book": "tcg",
+          "page": 17
+        }
+      ],
+      "readPages": [
+        {
+          "book": "tcg",
+          "page": 15,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0015.txt",
+          "sha256": "515ccb0e5347099dcd4c60bd3f4537f89d0420254aa2d06dc91769bb741652d2",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 16,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0016.txt",
+          "sha256": "b173e836f425fbefda083c987e9836a4376a707950870595c1dabe9afce92b65",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 17,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0017.txt",
+          "sha256": "c1072a40da8d177f4b7357c7dd4c1b2d0929fa9d74354641b112c57adff07d84",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "The only normalized exact-name hit is the Others list on TCG extraction page 17. The heading continuation was checked. This does not establish a narrative role, identity or fate.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    },
+    {
+      "id": "placid-narrative-identification",
+      "status": "open",
+      "searchPattern": "\\bPlacid\\b",
+      "candidatePages": [
+        {
+          "book": "gotm",
+          "page": 168
+        },
+        {
+          "book": "gotm",
+          "page": 314
+        },
+        {
+          "book": "dhg",
+          "page": 20
+        },
+        {
+          "book": "dhg",
+          "page": 191
+        },
+        {
+          "book": "moi",
+          "page": 241
+        },
+        {
+          "book": "moi",
+          "page": 935
+        },
+        {
+          "book": "hoc",
+          "page": 260
+        },
+        {
+          "book": "hoc",
+          "page": 277
+        },
+        {
+          "book": "hoc",
+          "page": 561
+        },
+        {
+          "book": "mt",
+          "page": 41
+        },
+        {
+          "book": "mt",
+          "page": 101
+        },
+        {
+          "book": "bh",
+          "page": 119
+        },
+        {
+          "book": "bh",
+          "page": 204
+        },
+        {
+          "book": "bh",
+          "page": 327
+        },
+        {
+          "book": "bh",
+          "page": 576
+        },
+        {
+          "book": "bh",
+          "page": 630
+        },
+        {
+          "book": "bh",
+          "page": 645
+        },
+        {
+          "book": "bh",
+          "page": 699
+        },
+        {
+          "book": "rg",
+          "page": 368
+        },
+        {
+          "book": "rg",
+          "page": 517
+        },
+        {
+          "book": "rg",
+          "page": 814
+        },
+        {
+          "book": "tth",
+          "page": 425
+        },
+        {
+          "book": "tth",
+          "page": 506
+        },
+        {
+          "book": "tth",
+          "page": 706
+        },
+        {
+          "book": "tth",
+          "page": 984
+        },
+        {
+          "book": "tth",
+          "page": 1031
+        },
+        {
+          "book": "tth",
+          "page": 1396
+        },
+        {
+          "book": "tth",
+          "page": 1489
+        },
+        {
+          "book": "tcg",
+          "page": 16
+        },
+        {
+          "book": "tcg",
+          "page": 1303
+        }
+      ],
+      "readPages": [
+        {
+          "book": "tcg",
+          "page": 15,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0015.txt",
+          "sha256": "515ccb0e5347099dcd4c60bd3f4537f89d0420254aa2d06dc91769bb741652d2",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 16,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0016.txt",
+          "sha256": "b173e836f425fbefda083c987e9836a4376a707950870595c1dabe9afce92b65",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 1303,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1303.txt",
+          "sha256": "01579662263df42d0fb5516c1a70373b01252792e17ce8a71f21d6efaca74d13",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "The 30 exact-word candidate pages include ordinary uses of the adjective. The two personal-name occurrences are the Lawful Inquisitor lists on TCG pages 16 and 1303. All candidate excerpts were screened; no narrative identity follows from them.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    },
+    {
+      "id": "nawahl-persona-identity",
+      "status": "resolved-bounded-contextual-link",
+      "searchPattern": "\\b(?:Nawahl|Gryllen)\\b",
+      "candidatePages": [
+        {
+          "book": "dhg",
+          "page": 23
+        },
+        {
+          "book": "dhg",
+          "page": 272
+        },
+        {
+          "book": "dhg",
+          "page": 273
+        },
+        {
+          "book": "dhg",
+          "page": 550
+        },
+        {
+          "book": "dhg",
+          "page": 551
+        },
+        {
+          "book": "dhg",
+          "page": 552
+        },
+        {
+          "book": "dhg",
+          "page": 553
+        },
+        {
+          "book": "dhg",
+          "page": 554
+        },
+        {
+          "book": "dhg",
+          "page": 698
+        },
+        {
+          "book": "dhg",
+          "page": 707
+        },
+        {
+          "book": "dhg",
+          "page": 708
+        },
+        {
+          "book": "hoc",
+          "page": 643
+        },
+        {
+          "book": "hoc",
+          "page": 644
+        },
+        {
+          "book": "hoc",
+          "page": 645
+        },
+        {
+          "book": "hoc",
+          "page": 646
+        },
+        {
+          "book": "rg",
+          "page": 465
+        }
+      ],
+      "readPages": [
+        {
+          "book": "dhg",
+          "page": 272,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0272.txt",
+          "sha256": "5bbbf0828e51d2f91cc8dbd72cac050cbf184f7802fec26a2e8e06e740cb6323",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 273,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0273.txt",
+          "sha256": "3072660d1f0193f5f8fd05834c9971fe637b848bcda87189723dab1519dfbb8c",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 549,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0549.txt",
+          "sha256": "1a7497e6207c4793218d25aeec59dae206ac9fade627d689bc41911c4a237d5c",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 550,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0550.txt",
+          "sha256": "49def7c91db2c9afdae73b61b7b2f2268553ded7ea16a1c5b4bfd68b984821b0",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 551,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0551.txt",
+          "sha256": "90615bd784da007c35cd71083d5a8919a08eac00a8a41ce73b96e9ce9c4d0d6b",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 552,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0552.txt",
+          "sha256": "7c11ca5eaf36c0fca01077b0aef0c494853fb12e88b679459eeb5367e3a18c81",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 553,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0553.txt",
+          "sha256": "d289434de0fe267a9d6e4b489598d7d9a69733c48fcbdb62f0279a3a408e4a64",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 554,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0554.txt",
+          "sha256": "6ac40b3b8aed30e8d5e2e668b8bc41680f77242d8561019d5de921274f921f68",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 555,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0555.txt",
+          "sha256": "79ce68442f74c6043c0ca51c18e6ae5cbc7aee30dcfd1fef1d624ae511191c08",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 556,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0556.txt",
+          "sha256": "5cb938fe9bb20a4bcc8293330f3a254f2a7ecbfbdd2afdbfefa9d57c2619df45",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 557,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0557.txt",
+          "sha256": "aa145b00bd5d5bf3dfe26a572e12b5a1571c96a72a495cf8b64df5c4398ccd46",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 698,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0698.txt",
+          "sha256": "642b92fcbc405365b96ce398fc328c28654f536a80c92f0a6a9275ddfb81e4f6",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 707,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0707.txt",
+          "sha256": "eb7fe9bcaae9d309340aa7995a7912e5d46284340bd50c5a518d972ecfe86658",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dhg",
+          "page": 708,
+          "path": "work/source_cache/malazan_text_pages/malazan_2_deadhouse_gates/p0708.txt",
+          "sha256": "dda7be9b0eda30f7a2ebe41ffd3653ec86d9678b8d15911fda49ebe3669b4f6b",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 643,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0643.txt",
+          "sha256": "5305895dd8360da4b592c19ed76eb0b6c5be7e9fe37e4e252897bd923eb181ce",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 644,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0644.txt",
+          "sha256": "7af6ad9857866ae6b5e9775fdc5a06c67ae6f040763ce86a62f54d959ce0fca7",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 645,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0645.txt",
+          "sha256": "57d8d0ec1c96f39bd93492dae53519698afe458177ac47332118469034676c1a",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 646,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0646.txt",
+          "sha256": "60524517030d2e5dbd56a83801fdb9dec2d0722af922d6fdda0cbc80d3272903",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "rg",
+          "page": 465,
+          "path": "work/source_cache/malazan_text_pages/malazan_7_reaper_s_gale/p0465.txt",
+          "sha256": "513e056a150b6638fe7b927284ad30c5a4bf867f51860d319bd663b0238febd7",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "HoC 643–646 supplies the missing contextual chain: Pearl names Gryllen at the burned wagon, confirms the porter Clam served him and identifies Kulp and Baudin among the remains. DHG 550 explicitly joins the merchant name Nawahl Ebur with Clam. The matched porter, wagon and victims support the persona association, with Pearl’s identification kept attributed. HoC is the disclosure boundary. No new assertion about all rat beings or Gryllen’s fate is drawn from Pearl’s uncertain survival assessment.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    },
+    {
+      "id": "olar-translated-name-referent",
+      "status": "open",
+      "searchPattern": "\\bOlar\\b(?!\\s+(?:Ethil|Shayn)\\b)",
+      "candidatePages": [
+        {
+          "book": "mt",
+          "page": 790
+        },
+        {
+          "book": "mt",
+          "page": 794
+        },
+        {
+          "book": "dod",
+          "page": 949
+        },
+        {
+          "book": "tcg",
+          "page": 207
+        }
+      ],
+      "readPages": [
+        {
+          "book": "mt",
+          "page": 790,
+          "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0790.txt",
+          "sha256": "fdfd7bd5b2dc6a26d6ae83fe4890bd2618290a05bc6c6d8089dddda292f12197",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "mt",
+          "page": 794,
+          "path": "work/source_cache/malazan_text_pages/malazan_5_midnight_tides/p0794.txt",
+          "sha256": "778f00c38311ec239e5e502b2353241821df11ba2d74c5a81d186d15d749ba73",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dod",
+          "page": 949,
+          "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p0949.txt",
+          "sha256": "9c555b12e0fb2a74ff8a6cb7a2c344a98e5e7f29d07d5e8f1ee3eeca7ac9d550",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 207,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0207.txt",
+          "sha256": "14cea148db5aa53fea9b558a21168d02e042b1bdab68aa64d021c6a9c3a8b214",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "The four filtered candidates include a word in spoken Imass, the Pure Dragons list, an extraction variant of Olar Ethil and an abbreviated address. None independently equates the Pure Dragons entry with another longer name. These candidates are distinguished rather than merged.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    },
+    {
+      "id": "catlin-crossing-location-reconciliation",
+      "status": "open",
+      "searchPattern": "\\bCatlin\\b",
+      "candidatePages": [
+        {
+          "book": "gotm",
+          "page": 244
+        },
+        {
+          "book": "gotm",
+          "page": 314
+        },
+        {
+          "book": "gotm",
+          "page": 330
+        },
+        {
+          "book": "gotm",
+          "page": 361
+        },
+        {
+          "book": "gotm",
+          "page": 364
+        },
+        {
+          "book": "gotm",
+          "page": 367
+        },
+        {
+          "book": "gotm",
+          "page": 448
+        },
+        {
+          "book": "gotm",
+          "page": 486
+        },
+        {
+          "book": "gotm",
+          "page": 487
+        },
+        {
+          "book": "gotm",
+          "page": 526
+        },
+        {
+          "book": "gotm",
+          "page": 597
+        },
+        {
+          "book": "gotm",
+          "page": 677
+        },
+        {
+          "book": "moi",
+          "page": 96
+        },
+        {
+          "book": "moi",
+          "page": 97
+        },
+        {
+          "book": "moi",
+          "page": 184
+        },
+        {
+          "book": "moi",
+          "page": 185
+        },
+        {
+          "book": "moi",
+          "page": 224
+        },
+        {
+          "book": "moi",
+          "page": 233
+        },
+        {
+          "book": "moi",
+          "page": 271
+        },
+        {
+          "book": "moi",
+          "page": 601
+        },
+        {
+          "book": "moi",
+          "page": 654
+        },
+        {
+          "book": "moi",
+          "page": 723
+        },
+        {
+          "book": "moi",
+          "page": 864
+        },
+        {
+          "book": "moi",
+          "page": 896
+        },
+        {
+          "book": "moi",
+          "page": 1161
+        }
+      ],
+      "readPages": [
+        {
+          "book": "moi",
+          "page": 184,
+          "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0184.txt",
+          "sha256": "6f6ae291cbbebf46c038969bd94571f7dbe4b06a33b93685b951d77608c93196",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "moi",
+          "page": 185,
+          "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0185.txt",
+          "sha256": "78d08804477167a98a09a1fd383d36f4a559b8cb7b61976a05a5df0c5aa562a6",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "moi",
+          "page": 224,
+          "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0224.txt",
+          "sha256": "f8a1bec7ff3c4aa3ae4142f7f60d1e0bad6cd7ce9bfc0c818143c2b701485e5e",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "moi",
+          "page": 233,
+          "path": "work/source_cache/malazan_text_pages/malazan_3_memories_of_ice/p0233.txt",
+          "sha256": "11ef4da363945982d6f2790586af032ed6301ec71f385c7a327fec5484bdb157",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "The commanders distinguish their northern route from difficult southern crossings; Saltoan’s account separates the river’s changed course from Korselan’s Canal; the onward road keeps the Catlin to the south. The 25 lexical candidates also include plains, traders and animals. The selected continuous contexts do not equate every named bridge or provide surveyed coordinates.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    },
+    {
+      "id": "halad-titles-unresolved-after-tenag",
+      "status": "open",
+      "searchPattern": "\\b(?:Halad|Haran[\\s'’‘`-]*alle|Tenag\\s+Ilbaie)\\b",
+      "candidatePages": [
+        {
+          "book": "hoc",
+          "page": 13
+        },
+        {
+          "book": "hoc",
+          "page": 15
+        },
+        {
+          "book": "hoc",
+          "page": 601
+        },
+        {
+          "book": "hoc",
+          "page": 602
+        },
+        {
+          "book": "hoc",
+          "page": 603
+        },
+        {
+          "book": "hoc",
+          "page": 604
+        },
+        {
+          "book": "hoc",
+          "page": 752
+        },
+        {
+          "book": "hoc",
+          "page": 758
+        },
+        {
+          "book": "hoc",
+          "page": 759
+        },
+        {
+          "book": "hoc",
+          "page": 989
+        },
+        {
+          "book": "dod",
+          "page": 1489
+        },
+        {
+          "book": "tcg",
+          "page": 15
+        },
+        {
+          "book": "tcg",
+          "page": 1205
+        },
+        {
+          "book": "tcg",
+          "page": 1302
+        }
+      ],
+      "readPages": [
+        {
+          "book": "hoc",
+          "page": 13,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0013.txt",
+          "sha256": "bebac0eccd111a64ba982b844d8727c49dd229b6c7a4f5f43b6e9285ec8efef4",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 14,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0014.txt",
+          "sha256": "0e5f0abe99f529d93ec2597cc0730f4120eefcf70d8b5c9f93905544362e6aa6",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 15,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0015.txt",
+          "sha256": "fcae96fd835f5ef4828641621072e52bf411ab785aa37a8b1eb48ed68b4cd1be",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 16,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0016.txt",
+          "sha256": "1142541e411f58c772c08843d4a71068744eb9d4960de1df05e00933b7a1889a",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 601,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0601.txt",
+          "sha256": "ec61ae12a9f3734611ddc4c6d2bee9b9cc8ddfec26ad6c957310c7917a4859ca",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 602,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0602.txt",
+          "sha256": "a79885317253b93d18a361adee76a8016113c28928c84501870530be460f1f70",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 603,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0603.txt",
+          "sha256": "a44fcff7a645fb1dd75b5d2ce17a4f74573e09788ddc37d9a2e3d32f82bdaec3",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 604,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0604.txt",
+          "sha256": "1b96dcb16c1f30b414170c1e193226a6afed3a0c445f0325f4a643e60c716f5b",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 752,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0752.txt",
+          "sha256": "5c4828133786444030fa24750e5539a7588b8cccbbf55793b4d1239d586ff9ed",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 758,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0758.txt",
+          "sha256": "f8de51f3522e14d21731c467a9a45b1676be894445bf479872c83d42c264fea9",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 759,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0759.txt",
+          "sha256": "de6b96f5f334b920e25cf1399b808c463fafb1e61bc109e4f83821f026237aa8",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "hoc",
+          "page": 989,
+          "path": "work/source_cache/malazan_text_pages/malazan_4_house_of_chains/p0989.txt",
+          "sha256": "7737f1148e7781f1363ba53489e39a7275b60a595766d4b31683a34ae4765734",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "dod",
+          "page": 1489,
+          "path": "work/source_cache/malazan_text_pages/malazan_9_dust_of_dreams/p1489.txt",
+          "sha256": "c2439398378affa761086e96faa7112cf4de210f305c3d6232c0aa5fb5db633e",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 15,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p0015.txt",
+          "sha256": "515ccb0e5347099dcd4c60bd3f4537f89d0420254aa2d06dc91769bb741652d2",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 1205,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1205.txt",
+          "sha256": "4ae075ab9fb46bd13b483a80b639eb76c4150a7efad2ce1db54a9863bf95831d",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        },
+        {
+          "book": "tcg",
+          "page": 1302,
+          "path": "work/source_cache/malazan_text_pages/malazan_10_the_crippled_god/p1302.txt",
+          "sha256": "0ae9410c95467b433f5201c611361722bca0488caf0b19b0e6840bad3fb0fd1f",
+          "verification": "corpus-match-after-line-ending-and-trailing-whitespace-normalization"
+        }
+      ],
+      "finding": "All 14 candidate pages for Halad, Haran variants and Tenag were read, with adjacent opening context. Onrack explicitly links Haran’Alle to the earlier name of Tenag Ilbaie; Halad appears as Rack Bearer, the Giant and a named member of the Unbound. The examined passages do not supply a comparably explicit chain between Halad and Haran’Alle, so the existing identities stay separate.",
+      "limit": "Search matches are lexical candidates. Selected context review is not proof of absence from every variant, unnamed passage or other Malazan publication."
+    }
+  ],
+  "preservedDocumentedAmbiguities": [
+    "toes-survival-testimony-conflict",
+    "wolf-god-terminal-identity-unresolved",
+    "b79-ulfas-historical-report-limit",
+    "b80-ursto-pinosel-reconstitution",
+    "bern-beru-edition-identity",
+    "knight-of-death-contextual-title",
+    "oruth-shared-name-boundary",
+    "pamby-literary-identity",
+    "puryst-rott-list-persona",
+    "ravyd-lim-uncertain-victim",
+    "stoople-rott-list-persona",
+    "simtal-child-uncertain",
+    "tharav-hidden-list-persona",
+    "brys-harridict-legion-total"
+  ],
+  "identityAssociation": {
+    "from": "character-nawahl-ebur",
+    "to": "character-gryllen",
+    "label": "Merchant persona contextually identified in House of Chains",
+    "voice": "Pearl reconstructs the burned encounter; the earlier merchant and porter names provide the contextual match.",
+    "claimIds": [
+      "expansion-b315-nawahl-clam-porter",
+      "expansion-b317-gryllen-wagon-identification"
+    ],
+    "visibleFromBook": "hoc"
+  },
+  "censusMerge": false
+}

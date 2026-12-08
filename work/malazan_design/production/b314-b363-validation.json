@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "package": "B314-B363",
+  "verifiedOn": "2026-12-07",
+  "baseCommit": "c3d643513563b3a8fd779319bfaf236ba5fd3264",
+  "scope": "Prepared local content; publication must be independently verified against remote main.",
+  "requiredChecks": {
+    "build": "passed",
+    "tests": {
+      "command": "node --test --test-reporter=tap tools/bible.test.mjs",
+      "passed": 134,
+      "failed": 0
+    },
+    "catalog": {
+      "linksChecked": 9059,
+      "errors": []
+    }
+  },
+  "totals": {
+    "claims": 1637,
+    "cards": 2093,
+    "characterCount": 1260,
+    "readableCharacterViews": 1260,
+    "substantiveCharacterViews": 659,
+    "summaryCharacterViews": 601,
+    "boundedCharacterNotes": 0,
+    "placeCount": 36,
+    "worldCount": 186,
+    "worldRelationshipCount": 216,
+    "sceneRecordCount": 611,
+    "magicClaims": 339,
+    "readerClaims": 356,
+    "referenceScopes": 50,
+    "referenceClaims": 338,
+    "knowledgeCases": 20,
+    "stateChains": 10,
+    "chronologyLinks": 35,
+    "openQuestions": 5,
+    "documentedAmbiguities": 14
+  },
+  "newContent": {
+    "claims": 34,
+    "worldDossiers": 13,
+    "referenceChaptersAndIndexes": 50,
+    "reusedClaims": 304,
+    "knowledgeCases": 20,
+    "stateChains": 10,
+    "existingChronologyLinks": 35,
+    "expandedProfiles": 4,
+    "additionalReviewedBookTexts": 88
+  },
+  "sourceReview": {
+    "claimPages": 50,
+    "semanticContextAndClaimPagesUnion": 78,
+    "completeListedPagesRead": true,
+    "hashAndCorpusComparison": "passed",
+    "normalization": "CRLF and trailing line whitespace only",
+    "visualPdfInspection": false,
+    "fullSourceTextPublished": false
+  },
+  "preservation": {
+    "baseBlobsVerified": 1296,
+    "priorClaimsPreserved": 1603,
+    "priorCardBodiesPreserved": 2076,
+    "approvedProfileChanges": [
+      "character-circle-breaker",
+      "character-mammot",
+      "character-agayla",
+      "character-aparal-forge"
+    ],
+    "priorReaderTextsPreserved": 268,
+    "protectedFilesUnchanged": 685,
+    "census": "unchanged",
+    "historicalSnapshots": "unchanged",
+    "game": "unchanged",
+    "errors": []
+  },
+  "program": {
+    "total": 100,
+    "completed": 100,
+    "planned": 0,
+    "wholeBibleComplete": false
+  },
+  "semanticReview": {
+    "investigated": 6,
+    "boundedContextualAssociations": 1,
+    "open": 5,
+    "documentedAmbiguities": 14
+  },
+  "limits": [
+    "Thematic integration reuses prior reviewed claims; it is not a new complete reading of ten novels.",
+    "Extraction pages are not printed page numbers.",
+    "Persona association retains HoC disclosure and attributed reconstruction; no census merge.",
+    "Book eligibility does not grant scene validity or NPC knowledge."
+  ]
+}

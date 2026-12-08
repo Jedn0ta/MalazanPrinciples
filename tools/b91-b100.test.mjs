@@ -1,3 +1,4 @@
+import {CURRENT} from './current-release.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -13,14 +14,14 @@ const packed={window:{}};vm.runInNewContext(read('catalog/data.js'),packed);cons
 const chars=()=>parseCharacters(read(dir+'named_character_information_catalog.md'));
 const mutate=(p,fn)=>q=>{if(p!==q)return read(q);const o=json(q);fn(o);return JSON.stringify(o);};
 test('B92–B94 expose exact identities, distinguish bounded notes and preserve existing profiles',()=>{
- const c=chars();attachCharacterBodies(read,c);
+ const c=chars();const historical=mutate(dir+'production/character-body-routes.json',o=>o.entries.push(...json(dir+'production/b314-b363-profile-review.json').profiles.map(p=>p.previousRoute)));attachCharacterBodies(historical,c);
  assert.match(c.find(c=>c.id==='character-quick-ben').body,/identity/);
  const mammot=c.find(c=>c.id==='character-mammot');assert.equal(mammot.bodyKind,'bounded-note');assert.match(mammot.body,/^- Mammot:/);assert.doesNotMatch(mammot.body,/Circle Breaker:/);
  assert.equal(c.find(c=>c.id==='character-sin-b-alle'),undefined);
  assert.equal(c.find(c=>c.id==='character-siballe-the-unfound').bodyKind,'summary');
- const historicalIds=new Set(json(dir+'production/character-body-routes.json').entries.filter(r=>Number(r.batch.slice(1))<=100).map(r=>r.id));
+ const historicalIds=new Set(JSON.parse(historical(dir+'production/character-body-routes.json')).entries.filter(r=>Number(r.batch.slice(1))<=100).map(r=>r.id));
  assert.equal(c.filter(c=>c.bodyKind==='summary'&&historicalIds.has(c.id)).length,318);
- assert.equal(data.manifest.substantiveCharacterViews,655);assert.ok(data.manifest.readableCharacterViews>=975);assert.equal(data.manifest.boundedCharacterNotes,2);
+ assert.equal(data.manifest.substantiveCharacterViews,CURRENT.counts.substantiveCharacterViews);assert.ok(data.manifest.readableCharacterViews>=975);assert.equal(data.manifest.boundedCharacterNotes,CURRENT.counts.boundedCharacterNotes);
  const existing=c.find(c=>c.id==='character-quick-ben');existing.body='Preferred reviewed profile';assert.throws(()=>attachCharacterBodies(read,c),/overwrite/);
 });
 test('character fallback rejects stale sections, duplicate IDs, foreign sources and shared alias substitution',()=>{
@@ -45,7 +46,7 @@ test('six scene catalogs retain their original records and domain-scoped identit
  const s=loadSceneCatalogs(read);assert.deepEqual(s.counts,{geography:90,ecology:131,institutions:112,items:109,languages:105,organizations:64});
  assert.equal(s.cards.length,611);assert.equal(new Set(s.cards.map(c=>c.id)).size,611);
  for(const c of s.cards){assert.ok(read(c.source).includes(c.body));assert.ok(c.claim&&c.attestedBooks&&c.pageTextPaths.length);assert.equal(c.kind,'scene');assert.ok(data.cards.some(x=>x.id===c.id&&x.body===c.body));}
- assert.equal(data.manifest.characterCount,1260);assert.equal(data.manifest.placeCount,36);assert.ok(data.manifest.worldCount>=26);assert.equal(data.manifest.sceneRecordCount,611);assert.equal(data.cards.length,1260+36+data.manifest.worldCount+611);
+ assert.equal(data.manifest.characterCount,CURRENT.counts.characterCount);assert.equal(data.manifest.placeCount,36);assert.ok(data.manifest.worldCount>=26);assert.equal(data.manifest.sceneRecordCount,CURRENT.counts.sceneRecordCount);assert.equal(data.cards.length,1260+36+data.manifest.worldCount+611);
  const p=dir+'production/scene-catalogs.json';assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs[0].source='game/lore.md')),/Game adaptation/);assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs[0].expectedRecords++)),/inventory changed/);assert.throws(()=>loadSceneCatalogs(mutate(p,o=>o.catalogs.push(o.catalogs[0]))),/domain/);
 });
 test('scene section links disambiguate duplicate headings and keep identically named scenes separate',()=>{
@@ -58,7 +59,7 @@ test('domain filtering searches scene content and renders inherited evidence and
  class Element{constructor(){this.children=[];this.value='';this.hidden=true;this.textContent='';}append(...xs){this.children.push(...xs);}replaceChildren(...xs){this.children=xs;}}
  const ids=Object.fromEntries(['open','gate','workspace','search','kind','domain','review','count','list','detail'].map(id=>[id,new Element()]));
  const context={window:{BIBLE_DATA:data,addEventListener:()=>{}},document:{getElementById:id=>ids[id],createElement:()=>new Element()},location:{hash:'#character-mammot'}};
- vm.runInNewContext(read('catalog/app.js'),context);ids.open.onclick();assert.ok(ids.detail.children.some(n=>n.textContent==='Omezená scénová poznámka'));
+ vm.runInNewContext(read('catalog/app.js'),context);ids.open.onclick();assert.ok(ids.detail.children.some(n=>n.textContent==='Souvislý profil'));
  ids.kind.value='scene';ids.domain.value='geography';ids.domain.onchange();assert.equal(ids.list.children.length,90);
  ids.search.value='silt-heavy river';ids.search.oninput();assert.ok(ids.list.children.length>0);assert.ok(ids.list.children.some(n=>n.href.includes('geography-01-001')));
  context.location.hash=ids.list.children.find(n=>n.href.includes('geography-01-001')).href;ids.open.onclick();assert.ok(ids.detail.children.some(n=>n.textContent.startsWith('Původní stav evidence: source-linked')));

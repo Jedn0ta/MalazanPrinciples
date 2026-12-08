@@ -1,0 +1,1054 @@
+{
+  "schemaVersion": 1,
+  "package": "B314-B363",
+  "scope": "Selected local chronology and attributed knowledge. References do not grant game admission or synchronize separate scenes.",
+  "chronology": [
+    {
+      "eventId": "event_b170_resurrection",
+      "book": "mt",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-resurrection"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "8bf7e909f21c3e14ca5174b52d61b3a91d82876562adadf3088e4784cd8d6d6f"
+    },
+    {
+      "eventId": "event_b170_disable",
+      "book": "mt",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-disable"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b170_resurrection",
+        "chronologicalAfterEventIds": [
+          "event_b170_resurrection"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "e26bbd9bd651e6178e412540b71772ed82172795264db3a234ea0c6ccc862166"
+    },
+    {
+      "eventId": "event_b170_guardian_intervention",
+      "book": "mt",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-guardian-intervention"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b170",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b170_disable",
+        "chronologicalAfterEventIds": [
+          "event_b170_disable"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "48c43eee2a7e2b1629a41b0550f44394498fa33b7a5e2f0c0052c1aed00d1758"
+    },
+    {
+      "eventId": "event_b171_shelter",
+      "book": "rg",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-shelter"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "4152d0e633357ff1287ab4621672ac5c1150171e499310663fc6f7fd96827f21"
+    },
+    {
+      "eventId": "event_b171_spirit_death",
+      "book": "rg",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-spirit-death"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b171_shelter",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "ab5610174b809ee4dab7d4a55f0a71a22c4e98e9d480481f3b93c660572f2418"
+    },
+    {
+      "eventId": "event_b171_new_court",
+      "book": "rg",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-new-court"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b171",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b171_spirit_death",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Tehol says three weeks in the later court scene; no absolute date is inferred."
+      },
+      "sourceDigest": "631146a308f91dc3959bb01831a640515df83ab671c948c035b6715eb88bc20d"
+    },
+    {
+      "eventId": "event_b172_hood",
+      "book": "tth",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-hood"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "721b1354a68eed20748dc0737d05a1a3a3705ca4f4d3255cd470e4075e66fca6"
+    },
+    {
+      "eventId": "event_b172_rake",
+      "book": "tth",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-rake"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b172_hood",
+        "chronologicalAfterEventIds": [
+          "event_b172_hood"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "ba925997c4a4deee72cc65972a1e3e90e51b7321265c203418f647296c7b829c"
+    },
+    {
+      "eventId": "event_b172_gate",
+      "book": "tth",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-gate"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b172",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b172_rake",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "53348931b81b5a8472203cec54728ccaf180c803f8dccf24bae5da8fc1695e55"
+    },
+    {
+      "eventId": "event_b173_departure",
+      "book": "dod",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-departure"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "c7887b5486b15e720167cb7383a2bbffa750f3078f0203cbff8e92e1b9e66944"
+    },
+    {
+      "eventId": "event_b173_city",
+      "book": "dod",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-city"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b173_departure",
+        "chronologicalAfterEventIds": [
+          "event_b173_departure"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "f08f91bd69efd59f5be1307d244ca6a05136f9d4bd63324660cbac87f44a0c64"
+    },
+    {
+      "eventId": "event_b173_shore",
+      "book": "dod",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-shore"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b173",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b173_city",
+        "chronologicalAfterEventIds": [
+          "event_b173_city"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "da95566c9b372ca0a582ccfdcca57cc70e1ed5b51cdf7f36c87ee9922cc0c802"
+    },
+    {
+      "eventId": "event_b174_plan",
+      "book": "tcg",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-plan"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "e4322abbda55b14be1a615fc76fee1d79731a8845fac18dc5b031c3e411fb95e"
+    },
+    {
+      "eventId": "event_b174_assault",
+      "book": "tcg",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-assault"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b174_plan",
+        "chronologicalAfterEventIds": [
+          "event_b174_plan"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "7d0139c4890a6d18c579a163811e6393c063b0ab673757751617ee688656c0f2"
+    },
+    {
+      "eventId": "event_b174_aftermath",
+      "book": "tcg",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-aftermath"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b174",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b174_assault",
+        "chronologicalAfterEventIds": [
+          "event_b174_assault"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Order hint is local to this sequence. Cross-location page order alone is not synchronized chronology."
+      },
+      "sourceDigest": "ce033a245cb916b354bba22ee272398eb83cdfd0c71a896a730603e9b3ee7ca6"
+    },
+    {
+      "eventId": "event_b196_aftermath",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b196-pale-battle-recollection-and-aftermath-aftermath"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b196",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [
+          "event_b196_withdrawal"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The aftermath is narrated first; the explicit morning recollection supplies the earlier briefing, combat and withdrawal."
+      },
+      "sourceDigest": "8402aa823051d6c655c1cdb00f8ff4ad314be187e01d130ba04ffb9712b57afa"
+    },
+    {
+      "eventId": "event_b196_briefing",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b196-pale-battle-recollection-and-aftermath-briefing"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b196",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b196_aftermath",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "The aftermath is narrated first; the explicit morning recollection supplies the earlier briefing, combat and withdrawal."
+      },
+      "sourceDigest": "c4a06d81772a8a6d935cfa69a519426fc071a0290f9546999645a695126226e4"
+    },
+    {
+      "eventId": "event_b196_combat",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b196-pale-battle-recollection-and-aftermath-combat"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b196",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b196_briefing",
+        "chronologicalAfterEventIds": [
+          "event_b196_briefing"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The aftermath is narrated first; the explicit morning recollection supplies the earlier briefing, combat and withdrawal."
+      },
+      "sourceDigest": "6aba22cd3df15284b4a56787d796f6f23c335d0b0b03eda39cb988c167e36df2"
+    },
+    {
+      "eventId": "event_b196_withdrawal",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b196-pale-battle-recollection-and-aftermath-withdrawal"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b196",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b196_combat",
+        "chronologicalAfterEventIds": [
+          "event_b196_combat"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The aftermath is narrated first; the explicit morning recollection supplies the earlier briefing, combat and withdrawal."
+      },
+      "sourceDigest": "50b5102ca1e57e7d8d8a18c378bcf6e482aa8887bac002f8efebe0589677c82c"
+    },
+    {
+      "eventId": "event_b197_arrival",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b197-aren-arrival-refused-rescue-and-immediate-aftermath-arrival"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b197",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "5c346bce209a6865165085be8b28959b1b1f2cdb69d4ac094b929fb702a2b535"
+    },
+    {
+      "eventId": "event_b197_refusal",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b197-aren-arrival-refused-rescue-and-immediate-aftermath-refusal"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b197",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b197_arrival",
+        "chronologicalAfterEventIds": [
+          "event_b197_arrival"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "bf5c0d8be238df33693a4d78f1b26749022666b825721fbe32ce9b360c6b9233"
+    },
+    {
+      "eventId": "event_b197_coltaine_death",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b197-aren-arrival-refused-rescue-and-immediate-aftermath-coltaine-death"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b197",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b197_refusal",
+        "chronologicalAfterEventIds": [
+          "event_b197_refusal"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "431366e4a16449df17dd1df3b00488783afad4885fe38934956568847d6ce81f"
+    },
+    {
+      "eventId": "event_b197_reception",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b197-aren-arrival-refused-rescue-and-immediate-aftermath-reception"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b197",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b197_coltaine_death",
+        "chronologicalAfterEventIds": [
+          "event_b197_coltaine_death"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "a951ab00846fe6878aac85e773a865b2c7e7978d3150853cef3e931b0ccc5dff"
+    },
+    {
+      "eventId": "event_b198_memories",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-memories"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b198",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "1676d723e0e52272ed9a5b59744fed2a61d2698a26aefc34c558c1a022ce9a3e"
+    },
+    {
+      "eventId": "event_b198_acceptance",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-acceptance"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b198",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b198_memories",
+        "chronologicalAfterEventIds": [
+          "event_b198_memories"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "d5544c4a65271364eaaa68087829f0a99ea46d1cbc795e332f965a4f7821cfeb"
+    },
+    {
+      "eventId": "event_b198_release_limit",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-release-limit"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b198",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b198_acceptance",
+        "chronologicalAfterEventIds": [
+          "event_b198_acceptance"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "1a212ef84bab7ce52fb3aee31841c04982611a532a11f2de4361f3b7632cae34"
+    },
+    {
+      "eventId": "event_b198_barrow",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-barrow"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b198",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b198_release_limit",
+        "chronologicalAfterEventIds": [
+          "event_b198_release_limit"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "afa7a216846c2f879896e8f761f1f4df13407f3abe4eec5607f99d9542926e5a"
+    },
+    {
+      "eventId": "event_b199_abandonment",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b199-raraku-confrontation-remembered-night-battle-and-returning-sea-abandonment"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b199",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [
+          "event_b199_night_battle"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The shamans report the previous night after the duel; its battle precedes Felisin’s approach scene."
+      },
+      "sourceDigest": "13f5c427e5dbb25e83071d7be932d8ae0d3e1bf28335300133d9165ad4c9dc9f"
+    },
+    {
+      "eventId": "event_b199_duel",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b199-raraku-confrontation-remembered-night-battle-and-returning-sea-duel"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b199",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b199_abandonment",
+        "chronologicalAfterEventIds": [
+          "event_b199_abandonment"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The shamans report the previous night after the duel; its battle precedes Felisin’s approach scene."
+      },
+      "sourceDigest": "46202a3d64d9dbd63b14163c58fc821826087605cf130cb8cfff345c3744c559"
+    },
+    {
+      "eventId": "event_b199_night_battle",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b199-raraku-confrontation-remembered-night-battle-and-returning-sea-night-battle"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b199",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b199_duel",
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "The shamans report the previous night after the duel; its battle precedes Felisin’s approach scene."
+      },
+      "sourceDigest": "c3f6e6228b68e591744d45bfbb051edc6dd35c3afda9c7dddce9d607b2debeee"
+    },
+    {
+      "eventId": "event_b199_sea",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b199-raraku-confrontation-remembered-night-battle-and-returning-sea-sea"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b199",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b199_night_battle",
+        "chronologicalAfterEventIds": [
+          "event_b199_duel"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "The shamans report the previous night after the duel; its battle precedes Felisin’s approach scene."
+      },
+      "sourceDigest": "aa4eaf3cddf344177e41fdeb71a17cd6523b6e3d2d3d724a7cbb6af7a2257993"
+    },
+    {
+      "eventId": "event_b200_rat",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b200-y-ghatan-finding-the-exit-and-returning-for-the-missing-rat"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b200",
+        "narrativeOrder": 1,
+        "narrativeAfterEventId": null,
+        "chronologicalAfterEventIds": [],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "14769e50354450d83769527d56c4aa5b59ae75182f9cfac85762af4ec2b5b5ad"
+    },
+    {
+      "eventId": "event_b200_rescue",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b200-y-ghatan-finding-the-exit-and-returning-for-the-missing-rescue"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b200",
+        "narrativeOrder": 2,
+        "narrativeAfterEventId": "event_b200_rat",
+        "chronologicalAfterEventIds": [
+          "event_b200_rat"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "fc5f7894e78a9c1ec231ec4fa3a57faf62279dac2bdcf3a3acac87f5663561ca"
+    },
+    {
+      "eventId": "event_b200_roll_call",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b200-y-ghatan-finding-the-exit-and-returning-for-the-missing-roll-call"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b200",
+        "narrativeOrder": 3,
+        "narrativeAfterEventId": "event_b200_rescue",
+        "chronologicalAfterEventIds": [
+          "event_b200_rescue"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "4f9ecce7fd69a4f15ec34f4cf6c3c319e027d2161ae13898ad3cbaa1aa469374"
+    },
+    {
+      "eventId": "event_b200_return",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b200-y-ghatan-finding-the-exit-and-returning-for-the-missing-return"
+      ],
+      "chronology": {
+        "sequenceId": "sequence-b200",
+        "narrativeOrder": 4,
+        "narrativeAfterEventId": "event_b200_roll_call",
+        "chronologicalAfterEventIds": [
+          "event_b200_roll_call"
+        ],
+        "calendarYear": null,
+        "relativeDescription": "Local sequence only. Edges assert relative precedence, not immediate adjacency or a shared calendar."
+      },
+      "sourceDigest": "0e090f6550d9af8811e033a96cbafd6a6c713616dac25484feeef12e1b0a643a"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "knowledge-gotm-briefing",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b196-pale-battle-recollection-and-aftermath-briefing"
+      ],
+      "perspective": "Tattersail and those present at the briefing",
+      "evidenceKind": "spoken-plan",
+      "available": "An attack is announced and Tayschrenn gives an estimate and an assessment.",
+      "withheld": "Actual battle duration and unseen inhabitants are not established by the briefing.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-gotm-recipient-limit",
+      "book": "gotm",
+      "claimIds": [
+        "expansion-b314-circle-breaker-recipient-limit"
+      ],
+      "perspective": "Baruk",
+      "evidenceKind": "private-deliberation",
+      "available": "Baruk considers identifying the writer and chooses not to investigate.",
+      "withheld": "Circle Breaker does not hear Baruk's deliberation; receiving the report does not disclose either secret identity.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-dhg-coltaine-death",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b197-aren-arrival-refused-rescue-and-immediate-aftermath-coltaine-death"
+      ],
+      "perspective": "Duiker",
+      "evidenceKind": "observation-and-interpretation",
+      "available": "He witnesses the arrow and crows and asks about the soul.",
+      "withheld": "His question is not an omniscient account of the soul's complete path.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-dhg-duiker-dosu-cover",
+      "book": "dhg",
+      "claimIds": [
+        "expansion-b306-duiker-dosu-cover"
+      ],
+      "perspective": "Duiker and the people questioning him",
+      "evidenceKind": "performed-cover",
+      "available": "The questioners hear his kinship and allegiance claims and accent.",
+      "withheld": "They are not thereby given the truth of his identity or his private purpose.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-moi-release-limit",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-release-limit"
+      ],
+      "perspective": "Pran Chole speaking to Silverfox",
+      "evidenceKind": "attributed-explanation",
+      "available": "Pran Chole distinguishes the gift from the Summoner's remaining act of release.",
+      "withheld": "No automatic transmission of this explanation to every Imass or witness follows.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-moi-itkovian-sealed-pain",
+      "book": "moi",
+      "claimIds": [
+        "expansion-b311-itkovian-sealed-pain"
+      ],
+      "perspective": "Itkovian and Karnadas",
+      "evidenceKind": "concealed-condition",
+      "available": "Karnadas hears a controlled reassurance; Itkovian experiences substantial pain.",
+      "withheld": "The healer is not automatically credited with knowing the exact pain that the patient conceals.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-hoc-abandonment",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b199-raraku-confrontation-remembered-night-battle-and-returning-sea-abandonment"
+      ],
+      "perspective": "Felisin",
+      "evidenceKind": "private-recognition",
+      "available": "Felisin recognizes her sister and understands her own abandonment.",
+      "withheld": "Tavore is not shown recognizing the woman behind the visor.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-hoc-torvald-returns",
+      "book": "hoc",
+      "claimIds": [
+        "expansion-b252-torvald-returns"
+      ],
+      "perspective": "Karsa hearing Torvald",
+      "evidenceKind": "observation-and-testimony",
+      "available": "Torvald's presence corrects Karsa's belief in his death; his account supplies the reported rescue.",
+      "withheld": "Karsa was not an eyewitness to the offstage negotiations.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-mt-resurrection",
+      "book": "mt",
+      "claimIds": [
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-resurrection"
+      ],
+      "perspective": "Trull, Fear and Udinaas",
+      "evidenceKind": "local-observation",
+      "available": "They encounter Rhulad alive in the funerary preparation.",
+      "withheld": "No universal rule covering every future death or every observer's knowledge is established.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-mt-rhulad-returned-state",
+      "book": "mt",
+      "claimIds": [
+        "expansion-b308-rhulad-returned-state"
+      ],
+      "perspective": "Udinaas",
+      "evidenceKind": "observation-and-expectation",
+      "available": "He recognizes Rhulad's living state and recalls quieting him.",
+      "withheld": "His fears and expectations about madness and the sword are not a settled diagnosis or full magical explanation.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-bh-rescue",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b200-y-ghatan-finding-the-exit-and-returning-for-the-missing-rescue"
+      ],
+      "perspective": "Bottle hearing Faradan Sort",
+      "evidenceKind": "corrected-belief",
+      "available": "Faradan says she and Sinn returned without Tavore's order and gives her elapsed-time reckoning.",
+      "withheld": "The correction cannot be inserted into Bottle's earlier assumption or treated as a synchronized calendar.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-bh-kinship-and-request",
+      "book": "bh",
+      "claimIds": [
+        "expansion-b319-agayla-kinship-and-request"
+      ],
+      "perspective": "Agayla hearing Bottle",
+      "evidenceKind": "attributed-testimony",
+      "available": "Bottle states the family connection and says approaching Agayla was his own idea.",
+      "withheld": "The conversation does not independently verify every link in the family tree or Tavore's knowledge of the visit.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-rg-shelter",
+      "book": "rg",
+      "claimIds": [
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-shelter"
+      ],
+      "perspective": "Beak, Fiddler and the opposing commander",
+      "evidenceKind": "distinct-perspectives",
+      "available": "Beak has an internal candle experience; Fiddler sees the light; the commander judges the dome's duration.",
+      "withheld": "No witness receives the other viewpoints' private experience merely by being nearby.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-rg-onrack-living-state",
+      "book": "rg",
+      "claimIds": [
+        "expansion-b310-onrack-living-state"
+      ],
+      "perspective": "Onrack and Quick Ben",
+      "evidenceKind": "observation-and-uncertainty",
+      "available": "Onrack has a living appearance; both discuss what has happened with uncertainty.",
+      "withheld": "The exact mechanism, realm identification and permanence remain unproven here.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-tth-rake",
+      "book": "tth",
+      "claimIds": [
+        "expansion-b172-toll-the-hounds-hood-rake-and-the-gate-of-darkness-rake"
+      ],
+      "perspective": "Samar Dev and Karsa",
+      "evidenceKind": "observation-and-interpretation",
+      "available": "The blow is witnessed; Karsa interprets the duel as cheating.",
+      "withheld": "The interpretation does not become an objective account of every participant's intention.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-tth-spinnock-private",
+      "book": "tth",
+      "claimIds": [
+        "expansion-b252-spinnock-private"
+      ],
+      "perspective": "Spinnock and Seerdomin",
+      "evidenceKind": "withheld-private-thought",
+      "available": "Their conversation and shared ale show companionship.",
+      "withheld": "Spinnock's unspoken burden is not Seerdomin's knowledge at that time.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-dod-city",
+      "book": "dod",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-city"
+      ],
+      "perspective": "Yan and Yedan",
+      "evidenceKind": "proposal-and-decision",
+      "available": "Yedan proposes food production; Yan declines assumed rule and chooses onward travel.",
+      "withheld": "The proposals do not establish that the refugees have built a permanent farming settlement.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-dod-shore",
+      "book": "dod",
+      "claimIds": [
+        "expansion-b173-dust-of-dreams-the-shake-s-departure-and-arrival-shore"
+      ],
+      "perspective": "Yan and Yedan",
+      "evidenceKind": "observation-and-disagreement",
+      "available": "They encounter bone fragments and falling light.",
+      "withheld": "Their disagreement over meaning does not settle a single uncontested history.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-tcg-plan",
+      "book": "tcg",
+      "claimIds": [
+        "expansion-b174-the-crippled-god-the-first-shore-plan-and-its-aftermath-plan"
+      ],
+      "perspective": "Yedan speaking before the assault",
+      "evidenceKind": "spoken-plan",
+      "available": "He proposes a dragon-based sealing action and names the needed participation.",
+      "withheld": "Knowledge of the plan is not evidence that the rite was successfully completed.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "knowledge-tcg-private-dissent",
+      "book": "tcg",
+      "claimIds": [
+        "expansion-b323-aparal-private-dissent"
+      ],
+      "perspective": "Aparal Forge",
+      "evidenceKind": "private-dissent",
+      "available": "Aparal privately opposes Kadagar while framing a cautious question.",
+      "withheld": "The soldiers addressed later are not automatically told these internal objections.",
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    }
+  ],
+  "chains": [
+    {
+      "id": "chain-circle-breaker",
+      "subjectId": "character-circle-breaker",
+      "claimIds": [
+        "expansion-b314-circle-breaker-guard-network",
+        "expansion-b314-circle-breaker-retirement-order",
+        "expansion-b314-circle-breaker-departure"
+      ],
+      "transitionKind": "observed-local-sequence",
+      "boundary": "Instructions and departure are attested; boarding and arrival are not.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-mammot",
+      "subjectId": "character-mammot",
+      "claimIds": [
+        "expansion-b314-mammot-guardian",
+        "expansion-b314-mammot-household-and-values",
+        "expansion-b314-mammot-trance-and-return",
+        "expansion-b314-mammot-possessed-body"
+      ],
+      "transitionKind": "recollection-then-later-attestations",
+      "boundary": "Childhood is retrospective. Diagnosis, apparent return and host destruction are distinct; the soul's fate remains outside these anchors.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-agayla",
+      "subjectId": "character-agayla",
+      "claimIds": [
+        "expansion-b319-agayla-doorway-and-household",
+        "expansion-b319-agayla-doll-and-warning",
+        "expansion-b319-agayla-bottle-destination"
+      ],
+      "transitionKind": "observed-local-sequence",
+      "boundary": "The intermediate conversation is not supplied in full.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-aparal",
+      "subjectId": "character-aparal-forge",
+      "claimIds": [
+        "expansion-b323-aparal-private-dissent",
+        "expansion-b323-aparal-warning-and-office",
+        "expansion-b323-aparal-walking-choice",
+        "expansion-b323-aparal-public-assault"
+      ],
+      "transitionKind": "observed-local-sequence",
+      "boundary": "Private motive and public performance remain different knowledge records; an assault order is not a successful outcome.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-rhulad",
+      "subjectId": "character-rhulad",
+      "claimIds": [
+        "expansion-b308-rhulad-funerary-body",
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-resurrection",
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-disable",
+        "expansion-b170-midnight-tides-resurrection-and-the-throne-room-reversal-guardian-intervention",
+        "expansion-b171-reaper-s-gale-shelter-rhulad-s-end-and-the-new-court-spirit-death"
+      ],
+      "transitionKind": "later-attestations-across-books",
+      "boundary": "Physical revival, incapacitation and the later narrated killing of a spirit are distinct contexts. No universal resurrection mechanism or exact interval is inferred.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-trull",
+      "subjectId": "character-trull-sengar",
+      "claimIds": [
+        "expansion-b309-trull-shorning",
+        "expansion-b309-trull-released-needs"
+      ],
+      "transitionKind": "observed-local-sequence",
+      "boundary": "Physical release and reported change in needs do not restore social membership. Do not place Midnight Tides after this sequence by publication order.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-onrack",
+      "subjectId": "character-onrack",
+      "claimIds": [
+        "expansion-b310-onrack-broken-state",
+        "expansion-b310-onrack-living-state"
+      ],
+      "transitionKind": "later-attestations-across-books",
+      "boundary": "A later living appearance does not rewrite the earlier broken state or prove permanence in every realm.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-fiddler-equipment",
+      "subjectId": "character-fiddler",
+      "claimIds": [
+        "expansion-b304-fiddler-short-sword",
+        "expansion-b304-fiddler-hedge-arbalest",
+        "expansion-b306-fiddler-gral-cover",
+        "expansion-b307-strings-squad-command"
+      ],
+      "transitionKind": "selected-later-attestations",
+      "boundary": "Different loadouts, disguise and command belong to different scenes. Gaps are not a continuous inventory or a universal uniform.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-itkovian",
+      "subjectId": "character-itkovian",
+      "claimIds": [
+        "expansion-b311-itkovian-sealed-pain",
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-acceptance",
+        "expansion-b198-itkovian-memories-pain-and-the-limits-of-release-barrow"
+      ],
+      "transitionKind": "selected-later-attestations",
+      "boundary": "Pain, acceptance and the barrow are attested stages; no unrecorded treatment or complete final perspective is supplied.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    },
+    {
+      "id": "chain-rallick",
+      "subjectId": "character-rallick-nom",
+      "claimIds": [
+        "expansion-b305-rallick-dust-application",
+        "expansion-b311-rallick-hand-shoulder"
+      ],
+      "transitionKind": "later-attestations-across-books",
+      "boundary": "Earlier powder use and later wounds are linked by subject only; the link does not assert that the powder caused the wounds.",
+      "calendarYear": null,
+      "knowledgeAdmission": "not-granted",
+      "gameAdmission": "not-admitted"
+    }
+  ],
+  "relationships": [
+    {
+      "stateId": "state-b252-torvald-loss",
+      "claimIds": [
+        "expansion-b252-torvald-believed-dead"
+      ],
+      "sourceDigest": "5818977d2f4d05e897f8aae2eb6c9a883b5c2e815390edb472c50678e734f6c3"
+    },
+    {
+      "stateId": "state-b252-torvald-return",
+      "claimIds": [
+        "expansion-b252-torvald-returns"
+      ],
+      "sourceDigest": "2e05661837b290d68a326fbe3a157d58be79f06f7c1612837063d734778b8b15"
+    },
+    {
+      "stateId": "state-b252-torvald-parting",
+      "claimIds": [
+        "expansion-b252-torvald-farewell"
+      ],
+      "sourceDigest": "84a56134efb567f91ea6d92903d71382a6ff767b97b0e887c0ec3a37b30eb57c"
+    },
+    {
+      "stateId": "state-b252-spinnock-withholds",
+      "claimIds": [
+        "expansion-b252-spinnock-private"
+      ],
+      "sourceDigest": "7dc35fa838c69667ce59a73f6a6027deaabc04f9772160af9de68f99a9330ec0"
+    },
+    {
+      "stateId": "state-b252-seerdomin-learns",
+      "claimIds": [
+        "expansion-b252-seerdomin-choice"
+      ],
+      "sourceDigest": "506855402657e42650c62d31417b7e76796b6baeb949eded9d3196f8972e333d"
+    }
+  ]
+}

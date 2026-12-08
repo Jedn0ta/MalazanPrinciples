@@ -1,3 +1,4 @@
+import {CURRENT} from './current-release.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -14,7 +15,7 @@ test('B131-B140 claims preserve their exact evidence and remain outside approved
  assert.equal(ledger.domainSubjects.length,55);assert.equal(ledger.claimSourceMap.length,86);assert.equal(ledger.pages.length,197);assert.equal(new Set(ledger.pages.map(p=>p.path)).size,197);
  for(const c of ledger.claimSourceMap){const fact=facts.find(f=>f.claimId===c.claimId);assert.ok(fact,c.claimId);assert.equal(fact.entityId,c.entityId);assert.equal(fact.claimSummary,c.summary);assert.equal(fact.safeVisibleFromBook,c.bookGates.at(-1));assert.deepEqual(fact.evidenceRefs.map(e=>e.pageTextPath),c.sourcePages);assert.equal(admitted.has(c.claimId),false);assert.ok(read(c.profileSource).includes(c.summary));assert.ok(c.sourcePages.every(p=>ledger.pages.some(e=>e.path===p)));assert.deepEqual(c.bookGates,books.filter(b=>fact.evidenceRefs.some(e=>e.bookId===b)));}
  const routes=json(dir+'production/character-body-routes.json').entries.filter(r=>/^B13[2468]$|^B140$/.test(r.batch));assert.equal(routes.length,47);for(const r of routes){assert.equal(card(r.id).bodyKind,'summary');assert.equal(card(r.id).bodySource,r.source);}
- assert.equal(data.manifest.characterCount,1260);assert.equal(data.manifest.readableCharacterViews,1260);assert.equal(data.manifest.summaryCharacterViews,603);assert.equal(data.manifest.worldCount,173);assert.equal(data.manifest.worldRelationshipCount,215);assert.equal(data.cards.length,2080);
+ assert.equal(data.manifest.characterCount,CURRENT.counts.characterCount);assert.equal(data.manifest.readableCharacterViews,CURRENT.counts.readableCharacterViews);assert.equal(data.manifest.summaryCharacterViews,CURRENT.counts.summaryCharacterViews);assert.equal(data.manifest.worldCount,CURRENT.counts.worldCount);assert.equal(data.manifest.worldRelationshipCount,CURRENT.counts.worldRelationshipCount);assert.equal(data.cards.length,CURRENT.counts.cards);
 });
 test('three identity reconciliations retain original rows and canonical bodies with later reveal gates',()=>{
  const census=json(dir+'named_character_census.json');assert.equal(census.records.length,1600);assert.equal(census.summary.identityAliasesLinked,102);
@@ -41,5 +42,5 @@ test('B140 historical inventory renders and its planned ten batches remain recor
  const o=json(dir+'production/book-coverage-after-b140.json'); // Frozen snapshot; B150 checks current generation.
  assert.equal(o.package,'B131-B140');assert.deepEqual(o.books.map(b=>b.book),books);for(const b of o.books)assert.equal(read(dir+'production/coverage-'+b.book+'-after-b140.md'),renderBookCoverage(b,'B140'));
  const gaps=json(dir+'production/coverage-character-gaps-after-b140.json');assert.equal(gaps.total,94);assert.equal(gaps.resolved.length,50);assert.equal(gaps.newSummaries,47);assert.equal(gaps.identityMerges,3);assert.equal(gaps.records.some(r=>gaps.resolved.some(x=>x.characterId===r.characterId)),false);
- const backlog=json(dir+'production/expansion-backlog.json');assert.equal(backlog.nextPackage,'B314-B323');assert.equal(backlog.wholeBibleComplete,false);assert.equal(backlog.worldFollowups.length,0);const next=backlog.batches.filter(b=>Number(b.batch.slice(1))>=141&&Number(b.batch.slice(1))<=150);assert.equal(next.length,10);assert.equal(new Set(next.flatMap(b=>b.characterIds||[])).size,50);
+ const backlog=json(dir+'production/expansion-backlog.json');assert.equal(backlog.nextPackage,CURRENT.nextPackage);assert.equal(backlog.wholeBibleComplete,false);assert.equal(backlog.worldFollowups.length,0);const next=backlog.batches.filter(b=>Number(b.batch.slice(1))>=141&&Number(b.batch.slice(1))<=150);assert.equal(next.length,10);assert.equal(new Set(next.flatMap(b=>b.characterIds||[])).size,50);
 });

@@ -289,7 +289,11 @@
     "finding": "TCG Others dramatis personae supplies the name. Current normalized name and stem search did not establish a narrative scene.",
     "source": "work/malazan_design/whole_bible_expansion_batch_102.md",
     "requiredResolution": "Retain the bounded paratext summary and investigate only with new evidence.",
-    "impact": "Summary coverage is resolved; narrative role and fate remain unknown."
+    "impact": "Summary coverage is resolved; narrative role and fate remain unknown.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "The only normalized exact-name hit is the Others list on TCG extraction page 17. The heading continuation was checked. This does not establish a narrative role, identity or fate."
+    }
   },
   {
     "id": "oruth-shared-name-boundary",
@@ -325,20 +329,28 @@
     "finding": "TCG dramatis personae names a Lawful Inquisitor; normalized name search has not established a narrative encounter.",
     "source": "work/malazan_design/whole_bible_expansion_batch_120.md",
     "requiredResolution": "Retain the paratext summary; investigate narrative identity only with new contextual evidence.",
-    "impact": "Summary coverage resolved; personal actions and fate unknown."
+    "impact": "Summary coverage resolved; personal actions and fate unknown.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "The 30 exact-word candidate pages include ordinary uses of the adjective. The two personal-name occurrences are the Lawful Inquisitor lists on TCG pages 16 and 1303. All candidate excerpts were screened; no narrative identity follows from them."
+    }
   },
   {
     "id": "nawahl-persona-identity",
     "priority": "medium",
-    "status": "open",
+    "status": "resolved-bounded-contextual-link",
     "entities": [
       "character-nawahl-ebur",
       "character-gryllen"
     ],
-    "finding": "The reviewed merchant encounter shows a rat D’ivers; the selected pages do not explicitly name Gryllen.",
+    "finding": "HoC 643–646 supplies the missing contextual chain: Pearl names Gryllen at the burned wagon, confirms the porter Clam served him and identifies Kulp and Baudin among the remains. DHG 550 explicitly joins the merchant name Nawahl Ebur with Clam. The matched porter, wagon and victims support the persona association, with Pearl’s identification kept attributed. HoC is the disclosure boundary. No new assertion about all rat beings or Gryllen’s fate is drawn from Pearl’s uncertain survival assessment.",
     "source": "work/malazan_design/whole_bible_expansion_batch_114.md",
-    "requiredResolution": "Require explicit contextual evidence before merging the persona with another named identity.",
-    "impact": "No automatic merger based only on shared rat form."
+    "requiredResolution": "Contextual association established at HoC. Preserve attribution, disclosure gate and separate persona record; do not make a whole-series alias available in DHG.",
+    "impact": "Resolved bounded identity association. No census merge or retroactive disclosure.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "HoC 643–646 supplies the missing contextual chain: Pearl names Gryllen at the burned wagon, confirms the porter Clam served him and identifies Kulp and Baudin among the remains. DHG 550 explicitly joins the merchant name Nawahl Ebur with Clam. The matched porter, wagon and victims support the persona association, with Pearl’s identification kept attributed. HoC is the disclosure boundary. No new assertion about all rat beings or Gryllen’s fate is drawn from Pearl’s uncertain survival assessment."
+    }
   },
   {
     "id": "olar-translated-name-referent",
@@ -350,7 +362,11 @@
     "finding": "The reviewed Pure Dragons list gives Olar without settling equivalence with other longer names.",
     "source": "work/malazan_design/whole_bible_expansion_batch_118.md",
     "requiredResolution": "Resolve the referent with explicit additional context before any merge.",
-    "impact": "List entry does not authorize name-based identity merging."
+    "impact": "List entry does not authorize name-based identity merging.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "The four filtered candidates include a word in spoken Imass, the Pure Dragons list, an extraction variant of Olar Ethil and an abbreviated address. None independently equates the Pure Dragons entry with another longer name. These candidates are distinguished rather than merged."
+    }
   },
   {
     "id": "puryst-rott-list-persona",
@@ -403,7 +419,11 @@
     "finding": "The selected passages locate crossing problems relative to Saltoan and Darujhistan; Korselan canal is a separate waterway.",
     "source": "work/malazan_design/whole_bible_expansion_batch_125.md",
     "requiredResolution": "Use a continuous route or explicit identification before equating every bridge or assigning coordinates.",
-    "impact": "The itinerary remains bounded rather than falsely exact."
+    "impact": "The itinerary remains bounded rather than falsely exact.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "The commanders distinguish their northern route from difficult southern crossings; Saltoan’s account separates the river’s changed course from Korselan’s Canal; the onward road keeps the Catlin to the south. The 25 lexical candidates also include plains, traders and animals. The selected continuous contexts do not equate every named bridge or provide surveyed coordinates."
+    }
   },
   {
     "id": "stoople-rott-list-persona",
@@ -452,7 +472,11 @@
     "finding": "Tenag Ilbaie and Haran'alle are explicitly linked; the several Halad forms require a separate continuous identity chain.",
     "source": "work/malazan_design/whole_bible_expansion_batch_144.md",
     "requiredResolution": "Read all relevant Halad and Haran scenes before further merging.",
-    "impact": "No further title-based merge."
+    "impact": "No further title-based merge.",
+    "reviewAfterB363": {
+      "source": "work/malazan_design/production/b314-b363-semantic-review.json",
+      "finding": "All 14 candidate pages for Halad, Haran variants and Tenag were read, with adjacent opening context. Onrack explicitly links Haran’Alle to the earlier name of Tenag Ilbaie; Halad appears as Rack Bearer, the Giant and a named member of the Unbound. The examined passages do not supply a comparably explicit chain between Halad and Haran’Alle, so the existing identities stay separate."
+    }
   },
   {
     "id": "brys-harridict-legion-total",

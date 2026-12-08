@@ -1,3 +1,5 @@
+> [Aktuální stav a počty](production/CURRENT_STATUS.md). Starší datované milníky níže jsou historie.
+
 > **Current continuation:** B294-B313 regional geography and character states are integrated in the containing published revision. The fixed program has 50 completed scopes and 50 planned scopes; B314-B323 chronology, relationships and knowledge are next. [Current scope](production/STAV_BIBLE_PO_B313.md) · [Regions](whole_bible_expansion_batch_303.md) · [Character states](whole_bible_expansion_batch_313.md). Older dated sections below are historical.
 
 > **Current continuation:** B284-B293 individual capability supplements are integrated in the containing published revision. The fixed program has 30 completed scopes and 70 planned scopes; B294-B303 regional geography and travel are next. [Current scope](production/STAV_BIBLE_PO_B293.md) · [Capability register](whole_bible_expansion_batch_293.md). Older dated sections below are historical.

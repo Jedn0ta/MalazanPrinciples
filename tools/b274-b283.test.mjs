@@ -1,3 +1,4 @@
+import {CURRENT} from './current-release.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -12,7 +13,7 @@ const data=JSON.parse(gunzipSync(Buffer.from(read('catalog/data.js').match(/wind
 const mutate=(file,fn)=>f=>{if(f!==file)return read(f);const x=json(file);fn(x);return JSON.stringify(x);};
 test('Magic atlas integrates nine topics with source voices, all ten evidence books and no double-counted reused claim',()=>{
  const a=loadMagicSystemAtlas(read,data.cards),l=json(p+'b274-b283-evidence-review.json');assert.equal(a.entries.length,35);assert.equal(a.reused.length,1);assert.equal(new Set(a.entries.map(e=>e.dossierId)).size,9);assert.equal(l.pages.length,87);assert.equal(new Set(l.pages.map(p=>p.book)).size,10);
- assert.equal(read(d+'whole_bible_expansion_batch_283.md'),renderMagicSystemAtlas(a));assert.equal(data.manifest.magicSystemEntryCount,35);assert.equal(data.cards.length,2080);
+ assert.equal(read(d+'whole_bible_expansion_batch_283.md'),renderMagicSystemAtlas(a));assert.equal(data.manifest.magicSystemEntryCount,35);assert.equal(data.cards.length,CURRENT.counts.cards);
  const admitted=new Set(json(p+'reader-claim-review.json').entries.map(e=>e.claimId));for(const e of a.entries)assert.equal(admitted.has(e.claimId),false);
  for(const id of new Set(a.entries.map(e=>e.dossierId)))assert.ok(data.cards.find(c=>c.id===id).routes.some(r=>r.path===d+'whole_bible_expansion_batch_283.md'));
 });
@@ -28,8 +29,8 @@ test('Magic atlas fails closed on changed prose, wrong source pages, weakened ga
 test('B283 coverage retains B273 history and admits each new claim only through its actual source book',()=>{
  const current=json(p+'book-coverage-after-b283.json'),live=buildBookCoverage(read);for(const b of current.books)assert.ok(b.claims.every(c=>live.books.find(n=>n.book===b.book).claims.some(v=>v.id===c.id)));const prior=json(p+'book-coverage-after-b273.json'),l=json(p+'b274-b283-evidence-review.json');assert.deepEqual(current,json(p+'book-coverage-after-b283.json'));assert.equal(current.package,'B274-B283');
  for(const b of current.books){assert.equal(read(p+'coverage-'+b.book+'-after-b283.md'),renderBookCoverage(b,'B283'));const old=prior.books.find(x=>x.book===b.book);assert.ok(old.claims.every(c=>b.claims.some(n=>n.id===c.id)));const added=b.claims.filter(c=>!old.claims.some(n=>n.id===c.id));assert.equal(added.length,l.claimSourceMap.filter(c=>c.bookGates.includes(b.book)).length);assert.equal(read(p+'coverage-'+b.book+'-after-b273.md'),renderBookCoverage(old,'B273'));}
- assert.match(read('catalog/INDEX.md'),/coverage-gotm-after-b313\.md/);
+ assert.ok(read('catalog/INDEX.md').includes('coverage-gotm-after-'+CURRENT.snapshot.toLowerCase()+'.md'));
 });
 test('The approved program advances exactly ten scopes without extending its total or changing the game pilot',()=>{
- const pr=json(p+'b264-b363-program.json'),rows=pr.blocks.flatMap(b=>b.batches),state=json(p+'CONTINUATION_STATE.json'),q=json(p+'expansion-backlog.json');assert.equal(rows.length,100);assert.equal(rows.filter(b=>b.status==='completed-in-declared-scope').length,50);assert.equal(rows.filter(b=>b.status==='planned-not-started').length,50);assert.equal(pr.nextBatch,'B314');assert.equal(state.currentBiblePackage,'B294-B313');assert.equal(state.nextNewBibleBatch,'B314');assert.equal(state.wholeBibleComplete,false);assert.equal(state.reservedBatchRange.from,'B206');assert.equal(state.reservedBatchRange.to,'B233');assert.equal(q.knownContinuationPlanComplete,false);assert.equal(q.currentPackage,'B294-B313');
+ const pr=json(p+'b264-b363-program.json'),rows=pr.blocks.flatMap(b=>b.batches),state=json(p+'CONTINUATION_STATE.json'),q=json(p+'expansion-backlog.json');assert.equal(rows.length,100);assert.equal(rows.filter(b=>b.status==='completed-in-declared-scope').length,CURRENT.program.completed);assert.equal(rows.filter(b=>b.status==='planned-not-started').length,CURRENT.program.planned);assert.equal(pr.nextBatch,CURRENT.nextBatch);assert.equal(state.currentBiblePackage,CURRENT.package);assert.equal(state.nextNewBibleBatch,CURRENT.nextBatch);assert.equal(state.wholeBibleComplete,false);assert.equal(state.reservedBatchRange.from,'B206');assert.equal(state.reservedBatchRange.to,'B233');assert.equal(q.knownContinuationPlanComplete,CURRENT.knownContinuationPlanComplete);assert.equal(q.currentPackage,CURRENT.package);
 });
